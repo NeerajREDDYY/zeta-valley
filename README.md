@@ -1,5 +1,7 @@
 # zeta-valley
 
+Author: Neeraj Reddy Mandadi. Code licence: MIT (see [LICENSE](LICENSE)).
+
 A computational project on one question: if the zeros of the Riemann zeta function are treated as the energy levels of a particle in a valley, does that picture explain anything about them?
 
 **New here? Read [START_HERE.md](START_HERE.md) first.** It explains the whole project for a reader with no background.
@@ -378,7 +380,7 @@ Drafts are in [writeup/](writeup/) (LaTeX source and PDF). After the reviews, th
 | [noteC_symbolic.pdf](writeup/noteC_symbolic.pdf) | Short note: formula search with controls, against classical fits | 9 | 8, 8b |
 | [paperB_primes.pdf](writeup/paperB_primes.pdf) | The old combined draft. Kept for the record only; it is replaced by Paper I and Paper II and contains claims that were later corrected | 14 | |
 
-They are drafts, not ready to submit. Open in every paper: the author name (placeholder "[AUTHOR NAME]") and reference details marked CHECK. The code is public at https://github.com/NeerajREDDYY/zeta-valley. Several 2026 preprints by others were read only as abstracts and must be read in full first. A specialist should look at the claims of novelty.
+They are drafts, not ready to submit. Open in every paper: reference details marked CHECK. The code is public at https://github.com/NeerajREDDYY/zeta-valley. Several 2026 preprints by others were read only as abstracts and must be read in full first. A specialist should look at the claims of novelty.
 
 ## Folder layout
 
@@ -430,3 +432,11 @@ python3 -m venv .venv
 ```
 
 Experiment 8 uses PySR, which needs the Julia language. Julia was installed by PySR inside `.venv/` only. Nothing was installed system-wide.
+
+## Author and licence
+
+This project is by Neeraj Reddy Mandadi.
+
+The code (the folders `experiments/` and `src/`, and the scripts in `results/`) is under the MIT licence: see [LICENSE](LICENSE). You may use, change and share it if you keep the copyright notice.
+
+The paper drafts in `writeup/` and the texts (this file, START_HERE.md, FINDINGS.md) are copyright of the author and are not under the MIT licence. You may read and cite them; please ask before you reuse them.
