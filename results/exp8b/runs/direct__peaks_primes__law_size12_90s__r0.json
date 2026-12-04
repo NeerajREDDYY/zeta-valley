@@ -1,0 +1,88 @@
+{
+ "key": "direct__peaks_primes__law_size12_90s__r0",
+ "kind": "direct",
+ "data": "peaks_primes",
+ "maxsize": 12,
+ "seconds": 90,
+ "ops": "law",
+ "rounds": 1,
+ "repeat": 0,
+ "points": 34,
+ "search_points": 26,
+ "held_out_points": 8,
+ "frequency_resolution": 1.4814198106993703,
+ "variance_search": 0.0021598332413164793,
+ "variance_held_out": 0.0017331253817789096,
+ "note": "",
+ "threads": 3,
+ "load_average_start": 18.04345703125,
+ "front": [
+  {
+   "complexity": 1,
+   "loss_pysr": 0.0021598325,
+   "loss_train": 0.002159833270244878,
+   "loss_test": 0.0017329700864160676,
+   "equation": "0.05621208"
+  },
+  {
+   "complexity": 3,
+   "loss_pysr": 0.00011676407,
+   "loss_train": 0.00011676415475439504,
+   "loss_test": 0.00034158387082972085,
+   "equation": "0.17303474 / x0"
+  },
+  {
+   "complexity": 5,
+   "loss_pysr": 1.3635577e-11,
+   "loss_train": 1.3634296691787243e-11,
+   "loss_test": 1.468832122909328e-10,
+   "equation": "0.31827807 / sqrt(exp(x0))"
+  },
+  {
+   "complexity": 6,
+   "loss_pysr": 1.2518705e-11,
+   "loss_train": 1.2525969839365688e-11,
+   "loss_test": 1.371601956921169e-10,
+   "equation": "0.31828424 / exp(x0 / 1.9999589)"
+  },
+  {
+   "complexity": 7,
+   "loss_pysr": 1.1324607e-11,
+   "loss_train": 1.1330496818088028e-11,
+   "loss_test": 1.2818556472762224e-10,
+   "equation": "0.31826898 / sqrt(exp(x0) + -0.00020143078)"
+  },
+  {
+   "complexity": 8,
+   "loss_pysr": 1.0659322e-11,
+   "loss_train": 1.0662254886643296e-11,
+   "loss_test": 1.225750624580784e-10,
+   "equation": "0.31818062 / (exp(x0 / 2.0002356) + -0.0004112774)"
+  },
+  {
+   "complexity": 9,
+   "loss_pysr": 1.0487122e-11,
+   "loss_train": 1.0493081649487325e-11,
+   "loss_test": 1.2748576906879837e-10,
+   "equation": "0.31826934 / sqrt(exp(x0) + (-0.00015738908 / x0))"
+  },
+  {
+   "complexity": 10,
+   "loss_pysr": 9.613628e-12,
+   "loss_train": 9.622841158901648e-12,
+   "loss_test": 1.3200943671398702e-10,
+   "equation": "0.31827468 / sqrt((log(x0) * 0.00051014347) + exp(x0))"
+  },
+  {
+   "complexity": 11,
+   "loss_pysr": 9.45834e-12,
+   "loss_train": 9.463896500723887e-12,
+   "loss_test": 1.3306225654168436e-10,
+   "equation": "0.31828204 / sqrt(exp(x0) + ((x0 + -0.81551576) * 0.00073696673))"
+  }
+ ],
+ "selected": 5,
+ "seconds_used": 90.06078791618347,
+ "cpu_seconds_used": 183.75164999999834,
+ "load_average_end": 17.8779296875
+}

@@ -1,0 +1,30 @@
+formula checks ...
+  arch closed form vs quadrature: max diff 5.25e-70
+  explicit formula (zero side):   max diff 1.97e-07
+  structure: {'max_asymmetry': 1.1497018213601788e-86, 'max_parity_violation': 1.1497018213601788e-86, 'max_divided_difference_violation': 4.267157696521473e-87, 'max_b_oddness_violation': 2.133517368486847e-87, 'full_spectrum_equals_union_of_parity_blocks': True}
+  precision   256 bits: not certified (failed to isolate eigenvalues (try higher prec, multiple=True for multiple eigenvalues, or nonstop=True to avoid the exc)
+  precision   384 bits: not certified (could not isolate and certify all 120 zeros)
+  precision   512 bits: certified, err1=2.43629284168752e-55, max rel. radius 3.6e-09, rel. diff to highest 0.0e+00
+  precision   664 bits: certified, err1=2.43629284168752e-55, max rel. radius 9.8e-52, rel. diff to highest 0.0e+00
+  precision  1024 bits: certified, err1=2.43629284168752e-55, max rel. radius 4.5e-152, rel. diff to highest 0.0e+00
+  precision  1536 bits: certified, err1=2.43629284168752e-55, max rel. radius 1.7e-279, rel. diff to highest 0.0e+00
+  precision  2048 bits: certified, err1=2.43629284168752e-55, max rel. radius 0.0e+00, rel. diff to highest 0.0e+00
+runs ...
+  8 runs to compute, 99 cached
+  done c100_N100_fast         prec= 2048 eps0=  2.43663511.. err1=6.235388..e-187     9.5s
+  done c13_N40_fast           prec= 1024 eps0=  9.46280984.. err1=7.187922..e-50     0.6s
+  done c13_N30_fast           prec= 1024 eps0=  4.91523702.. err1=4.408178..e-44     0.5s
+  done c13_N20_fast           prec= 1024 eps0=  1.56610785.. err1=2.268460..e-35     0.3s
+  done c67_N150_fast          prec= 4096 eps0=  8.92462778.. err1=1.251366..e-214    39.0s
+  done c100_N150_fast         prec= 4096 eps0=  6.57718987.. err1=1.140934..e-243   104.9s
+  done c100_N200_fast         prec= 4096 eps0=  1.73727017.. err1=2.553427..e-290   201.5s
+  done c100_N250_fast         prec= 4096 eps0=  3.88458166.. err1=5.236330..e-330   336.7s
+
+acceptance: PASSED
+  cutoff 12, N=120: first zero ours 3.4076e-50, published 3.41e-50; ratio ours/published over 50 zeros in [0.9963, 1.0042]
+  cutoff 13, N=120: first zero ours 2.4363e-55, published 2.44e-55; ratio ours/published over 50 zeros in [0.9967, 1.0048]
+  cutoff 14, N=120: first zero ours 1.0652e-60, published 1.07e-60; ratio ours/published over 50 zeros in [0.9955, 1.0041]
+  cutoff 13, N=100: first zero ours 2.60179e-55, Connes letter 2.60179e-55; ratio in [0.1000, 1.0000]
+SKIPPED RUNS (--only): ['c67_N440_fast', 'c67_N540_fast', 'c67_N560_fast']
+wrote <repo>/results/exp3/summary.json
+wall time 416 s

@@ -1,0 +1,33 @@
+A {'blur': 0.0, 'rms_fit': 11.512470710580612, 'rms_dressing': 11.504221393610054, 'rms_difference': 0.609227361194993, 'correlation': 0.9985990475331917}
+A {'blur': 0.02, 'rms_fit': 9.232580953113727, 'rms_dressing': 9.227377324534425, 'rms_difference': 0.33957739153242567, 'correlation': 0.999323381071792}
+A {'blur': 0.05, 'rms_fit': 4.9800422934855115, 'rms_dressing': 4.979180136402736, 'rms_difference': 0.01695085032701804, 'correlation': 0.9999942212067794}
+A {'blur': 0.1, 'rms_fit': 2.3475376764583555, 'rms_dressing': 2.3471417744110292, 'rms_difference': 0.002073787296775916, 'correlation': 0.9999996239698274}
+A {'blur': 0.2, 'rms_fit': 0.5677066305984191, 'rms_dressing': 0.5676330980693437, 'rms_difference': 0.0012747520102702329, 'correlation': 0.9999974870592543}
+A {'blur': 0.5, 'rms_fit': 0.07802295186548085, 'rms_dressing': 0.07821471974530057, 'rms_difference': 0.0007633313677892834, 'correlation': 0.9999552727584837}
+sharp X=2: blur 0.05, built valley explains 0.429 0.550 0.609 | closed formula 0.413 0.527 0.583
+sharp X=3: blur 0.05, built valley explains 0.709 0.805 0.757 | closed formula 0.672 0.752 0.693
+sharp X=5: blur 0.05, built valley explains 0.840 0.862 0.808 | closed formula 0.813 0.791 0.710
+sharp X=7: blur 0.05, built valley explains 0.879 0.875 0.831 | closed formula 0.862 0.799 0.716
+sharp X=13: blur 0.05, built valley explains 0.917 0.900 0.845 | closed formula 0.934 0.805 0.718
+sharp X=30: blur 0.05, built valley explains 0.947 0.927 0.883 | closed formula 0.941 0.836 0.722
+sharp X=100: blur 0.05, built valley explains 0.980 0.955 0.914 | closed formula 0.952 0.890 0.730
+sharp X=1000: blur 0.05, built valley explains 0.997 0.990 0.969 | closed formula 0.955 0.883 0.770
+gonek X=2: blur 0.05, built valley explains 0.632 0.719 0.711 | closed formula 0.613 0.689 0.659
+gonek X=3: blur 0.05, built valley explains 0.886 0.880 0.817 | closed formula 0.835 0.799 0.710
+gonek X=5: blur 0.05, built valley explains 0.966 0.927 0.868 | closed formula 0.936 0.822 0.726
+gonek X=13: blur 0.05, built valley explains 0.986 0.982 0.924 | closed formula 0.964 0.875 0.734
+gonek X=100: blur 0.05, built valley explains 1.000 0.996 0.986 | closed formula 0.957 0.886 0.766
+closed formula with true shifts {'blur': 0.05, 'x_from': 2.0, 'x_to': 10.0, 'share_explained': 0.9584351142833885, 'rms_blurred_valley': 5.023296293883794}
+closed formula with true shifts {'blur': 0.05, 'x_from': 10.0, 'x_to': 30.0, 'share_explained': 0.8815859894669241, 'rms_blurred_valley': 5.004175478324369}
+closed formula with true shifts {'blur': 0.05, 'x_from': 30.0, 'x_to': 60.0, 'share_explained': 0.7605930250895324, 'rms_blurred_valley': 4.747708458607437}
+closed formula with true shifts {'blur': 0.1, 'x_from': 2.0, 'x_to': 10.0, 'share_explained': 0.9232135870786671, 'rms_blurred_valley': 2.3438909437154054}
+closed formula with true shifts {'blur': 0.1, 'x_from': 10.0, 'x_to': 30.0, 'share_explained': 0.7633698204152715, 'rms_blurred_valley': 1.853530657218596}
+closed formula with true shifts {'blur': 0.1, 'x_from': 30.0, 'x_to': 60.0, 'share_explained': 0.32843518173982233, 'rms_blurred_valley': 1.471448585424463}
+closed formula with true shifts {'blur': 0.2, 'x_from': 2.0, 'x_to': 10.0, 'share_explained': 0.529940267275633, 'rms_blurred_valley': 0.5633743608937241}
+closed formula with true shifts {'blur': 0.2, 'x_from': 10.0, 'x_to': 30.0, 'share_explained': 0.16595064989844754, 'rms_blurred_valley': 0.41614824368186526}
+closed formula with true shifts {'blur': 0.2, 'x_from': 30.0, 'x_to': 60.0, 'share_explained': 0.027457486160705757, 'rms_blurred_valley': 0.5465940060827249}
+integral form {'primes_up_to': 2, 'blur': 0.05, 'x_from': 2.0, 'x_to': 10.0, 'share_explained': 0.36951105532497197, 'correlation': 0.6113823609142075}
+integral form {'primes_up_to': 3, 'blur': 0.05, 'x_from': 2.0, 'x_to': 10.0, 'share_explained': 0.6740594719593129, 'correlation': 0.8244804784034959}
+integral form {'primes_up_to': 5, 'blur': 0.05, 'x_from': 2.0, 'x_to': 10.0, 'share_explained': 0.848301028987966, 'correlation': 0.9231693366521652}
+integral form {'primes_up_to': 13, 'blur': 0.05, 'x_from': 2.0, 'x_to': 10.0, 'share_explained': 0.865353692139591, 'correlation': 0.932400628264047}
+integral form {'primes_up_to': 100, 'blur': 0.05, 'x_from': 2.0, 'x_to': 10.0, 'share_explained': 0.8653530134546745, 'correlation': 0.9324003151741079}

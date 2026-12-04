@@ -1,0 +1,28 @@
+chi4: chi_4(3,.) order 2, parity a = 1, real True, root number 1.000000-0.000000j (arg +0.000000); zeros in (0.0, 10000.0]
+  154 block edges, count formula integral to 1.82e-12; N(0.000) = 0, N(10000.000) = 12349
+  block 15/153  t = 1454.7  17 s
+  block 30/153  t = 2514.9  45 s
+  block 45/153  t = 3514.3  79 s
+  block 60/153  t = 4477.1  129 s
+  block 75/153  t = 5414.1  197 s
+  block 90/153  t = 6331.3  265 s
+  block 105/153  t = 7232.6  332 s
+  block 120/153  t = 8120.7  429 s
+  block 135/153  t = 8997.5  536 s
+  block 150/153  t = 9864.4  655 s
+  found 12349 zeros, expected 12349; blocks 153, refined 6, mismatched 0; mean offset -0.00002, max |S| at zeros 0.870; smallest gap 0.0333 mean gaps; 684 s
+chi4: q = 4, 12349 zeros, heights 6.02 to 9999.88, 665111 prime powers up to 10000000, 62 cut-offs; mean offset of the smooth count -0.00002; error without primes 0.253 gaps; 316 s
+chi5: chi_5(4,.) order 2, parity a = 0, real True, root number 1.000000-0.000000j (arg +0.000000); zeros in (0.0, 10000.0]
+  158 block edges, count formula integral to 3.64e-12; N(0.000) = 0, N(10000.000) = 12703
+  block 15/157  t = 1418.3  36 s
+  block 30/157  t = 2449.8  96 s
+  block 45/157  t = 3423.8  180 s
+  block 60/157  t = 4363.0  288 s
+  block 75/157  t = 5277.5  416 s
+  block 90/157  t = 6173.2  563 s
+  block 105/157  t = 7053.6  728 s
+  block 120/157  t = 7921.5  911 s
+  block 135/157  t = 8778.5  1121 s
+  block 150/157  t = 9626.1  1349 s
+  found 12703 zeros, expected 12703; blocks 157, refined 6, mismatched 0; mean offset +0.00001, max |S| at zeros 0.899; smallest gap 0.0449 mean gaps; 1474 s
+chi5: q = 5, 12703 zeros, heights 6.65 to 9999.19, 665124 prime powers up to 10000000, 65 cut-offs; mean offset of the smooth count +0.00001; error without primes 0.290 gaps; 280 s

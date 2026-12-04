@@ -1,0 +1,160 @@
+A {
+ "primitive_root": 2,
+ "parity_a": 0,
+ "chi_R": [
+  1,
+  -1,
+  1,
+  1,
+  -1,
+  -1,
+  -1,
+  -1,
+  1,
+  1,
+  -1,
+  1,
+  0
+ ],
+ "chi_R_equals_legendre_symbol": true,
+ "chi_R_from_exponent_formula_max_diff": 1.4455844206073227e-76,
+ "chi_k_multiplicative_max_defect": 6.093885595932234e-76,
+ "chi_k_order": 6,
+ "chi_k(-1)": "1.000000000",
+ "conj_pair_max_defect": 2.8746863669607264e-76,
+ "gauss_sum": [
+  "3.099124683740938337045407731414102814230",
+  "1.842668226954496801450559513872052811619"
+ ],
+ "abs_tau_sq_minus_q_upper": 1.945431241692452e-74,
+ "W": [
+  "0.8595425350987748201636721327616896127664",
+  "0.5110642135348272028870271123327456366294"
+ ],
+ "abs_W_minus_1_upper": 7.610567410209024e-76,
+ "W_real_character_minus_1_upper": 6.429251103974918e-76,
+ "phi": "-0.2682112257003708235990407269696174525187",
+ "tan_phi": "-0.2748333011418212022731469146276959876277",
+ "b": [
+  "1.000000000000000000000000000000000000000",
+  "0.7380126205947559296858436108804247455422",
+  "-0.7380126205947559296858436108804247455422",
+  "-0.2619873794052440703141563891195752544578",
+  "-1.000000000000000000000000000000000000000",
+  "0.2619873794052440703141563891195752544578",
+  "0.2619873794052440703141563891195752544578",
+  "-1.000000000000000000000000000000000000000",
+  "-0.2619873794052440703141563891195752544578",
+  "-0.7380126205947559296858436108804247455422",
+  "0.7380126205947559296858436108804247455422",
+  "1.000000000000000000000000000000000000000",
+  "0"
+ ],
+ "b_antisymmetry_max_defect": 1.0372472231700631e-75
+}
+B {
+ "conrey_number_chi_k": 4,
+ "conrey_number_chi_R": 12,
+ "points": [
+  {
+   "s": "(0.3+7.7j)",
+   "abs_diff_chi_k_upper": 4.327437743839248e-75,
+   "abs_diff_chi_R_upper": 3.2195891379277026e-75
+  },
+  {
+   "s": "(1.4+31.25j)",
+   "abs_diff_chi_k_upper": 4.173164417489419e-75,
+   "abs_diff_chi_R_upper": 5.068298437990295e-75
+  },
+  {
+   "s": "(0.5+100j)",
+   "abs_diff_chi_k_upper": 8.298117520547024e-74,
+   "abs_diff_chi_R_upper": 1.9675648860680183e-74
+  },
+  {
+   "s": "(-0.6+3.1j)",
+   "abs_diff_chi_k_upper": 5.9714705838055214e-74,
+   "abs_diff_chi_R_upper": 4.255605104649705e-74
+  },
+  {
+   "s": "(0.8+400j)",
+   "abs_diff_chi_k_upper": 1.705664893230288e-73,
+   "abs_diff_chi_R_upper": 9.575220332008381e-74
+  }
+ ]
+}
+C [
+ {
+  "s": "(0.3+7.7j)",
+  "relative_difference_upper": 1.964508284490795e-74
+ },
+ {
+  "s": "(1.4+31.25j)",
+  "relative_difference_upper": 2.3511727936132886e-74
+ },
+ {
+  "s": "(0.5+100j)",
+  "relative_difference_upper": 6.9218600136196215e-74
+ },
+ {
+  "s": "(-0.6+3.1j)",
+  "relative_difference_upper": 9.788263086981322e-75
+ },
+ {
+  "s": "(0.8+400j)",
+  "relative_difference_upper": 1.983685123688193e-73
+ }
+]
+D worst relative difference (upper bound) over 18 t and 7 points: 3.53e-72
+E [{'phi_shift': 0.01, 'relative_difference_lower_bound': 0.01587532326956598}, {'phi_shift': 1e-06, 'relative_difference_lower_bound': 1.5883667642921468e-06}]
+F [
+ {
+  "t": "inf",
+  "s": "(20+3j)",
+  "terms": 3000,
+  "abs_diff_upper": 4.9792831060188877e-70,
+  "tail_bound": 4.528376827567012e-68
+ },
+ {
+  "t": "inf",
+  "s": "(12-5j)",
+  "terms": 20000,
+  "abs_diff_upper": 2.739620541404757e-55,
+  "tail_bound": 4.4389204545454546e-49
+ },
+ {
+  "t": "1",
+  "s": "(20+3j)",
+  "terms": 3000,
+  "abs_diff_upper": 2.499151931220541e-70,
+  "tail_bound": 4.528376827567012e-68
+ },
+ {
+  "t": "1",
+  "s": "(12-5j)",
+  "terms": 20000,
+  "abs_diff_upper": 3.749404493666061e-55,
+  "tail_bound": 4.4389204545454546e-49
+ },
+ {
+  "t": "1/10",
+  "s": "(20+3j)",
+  "terms": 3000,
+  "abs_diff_upper": 4.6982791364639105e-71,
+  "tail_bound": 4.528376827567012e-68
+ },
+ {
+  "t": "1/10",
+  "s": "(12-5j)",
+  "terms": 20000,
+  "abs_diff_upper": 4.575591363698324e-55,
+  "tail_bound": 4.4389204545454546e-49
+ }
+]
+G t=0 c6 in [0, 3.56e-77], c10 in [0, 7.02e-77], series diff 4.7e-23, max|c|/log n 1.000
+G t=1/100 c6 in [0.0387, 0.0387], c10 in [0, 3.87e-76], series diff 4.7e-23, max|c|/log n 1.000
+G t=1/10 c6 in [0.316, 0.316], c10 in [0, 5.27e-76], series diff 4e-23, max|c|/log n 1.000
+G t=1 c6 in [0.63, 0.63], c10 in [0, 1.06e-75], series diff 6.7e-23, max|c|/log n 1.209
+G t=inf c6 in [1.45, 1.45], c10 in [0, 2.3e-75], series diff 2.5e-24, max|c|/log n 1.000
+H [{"t": "inf", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "10", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "3", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/2", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "3/10", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/5", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/10", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/20", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "3/100", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/50", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/100", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/300", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "-1/100", "max_abs_a": 1.0175556830363106, "sigma0": 1.74, "amax_times_(zeta(sigma0)-1)_upper": 0.9968854176931322}, {"t": "-1/10", "max_abs_a": 1.1931125133994174, "sigma0": 1.84, "amax_times_(zeta(sigma0)-1)_upper": 0.9846529758515041}, {"t": "-3/10", "max_abs_a": 1.7448625516834668, "sigma0": 2.09, "amax_times_(zeta(sigma0)-1)_upper": 0.9909815786068272}, {"t": "-3", "max_abs_a": 1.6070189308921339, "sigma0": 2.03, "amax_times_(zeta(sigma0)-1)_upper": 0.9926179590379542}, {"t": "-10", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}]
+written <repo>/results/exp14/construction_q13_k2.json

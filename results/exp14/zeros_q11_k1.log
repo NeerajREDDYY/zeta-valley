@@ -1,0 +1,9 @@
+t=inf      T= 290.3 on-line   238 off-line pairs    2 complete=True real-axis count -0.000     29 s
+t=3        T= 290.3 on-line   242 off-line pairs    0 complete=True real-axis count 0.000     29 s
+t=1        T= 290.3 on-line   242 off-line pairs    0 complete=True real-axis count 0.000     28 s
+t=3/10     T= 290.3 on-line   242 off-line pairs    0 complete=True real-axis count 0.000     30 s
+t=1/10     T= 290.3 on-line   242 off-line pairs    0 complete=True real-axis count -0.000     29 s
+t=0        T= 290.3 on-line   242 off-line pairs    0 complete=True real-axis count 0.000     29 s
+t=-1/10    T= 290.3 on-line   231 off-line pairs    5 complete=True real-axis count -0.000     30 s
+t=-3/10    T= 290.3 on-line   167 off-line pairs   37 complete=True real-axis count 0.000     76 s
+written zeros_summary for 8 values of t

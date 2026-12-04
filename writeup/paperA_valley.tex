@@ -1,0 +1,444 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../results/}}
+
+\newcommand{\Ns}{N_{\mathrm s}}
+\newcommand{\Vs}{V_{\mathrm s}}
+\newcommand{\Es}{E^{\mathrm s}}
+\newcommand{\dd}{\mathrm{d}}
+
+\title{The Wu--Sprung potential of the Riemann zeros:\\ no pointwise limit, a stable smoothed shape, and the place of the primes}
+\author{[AUTHOR NAME]\thanks{[Affiliation and contact to be added.]}}
+\date{Draft of 3 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The Wu--Sprung potential is the one-dimensional potential whose first $N$ energy levels are the first $N$ nontrivial zeros of the Riemann zeta function. We rebuild it for $N$ from $500$ to $50{,}000$ with a measured level accuracy of $10^{-3}$, together with control potentials built from random-matrix levels, from zeros taken from a different height, and from evenly spaced levels, and we examine three questions by computation.
+(i) \emph{Limit.} The fluctuating part grows with an effective exponent $0.38$ on this range, consistent with $\sqrt N/\ln N$, and the potentials for successive $N$ are different curves (correlation $0.70$ to $0.80$). There is no pointwise limit, as was anticipated for random-matrix spectra by \'Ujfalusi, Varga and Schumayer. After Gaussian smoothing with standard deviation $0.05$, successive potentials differ in shape by $2\%$ ($N=500$ against $1000$) and by $0.5$ to $0.9\%$ for $N\ge1000$. This difference does not decrease further up to $N=50{,}000$, and the mean level of the smoothed potential rises by $0.026$ to $0.015$ per doubling of $N$; convergence is therefore not demonstrated. For $N=500$ two reconstruction methods differ by $5.6\%$ before smoothing and by $0.4\%$ after it.
+(ii) \emph{Roughness.} The potential has no scaling range: it is smooth below $0.2$ of its finest wavelength and has uncorrelated increments above $2$ wavelengths, with a narrow crossover. A straight-line fit over a wide range gives values between about $1.3$ and $2.1$, depending on the estimator, the range and $N$; the published ``fractal dimensions'' lie in this range. Random-matrix levels and transplanted zeros give the same values as the zeros at every scale. This extends to the lowest zeros a recent finding of Hayashi and Sakai.
+(iii) \emph{Primes.} To first order the fluctuating part is a sum of one wave per zero whose amplitude is twice the displacement of that zero from its smooth position. This sum reproduces $95\%$ ($N=500$) to $90\%$ ($N=50{,}000$) of the variance in the central part of the potential and $97\%$ to $99.9\%$ near the centre. A local frequency analysis in terms of classical travel time shows peaks at $\ln p^m$. For $N=50{,}000$ the nine prime powers up to $13$ give $2.7$ to $9.7$ times the median level, against at most $2.0$ elsewhere and at most $1.4$ for random-matrix levels (same statistic). A potential built from primes up to $13$ alone reproduces $92\%$ of the smoothed potential near the centre ($N=2000$, standard deviation $0.05$).
+Neither of two natural fitted potentials predicts the next zeros better than the smooth potential ($N\le2000$). To first order the potential is a linear re-coding of the displacements of the zeros.
+At second order the potential contains lines at sums and differences of two prime frequencies, with heights set by the product of the two prime amplitudes (correlation $0.95$ with a prediction that has no fitted number, the measured lines being $15$ to $25\%$ weaker), and the drift of the mean level is the second-order self term: its steps are predicted to about $2\%$, including a step to $N=100{,}000$ that was computed after the law was fixed, and controls without primes drift in the same way.
+\end{abstract}
+
+\section{Introduction}
+
+The Hilbert--P\'olya idea is that the heights $\gamma_n$ of the nontrivial zeros of the Riemann zeta function are the eigenvalues of a self-adjoint operator. Wu and Sprung~\cite{WuSprung1993} made the simplest concrete version of this idea: a particle on a line in a potential $V$,
+\begin{equation}
+  -\psi''(x) + V(x)\,\psi(x) = E\,\psi(x), \label{eq:schr}
+\end{equation}
+with $V$ even and chosen so that the lowest levels are $E_n=\gamma_n$. They found a smooth potential $\Vs$ that gives the correct average density of zeros, and reproduced a finite number of zeros by adding a fluctuating part to it, which they described as a fractal of dimension $1.5$.
+
+The later literature, as far as we could read it, contains the following results.
+Ramani and co-workers~\cite{Ramani1995} used a dressing (Darboux) construction and, for random-matrix levels, reported a dimension that tends to $2$; Wu and Sprung replied~\cite{WuSprung1995} that random-matrix levels lack the long-range correlations of the zeros. (We know these three papers only through later papers; see the Limits.)
+Van Zyl and Hutchinson~\cite{vanZyl2003} compared the fit and the dressing constructions for $N=500$, found ``remarkable agreement'', and took it as numerical evidence that the potential is unique. By box counting on $0\le x\le10$ they obtained $1.5$ for the zeros ($N=500$, $5000$ and $10^4$) and $1.8$ for the analogous potential of the primes, and concluded that ``a generic GUE distribution cannot capture, even qualitatively, the details of the Riemann zeros potential''. They also noted jumps of the potential at positions that do not move as $N$ increases.
+Schumayer, van Zyl and Hutchinson~\cite{Schumayer2008} built the potential from the first $10^5$ zeros and described it as a multifractal, with dimension $1.458$ for the zeros and $1.808$ for the primes; see also the review~\cite{Schumayer2011}.
+\'Ujfalusi, Varga and Schumayer~\cite{Ujfalusi2011} studied potentials for random-matrix (GOE) spectra with $N$ from $5$ to $250$. They found that the amplitude of the fluctuating part grows with $N$, that its Fourier transform vanishes beyond a frequency that increases with $N$, and that the box dimension increases slowly with $N$; they concluded that in the limit $N\to\infty$ the potential is ``nowhere differentiable and most probably nowhere continuous''.
+Hayashi and Sakai~\cite{HayashiSakai2026} obtained a box-counting dimension near $1.79$ for the three random-matrix classes and for unfolded zeros at heights from $1.6\times10^6$ to $3\times10^{10}$ alike, and stated that box counting ``does not robustly distinguish'' these cases. They also wrote that relating the fluctuating part ``quantitatively to explicit prime and prime-power contributions remains an open problem''.
+Jaksch~\cite{Jaksch2025} found empirically, for the first $50$ zeros, that each zero adds one wave to the potential.
+
+Three things are missing from this picture. Whether the potential of the zeros settles at a fixed position as $N$ grows has, to our knowledge, not been examined: the conclusion of~\cite{Ujfalusi2011} concerns random-matrix spectra with $N\le250$, and no smoothed potential was studied. The published dimensions ($1.5$, $1.458$, about $1.8$, $2$) disagree, and it is not clear what they measure. And the place of the primes in the potential has not been made explicit.
+
+This paper addresses the three points by computation with controls. All statements concern finitely many computed zeros. Our contribution is the following.
+\begin{enumerate}
+\item Potentials for $N=500$ to $50{,}000$ with a measured level error of $10^{-3}$, and three kinds of control potentials treated in the same way. Larger potentials exist~\cite{Schumayer2008}; what we add is the stated accuracy and the controls.
+\item A quantitative separation of the fine scales, which grow without bound and depend on the reconstruction method, from the smoothed potential, whose shape is stable to $0.5$ to $1\%$ for $N$ from $1000$ to $50{,}000$ while its mean level drifts slowly (Sec.~\ref{sec:limit}). We do not show convergence.
+\item A scale-by-scale measurement of the roughness with controls (Sec.~\ref{sec:rough}). It confirms for the lowest zeros, in raw (not unfolded) form, that zeros and random-matrix levels give the same roughness~\cite{HayashiSakai2026}; a control made of genuine zeros from another height answers the objection of~\cite{WuSprung1995}.
+\item The travel-time map, which places each prime power on a line in the plane of position and energy, and makes the prime powers visible as peaks in the potential itself, with controls (Sec.~\ref{sec:primes}); and explicit formulas for the smoothed potential in terms of primes, with measured accuracy (Sec.~\ref{sec:fromprimes}).
+\item A train-and-test experiment on the prediction of further zeros (Sec.~\ref{sec:predict}).
+\item The second order in the displacements (Sec.~\ref{sec:second}): its form, a formula with no fitted number for the combination lines at $\ln q'\pm\ln q$, and a law for the slow drift of the mean level that also holds for the controls.
+\end{enumerate}
+The tool behind most of this is the first-order relation between the potential and the displacements of the levels, Eq.~\eqref{eq:law} below. It is not new: it is the semiclassical form of the classical first-order relation of inverse Sturm--Liouville theory, in which the difference of two symmetric potentials is a sum of one term per eigenvalue~\cite{Borg1946,Hochstadt1973,Hald1978}, and it is the law found empirically in~\cite{Jaksch2025}. We test it up to $N=50{,}000$ and on the controls. That the zeros carry the frequencies $m\ln p$ is classical as well (see for example~\cite{BerryKeating1999,Sakhr2003}); the new element is where these frequencies sit in the potential.
+
+\section{Setting and methods}
+
+\subsection{Smooth potential and level shifts}
+
+The smooth count of zeros with height below $E$ is
+\begin{equation}
+  \Ns(E) = \frac{E}{2\pi}\ln\frac{E}{2\pi e} + \frac78 . \label{eq:ns}
+\end{equation}
+For an even potential the semiclassical count of levels below $E$ is $(2/\pi)\int_0^{x_t(E)}\sqrt{E-V}\,\dd x$, where $x_t$ is the turning point. Setting this equal to $\Ns$ gives an Abel integral equation whose solution is the Wu--Sprung smooth potential $\Vs$ in the implicit form $x(V)$~\cite{WuSprung1993}. We use the published constant $V_0=3.10073\,\pi$ for the bottom of the potential. The smooth levels $\Es_n$ are defined by $\Ns(\Es_n)=n-\tfrac12$, and the \emph{shift} of the $n$th zero is
+\begin{equation}
+  \delta_n = \gamma_n - \Es_n \;\approx\; -\,S(\gamma_n)/\rho(\gamma_n), \qquad \rho(E)=\Ns'(E)=\frac{1}{2\pi}\ln\frac{E}{2\pi},
+\end{equation}
+where $S(t)=\pi^{-1}\arg\zeta(\tfrac12+it)$ is the fluctuating part of the counting function and $S(\gamma_n)$ means the mean of its left and right limits. The root-mean-square shift is $0.39$ for the first $500$ zeros and falls slowly to $0.25$ for the first $50{,}000$. We call $W_N = V_N-\Vs$ the fluctuating part of the potential built from $N$ zeros.
+
+All zeros were computed with Arb~\cite{Johansson2017}, each with a proven error bound.
+
+\subsection{Reconstruction}\label{sec:recon}
+
+\emph{Fit method.} Following~\cite{WuSprung1993} we start from $\Vs$ and change it until the lowest $N$ levels equal the zeros. The levels are computed with a sinc-basis matrix method on a uniform grid (step $0.02$ for $N=500$; in Sec.~\ref{sec:predict} the step is chosen so that $\pi$ divided by the step is $4.5$ times the largest wavenumber). Each step of the fit is a Gauss--Newton step based on $\partial E_n/\partial V(x)=\psi_n(x)^2$: the change of the potential that removes the current level errors to first order and is either smallest in the $L^2$ sense (``smallest change'') or smallest in a norm that penalises the derivative with a smoothness length of $1.0$ (``smoothest change''). For $N=500$ seven steps bring all levels to within $6\times10^{-12}$ of the zeros.
+
+\emph{Dressing method.} Following~\cite{Ramani1995,vanZyl2003} we start from a constant potential at the top level and insert the remaining levels one at a time from the top down by Darboux transformations, $V\to V-2(\ln u)''$, where $u$ is the even node-free solution at the new level. For $N=500$ we carry out the recursion in closed algebraic form in ball arithmetic, so that every value of $V$ has a proven error bound. This needs about $2500$ decimal digits. In double precision the same recursion is wrong by $2\times10^{-7}$ after $10$ levels, by $0.03$ after $15$, and by more than $10^3$ from $20$ levels on (largest error on $0.5\le x\le10$). The $499$ bound levels of the certified result agree with the zeros to $4\times10^{-11}$. In the table of~\cite{Schumayer2008} the first level is $13.0302$ and the agreement is reported to be better for even levels; ours is $14.134725141720$, and we find no difference between odd and even levels.
+
+\emph{Large $N$.} For $N>500$ we use the differential-equation form of the dressing step with a fourth-order (Numerov) rule for the ratio of neighbouring values of $u$, in double precision, on $0\le x\le L$ with $L$ equal to the turning point of the top level plus $5+14/\sqrt{g}$, where $g$ is the gap between the two highest levels. This form is stable because $u$ grows away from the centre. For $N=500$ and step $10^{-4}$ it agrees with the certified potential to $8\times10^{-8}$ for $x<10$, to $5\times10^{-7}$ inside the turning point ($x<38.5$) and to $2\times10^{-5}$ on the whole grid ($x<70$); a smaller step does not improve this, so it is the rounding limit. The largest error of the levels of the finished potential follows $C\,N^2(hk_{\max})^4$, with $h$ the step and $k_{\max}$ the largest wavenumber. We measured $C=0.011$, $0.012$ and $0.008$ for $N=500$, $1000$ and $2000$, each over a factor of four in $h$, used $C=0.0115$, and chose $h$ for a level error of $10^{-3}$. For every potential about $200$ levels were then recomputed by shooting. The largest error found was between $7\times10^{-4}$ and $1.1\times10^{-3}$ in all cases. The shooting uses the same grid and the same fourth-order rule, so by itself it is not an independent test of the discretisation. As an independent test we recomputed the levels for $N=500$, $1000$ and $2000$ with the sinc-basis method on its own grid: the largest level error is $8\times10^{-4}$ to $1.0\times10^{-3}$, and the two methods agree to $4\times10^{-7}$ on the same levels. The largest potential ($N=50{,}000$) has $4.5\times10^{7}$ grid points. Halving the step changes the smoothed potential near the centre by less than $10^{-5}$ ($N=2000$ and $5000$).
+
+\subsection{Controls}\label{sec:controls}
+
+Three artificial level lists with the same smooth density \eqref{eq:ns} were treated in exactly the same way as the zeros.
+\begin{itemize}
+\item[(a)] \emph{Random-matrix levels.} We take the eigenvalues of a $3N\times3N$ matrix of the tridiagonal $\beta=2$ model~\cite{DumitriuEdelman2002}, keep the middle $N$, unfold them with the semicircle law, shift the list so that the first unfolded level is at $\tfrac12$, and map it to heights through the smooth count. The shift pins the first level to its smooth position and so adds a common random offset to all other levels. These lists have much larger slow fluctuations than the zeros: the root-mean-square shift is $0.67$ to $1.80$, of which only $0.32$ to $0.65$ varies from level to level, and the mean unfolded shift is between $-0.23$ and $+1.32$ (zeros: $0.000$). Seed 1 was used for all seven values of $N$, seed 2 for $N=500$, $2000$ and $10^4$.
+\item[(b)] \emph{Transplanted zeros.} The zeros number $50{,}001$ to $50{,}000+N$, unfolded with the smooth count, shifted in the same way and mapped to the heights of the first $N$ zeros. This list has genuine zeta statistics, including the long-range correlations, but the relation between height and $\ln p$ is destroyed. Its root-mean-square shift is $0.29$ to $0.56$ and its mean unfolded shift $+0.15$. Built for $N=500$, $2000$, $10^4$ and $5\times10^4$.
+\item[(c)] \emph{Evenly spaced levels}, $\delta_n=0$ for all $n$ ($N=500$, $2000$, $10^4$). Their fluctuating part has root-mean-square size $0.47$, $0.38$ and $0.31$. This is the floor of the construction: the difference between the semiclassical smooth potential and the exact potential of the smooth levels.
+\end{itemize}
+Control (b) is the best-matched one. Control (c) is of a different kind and is used only as a floor.
+
+\subsection{Measures}
+
+The \emph{central part} of a potential is the range of $x$ from $0.1$ to $0.5$ of the turning point of the top level. \emph{Near the centre} means $2<x<10$. Sizes are root-mean-square values with the mean removed. Smoothing is convolution with a Gaussian of standard deviation $\sigma$, written $W^\sigma_N$. When two curves are compared we give either the root-mean-square difference or, where stated, the same with the mean of the difference removed (``difference in shape''). The \emph{share} of a target curve $T$ reproduced by a model $M$ is $1-\sum(M-T)^2/\sum(T-\bar T)^2$; for unsmoothed potentials, whose mean is negligible, $\bar T$ is omitted.
+
+\section{Results}
+
+\subsection{Two potentials with the same levels}\label{sec:two}
+
+For $N=500$ the fit and dressing potentials share their levels to $10^{-10}$. On the scale of a plot of the whole potential they agree, as reported in~\cite{vanZyl2003}. They differ by a fast ripple (Fig.~\ref{fig:methods}): the root-mean-square difference is $0.67$ for $2<x<10$, where the fluctuating part has size $12.0$ ($5.6\%$); it is $6.0\%$ for $10<x<20$, $8.2\%$ for $20<x<30$ and $8.6\%$ over the whole range inside the turning point. So the difference is not confined to the edges (compare~\cite{Ujfalusi2011}), and the agreement of the two methods is not evidence of uniqueness in the strict sense: a finite list of levels leaves a freedom of this size. Section~\ref{sec:limit} shows that the freedom lies in the fine scales.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.9\textwidth]{exp7b/fig_two_methods.png}
+\caption{Two potentials with the same $500$ levels. (a) Fluctuating part $W_{500}$ from the fit method and from the dressing method on a short stretch. (b) Their difference inside the turning point ($x<38.5$).}
+\label{fig:methods}
+\end{figure}
+
+\subsection{One wave per zero}\label{sec:law}
+
+First-order perturbation theory gives $\delta_n=\int\psi_n^2\,W\,\dd x$ with $\psi_n$ the states of $\Vs$. In the semiclassical approximation $\psi_n^2\propto[1+\cos(2\Phi_n(x)-\pi(n-1))]/k_n(x)$ with $k_n=\sqrt{\Es_n-\Vs}$ and $\Phi_n(x)=\int_0^xk_n$. The oscillating parts for different $n$ are nearly orthogonal, which leads to
+\begin{equation}
+  W(x) \;\approx\; W^{(1)}(x)=\sum_{n=1}^{N} 2\,\delta_n \sin\vartheta_n(x), \qquad \vartheta_n(x)=2\int_x^{x_t(\Es_n)}\!\!k_n\,\dd x=\pi\Ns(\Es_n)-2\Phi_n(x). \label{eq:law}
+\end{equation}
+Each zero contributes one wave, with amplitude twice its shift. This is the semiclassical form of the first-order relation of inverse Sturm--Liouville theory~\cite{Borg1946,Hochstadt1973,Hald1978} and the law found empirically for $50$ zeros in~\cite{Jaksch2025}.
+
+\emph{Test.} For the fitted potentials with $N=250$, $500$ and $1000$ the sum \eqref{eq:law} reproduces $93.0\%$, $92.9\%$ and $91.4\%$ of $W_N$ inside the turning point (correlation $0.96$). For the dressing potentials the results are in Table~\ref{tab:law}. In the central part the share falls slowly from $0.95$ at $N=500$ to $0.90$ at $N=50{,}000$. Near the centre it rises from $0.973$ to $0.999$. The law is thus very accurate at fixed position for large $N$ and less accurate towards the turning point. A potential made from \eqref{eq:law} alone has level errors of $0.16$ ($N=250$ to $1000$), against $0.36$ to $0.42$ for $\Vs$, so the remainder still matters for the levels.
+
+\begin{table}[tbp]
+\centering
+\small
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrcccccc}
+\toprule
+ & & & size & & size & share, & share, \\
+levels & $N$ & shift & of $W_N$ & $(2\sum\delta_n^2)^{1/2}$ & of $W^{(1)}$ & central part & $2<x<10$ \\
+\midrule
+zeros & $500$ & 0.39 & 11.9 & 12.2 & 11.4 & 0.952 & 0.973 \\
+ & $1000$ & 0.36 & 14.9 & 16.0 & 14.3 & 0.941 & 0.983 \\
+ & $2000$ & 0.33 & 19.2 & 21.1 & 18.5 & 0.935 & 0.988 \\
+ & $5000$ & 0.30 & 27.4 & 30.3 & 26.1 & 0.923 & 0.993 \\
+ & $10^4$ & 0.28 & 35.7 & 40.1 & 34.0 & 0.918 & 0.996 \\
+ & $2\times10^4$ & 0.27 & 46.8 & 53.3 & 44.4 & 0.909 & 0.997 \\
+ & $5\times10^4$ & 0.25 & 67.6 & 77.9 & 64.0 & 0.902 & 0.999 \\
+\midrule
+transplanted & $10^4$ & 0.35 & 36.9 & 49.3 & 34.9 & 0.872 & 0.980 \\
+ & $5\times10^4$ & 0.29 & 68.6 & 90.6 & 64.8 & 0.876 & 0.994 \\
+\midrule
+random-matrix (seed 1) & $10^4$ & 0.67 & 40.3 & 94.2 & 38.1 & 0.51 & 0.97 \\
+random-matrix (seed 2) & $10^4$ & 0.77 & 39.7 & 108.5 & 37.8 & 0.07 & 0.72 \\
+random-matrix (seed 1) & $5\times10^4$ & 1.20 & 73.2 & 380.3 & 69.4 & 0.27 & 0.98 \\
+\bottomrule
+\end{tabular}
+\caption{The first-order sum \eqref{eq:law} against the potentials built by the dressing method. Shift: root-mean-square $\delta_n$. Sizes are root-mean-square values in the central part of the potential. Share: part of the variance of $W_N$ reproduced by $W^{(1)}$, in the central part and for $2<x<10$.}
+\label{tab:law}
+\end{table}
+
+Equation \eqref{eq:law} has three consequences that organise the rest of the paper. To first order the potential is a linear function of the list $(\delta_n)$. Each new zero adds a wave whose wavelength at a given position is shorter than that of all earlier ones. And if the shifts of different levels were uncorrelated, the mean square of $W$ would be $2\sum\delta_n^2$.
+
+\emph{Where the last statement fails.} For the zeros the measured size is $97\%$ of $(2\sum\delta_n^2)^{1/2}$ at $N=500$ and falls steadily to $87\%$ at $N=50{,}000$ (Fig.~\ref{fig:size}b). For the transplanted zeros it is $75\%$. For the random-matrix levels the shortcut fails completely: it gives $26$ to $380$ where the measured size is $15$ to $73$. The sum \eqref{eq:law} itself does not fail: its size is $2$ to $9\%$ below the measured size for every list. The reason is the correlation between the shifts of neighbouring levels (lag-one correlation $+0.6$ to $+0.85$ for the random-matrix lists, $+0.2$ for the transplanted zeros, $-0.19$ to $+0.13$ for the zeros). A shift that varies slowly with $n$, or a common offset such as the one made by pinning the first level, moves neighbouring waves together, and their contributions cancel in the interior of the potential. When this correlation is put into the estimate (the mean square of \eqref{eq:law} computed with the measured spectrum of the shifts), the predicted sizes are within $4\%$ of the measured ones for the zeros and the transplanted zeros and within $13\%$ for the random-matrix lists. For the random-matrix lists the law gives the right size but not the right curve in the central part (share between $-0.3$ and $0.7$; near the centre $0.69$ to $0.98$). As a pointwise statement \eqref{eq:law} therefore needs small shifts.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{exp7b/fig_size.png}
+\caption{(a) Root-mean-square size of the fluctuating part $W_N$ in the central part of the potential against the number of levels, for the zeros and the three controls. (b) Two predictions of this size divided by the measured size: the first-order sum \eqref{eq:law} (open symbols, full lines) and the shortcut $(2\sum\delta_n^2)^{1/2}$, which assumes uncorrelated shifts (small symbols, dotted lines). Colours and symbols as in (a).}
+\label{fig:size}
+\end{figure}
+
+\subsection{No pointwise limit; a stable smoothed shape}\label{sec:limit}
+
+\emph{Growth.} The size of $W_N$ in the central part is $11.9$, $14.9$, $19.2$, $27.4$, $35.7$, $46.8$ and $67.6$ for $N=500$, $1000$, $2000$, $5000$, $10^4$, $2\times10^4$ and $5\times10^4$ (Fig.~\ref{fig:size}a). A power law fitted to these seven values has exponent $0.38$. This is an effective exponent for this range: \eqref{eq:law} with a root-mean-square shift proportional to $1/\ln(E_N/2\pi)$ gives $\sqrt N/\ln(E_N/2\pi)$, whose effective exponent on the same range is $0.37$ ($0.40$ at the upper end). The controls (a) and (b) have nearly the same size as the zeros (ratio $1.01$ to $1.23$).
+
+\emph{No pointwise limit.} Between $x=2$ and $x=10$ the potentials for successive $N$ (factors of $2$ or $2.5$) differ by $10$ to $46$ in root mean square, which is $60$ to $71\%$ of the size of $W$ itself (correlation $0.70$ to $0.80$; Table~\ref{tab:drift}, Fig.~\ref{fig:stretch}a). This is the behaviour that~\cite{Ujfalusi2011} inferred for random-matrix spectra.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.82\textwidth]{exp7b/fig_same_stretch.png}
+\caption{The same stretch of the potential for $N=500$, $5000$ and $50{,}000$ (dressing method). (a) Fluctuating part $W_N$. (b) After Gaussian smoothing with standard deviation $\sigma=0.05$.}
+\label{fig:stretch}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.8\textwidth]{exp7b/fig_spectrum.png}
+\caption{Power spectrum of the fluctuating part $W_N$ on the fixed interval $2<x<10$ for seven values of $N$, averaged over bands of wavenumber. The plateau ends at the wavenumber $2\sqrt{E_N}$.}
+\label{fig:spec}
+\end{figure}
+
+\emph{Nested spectra.} The power spectrum of $W_N$ on $2<x<10$ has a plateau that ends at the wavenumber $2\sqrt{E_N}$ (from $57$ for $N=500$ to $402$ for $N=50{,}000$), where it falls by $4.1$ ($N=500$) to $5.3$ ($N=50{,}000$) orders of magnitude (Fig.~\ref{fig:spec}). Below the smallest cut-off the spectra for different $N$ agree: averaged over bands, each differs from that for $N=50{,}000$ by $0.5$ to $2.3\%$ in the median and by at most $9\%$ in any band. Beyond the cut-off there is a weak second band up to twice the cut-off, $4.4$ to $5.5$ orders below the plateau, and then a further fall to more than $9$ orders below. Adding zeros adds finer ripples and changes the coarser ones little. The cut-off that moves up with $N$ was seen for random-matrix spectra in~\cite{Ujfalusi2011}, and features that stay in place as $N$ grows were noted in~\cite{vanZyl2003}.
+
+\emph{Smoothed potentials.} For $\sigma=0.05$ the size of $W_N^\sigma$ between $x=2$ and $x=10$ is $5.04$ for $N=500$ and $5.02$ to $5.03$ for larger $N$. The root-mean-square differences between the smoothed potentials for successive $N$ are $0.109$ ($500$ against $1000$), $0.041$, $0.050$, $0.031$, $0.030$ and $0.037$ ($2\times10^4$ against $5\times10^4$). With the mean of the difference removed they are $0.106$, $0.036$, $0.043$, $0.027$, $0.026$ and $0.031$, that is $2.1\%$ of the smoothed size for the first pair and $0.5$ to $0.9\%$ afterwards (Table~\ref{tab:drift}, Fig.~\ref{fig:diff}a). The same holds for other widths, with a floor of $0.6$ to $1.1\%$ at $\sigma=0.1$, $1.2$ to $2.4\%$ at $\sigma=0.2$ and $2$ to $8\%$ at $\sigma=0.5$; the percentages grow with $\sigma$ because the smoothed size falls quickly ($2.34$, $0.56$ and $0.07$) while the absolute differences fall more slowly. For $\sigma=0.02$ the difference drops from $42\%$ to $0.4\%$ as the cut-off $2\sqrt{E_N}$ moves past the range that the smoothing lets through. In every case the difference stops decreasing at $N\approx5000$ to $10^4$ and stays at its floor up to $N=50{,}000$. The data show a shape that is stable to $0.5$ to $2.4\%$, depending on $\sigma$. They do not show convergence.
+
+\begin{table}[tbp]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{2}{c}{not smoothed} & \multicolumn{2}{c}{shape, smoothed (\%)} & \multicolumn{3}{c}{rise of the mean per doubling} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-8}
+step in $N$ & diff.\ (\%) & corr. & $\sigma=0.05$ & $\sigma=0.2$ & $2<x<10$ & $10<x<20$ & $20<x<40$ \\
+\midrule
+$500\to1000$ & 64 & 0.77 & 2.1 & 2.4 & 0.026 & 0.033 & -- \\
+$1000\to2000$ & 60 & 0.80 & 0.7 & 2.0 & 0.020 & 0.027 & 0.045 \\
+$2000\to5000$ & 70 & 0.71 & 0.9 & 2.3 & 0.019 & 0.021 & 0.029 \\
+$5000\to10^4$ & 63 & 0.78 & 0.5 & 1.3 & 0.016 & 0.018 & 0.020 \\
+$10^4\to2\times10^4$ & 64 & 0.77 & 0.5 & 1.2 & 0.016 & 0.017 & 0.018 \\
+$2\times10^4\to5\times10^4$ & 71 & 0.70 & 0.6 & 1.5 & 0.015 & 0.016 & 0.016 \\
+\bottomrule
+\end{tabular}
+\caption{Change of the fluctuating part from one $N$ to the next. Columns 2 to 5 are for $2<x<10$: root-mean-square difference of the unsmoothed potentials in per cent of the size of the larger one, their correlation, and the difference in shape (mean of the difference removed) of the smoothed potentials in per cent of the smoothed size. Columns 6 to 8: rise of the mean of the smoothed potential ($\sigma=0.2$) per doubling of $N$ in three windows. The potential for $N=500$ ends at $x=38.5$.}
+\label{tab:drift}
+\end{table}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{exp7b/fig_successive_differences.png}
+\caption{Successive differences of the smoothed potential against $N$. Each point compares two potentials whose $N$ differ by a factor $2$ or $2.5$ and is plotted at the larger $N$. (a) Difference in shape (mean removed) for $2<x<10$ in per cent of the smoothed size, for four standard deviations $\sigma$ of the smoothing. (b) Rise of the mean of the smoothed potential ($\sigma=0.2$) per doubling of $N$, in three windows of $x$.}
+\label{fig:diff}
+\end{figure}
+
+\emph{Independence of the method.} For $N=500$ the fit and dressing potentials differ by $5.6\%$ before smoothing, and after it by $0.019$ at $\sigma=0.05$ ($0.37\%$ of the smoothed size, correlation $0.999993$), by $0.002$ at $\sigma=0.1$ ($0.09\%$) and by $0.0013$ at $\sigma=0.2$ ($0.22\%$). The two regularisations of the fit (smallest and smoothest change) differ before smoothing by up to $0.6$; at $\sigma=0.05$ they differ by $0.02$ or less for $N=250$ to $2000$, except $0.06$ at $N=300$, and at $\sigma=0.2$ by $0.002$ or less. The freedom of the inverse problem therefore lies in the fine ripples. We have this comparison of fit and dressing for $N=500$ only, and of the two fits for $N\le2000$.
+
+\emph{A slow drift of the mean level.} The mean of the smoothed potential over $2<x<10$ is positive and rises with $N$: $0.18$ for $N=500$ and $0.31$ for $N=50{,}000$ ($\sigma=0.2$). Per doubling of $N$ the rise is $0.026$, $0.020$, $0.019$, $0.016$, $0.016$ and $0.015$ at the six steps, the same within about $0.001$ for all $\sigma$ from $0.05$ to $0.5$ (Fig.~\ref{fig:diff}b). It is not uniform in $x$ for small $N$: for $20<x<40$ it is $0.045$ and $0.029$ at the steps to $N=2000$ and $5000$. From $N=5000$ on the three windows agree to about $0.004$. The fitted potentials have the same mean level as the dressing ones ($0.184$, $0.209$ and $0.229$ against $0.184$, $0.209$ and $0.230$ for $N=500$, $1000$ and $2000$), so the drift is not a property of one method, and it is not a discretisation error (Sec.~\ref{sec:recon}). Equation \eqref{eq:law} contains no such term, so the drift is beyond first order in the shifts. The rise per doubling decreases slowly; the data alone do not decide whether the mean level converges. Section~\ref{sec:second} derives the drift from the second-order term and predicts each step to about $2\%$.
+
+\emph{A larger potential.} Potentials for $N=100{,}000$ (zeros and random-matrix levels) were completed after the analysis above; they are not in the tables and figures. The same scripts give for the zeros: size of $W$ $89.6$; share of the first-order sum $0.896$ in the central part and $0.999$ near the centre; difference in shape from $N=50{,}000$ after smoothing with $\sigma=0.05$, $0.38\%$; rise of the mean level $0.013$ to $0.014$; drop of the spectrum at the cut-off $5.4$ orders of magnitude; roughness $1.017$, $1.590$, $2.005$ in the three ranges (random-matrix levels: $1.017$, $1.583$, $2.000$). Every trend continues by one step, and none of the statements of this section changes.
+
+In short, $W_N$ has no limit as a function. After smoothing, its shape is stable to about $1\%$ ($\sigma\le0.1$) over a factor of $50$ in $N$ and does not depend on the reconstruction method, and its mean level drifts. This is what one expects of a sequence that converges only in a weak (distributional) sense, but the present data do not establish such a limit.
+
+\subsection{The potential has no scaling range}\label{sec:rough}
+
+\emph{Estimators.} We measured the roughness scale by scale with the madogram estimator, which is recommended over box counting~\cite{Gneiting2012}, and with a box-type (oscillation) estimator for comparison. Our first implementation of the box-type estimator had a bias: a window of $w$ points was given the width $w$ steps where it spans $w-1$. It gave $0.71$ for a smooth curve (a sum of two sines), which is impossible for a curve. With the width corrected it gives $1.02$, and the madogram gives $1.03$. On test curves of known dimension $1.8$, $1.5$ and $1.2$ (fractional Brownian curves, eight seeds) the madogram gives $1.770\pm0.003$, $1.498\pm0.006$ and $1.209\pm0.008$, and the value changes with the range of lags ($1.74$ to $1.79$ for the first curve). The corrected box-type estimator reads low on the same curves ($1.62$, $1.42$, $1.19$). Scales are measured in units of the finest wavelength present, $\pi/\sqrt{E_N}$, and the potential is analysed in its central part. Straight lines were fitted in three ranges: fine ($0.02$ to $0.2$ wavelengths), crossover ($0.15$ to $1.5$) and coarse ($2$ to $100$), and over the whole range $0.02$ to $100$.
+
+\emph{Three regimes.} For every $N$ from $500$ to $50{,}000$ the madogram gives $1.01$ to $1.02$ in the fine range (the potential is smooth), $2.00$ to $2.02$ in the coarse range (increments are uncorrelated) and $1.56$ to $1.61$ in the crossover, which is narrow and has no plateau (Fig.~\ref{fig:rough}). Near one wavelength the local value overshoots $2$. This is the effect of the sharp spectral edge: the madogram passes above its plateau and comes back; it is not a dimension.
+
+\emph{A single number depends on how it is made.} A straight line over the whole range gives, with the madogram, $1.74$, $1.78$ and $1.81$ for $N=500$, $1000$ and $N\ge2000$; with the corrected box-type estimator $1.43$, $1.47$, $1.52$ and $1.53$ for $N=500$, $1000$, $2000$ and $N\ge5000$. In the coarse range the box-type estimator gives $1.78$ to $1.82$, not $2$. When the lower end of the fit is varied from $0.02$ to $0.5$ wavelengths and the upper end from $10$ to $100$, the madogram value runs from $1.64$ to $2.08$ and the box-type value from $1.34$ to $1.76$ ($N=500$, $10^4$ and $5\times10^4$). So a single straight-line fit can give any value between about $1.3$ and $2.1$, depending on the estimator, the range and $N$. The published values ($1.5$~\cite{WuSprung1993,vanZyl2003}, $1.458$~\cite{Schumayer2008}, at least $1.6$ for random-matrix spectra~\cite{Ujfalusi2011}, $1.79$~\cite{HayashiSakai2026}, $2$~\cite{Ramani1995}) lie in this range. We did not run the original procedures and do not claim to have reproduced any of these values. We add a caution from our own work: the biased estimator gave $1.497$ to $1.501$ over the whole range for all $N\ge5000$, an agreement with the published $1.5$ that disappeared when the bias was removed.
+
+\emph{Controls.} Controls (a) and (b) give the same numbers as the zeros at every scale. For $N=10^4$ the fine, crossover, coarse and whole-range madogram values are $1.015$, $1.580$, $2.000$, $1.800$ for random-matrix levels (second seed: $1.015$, $1.583$, $1.999$, $1.800$), $1.015$, $1.576$, $2.004$, $1.804$ for transplanted zeros and $1.015$, $1.581$, $2.005$, $1.808$ for the zeros; the whole-range box-type values are $1.526$, $1.527$, $1.527$ and $1.533$. For $N=5\times10^4$: $1.017$, $1.571$, $2.000$, $1.803$ (random-matrix), $1.017$, $1.578$, $2.005$, $1.810$ (transplanted) and $1.017$, $1.581$, $2.005$, $1.812$ (zeros); box-type $1.527$, $1.532$ and $1.535$. The differences are no larger than those between the two random-matrix seeds or between neighbouring $N$ (up to $0.05$ in the crossover). Control (c) is different (crossover $2.11$ to $2.14$, whole range $1.85$ to $1.89$), as expected for a fluctuating part that is only the floor of the construction. The fluctuating part of the zeros with its Fourier phases scrambled (eight seeds, $N=5\times10^4$) gives $1.017$, $1.582\pm0.001$, $2.005$ and $1.812$, the same as the original. A random walk on the same grid gives $1.48$ to $1.51$ at all scales, so the measurement does find a scaling range when there is one.
+
+The roughness is therefore fixed by the power spectrum of the potential, that is, by the band limit that follows from \eqref{eq:law}, and carries no arithmetic information. For random-matrix levels against zeros this was found, with box counting on unfolded zeros at great height, in~\cite{HayashiSakai2026}. The transplanted zeros add that genuine zeta correlations make no difference either, which meets the objection of~\cite{WuSprung1995}. The statement of~\cite{vanZyl2003} that a random-matrix spectrum cannot capture the details of the potential even qualitatively does not hold for the roughness. It does hold for the prime peaks of the next section.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.9\textwidth]{exp7b/fig_roughness.png}
+\caption{Effective dimension from the local slope of the estimator as a function of scale, in units of the finest wavelength $\pi/\sqrt{E_N}$, in the central part of the potential. (a) $N=50{,}000$: zeros, random-matrix levels and transplanted zeros with the madogram (the three curves coincide), the zeros with the corrected box-type estimator, and a random walk on the same grid with the madogram. (b) The zeros for $N=500$ to $50{,}000$ with the madogram. The value above $2$ near one wavelength is the overshoot explained in the text.}
+\label{fig:rough}
+\end{figure}
+
+\subsection{The primes inside the potential}\label{sec:primes}
+
+Since $\delta_n\approx-S(\gamma_n)/\rho(\gamma_n)$ and
+\begin{equation}
+  S(t)\;\text{``}=\text{''}\;-\frac1\pi\sum_{p,m}\frac{\sin(t\,m\ln p)}{m\,p^{m/2}}, \label{eq:S}
+\end{equation}
+equation \eqref{eq:law} suggests that the primes are present in $W$ as a modulation, across the levels, of the amplitudes of the waves. To see them one has to analyse $W$ in position and wavenumber together. A short-window Fourier transform of $W$ at position $x$ and wavenumber $q$ is carried by the levels with energy $E=\Vs(x)+q^2/4$. The phase of the wave of level $E$ at $x$ is $\vartheta(x,E)$ and $\partial\vartheta/\partial E=\tau(x,E)=\int_x^{x_t(E)}\dd x/\sqrt{E-\Vs}$, the classical time to go from $x$ to the turning point and back (with the kinetic term $-\psi''$ the classical velocity is $2k$). We call it the travel time. A term $\sin(E\ln p^m)$ in the amplitudes therefore produces a line in the local spectrum where
+\begin{equation}
+  \tau(x,E)=\ln p^m . \label{eq:tau}
+\end{equation}
+
+\emph{Procedure.} We take Fourier transforms of $W$ in Hann windows of width $2.0$ with half overlap, for positions between $0.08$ and $0.85$ of the turning point, keep the cells with $E<0.97\,E_N$, assign each cell $(x,q)$ to its travel time in bins of width $0.01$, average the power in each bin, and divide by the median over $0.3<\tau<3.6$. The height of a peak at $\ln n$ is the maximum within $\pm0.06$ of $\ln n$. The same statistic is used for every comparison below.
+
+\emph{Result.} The spectrum of the zeros has peaks at $\tau=\ln 2$, $\ln 3$, $\ln 4$, $\ln 5$, $\ln 7$, $\ln 8$, $\ln 9$, $\ln 11$, $\ln 13,\dots$, at positions within $0.01$ of $\ln p^m$ (Fig.~\ref{fig:ridges}, Table~\ref{tab:peaks}). For $N=5\times10^4$ the nine peaks are $2.7$ to $9.7$ times the median. In windows of the same width that are clear of prime powers (centre at least $0.12$ from every $\ln p^m$, $0.76<\tau<3.6$) the largest value is $2.0$, at $\ln 6$; at the other integers up to $21$ that are not prime powers and are not on the flank of a peak ($10$, $12$, $15$, $21$) it is $1.6$ to $1.9$. Below $\ln 2$ the spectrum is nearly empty: the mean over $0.15<\tau<0.5$ is $0.15$, $0.15$ and $0.17$ of the median for $N=10^4$, $2\times10^4$ and $5\times10^4$. The peak at $\ln 8$ is marginal: $1.9$ and $2.1$ for $N=10^4$ and $2\times10^4$, about as high as the largest value found anywhere for random-matrix levels at those $N$ ($2.0$ and $1.9$), and $2.7$ at $N=5\times10^4$. Beyond $13$ the peaks at $17$, $19$, $23$, $25$, $29$ and $37$ are visible for $N=5\times10^4$; those at $16$, $27$ and $32$ are not resolved from their neighbours $17$, $29$ and $31$.
+
+\begin{table}[tbp]
+\centering
+\small
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{lccccccccccc}
+\toprule
+ & \multicolumn{9}{c}{zeros, at $\ln n$} & zeros, & random-\\
+$N$ & 2 & 3 & 4 & 5 & 7 & 8 & 9 & 11 & 13 & elsewhere & matrix \\
+\midrule
+$10^4$ & 4.7 & 5.5 & 2.8 & 5.6 & 4.9 & 1.9 & 2.7 & 4.5 & 4.1 & 1.4 & 2.0 (1.8) \\
+$2\times10^4$ & 6.1 & 6.7 & 3.5 & 6.6 & 5.8 & 2.1 & 3.0 & 5.4 & 4.8 & 1.5 & 1.9 \\
+$5\times10^4$ & 8.8 & 9.7 & 4.8 & 9.1 & 8.5 & 2.7 & 4.0 & 7.1 & 6.7 & 2.0 & 1.4 \\
+\bottomrule
+\end{tabular}
+\caption{Travel-time spectrum, in units of its median: maximum within $\pm0.06$ of $\ln n$ for the nine prime powers up to $13$; largest value in windows of the same width that are clear of prime powers (``elsewhere''); and largest value in any window for random-matrix levels of the same $N$ (seed 1; seed 2 in brackets).}
+\label{tab:peaks}
+\end{table}
+
+\emph{The heights are not calibrated.} The heights do not follow the strength $1/(m^2p^m)$ of the terms of \eqref{eq:S}: height times $m^2p^m$ varies by a factor of ten between the nine peaks. Each peak collects a different region of the $(x,E)$ plane, and we have not worked out the weight. The heights grow with $N$ (by factors $1.4$ to $1.9$ from $N=10^4$ to $5\times10^4$) presumably because more levels contribute to each line; with finer bins ($0.0025$) the widths are $0.02$ to $0.06$ and do not narrow systematically. We therefore use the heights only to say whether a peak is present.
+
+\emph{Controls.} For random-matrix levels there are no peaks: the values at the nine prime powers are $1.0$ to $1.75$ (for $N=5\times10^4$: $1.0$ to $1.3$), no larger than elsewhere (Table~\ref{tab:peaks}), and the region below $\ln 2$ is as strong as the rest ($0.84$ to $0.89$ of the median). For the transplanted zeros there are no peaks at $\ln p$. There are broad bumps, $1.4$ to $3$ times the median, at $\tau=0.535$, $0.855$ and $1.295$ for $N=10^4$ and at $0.625$, $0.995$ and $1.475$ for $N=5\times10^4$. These are $\ln 2$, $\ln 3$ and $\ln 5$ multiplied by $0.77$ to $0.80$ and by $0.90$ to $0.92$. Moving the zeros down stretches them by the ratio of the densities at the new and the old height, which is $0.76$ to $0.82$ over the upper half of the levels for $N=10^4$ and $0.89$ to $0.93$ for $N=5\times10^4$, so the bumps are where they should be. The peaks at $\ln p^m$ thus belong to the zeros at their true heights and are not made by the method.
+
+\emph{A simpler analysis that fails.} Applying the Abel inversion term by term to \eqref{eq:S} suggests that the Fourier transform of $W$ against $\Vs(x)$ should have lines at $\ln p^m$. It does not: it has one strong line that is displaced from $\ln 2=0.6931$ (at $0.718$ for $N=500$, $0.706$ for $N=10^4$ and $0.7025$ for $N=5\times10^4$) and nothing at $\ln 3$ ($1.4$ to $4.1$ times the median, where the 99th percentile of the spectrum is $40$ to $57$). That picture treats each prime as a small displacement of the wall of the potential. The displacement due to $p=2$ is $0.33$, which is $3$ to $21$ times the finest wavelength of the ripple ($0.110$ for $N=500$, $0.016$ for $N=5\times10^4$), so the assumption does not hold. We give this as the probable reason, not as a demonstrated one.
+
+\emph{Beyond first order.} The spectrum of the zeros also has weak features between the prime-power peaks, for example near $\ln3-\ln2$, $\ln5-\ln2$ and $\ln 6$, the positions that a term of second order in the shifts would give. Positions alone are weak evidence, since about seventy sums and differences of two prime frequencies fall in the range. We therefore computed the same spectrum for the first-order sum $W^{(1)}$ with the true shifts and for the residual $W-W^{(1)}$ (Fig.~\ref{fig:residual}). Three results are clear. The region below $\ln 2$ is entirely beyond first order: its mean level is $0.15$ to $0.17$ of the median in the full spectrum, $0.002$ in that of $W^{(1)}$ and $0.12$ to $0.15$ in that of the residual. Above $\ln 2$ the spectrum of the residual has a median of $0.15$ to $0.22$ of that of the full spectrum, with small peaks left at the prime powers. And few of the candidate positions stand out. As a null we take the residual of one random-matrix potential ($N=2\times10^4$) at the same positions: there the maximum within $\pm0.03$ is $1.1$ to $1.5$ times the local background. For the zeros ($N=10^4$, $2\times10^4$, $5\times10^4$) the factor is $2.2$, $2.6$, $2.3$ at $\ln3-\ln2$ and $1.7$, $2.0$, $2.4$ at $\ln5-\ln2$. At $\ln 6$, $\ln7-\ln2$ and $\ln7-\ln5$ it is $1.5$ to $1.9$, at the limit of the null. At $\ln5-\ln3$, $\ln7-\ln3$, $\ln4-\ln3$, $\ln 10$, $\ln 12$, $\ln 14$ and $\ln 15$ it is $1.0$ to $1.5$ and cannot be told from the null.
+Section~\ref{sec:second} takes this up with a different method, a projection level by level that needs no local background, and gives a formula for the heights of these lines.
+
+This experiment reads back what was put in. It shows where the primes sit in the potential. It is not a new way to find primes.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.92\textwidth]{exp5d/fig_travel_time_spectrum_N50000.png}
+\caption{Travel-time spectrum of the fluctuating part of the potential for $N=50{,}000$, in units of its median over $0.3<\tau<3.6$: (a) zeta zeros, (b) random-matrix levels, (c) transplanted zeros. Dotted lines mark $\ln p^m$; the numbers at the top give $p^m$. Note the different vertical scales.}
+\label{fig:ridges}
+\end{figure}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.9\textwidth]{exp5d/fig_first_order_and_residual_N50000.png}
+\caption{Travel-time spectrum for the zeros ($N=50{,}000$) of the fluctuating part $W$, of the first-order sum $W^{(1)}$ of Eq.~\eqref{eq:law} with the true shifts, and of the residual $W-W^{(1)}$, all in units of the median of the first. The numbers at the top mark $\ln p^m$; dotted lines mark, from the left, $\ln4-\ln3$, $\ln7-\ln5$, $\ln3-\ln2$, $\ln5-\ln3$, $\ln7-\ln3$, $\ln5-\ln2$, $\ln7-\ln2$, $\ln 6$ and $\ln 10$.}
+\label{fig:residual}
+\end{figure}
+
+\subsection{The potential from primes alone}\label{sec:fromprimes}
+
+\emph{Built potentials.} We estimated the zeros from primes only, by solving $\theta(t)/\pi+1+S_X(t)=n-\tfrac12$, where $\theta$ is the Riemann--Siegel theta function (the exact form of the smooth count, of which \eqref{eq:ns} gives the leading terms) and $S_X$ is the sum \eqref{eq:S} restricted to $p^m\le X$; the solutions without primes were used as starting points. As a variant we used Gonek's smooth cut-off~\cite{Gonek2012}, which uses prime powers up to $X^2$. From these estimated levels we built potentials and compared them with the potential of the true zeros. For $N=500$, fitted potentials without smoothing, the share of the true $W$ that is reproduced inside the turning point is $26\%$ for $p=2$ alone, $72\%$ for $p\le5$, $88\%$ for $p\le13$, $96\%$ for $p\le100$ and $99.2\%$ for $p\le1000$. For $N=2000$, dressing potentials smoothed with $\sigma=0.05$, the shares are in Table~\ref{tab:primes} (see also Fig.~\ref{fig:blur}): $92\%$ near the centre for $p\le13$ and $99.7\%$ for $p\le1000$, and less further out ($85\%$ and $96.9\%$ for $30<x<60$). These numbers belong to this $N$ and this $\sigma$; how many primes are needed depends on both, as shown below.
+
+\begin{table}[tbp]
+\centering
+\begin{tabular}{lccc}
+\toprule
+primes used & $2<x<10$ & $10<x<30$ & $30<x<60$ \\
+\midrule
+$p=2$ & 0.43 & 0.55 & 0.61 \\
+$p\le3$ & 0.71 & 0.81 & 0.76 \\
+$p\le5$ & 0.84 & 0.86 & 0.81 \\
+$p\le13$ & 0.92 & 0.90 & 0.85 \\
+$p\le100$ & 0.98 & 0.95 & 0.91 \\
+$p\le1000$ & 0.997 & 0.990 & 0.969 \\
+\midrule
+smooth cut-off, $X=5$ ($p^m\le25$) & 0.97 & 0.93 & 0.87 \\
+smooth cut-off, $X=13$ ($p^m\le169$) & 0.986 & 0.982 & 0.924 \\
+smooth cut-off, $X=100$ ($p^m\le10^4$) & 1.000 & 0.996 & 0.986 \\
+\bottomrule
+\end{tabular}
+\caption{Share of the variance of the smoothed potential ($N=2000$, $\sigma=0.05$) that is reproduced by a potential built from primes only, in three ranges of position.}
+\label{tab:primes}
+\end{table}
+
+\emph{Closed formula.} Smoothing multiplies the wave of level $n$ in \eqref{eq:law} by $\exp[-2(\Es_n-\Vs(x))\sigma^2]$. With the shifts taken from the prime sum this gives a formula for the smoothed potential that needs no reconstruction at all. For $N=2000$ and $\sigma=0.05$ it reproduces $0.93$ to $0.96$ of the variance near the centre for $p\le13$ and beyond, $0.80$ to $0.89$ for $10<x<30$, and $0.72$ to $0.77$ for $30<x<60$. With the true shifts in place of the prime sum the formula gives $0.958$, $0.882$ and $0.761$. The rest is therefore not a matter of missing primes; it is the part beyond first order.
+
+\emph{The coarse part is beyond first order.} With stronger smoothing the first-order formula fails even with the true shifts: the three shares are $0.92$, $0.76$, $0.33$ at $\sigma=0.1$ and $0.53$, $0.17$, $0.03$ at $\sigma=0.2$, where the smoothed potential is small ($0.4$ to $0.6$). The built potentials do reproduce this part but need many more primes (for $\sigma=0.2$ and $30<x<60$: $0.09$ for $p\le13$, $0.55$ for $p\le100$, $0.81$ for $p\le1000$).
+
+\emph{Integral form and the primes that matter.} Replacing the sum over levels by an integral, $\sum_n\to\int\rho\,\dd E$, gives
+\begin{equation}
+  W^\sigma(x)\approx-2\int S_X(E)\,\sin\vartheta(x,E)\,e^{-2(E-\Vs(x))\sigma^2}\,\dd E , \label{eq:int}
+\end{equation}
+which we evaluated from $E=9$ up to the energy where the damping factor has fallen to $e^{-12}$ at the largest $x$ of the window. For $2<x<10$ and $\sigma=0.05$ this reproduces $0.37$ of the variance with $p=2$, $0.67$ with $p\le3$, $0.85$ with $p\le5$, $0.865$ with $p\le13$ and $0.865$ with $p\le100$ (the same to five digits). The saturation follows from stationary phase: the term $\sin(E\ln p)$ contributes to \eqref{eq:int} only near the energy where \eqref{eq:tau} holds, and $\tau(x,E)\le\tau(0,E)=\pi\rho(E)=\tfrac12\ln(E/2\pi)$, half the classical period. Hence
+\begin{equation}
+  \text{a prime } p \text{ enters the integral form \eqref{eq:int} only through energies } E\ge 2\pi p^2 .
+\end{equation}
+For $N=2000$ the top level is $2515$, which admits $p\le20$, and the damping removes the largest of these. The sum over separate levels does better than the integral with the same primes ($0.934$ against $0.865$ for $p\le13$, $0.953$ against $0.865$ for $p\le100$). The reason is that sampling $\sin(E\ln p)$ at levels of density $\rho$ folds the frequency $\ln p$ back to $\ln(E/2\pi p)$, which brings in the primes between $\sqrt{E/2\pi}$ and $E/2\pi$. The upper end, $p<E/2\pi$, is the cut-off of Berry and Keating~\cite{BerryKeating1999}. The statements of this paragraph after the numbers are heuristic.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.9\textwidth]{exp10b/fig_smoothed_potential_from_primes.png}
+\caption{Smoothed fluctuating part $W^\sigma$ ($N=2000$, $\sigma=0.05$) on a stretch near the centre: built from the true zeros, built from levels estimated from primes only, and from the closed first-order formula with the same primes. (a) $p=2$ only; (b) $p\le5$; (c) $p\le13$.}
+\label{fig:blur}
+\end{figure}
+
+\subsection{Prediction test}\label{sec:predict}
+
+If the potential encoded a law behind the zeros, a potential fitted to the first $N$ zeros should say something about zero $N+1$. We tested this directly. For $22$ values of $N$ from $100$ to $2000$ we fitted a potential to zeros $1$ to $N$ (all levels matched to $7\times10^{-10}$ or better) and compared its levels $N+1$ to $N+50$ with the true zeros, $1100$ predictions in all. The baseline is $\Vs$, which uses no zeros. Since the levels do not fix the potential, we tested the two fitted potentials of Sec.~\ref{sec:recon}: the smallest change of $\Vs$ and the smoothest change.
+
+The root-mean-square error on the next $50$ zeros is $0.338$ for $\Vs$, $0.342$ for the smallest-change potential and $0.866$ for the smoothest-change potential (Fig.~\ref{fig:predict}). The smallest-change potential is better than $\Vs$ for $5$ of the $22$ values of $N$, by at most $0.5\%$, and worse for the others, by up to $4.5\%$. Its skill relative to the baseline, $1-\mathrm{MSE}/\mathrm{MSE}_{\mathrm{base}}$, is $-0.019$ with a $95\%$ interval from $-0.029$ to $-0.010$ (bootstrap with $4000$ resamples of whole values of $N$): slightly but significantly worse than no fitting. The fit moves the levels beyond $N$ by only $0.035$ (root mean square), where $0.34$ would be needed, and the moves are unrelated to the needed ones (correlation $-0.04$). The first two levels beyond $N$ are made worse (errors $0.414$ against $0.373$ and $0.328$ against $0.276$; the fit moves them in the wrong direction, correlation $-0.58$ and $-0.47$ with the needed shift). From level $N+3$ on the errors of the fitted and the smooth potential agree within $1.1\%$, the fitted one being the worse: by $1.0$ to $1.1\%$ for $N+3$ to $N+10$ (not significant) and by $0.2$ to $0.3\%$ for $N+11$ to $N+50$ (skill $-0.004$ and $-0.006$, intervals that exclude zero).
+
+So neither fitted potential carries usable information about the next zeros, for $N\le2000$ and these two regularisations. For the smallest-change potential this is what Sec.~\ref{sec:law} leads one to expect: the wave of a zero that is not yet included is absent. The test says nothing about other ways of choosing a potential.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=0.85\textwidth]{exp7b/fig_prediction.png}
+\caption{Root-mean-square error of the levels $N+1$ to $N+50$ of potentials fitted to the first $N$ zeros (smallest change and smoothest change of $\Vs$), compared with the smooth potential $\Vs$, which uses no zeros.}
+\label{fig:predict}
+\end{figure}
+
+\section{Second-order structure}\label{sec:second}
+
+Three things in Sec.~\ref{sec:limit} and~\ref{sec:primes} were beyond the one-wave law: the remainder $W-W^{(1)}$, the slow drift of the mean level, and the weak lines between the prime powers. Here we show that all three are of second order in the shifts, and we give formulas for two of them.
+
+\emph{Measuring the orders.} We built potentials for the levels $\Es_n+\varepsilon\delta_n$ with $\varepsilon=0$, $\pm0.15$, $\pm0.30$ and $1$ on one grid and separated the powers of $\varepsilon$: $W=\varepsilon W_1+\varepsilon^2W_2+\varepsilon^3W_3+\varepsilon^4W_4+\dots$ With steps $\pm0.10$, $\pm0.20$ instead, $W_1$ and $W_2$ change by $0.3\%$ or less and $W_3$, $W_4$ by $1$ to $5\%$. Two facts follow without any theory. First, $W_1$ equals the sum \eqref{eq:law} with correlation $0.9998$ or more for $N=500$ to $5000$ (after smoothing: in the form that is uniform through the turning point, $K_n=\dd g_n/\dd x$ with $g_n=\cos\vartheta_n/k_n$ inside and $1/\kappa_n$ outside, correlation $0.9994$ or more): the law is exact as a linear law, and its misfit in Table~\ref{tab:law} is non-linear in the shifts. Second, the series converges slowly. For $N=5000$ and $10<x<30$ the sizes of $W_1,\dots,W_4$ are $26.9$, $3.3$, $3.6$, $1.1$ without smoothing and $0.10$, $0.32$, $0.26$, $0.23$ at $\sigma=0.2$. The third order is as large as the second, and after smoothing the first order is the smallest of the four.
+
+\emph{Form of the second order.} Perturbation theory to second order, with levels that are exactly linear in $\varepsilon$, gives $\int\psi_n^2W_2\,\dd x=d_n$ with $d_n=\sum_{m\neq n}\langle n|W_1|m\rangle^2/(\Es_m-\Es_n)$. So $W_2$ is the first-order law again, with the shift $\delta_n$ replaced by the amount $d_n$ that undoes the level repulsion caused by $W_1$:
+\begin{equation}
+  W_2(x)=\sum_n d_n\,K_n(x),\qquad K_n\approx2\sin\vartheta_n,\qquad d_n\approx\sum_{l\neq n}\frac{F_{nl}\,\delta_l^2}{2(\Es_l-\Es_n)} . \label{eq:second}
+\end{equation}
+The last step uses that the wave of level $l$ couples only the pair of levels placed symmetrically around it, with matrix element $\pm\delta_l$; $F_{nl}=1$ for $l>n$, and for $l<n$ it is the fraction of its period that level $n$ spends inside the turning point of level $l$. Nothing is fitted. With the exact $d_n$ (matrix diagonalisation, $N\le2000$) the first relation reproduces the measured $W_2$ with correlation $0.9998$ or more after smoothing. The approximate $d_n$ agree with the exact ones with correlation $0.985$ to $0.993$, and the resulting $W_2$ agrees with the measured one with correlation $0.94$ to $0.998$ (share of the mean square $0.88$ to $0.997$) for $N=500$ to $5000$, depending on window and smoothing. For random-matrix levels with the slow part of their shifts removed and for transplanted zeros the correlations are $0.93$ to $0.996$ and $0.89$ to $0.996$. For the stored potential with $N=50{,}000$, adding \eqref{eq:second} to \eqref{eq:law} raises the explained share from $0.96$ to $0.98$ at $\sigma=0.05$ and from $0.42$ to $0.90$ at $\sigma=0.2$ ($2<x<10$). For $N=500$ to $50{,}000$ it removes $9$ to $21\%$ of the root-mean-square remainder without smoothing and $37$ to $58\%$ at $\sigma=0.2$. It cannot do more, because $W_3$ and $W_4$ are not included.
+
+\emph{Combination lines.} Write $\pi\rho\,\delta=\sum_qA_q\sin(E\ln q)$ over prime powers $q=p^m$, with $A_q=1/(m\,p^{m/2})$ and $\rho$ the level density. Then \eqref{eq:second} contains, for each pair $q<q'$, lines at $\tau=\ln q'\pm\ln q$ in $\pi\rho\,d$ with amplitude
+\begin{equation}
+  \pm\tfrac12A_qA_{q'}\Bigl(1-\frac{\tau}{\pi\rho}\Bigr), \label{eq:product}
+\end{equation}
+plus for sums and minus for differences. The factor in brackets comes from the sum over discrete levels; the missing part, $\pm\tfrac12A_qA_{q'}\tau/(\pi\rho)$, is already in the shifts themselves, because the sum \eqref{eq:S} is evaluated at the shifted level. We read the second-order part of each level, $\int\psi_n^2W\,\dd x-\delta_n$, from the stored potential for $N=50{,}000$ (levels $5000$ to $30{,}000$) and projected it on $142$ such frequencies that are not prime powers. The noise of one line is $0.002$. The largest lines are $-0.134$ at $\ln3-\ln2$ (predicted $-0.183$), $-0.102$ at $\ln5-\ln2$ ($-0.121$), $-0.099$ at $\ln5-\ln3$ ($-0.112$) and $+0.069$ at $\ln 6$ ($+0.110$). Over all lines the correlation with \eqref{eq:product} is $0.95$ with slope $0.77$ (Fig.~\ref{fig:second}b); for the part in the shifts it is $0.994$ with slope $0.92$. For transplanted zeros and for random-matrix levels the correlations are $-0.04$ and $0.18$. The heights are thus set by the product of two prime amplitudes, about $1/\sqrt{qq'}$, but the measured lines are $15$ to $25\%$ weaker than predicted, which we have not explained. Difference lines are stronger than sum lines because of the factor in \eqref{eq:product}. In the travel-time spectrum, the residual $W-W^{(1)}$ and the formula agree bin by bin with correlation $0.93$ once the prime powers are cut out (Fig.~\ref{fig:second}a). This extends the test of Sec.~\ref{sec:primes}, in which only $\ln3-\ln2$ and $\ln5-\ln2$ stood out of their local background. The second-order lines are so dense that such a background consists of other lines; the projection level by level does not need one. The two lines found there are the two strongest here.
+
+\emph{The drift.} For slow waves a fast ripple $G'(x)$ acts to second order as the potential $-\overline{G^2}$ (the static analogue of the Kapitza effective potential; see~\cite{Novicenko2019} for the forward problem), and the reconstruction has to cancel it. With $G=\sum_l\delta_l\cos\vartheta_l/k_l$ the rise of the smoothed potential near the centre, when the levels $N_1<l\le N_2$ are added, is the smoothed square of the new part of $G$. This keeps the products of different levels; keeping only the squares gives $\sum\delta_l^2/(2\Es_l)$. The measured rises at the six steps of Table~\ref{tab:drift} are $0.0258$, $0.0202$, $0.0253$, $0.0160$, $0.0163$ and $0.0203$ (per step; divided by the number of doublings they are the values of the table). The prediction is $0.0239$, $0.0192$, $0.0248$, $0.0162$, $0.0159$ and $0.0198$; the squares alone give values about a third too large. For the step from $N=50{,}000$ to $100{,}000$, computed after the law was fixed, the rise is $0.0137$ against a predicted $0.0140$. Transplanted zeros and random-matrix levels obey the same law (measured over predicted $1.03$ and $1.05$), and evenly spaced levels do not drift ($0.0001$ or less). The drift is therefore not specific to the zeros. Near the centre the new waves alternate in sign from level to level, so the rise is $\sum_lP/(2\rho_l^2\Es_l)$, where $P$ is the power of $\rho\delta_n$ at the alternating frequency. For the first $10^5$ zeros $P=0.055\pm0.010$, $0.065\pm0.008$ and $0.068\pm0.005$ in three ranges of levels above $3000$, while the mean square of $\rho\delta_n$ grows from $0.087$ to $0.099$. If $P$ stays constant, the mean level rises like $\pi P\ln\ln(E/2\pi)$: without limit, but only by $0.04$ from $N=10^5$ to $10^6$ and by $0.21$ to $10^{12}$. That $P$ stays constant is an assumption.
+
+\emph{Limits.} Formula \eqref{eq:second} keeps only squares of the shifts. Products of different shifts also contribute to $W_2$: what the formula leaves follows the cross part of $G^2$ with correlation $0.86$ to $0.92$ at $\sigma=0.05$, but we have a derivation only for the drift. We have no formula for $W_3$ and $W_4$, which are as large as $W_2$, so the expansion in the shifts is not an efficient description of $W-W^{(1)}$. The random-matrix control needed its slow shifts removed; for the raw lists the expansion around $\Vs$ does not converge. The transplanted zeros needed a reference with a shifted count of levels. All tests use one list of each kind. A web search for earlier work on the second order of such reconstructions, on a Fourier analysis of these potentials and on the drift found none of the three; the mechanism of the drift is known for the forward problem~\cite{Novicenko2019}, and the ingredients of \eqref{eq:second} are textbook perturbation theory.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\textwidth]{exp12/fig2_combination_bumps.png}
+\caption{Second-order lines for $N=50{,}000$. (a, top) Travel-time spectrum of the residual $W-W^{(1)}$ and of the second-order formula \eqref{eq:second}, in units of the median of the full spectrum, and the spectrum of the random-matrix potential in units of its own median. Dotted lines mark combination lines ($3/2$ stands for $\ln3-\ln2$, $6$ for $\ln2+\ln3$); numbers in brackets mark the prime powers. (b, bottom) Amplitude of each of $142$ combination lines in the second-order part of the levels $5000$ to $30{,}000$, against the prediction \eqref{eq:product}, for the zeros and the two controls.}
+\label{fig:second}
+\end{figure}
+
+\section{Discussion}
+
+The results fit one picture. To first order the fluctuating part of the Wu--Sprung potential is a linear transform of the shifts $\delta_n$, that is, of $S(t)$ sampled at the zeros, with one wave per zero. Much follows from this. The waves get finer and do not decay, so the potential grows and has no pointwise limit. Smoothing removes all waves except those of the levels just above the local value of the potential, so the smoothed potential keeps its shape as $N$ grows and does not depend on the reconstruction method. The spectrum is band-limited with a sharp edge, which produces the three regimes of roughness and, with a wide enough fitting range, a ``dimension'' anywhere between about $1.3$ and $2.1$. The primes are in the potential because they are in $S(t)$, and the map from energy to travel time puts each prime power on a line $\tau=\ln p^m$.
+
+The picture is not complete. The first-order sum leaves $5$ to $10\%$ of the variance in the central part. The slow drift of the mean level, the region of the travel-time spectrum below $\ln 2$ and the coarse part of the smoothed potential are all beyond first order. Section~\ref{sec:second} accounts for the drift and for the combination lines at second order, but the third and fourth orders are as large as the second, and we have no formula for them. And the stability of the smoothed shape is an observation over a factor of $50$ in $N$, not a limit theorem.
+
+The negative results matter as much. The roughness is the same for random-matrix levels and for zeros from another height. Two natural fitted potentials do not predict the next zeros. In the tests made here the potential gave no access to the zeros or to the primes that the list of shifts does not give more directly. As a picture it is faithful and now explicit.
+
+\emph{Limits of this work.}
+All statements are numerical and hold for the ranges tested ($N\le50{,}000$, heights up to about $4\times10^4$). The level accuracy of the large potentials is $10^{-3}$.
+We did not read the papers~\cite{WuSprung1993,Ramani1995,WuSprung1995}, which were not accessible to us; what we say about them rests on later papers that quote them~\cite{vanZyl2003,Schumayer2008,Schumayer2011}, and every comparison with them should be read with this in mind. The comparisons with published dimensions use our estimators and ranges, not the original procedures.
+The independence of the smoothed potential from the method was tested for fit against dressing at $N=500$ only, and for two regularisations of the fit up to $N=2000$.
+The stability of the smoothed shape is shown for $N\le50{,}000$ on $2<x<40$; convergence is not shown. The drift of the mean level is explained at second order (Sec.~\ref{sec:second}); that it continues without limit rests on an assumption stated there.
+The first-order law was tested on the dressing potentials only for $N>1000$.
+Table~\ref{tab:primes} and the formulas of Sec.~\ref{sec:fromprimes} were tested at $N=2000$ and $x<60$ only, and the integral form for one window and one $\sigma$.
+The prediction test covers two regularisations and $N\le2000$.
+Each potential is a single realisation. The random-matrix control has one seed for all $N$ and a second seed at $N=500$, $2000$ and $10^4$; the second seed repeated the size, the first-order law and the roughness at these three $N$ and the travel-time spectrum at $N=10^4$ only. The transplanted control uses one stretch of zeros. No error bars from repeated realisations are given, except for the test curves and the scrambled phases (eight seeds).
+The heights of the peaks in the travel-time spectrum are not calibrated against theory.
+
+\paragraph{Code and data.} All code, the zeros, the potentials and the stored outputs are in the project repository ([LINK TO BE ADDED]). Every number in this paper is produced by a saved script and is kept in a stored output file; Appendix~\ref{app:sources} lists them by section.
+
+\paragraph{Use of AI tools.} The code, the experiments and the first draft of this text were produced with the assistance of an AI system (Claude, Anthropic) working under the direction of the author, who is responsible for the content.
+% [Adapt the statement above to the journal's policy.]
+
+\appendix
+\section{Sources of the numbers}\label{app:sources}
+
+Scripts are in \texttt{experiments/}, outputs in \texttt{results/} of the repository.
+
+\begin{center}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.26\textwidth}>{\raggedright\arraybackslash}p{0.36\textwidth}>{\raggedright\arraybackslash}p{0.30\textwidth}}
+\toprule
+Section & script & stored output \\
+\midrule
+\ref{sec:recon} Reconstruction & \texttt{exp1\_reproduce.py}, \texttt{exp7\_build.py}, \texttt{exp7\_step\_test.py}, \texttt{exp7b\_numbers.py} & \texttt{exp1/summary.json}, \texttt{exp7/build.log}, \texttt{exp7/step\_test.json}, \texttt{exp7b/numbers.json} \\
+\ref{sec:controls} Controls; \ref{sec:law} first-order law; sizes & \texttt{exp5\_valley\_vs\_primes.py}, \texttt{exp7b\_first\_order.py} & \texttt{exp5/summary.json}, \texttt{exp7b/first\_order.json} \\
+\ref{sec:two} Two methods; \ref{sec:predict} figure & \texttt{exp7b\_small\_figures.py} & \texttt{exp7b/small\_figures.json} \\
+\ref{sec:limit} Differences, drift, methods & \texttt{exp7b\_drift.py} & \texttt{exp7b/drift.json} \\
+\ref{sec:limit} Spectra & \texttt{exp7b\_spectrum.py} & \texttt{exp7b/spectrum.json} \\
+\ref{sec:limit} $N=100{,}000$ & \texttt{exp7c\_size\_100000.py} & \texttt{exp7c/run.log} \\
+\ref{sec:rough} Roughness & \texttt{exp7b\_roughness.py} (module \texttt{zv/fractal2.py}) & \texttt{exp7b/roughness.json} \\
+\ref{sec:primes} Travel-time spectrum, first-order sum and residual & \texttt{exp5d\_peaks.py} & \texttt{exp5d/peaks.json} \\
+\ref{sec:primes} Transform against $\Vs$ & \texttt{exp5d\_abel.py} & \texttt{exp5d/abel.json} \\
+\ref{sec:second} Second order & \texttt{exp12a\_orders.py} to \texttt{exp12f\_checks.py} (module \texttt{zv/second\_order.py}) & \texttt{exp12/summary.json}, \texttt{exp12/summary.log} \\
+\ref{sec:fromprimes} Primes alone & \texttt{exp6\_primes\_benchmark.py}, \texttt{exp5\_valley\_vs\_primes.py}, \texttt{exp10\_limit\_valley.py}, \texttt{exp10b\_figure.py} & \texttt{exp5/summary.json}, \texttt{exp10/summary.json}, \texttt{exp10b/summary.json} \\
+\ref{sec:predict} Prediction test & \texttt{exp2\_prediction.py}, \texttt{exp2\_analysis.py} & \texttt{exp2/summary.json}, \texttt{exp2/per\_N.json} \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}

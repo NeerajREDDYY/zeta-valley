@@ -1,0 +1,263 @@
+zeta  L 6-7  (2 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.898  0.896  0.926  0.965  0.953  0.954  0.965  0.964  1.000  1.032  1.085  1.024  0.961  0.975  0.958
+     +-     0.014  0.009  0.032  0.027  0.003  0.016  0.014  0.026  0.012  0.006  0.011  0.000  0.009  0.011  0.045
+zeta  L 7-8  (7 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.952  0.937  0.945  0.958  0.965  0.962  0.968  0.985  1.010  1.020  1.077  1.024  0.972  0.961  0.956
+     +-     0.005  0.007  0.014  0.008  0.008  0.008  0.005  0.004  0.008  0.008  0.009  0.004  0.005  0.008  0.005
+zeta  L 8-9  (21 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.958  0.967  0.944  0.963  0.975  0.971  0.976  0.997  1.011  1.032  1.071  0.968  0.986  0.969  0.963
+     +-     0.010  0.003  0.004  0.005  0.004  0.004  0.005  0.004  0.004  0.004  0.003  0.003  0.004  0.005  0.004
+zeta  L 9-10  (17 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.899  0.946  0.980  0.968  0.982  0.979  0.983  0.994  1.005  1.026  1.019  0.972  0.977  0.977  0.976
+     +-     0.001  0.011  0.003  0.003  0.004  0.003  0.004  0.004  0.004  0.005  0.011  0.004  0.004  0.003  0.006
+chi3  L 7-8  (2 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.809  0.929  0.940  0.953  0.957  0.952  0.981  1.002  1.010  1.064  1.122  0.961  0.953  0.938  0.956
+     +-     0.010  0.012  0.003  0.010  0.007  0.007  0.006  0.003  0.003  0.003  0.000  0.006  0.012  0.010  0.013
+chi3  L 8-9  (7 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.858  0.954  0.933  0.960  0.963  0.955  0.965  0.996  1.009  1.041  1.096  0.982  0.960  0.950  0.950
+     +-     0.006  0.007  0.010  0.009  0.006  0.008  0.007  0.010  0.009  0.003  0.009  0.007  0.006  0.007  0.006
+chi3  L 9-10  (2 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.880  0.979  0.970  0.948  0.970  0.959  0.992  0.995  1.007  1.047  1.112  0.979  0.980  0.942  0.941
+     +-     0.002  0.001  0.003  0.008  0.015  0.031  0.029  0.002  0.001  0.017  0.010  0.007  0.014  0.030  0.016
+chi4  L 7-8  (1 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.915  0.893  0.960  0.944  0.981  0.966  0.991  1.026  1.030  1.065  0.974  0.928  0.967  0.913  0.925
+     +-       nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan
+chi4  L 8-9  (3 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.959  0.954  0.941  0.963  0.973  0.965  1.005  1.008  1.030  1.060  0.998  0.966  0.979  0.972  0.958
+     +-     0.007  0.008  0.014  0.003  0.007  0.011  0.009  0.004  0.001  0.009  0.006  0.014  0.008  0.014  0.012
+chi5  L 7-8  (1 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.870  0.829  0.977  0.938  0.964  0.968  0.972  0.983  1.002  1.052  1.090  1.012  0.965  0.954  0.951
+     +-       nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan
+chi5  L 8-9  (4 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.888  0.864  0.946  0.951  0.964  0.946  0.984  1.005  1.021  1.064  1.080  0.922  0.979  0.959  0.944
+     +-     0.026  0.012  0.011  0.015  0.006  0.015  0.010  0.008  0.007  0.009  0.008  0.006  0.007  0.011  0.008
+chi5c_a  L 7-8  (1 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.873  0.832  0.980  0.941  0.958  0.938  0.964  0.999  1.043  1.025  1.079  0.992  0.966  0.953  0.957
+     +-       nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan
+chi5c_a  L 8-9  (4 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.889  0.866  0.949  0.958  0.977  0.963  0.989  1.011  1.025  1.072  1.076  0.917  0.969  0.953  0.947
+     +-     0.029  0.008  0.006  0.012  0.004  0.006  0.008  0.005  0.006  0.006  0.004  0.005  0.015  0.004  0.013
+chi5c_b  L 7-8  (1 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.868  0.826  0.974  0.937  0.948  0.920  0.949  0.988  1.036  1.033  1.059  0.973  0.983  0.948  0.928
+     +-       nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan
+chi5c_b  L 8-9  (4 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.891  0.868  0.952  0.960  0.975  0.965  0.984  1.002  1.023  1.060  1.096  0.925  0.970  0.979  0.966
+     +-     0.029  0.008  0.006  0.010  0.008  0.005  0.006  0.007  0.013  0.009  0.011  0.010  0.008  0.007  0.017
+chi7c_a  L 7-8  (1 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.900  0.873  0.875  0.952  0.924  0.936  0.957  0.968  1.005  1.040  1.121  1.005  0.941  0.943  0.957
+     +-       nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan
+chi7c_a  L 8-9  (3 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.905  0.898  0.951  0.966  0.967  0.950  0.961  0.993  1.002  1.036  1.060  0.919  0.961  0.971  0.949
+     +-     0.036  0.011  0.008  0.014  0.009  0.013  0.009  0.004  0.009  0.006  0.014  0.007  0.013  0.001  0.008
+chi7c_a  L 9-10  (1 runs of 2000 zeros)  ratio to the random-matrix curve:
+     u      0.125  0.175  0.250  0.350  0.450  0.550  0.650  0.750  0.850  0.950  1.075  1.225  1.400  1.625  1.875
+     ratio  0.835  0.929  0.974  0.952  0.964  0.967  0.976  0.953  0.980  1.033  1.091  0.949  0.938  0.936  0.954
+     +-       nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan    nan
+
+Same zeros, same cut-offs: rms error of the prime sum / rms error of the band-limited staircase of the true zeros
+  chi3: 7 runs of 2000 zeros with L in 8-9; 63 cut-offs; primes/staircase for u >= 0.5: 0.993 to 1.010 (mean 1.001); for u < 0.5: 0.944 to 0.999
+      X =        4  u = 0.162   primes/staircase 0.984   staircase/curve 0.936
+      X =        5  u = 0.188   primes/staircase 0.944   staircase/curve 0.932
+      X =        7  u = 0.227   primes/staircase 0.945   staircase/curve 0.933
+      X =        8  u = 0.243   primes/staircase 0.994   staircase/curve 0.917
+      X =       11  u = 0.280   primes/staircase 0.956   staircase/curve 0.981
+      X =       13  u = 0.299   primes/staircase 0.960   staircase/curve 0.958
+      X =       16  u = 0.324   primes/staircase 0.998   staircase/curve 0.992
+      X =       17  u = 0.331   primes/staircase 0.968   staircase/curve 0.976
+      X =       19  u = 0.344   primes/staircase 0.965   staircase/curve 0.954
+      X =       23  u = 0.366   primes/staircase 0.969   staircase/curve 0.961
+      X =       25  u = 0.376   primes/staircase 0.995   staircase/curve 0.955
+      X =       29  u = 0.393   primes/staircase 0.980   staircase/curve 0.979
+      X =       31  u = 0.401   primes/staircase 0.979   staircase/curve 0.960
+      X =       32  u = 0.405   primes/staircase 0.999   staircase/curve 0.950
+      X =       37  u = 0.422   primes/staircase 0.981   staircase/curve 0.978
+      X =       49  u = 0.454   primes/staircase 0.997   staircase/curve 0.962
+      X =       67  u = 0.491   primes/staircase 0.990   staircase/curve 0.959
+      X =       83  u = 0.516   primes/staircase 0.993   staircase/curve 0.950
+      X =      113  u = 0.552   primes/staircase 0.995   staircase/curve 0.949
+      X =      149  u = 0.584   primes/staircase 0.996   staircase/curve 0.970
+      X =      193  u = 0.614   primes/staircase 0.998   staircase/curve 0.967
+      X =      251  u = 0.645   primes/staircase 0.997   staircase/curve 0.969
+      X =      317  u = 0.672   primes/staircase 0.998   staircase/curve 0.975
+      X =      421  u = 0.706   primes/staircase 0.999   staircase/curve 0.991
+      X =      547  u = 0.736   primes/staircase 0.999   staircase/curve 0.999
+      X =      709  u = 0.766   primes/staircase 0.999   staircase/curve 0.998
+      X =      929  u = 0.798   primes/staircase 0.998   staircase/curve 1.009
+      X =     1201  u = 0.828   primes/staircase 1.001   staircase/curve 1.010
+      X =     1571  u = 0.859   primes/staircase 1.001   staircase/curve 1.022
+      X =     2039  u = 0.890   primes/staircase 1.005   staircase/curve 1.018
+      X =     2659  u = 0.921   primes/staircase 1.000   staircase/curve 1.041
+      X =     3457  u = 0.951   primes/staircase 1.009   staircase/curve 1.034
+      X =     4493  u = 0.982   primes/staircase 1.001   staircase/curve 1.053
+      X =     5843  u = 1.013   primes/staircase 1.000   staircase/curve 1.064
+      X =     7591  u = 1.043   primes/staircase 1.010   staircase/curve 1.022
+      X =     9883  u = 1.074   primes/staircase 1.006   staircase/curve 1.002
+      X =    12841  u = 1.105   primes/staircase 1.004   staircase/curve 0.975
+      X =    16699  u = 1.135   primes/staircase 0.996   staircase/curve 0.934
+      X =    21701  u = 1.166   primes/staircase 0.999   staircase/curve 0.949
+      X =    28219  u = 1.197   primes/staircase 0.999   staircase/curve 0.972
+      X =    36691  u = 1.227   primes/staircase 0.999   staircase/curve 0.983
+      X =    47701  u = 1.258   primes/staircase 1.004   staircase/curve 0.978
+      X =    62011  u = 1.288   primes/staircase 0.997   staircase/curve 0.982
+      X =    80611  u = 1.319   primes/staircase 1.002   staircase/curve 0.970
+      X =   104789  u = 1.350   primes/staircase 1.000   staircase/curve 0.966
+      X =   136237  u = 1.380   primes/staircase 1.004   staircase/curve 0.963
+      X =   177109  u = 1.411   primes/staircase 0.999   staircase/curve 0.963
+      X =   230239  u = 1.442   primes/staircase 1.000   staircase/curve 0.968
+      X =   299317  u = 1.472   primes/staircase 0.999   staircase/curve 0.962
+      X =   389111  u = 1.503   primes/staircase 1.000   staircase/curve 0.964
+      X =   505823  u = 1.534   primes/staircase 0.998   staircase/curve 0.961
+      X =   657589  u = 1.564   primes/staircase 1.003   staircase/curve 0.956
+      X =   854881  u = 1.595   primes/staircase 1.003   staircase/curve 0.955
+      X =  1111339  u = 1.625   primes/staircase 1.001   staircase/curve 0.955
+      X =  1444753  u = 1.656   primes/staircase 1.005   staircase/curve 0.950
+      X =  1878181  u = 1.687   primes/staircase 1.001   staircase/curve 0.959
+      X =  2441629  u = 1.717   primes/staircase 1.001   staircase/curve 0.961
+      X =  3174109  u = 1.748   primes/staircase 1.003   staircase/curve 0.966
+      X =  4126349  u = 1.779   primes/staircase 1.001   staircase/curve 0.972
+      X =  5364269  u = 1.793   primes/staircase 1.000   staircase/curve 0.963
+      X =  6973529  u = 1.823   primes/staircase 1.002   staircase/curve 0.958
+      X =  9065591  u = 1.839   primes/staircase 1.003   staircase/curve 0.957
+      X =  9999991  u = 1.837   primes/staircase 0.999   staircase/curve 0.966
+  chi5c_a: 4 runs of 2000 zeros with L in 8-9; 63 cut-offs; primes/staircase for u >= 0.5: 0.991 to 1.015 (mean 1.001); for u < 0.5: 0.946 to 0.998
+      X =        4  u = 0.162   primes/staircase 0.979   staircase/curve 0.854
+      X =        7  u = 0.228   primes/staircase 0.946   staircase/curve 0.952
+      X =        8  u = 0.243   primes/staircase 0.994   staircase/curve 0.937
+      X =        9  u = 0.257   primes/staircase 0.988   staircase/curve 0.960
+      X =       11  u = 0.281   primes/staircase 0.954   staircase/curve 0.982
+      X =       13  u = 0.300   primes/staircase 0.961   staircase/curve 0.956
+      X =       16  u = 0.324   primes/staircase 0.998   staircase/curve 0.993
+      X =       17  u = 0.331   primes/staircase 0.967   staircase/curve 0.979
+      X =       19  u = 0.345   primes/staircase 0.966   staircase/curve 0.954
+      X =       23  u = 0.367   primes/staircase 0.975   staircase/curve 0.959
+      X =       27  u = 0.386   primes/staircase 0.998   staircase/curve 0.990
+      X =       29  u = 0.394   primes/staircase 0.978   staircase/curve 0.988
+      X =       31  u = 0.402   primes/staircase 0.978   staircase/curve 0.967
+      X =       32  u = 0.405   primes/staircase 0.997   staircase/curve 0.959
+      X =       37  u = 0.422   primes/staircase 0.983   staircase/curve 0.984
+      X =       49  u = 0.455   primes/staircase 0.997   staircase/curve 0.969
+      X =       67  u = 0.492   primes/staircase 0.987   staircase/curve 0.980
+      X =       83  u = 0.517   primes/staircase 0.991   staircase/curve 0.968
+      X =      113  u = 0.553   primes/staircase 0.994   staircase/curve 0.960
+      X =      149  u = 0.585   primes/staircase 1.000   staircase/curve 0.978
+      X =      193  u = 0.616   primes/staircase 1.000   staircase/curve 0.982
+      X =      251  u = 0.646   primes/staircase 1.001   staircase/curve 0.992
+      X =      317  u = 0.674   primes/staircase 0.999   staircase/curve 0.993
+      X =      421  u = 0.707   primes/staircase 1.000   staircase/curve 0.994
+      X =      547  u = 0.738   primes/staircase 0.999   staircase/curve 1.001
+      X =      709  u = 0.768   primes/staircase 1.001   staircase/curve 1.007
+      X =      929  u = 0.800   primes/staircase 0.999   staircase/curve 1.017
+      X =     1201  u = 0.830   primes/staircase 1.006   staircase/curve 1.023
+      X =     1571  u = 0.861   primes/staircase 0.999   staircase/curve 1.036
+      X =     2039  u = 0.892   primes/staircase 1.005   staircase/curve 1.037
+      X =     2659  u = 0.923   primes/staircase 1.001   staircase/curve 1.047
+      X =     3457  u = 0.953   primes/staircase 0.991   staircase/curve 1.063
+      X =     4493  u = 0.984   primes/staircase 0.993   staircase/curve 1.061
+      X =     5843  u = 1.015   primes/staircase 0.992   staircase/curve 1.058
+      X =     7591  u = 1.045   primes/staircase 1.011   staircase/curve 1.011
+      X =     9883  u = 1.076   primes/staircase 1.014   staircase/curve 1.008
+      X =    12841  u = 1.107   primes/staircase 1.002   staircase/curve 0.985
+      X =    16699  u = 1.138   primes/staircase 1.003   staircase/curve 0.963
+      X =    21701  u = 1.168   primes/staircase 1.015   staircase/curve 0.941
+      X =    28219  u = 1.199   primes/staircase 1.000   staircase/curve 0.964
+      X =    36691  u = 1.230   primes/staircase 1.009   staircase/curve 0.946
+      X =    47701  u = 1.260   primes/staircase 0.999   staircase/curve 0.945
+      X =    62011  u = 1.291   primes/staircase 1.000   staircase/curve 0.959
+      X =    80611  u = 1.322   primes/staircase 1.006   staircase/curve 0.965
+      X =   104789  u = 1.352   primes/staircase 0.999   staircase/curve 0.962
+      X =   136237  u = 1.383   primes/staircase 1.002   staircase/curve 0.964
+      X =   177109  u = 1.414   primes/staircase 1.000   staircase/curve 0.966
+      X =   230239  u = 1.445   primes/staircase 0.998   staircase/curve 0.974
+      X =   299317  u = 1.475   primes/staircase 1.006   staircase/curve 0.964
+      X =   389111  u = 1.506   primes/staircase 0.999   staircase/curve 0.971
+      X =   505823  u = 1.537   primes/staircase 0.998   staircase/curve 0.981
+      X =   657589  u = 1.567   primes/staircase 0.999   staircase/curve 0.972
+      X =   854881  u = 1.598   primes/staircase 0.998   staircase/curve 0.969
+      X =  1111339  u = 1.629   primes/staircase 1.003   staircase/curve 0.968
+      X =  1444753  u = 1.659   primes/staircase 1.002   staircase/curve 0.958
+      X =  1878181  u = 1.690   primes/staircase 1.009   staircase/curve 0.947
+      X =  2441629  u = 1.721   primes/staircase 1.000   staircase/curve 0.950
+      X =  3174109  u = 1.752   primes/staircase 0.996   staircase/curve 0.956
+      X =  4126349  u = 1.782   primes/staircase 0.994   staircase/curve 0.956
+      X =  5364269  u = 1.813   primes/staircase 1.002   staircase/curve 0.950
+      X =  6973529  u = 1.816   primes/staircase 1.005   staircase/curve 0.952
+      X =  9065591  u = 1.847   primes/staircase 1.003   staircase/curve 0.964
+      X =  9999991  u = 1.836   primes/staircase 1.002   staircase/curve 0.979
+  zeta: 7 runs of 2000 zeros with L in 8-9; 60 cut-offs; primes/staircase for u >= 0.5: 0.991 to 1.005 (mean 1.000); for u < 0.5: 0.952 to 0.999
+      X =        4  u = 0.168   primes/staircase 0.987   staircase/curve 0.945
+      X =        5  u = 0.195   primes/staircase 0.958   staircase/curve 0.928
+      X =        7  u = 0.236   primes/staircase 0.952   staircase/curve 0.937
+      X =        8  u = 0.252   primes/staircase 0.994   staircase/curve 0.931
+      X =        9  u = 0.267   primes/staircase 0.989   staircase/curve 0.953
+      X =       11  u = 0.291   primes/staircase 0.959   staircase/curve 0.968
+      X =       13  u = 0.311   primes/staircase 0.955   staircase/curve 0.954
+      X =       16  u = 0.336   primes/staircase 0.999   staircase/curve 0.987
+      X =       17  u = 0.344   primes/staircase 0.971   staircase/curve 0.972
+      X =       19  u = 0.357   primes/staircase 0.972   staircase/curve 0.948
+      X =       23  u = 0.380   primes/staircase 0.976   staircase/curve 0.960
+      X =       25  u = 0.391   primes/staircase 0.997   staircase/curve 0.961
+      X =       27  u = 0.400   primes/staircase 0.998   staircase/curve 0.985
+      X =       29  u = 0.409   primes/staircase 0.977   staircase/curve 0.985
+      X =       31  u = 0.417   primes/staircase 0.983   staircase/curve 0.958
+      X =       32  u = 0.420   primes/staircase 0.999   staircase/curve 0.952
+      X =       37  u = 0.438   primes/staircase 0.982   staircase/curve 0.983
+      X =       49  u = 0.472   primes/staircase 0.999   staircase/curve 0.959
+      X =       67  u = 0.510   primes/staircase 0.991   staircase/curve 0.974
+      X =       83  u = 0.536   primes/staircase 0.993   staircase/curve 0.964
+      X =      113  u = 0.574   primes/staircase 0.999   staircase/curve 0.963
+      X =      149  u = 0.607   primes/staircase 0.996   staircase/curve 0.989
+      X =      193  u = 0.638   primes/staircase 0.997   staircase/curve 0.976
+      X =      251  u = 0.670   primes/staircase 0.999   staircase/curve 0.979
+      X =      317  u = 0.699   primes/staircase 0.997   staircase/curve 0.983
+      X =      421  u = 0.733   primes/staircase 0.998   staircase/curve 0.997
+      X =      547  u = 0.765   primes/staircase 0.998   staircase/curve 1.008
+      X =      709  u = 0.796   primes/staircase 1.000   staircase/curve 1.007
+      X =      929  u = 0.829   primes/staircase 1.000   staircase/curve 1.010
+      X =     1201  u = 0.860   primes/staircase 1.000   staircase/curve 1.019
+      X =     1571  u = 0.893   primes/staircase 1.001   staircase/curve 1.022
+      X =     2039  u = 0.925   primes/staircase 0.999   staircase/curve 1.036
+      X =     2659  u = 0.957   primes/staircase 1.001   staircase/curve 1.033
+      X =     3457  u = 0.989   primes/staircase 1.001   staircase/curve 1.035
+      X =     4493  u = 1.020   primes/staircase 1.000   staircase/curve 1.026
+      X =     5843  u = 1.052   primes/staircase 1.002   staircase/curve 1.045
+      X =     7591  u = 1.084   primes/staircase 0.992   staircase/curve 1.032
+      X =     9883  u = 1.116   primes/staircase 0.999   staircase/curve 0.995
+      X =    12841  u = 1.148   primes/staircase 1.001   staircase/curve 0.992
+      X =    16699  u = 1.180   primes/staircase 1.001   staircase/curve 1.008
+      X =    21701  u = 1.211   primes/staircase 1.003   staircase/curve 0.995
+      X =    28219  u = 1.243   primes/staircase 1.001   staircase/curve 0.972
+      X =    36691  u = 1.275   primes/staircase 1.002   staircase/curve 0.973
+      X =    47701  u = 1.307   primes/staircase 0.999   staircase/curve 0.968
+      X =    62011  u = 1.339   primes/staircase 1.001   staircase/curve 0.977
+      X =    80611  u = 1.371   primes/staircase 1.001   staircase/curve 0.986
+      X =   104789  u = 1.402   primes/staircase 1.001   staircase/curve 0.989
+      X =   136237  u = 1.434   primes/staircase 1.002   staircase/curve 0.981
+      X =   177109  u = 1.466   primes/staircase 1.001   staircase/curve 0.973
+      X =   230239  u = 1.498   primes/staircase 1.003   staircase/curve 0.973
+      X =   299317  u = 1.530   primes/staircase 1.003   staircase/curve 0.972
+      X =   389111  u = 1.562   primes/staircase 1.001   staircase/curve 0.969
+      X =   505823  u = 1.593   primes/staircase 1.000   staircase/curve 0.973
+      X =   657589  u = 1.625   primes/staircase 1.002   staircase/curve 0.969
+      X =   854881  u = 1.657   primes/staircase 1.005   staircase/curve 0.966
+      X =  1111339  u = 1.689   primes/staircase 1.002   staircase/curve 0.961
+      X =  1444753  u = 1.721   primes/staircase 1.002   staircase/curve 0.962
+      X =  1878181  u = 1.753   primes/staircase 1.003   staircase/curve 0.961
+      X =  2441629  u = 1.784   primes/staircase 1.000   staircase/curve 0.967
+      X =  2999999  u = 1.809   primes/staircase 1.002   staircase/curve 0.968

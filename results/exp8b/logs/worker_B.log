@@ -1,0 +1,254 @@
+<repo>/.venv/lib/python3.11/site-packages/pysr/julia_import.py:53: UserWarning: PYTHON_JULIACALL_THREADS environment variable is set to something other than 'auto', so PySR was not able to set it. You may wish to set it to `'auto'` for full use of your CPU.
+  warnings.warn(
+17:53:29 B direct__planted3_noise_N100__sin_size30_180s__r1: 190 s, load 44, selected size 20, held-out share explained 0.8753
+17:56:30 B direct__planted3_noise_N1000__sin_size30_180s__r1: 180 s, load 51, selected size 28, held-out share explained 0.6048
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+17:59:31 B direct__zeta_N1000__sin_size60_180s__r0: 181 s, load 52, selected size 48, held-out share explained 0.7485
+
+[45491] signal 15: Terminated: 15
+in expression starting at none:0
+semaphore_wait_trap at /usr/lib/system/libsystem_kernel.dylib (unknown line)
+unknown function (ip: 0x0)
+sin at ./special/trig.jl:43
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:738 [inlined]
+macro expansion at ./simdloop.jl:77 [inlined]
+deg1_l2_ll0_lr0_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:735
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:669 [inlined]
+dispatch_deg1_l2_ll0_lr0_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:653 [inlined]
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:631 [inlined]
+dispatch_deg1_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:600
+_eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:358
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:564 [inlined]
+dispatch_deg2_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:489
+_eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:361
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:535 [inlined]
+dispatch_deg2_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:489
+_eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:361
+#eval_tree_array#2 at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:305 [inlined]
+eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:280 [inlined]
+#eval_tree_array#16 at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Expression.jl:442
+eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Expression.jl:435 [inlined]
+#eval_tree_array#1 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/InterfaceDynamicExpressions.jl:106 [inlined]
+eval_tree_array at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/InterfaceDynamicExpressions.jl:80 [inlined]
+eval_tree_dispatch at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:87 [inlined]
+_eval_loss at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:124
+#eval_loss#5 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:188
+eval_loss at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:167 [inlined]
+#_#2 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:252 [inlined]
+EvaluatorContext at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:251 [inlined]
+#_#3 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:264 [inlined]
+Evaluator at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:262
+unknown function (ip: 0x12fc541b7)
+value!! at <repo>/.venv/julia_depot/packages/NLSolversBase/THQGs/src/interface.jl:8
+value! at <repo>/.venv/julia_depot/packages/NLSolversBase/THQGs/src/interface.jl:40 [inlined]
+value! at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/Manifolds.jl:30 [inlined]
+ϕ at <repo>/.venv/julia_depot/packages/LineSearches/gUVEI/src/LineSearches.jl:27 [inlined]
+BackTracking at <repo>/.venv/julia_depot/packages/LineSearches/gUVEI/src/backtracking.jl:156
+BackTracking at <repo>/.venv/julia_depot/packages/LineSearches/gUVEI/src/backtracking.jl:64
+BackTracking at <repo>/.venv/julia_depot/packages/LineSearches/gUVEI/src/backtracking.jl:53 [inlined]
+perform_linesearch! at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/utilities/perform_linesearch.jl:56
+update_state! at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/multivariate/solvers/first_order/bfgs.jl:163
+optimize at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/multivariate/optimize/optimize.jl:88
+optimize at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/multivariate/optimize/optimize.jl:54 [inlined]
+#optimize#95 at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/multivariate/optimize/interface.jl:225
+optimize at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/multivariate/optimize/interface.jl:216 [inlined]
+_optimize_constants_inner at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:221
+_optimize_constants at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:190
+unknown function (ip: 0x12fc4c6c7)
+#optimize_constants#1 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:164
+optimize_constants at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:141 [inlined]
+optimize_and_simplify_population at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SingleIteration.jl:103
+#_dispatch_s_r_cycle#99 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1424
+_dispatch_s_r_cycle at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1399 [inlined]
+#84 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1240 [inlined]
+#86 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SearchUtils.jl:404
+jfptr_YY.86_27261 at <repo>/.venv/julia_depot/compiled/v1.11/SymbolicRegression/X2eIS_WWrzE.dylib (unknown line)
+jl_apply at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/./julia.h:2157 [inlined]
+start_task at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/task.c:1204
+unknown function (ip: 0x0)
+Float64 at ./float.jl:341 [inlined]
+convert at ./number.jl:7 [inlined]
+rem_pio2_kernel at ./special/rem_pio2.jl:283 [inlined]
+sin at ./special/trig.jl:41
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:374 [inlined]
+macro expansion at ./simdloop.jl:77 [inlined]
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:373 [inlined]
+degn_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:367 [inlined]
+deg1_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:392 [inlined]
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:647 [inlined]
+dispatch_deg1_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:600
+_eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:358
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:567 [inlined]
+dispatch_deg2_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:489
+_eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:361
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:535 [inlined]
+dispatch_deg2_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:489
+_eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:361
+macro expansion at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:535 [inlined]
+dispatch_deg2_eval at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:489
+_eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:361
+#eval_tree_array#2 at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:305 [inlined]
+eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Evaluate.jl:280 [inlined]
+#eval_tree_array#16 at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Expression.jl:442
+eval_tree_array at <repo>/.venv/julia_depot/packages/DynamicExpressions/Ah0kD/src/Expression.jl:435
+unknown function (ip: 0x12fbc8117)
+#eval_tree_array#1 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/InterfaceDynamicExpressions.jl:106
+eval_tree_array at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/InterfaceDynamicExpressions.jl:80 [inlined]
+eval_tree_dispatch at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:87 [inlined]
+_eval_loss at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:124
+#eval_loss#5 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:188
+eval_loss at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:167 [inlined]
+#eval_cost#6 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:237 [inlined]
+eval_cost at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/LossFunctions.jl:226 [inlined]
+_crossover_generation at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/Crossover.jl:197
+_dispatch_crossover_generation at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/Crossover.jl:100 [inlined]
+#crossover_generation#5 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/Crossover.jl:129
+crossover_generation at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/Crossover.jl:110 [inlined]
+#reg_evol_cycle#1 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/RegularizedEvolution.jl:180
+reg_evol_cycle at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/RegularizedEvolution.jl:97 [inlined]
+#s_r_cycle#1 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SingleIteration.jl:49
+s_r_cycle at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SingleIteration.jl:25 [inlined]
+#_dispatch_s_r_cycle#99 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1413
+_dispatch_s_r_cycle at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1399 [inlined]
+#84 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1240 [inlined]
+#86 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SearchUtils.jl:404
+jfptr_YY.86_27261 at <repo>/.venv/julia_depot/compiled/v1.11/SymbolicRegression/X2eIS_WWrzE.dylib (unknown line)
+jl_apply at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/./julia.h:2157 [inlined]
+start_task at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/task.c:1204
+unknown function (ip: 0x0)
+kevent at /usr/lib/system/libsystem_kernel.dylib (unknown line)
+unknown function (ip: 0x0)
+Allocations: 4124774453 (Pool: 4124773477; Big: 976); GC: 4176
+<repo>/.venv/lib/python3.11/site-packages/pysr/julia_import.py:53: UserWarning: PYTHON_JULIACALL_THREADS environment variable is set to something other than 'auto', so PySR was not able to set it. You may wish to set it to `'auto'` for full use of your CPU.
+  warnings.warn(
+
+[48134] signal 15: Terminated: 15
+in expression starting at none:0
+semaphore_wait_trap at /usr/lib/system/libsystem_kernel.dylib (unknown line)
+unknown function (ip: 0x0)
+_jl_mutex_wait at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/threading.c:878
+_jl_mutex_lock at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/threading.c:906
+jl_mutex_lock at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/./julia_locks.h:65 [inlined]
+jl_generate_fptr_impl at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/jitlayers.cpp:490
+jl_compile_method_internal at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/gf.c:2538
+_jl_invoke at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/gf.c:2943 [inlined]
+ijl_apply_generic at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/gf.c:3128
+prepare_gradient_nokwarg at <repo>/.venv/julia_depot/packages/DifferentiationInterface/sdmMR/ext/DifferentiationInterfaceFiniteDiffExt/onearg.jl:297
+#prepare_gradient#68 at <repo>/.venv/julia_depot/packages/DifferentiationInterface/sdmMR/src/first_order/gradient.jl:11 [inlined]
+prepare_gradient at <repo>/.venv/julia_depot/packages/DifferentiationInterface/sdmMR/src/first_order/gradient.jl:8 [inlined]
+OnceDifferentiable at <repo>/.venv/julia_depot/packages/NLSolversBase/THQGs/src/objective_types/oncedifferentiable.jl:58
+#OnceDifferentiable#15 at <repo>/.venv/julia_depot/packages/NLSolversBase/THQGs/src/objective_types/oncedifferentiable.jl:27 [inlined]
+OnceDifferentiable at <repo>/.venv/julia_depot/packages/NLSolversBase/THQGs/src/objective_types/oncedifferentiable.jl:22 [inlined]
+OnceDifferentiable at <repo>/.venv/julia_depot/packages/NLSolversBase/THQGs/src/objective_types/oncedifferentiable.jl:22 [inlined]
+promote_objtype at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/multivariate/optimize/interface.jl:47 [inlined]
+#optimize#95 at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/multivariate/optimize/interface.jl:224
+optimize at <repo>/.venv/julia_depot/packages/Optim/Kazrh/src/multivariate/optimize/interface.jl:216 [inlined]
+_optimize_constants_inner at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:211
+_optimize_constants at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:190
+unknown function (ip: 0x1697246c7)
+#optimize_constants#1 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:164
+optimize_constants at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/ConstantOptimization.jl:141 [inlined]
+optimize_and_simplify_population at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SingleIteration.jl:103
+#_dispatch_s_r_cycle#99 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1424
+_dispatch_s_r_cycle at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1399 [inlined]
+#75 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SymbolicRegression.jl:1043 [inlined]
+#77 at <repo>/.venv/julia_depot/packages/SymbolicRegression/g1JuB/src/SearchUtils.jl:404
+jfptr_YY.77_27106 at <repo>/.venv/julia_depot/compiled/v1.11/SymbolicRegression/X2eIS_WWrzE.dylib (unknown line)
+jl_apply at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/./julia.h:2157 [inlined]
+start_task at /Users/julia/.julia/scratchspaces/a66863c6-20e8-4ff4-8a62-49f30b1f605e/agent-cache/default-honeycrisp-XC9YQX9HH2.0/build/default-honeycrisp-XC9YQX9HH2-0/julialang/julia-release-1-dot-11/src/task.c:1204
+unknown function (ip: 0x0)
+_ZN12_GLOBAL__N_111DAGCombiner16visitTokenFactorEPN4llvm6SDNodeE at <repo>/.venv/julia_env/pyjuliapkg/install/lib/julia/libLLVM.dylib (unknown line)
+unknown function (ip: 0x0)
+kevent at /usr/lib/system/libsystem_kernel.dylib (unknown line)
+unknown function (ip: 0x0)
+Allocations: 14139886 (Pool: 14139448; Big: 438); GC: 13
+<repo>/.venv/lib/python3.11/site-packages/pysr/julia_import.py:53: UserWarning: PYTHON_JULIACALL_THREADS environment variable is set to something other than 'auto', so PySR was not able to set it. You may wish to set it to `'auto'` for full use of your CPU.
+  warnings.warn(
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+18:16:57 B direct__zeta_N1000__sin_size60_600s__r0: 616 s, load 71, cpu 638 s, selected size 43, held-out share explained 0.6194
+18:19:58 B direct__zeta_N1000__sin_size30_180s__r1: 181 s, load 75, cpu 195 s, selected size 28, held-out share explained 0.5351
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+18:22:59 B direct__zeta_N1000__sin_size60_180s__r1: 182 s, load 83, cpu 189 s, selected size 52, held-out share explained 0.7773
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+18:26:01 B direct__zeta_N1000__sin_size100_180s__r1: 182 s, load 81, cpu 189 s, selected size 88, held-out share explained 0.4830
+18:36:02 B direct__zeta_N1000__sin_size30_600s__r1: 601 s, load 76, cpu 741 s, selected size 27, held-out share explained 0.7537
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+18:46:05 B direct__zeta_N1000__sin_size100_600s__r1: 603 s, load 59, cpu 725 s, selected size 92, held-out share explained 0.6668
+18:49:06 B direct__gue3_N100__sin_size30_180s__r0: 180 s, load 51, cpu 236 s, selected size 29, held-out share explained 0.6826
+18:52:06 B direct__gue4_N100__sin_size30_180s__r0: 180 s, load 55, cpu 254 s, selected size 11, held-out share explained 0.4889
+18:55:06 B direct__gue5_N100__sin_size30_180s__r0: 180 s, load 48, cpu 302 s, selected size 4, held-out share explained 0.0035
+18:58:07 B direct__gue1_N1000__sin_size30_180s__r0: 180 s, load 45, cpu 281 s, selected size 26, held-out share explained 0.3858
+19:01:07 B direct__gue2_N1000__sin_size30_180s__r0: 180 s, load 50, cpu 288 s, selected size 30, held-out share explained 0.3740
+19:04:08 B direct__gue3_N1000__sin_size30_180s__r0: 181 s, load 40, cpu 332 s, selected size 26, held-out share explained 0.4826
+19:07:08 B direct__gue4_N1000__sin_size30_180s__r0: 180 s, load 45, cpu 284 s, selected size 27, held-out share explained 0.3451
+19:10:09 B direct__gue5_N1000__sin_size30_180s__r0: 180 s, load 42, cpu 303 s, selected size 29, held-out share explained 0.4313
+19:13:10 B direct__zeta_N1000__sin_size30_180s__r2: 180 s, load 47, cpu 333 s, selected size 24, held-out share explained 0.6167
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+19:16:11 B direct__zeta_N1000__sin_size100_180s__r2: 181 s, load 52, cpu 316 s, selected size 68, held-out share explained 0.6857
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+19:26:12 B direct__zeta_N1000__sin_size60_600s__r2: 601 s, load 45, cpu 991 s, selected size 47, held-out share explained 0.7460
+19:29:12 B direct__zeta_N1000__sin_size30_180s__r3: 180 s, load 45, cpu 282 s, selected size 24, held-out share explained 0.6689
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+19:32:13 B direct__zeta_N1000__sin_size60_180s__r3: 181 s, load 42, cpu 283 s, selected size 55, held-out share explained 0.7035
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+19:35:14 B direct__zeta_N1000__sin_size100_180s__r3: 182 s, load 42, cpu 297 s, selected size 80, held-out share explained 0.5150
+19:45:15 B direct__zeta_N1000__sin_size30_600s__r3: 601 s, load 45, cpu 966 s, selected size 27, held-out share explained 0.6629
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+19:55:16 B direct__zeta_N1000__sin_size100_600s__r3: 601 s, load 46, cpu 961 s, selected size 83, held-out share explained 0.7159
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+20:05:17 B direct__zeta_N1000__sin_size60_600s__r4: 601 s, load 46, cpu 1100 s, selected size 56, held-out share explained 0.7889
+20:08:17 B direct__zeta_N100__sin_size30_180s__r0: 180 s, load 36, cpu 339 s, selected size 23, held-out share explained 0.8378
+20:11:18 B direct__zeta_N100__sin_size30_180s__r1: 180 s, load 35, cpu 327 s, selected size 25, held-out share explained 0.8131
+20:14:18 B direct__zeta_N100__sin_size30_180s__r2: 180 s, load 32, cpu 331 s, selected size 23, held-out share explained 0.8340
+20:17:18 B direct__zeta_N100__sin_size30_180s__r3: 180 s, load 27, cpu 345 s, selected size 25, held-out share explained 0.8242
+20:20:18 B direct__planted1_N100__sin_size30_180s__r0: 180 s, load 36, cpu 295 s, selected size 14, held-out share explained 1.0000
+20:23:18 B direct__planted3_N100__sin_size30_180s__r0: 180 s, load 32, cpu 312 s, selected size 30, held-out share explained 1.0000
+20:26:19 B direct__planted3_noise_strong_N100__sin_size30_180s__r0: 180 s, load 36, cpu 334 s, selected size 6, held-out share explained 0.1939
+20:29:19 B direct__planted1_N1000__sin_size30_180s__r0: 180 s, load 29, cpu 344 s, selected size 14, held-out share explained 1.0000
+20:32:19 B direct__planted3_N1000__sin_size30_180s__r0: 180 s, load 22, cpu 362 s, selected size 24, held-out share explained 1.0000
+20:35:20 B direct__planted3_noise_strong_N1000__sin_size30_180s__r0: 180 s, load 21, cpu 397 s, selected size 24, held-out share explained 0.1431
+21:05:23 B iter__zeta_N1000__sin_size30_180s__r0: 1803 s, load 10, cpu 3899 s, selected size 24, held-out share explained 0.6716
+21:35:23 B direct__zeta_N1000__sin_size30_1800s__r0: 1800 s, load 19, cpu 3775 s, selected size 30, held-out share explained 0.7767
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+22:05:24 B direct__zeta_N1000__sin_size100_1800s__r0: 1801 s, load 17, cpu 3769 s, selected size 88, held-out share explained 0.7366
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+22:35:25 B direct__zeta_N1000__sin_size60_1800s__r1: 1801 s, load 17, cpu 3779 s, selected size 55, held-out share explained 0.8416
+22:38:25 B direct__fake_N100__sin_size30_180s__r0: 180 s, load 17, cpu 370 s, selected size 20, held-out share explained 0.6704
+22:41:26 B direct__fake_N1000__sin_size30_180s__r0: 180 s, load 17, cpu 377 s, selected size 29, held-out share explained 0.5435
+22:44:26 B direct__resid_real__sin_size30_180s__r0: 180 s, load 16, cpu 374 s, selected size 10, held-out share explained 0.0012
+22:47:26 B direct__resid_real__sin_size30_180s__r2: 181 s, load 19, cpu 374 s, selected size 1, held-out share explained -0.0000
+22:50:27 B direct__resid_shuf2__sin_size30_180s__r0: 180 s, load 18, cpu 394 s, selected size 4, held-out share explained 0.0020
+22:53:27 B direct__resid_shuf4__sin_size30_180s__r0: 180 s, load 18, cpu 378 s, selected size 1, held-out share explained -0.0000
+22:56:28 B direct__resid_shuf6__sin_size30_180s__r0: 181 s, load 17, cpu 373 s, selected size 1, held-out share explained -0.0000
+22:59:28 B direct__resid_shuf8__sin_size30_180s__r0: 180 s, load 18, cpu 379 s, selected size 4, held-out share explained 0.0002
+23:02:28 B direct__resid_shuf10__sin_size30_180s__r0: 180 s, load 18, cpu 394 s, selected size 3, held-out share explained 0.0002
+23:05:29 B direct__resid_plantA__sin_size30_180s__r1: 180 s, load 20, cpu 391 s, selected size 8, held-out share explained 0.0583
+23:08:29 B direct__resid_plantB__sin_size30_180s__r1: 181 s, load 18, cpu 394 s, selected size 8, held-out share explained 0.1775
+23:11:31 B direct__zeta_N1000__wide_size30_180s__r0: 182 s, load 17, cpu 397 s, selected size 30, held-out share explained 0.6987
+23:14:32 B direct__zeta_N1000__wide_size30_180s__r2: 180 s, load 19, cpu 394 s, selected size 30, held-out share explained 0.5785
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:1977: UserWarning: Note: Using a large maxsize for the equation search will be exponentially slower and use significant memory.
+  warnings.warn(
+23:17:33 B direct__zeta_N1000__wide_size60_180s__r1: 181 s, load 18, cpu 385 s, selected size 21, held-out share explained 0.4886
+23:19:04 B direct__peaks_wm__law_size15_90s__r0: 91 s, load 18, cpu 195 s, selected size 15, held-out share explained 1.0000
+23:20:34 B direct__peaks_wm__law_size15_90s__r2: 90 s, load 18, cpu 186 s, selected size 14, held-out share explained 1.0000
+23:22:04 B direct__peaks_wm__law_size15_90s__r4: 90 s, load 18, cpu 183 s, selected size 14, held-out share explained 1.0000
+23:23:34 B direct__peaks_primes__law_size12_90s__r1: 90 s, load 16, cpu 184 s, selected size 9, held-out share explained 1.0000
+23:23:34 B finished
+<repo>/.venv/lib/python3.11/site-packages/pysr/julia_import.py:53: UserWarning: PYTHON_JULIACALL_THREADS environment variable is set to something other than 'auto', so PySR was not able to set it. You may wish to set it to `'auto'` for full use of your CPU.
+  warnings.warn(
+13:50:25 B direct__fakegue_N100__sin_size30_180s__r1: 188 s, load 21, cpu 366 s, selected size 30, held-out share explained 0.7103
+13:53:26 B direct__fakegue_N1000__sin_size30_180s__r0: 180 s, load 30, cpu 350 s, selected size 26, held-out share explained 0.6465
+13:53:26 B finished

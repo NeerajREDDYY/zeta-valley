@@ -1,0 +1,33 @@
+{
+ "mode": "sweep",
+ "spec": "dh",
+ "cutoff": "61/2",
+ "cutoff_float": 30.5,
+ "N": 240,
+ "matrix_size": 481,
+ "prec_bits": 320,
+ "attempts": [
+  [
+   320,
+   "ok"
+  ]
+ ],
+ "even": {
+  "eigenvalue": "7.61602718112459e-30",
+  "residual": "5.21e-85",
+  "sign": 1,
+  "proved_lowest": true,
+  "eigenvalues_below_sigma": 0,
+  "solves": 8
+ },
+ "odd": {
+  "eigenvalue": "2.56051433244362e-25",
+  "residual": "2.44e-69",
+  "sign": 1,
+  "proved_lowest": true,
+  "eigenvalues_below_sigma": 0,
+  "solves": 8
+ },
+ "certified": true,
+ "seconds": 4.7
+}

@@ -1,0 +1,79 @@
+--- greedy
+zeta_N100                   :  5 waves chosen, prime powers [2, 3, 4, 5, 7], fake [], other 0 [], held-out share explained 0.842 (0 s)
+planted1_N100               : 17 waves chosen, prime powers [2], fake [], other 0 [], held-out share explained 1.000 (0 s)
+planted3_N100               :  7 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 1.000 (0 s)
+planted3_noise_N100         :  3 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 0.873 (0 s)
+planted3_noise_strong_N100  :  1 waves chosen, prime powers [], fake [], other 1 [1.10959], held-out share explained 0.193 (0 s)
+fake_N100                   : 16 waves chosen, prime powers [], fake ['11+1/2', '13+1/2', '17+1/2', '19+1/2', '2+1/2', '23+1/2', '29+1/2', '3+1/2', '31+1/2', '37+1/2', '41+1/2', '43+1/2', '47+1/2', '5+1/2', '7+1/2'], other 0 [], held-out share explained 1.000 (0 s)
+gue1_N100                   :  0 waves chosen, prime powers [], fake [], other 0 [], held-out share explained 0.000 (0 s)
+gue2_N100                   :  2 waves chosen, prime powers [], fake [], other 2 [0.04755, 0.09694], held-out share explained 0.020 (0 s)
+gue3_N100                   :  3 waves chosen, prime powers [], fake [], other 3 [0.08799, 0.04431, 0.16452], held-out share explained 0.644 (0 s)
+gue4_N100                   :  3 waves chosen, prime powers [], fake [], other 3 [0.08442, 0.11925, 0.23792], held-out share explained 0.453 (0 s)
+gue5_N100                   :  0 waves chosen, prime powers [], fake [], other 0 [], held-out share explained 0.000 (0 s)
+zeta_N1000                  : 41 waves chosen, prime powers [2, 3, 4, 5, 7, 8, 9, 11, 13, 16, 17, 19, 23, 25, 27, 29, 31, 37, 41, 43, 47, 49, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139], fake [], other 0 [], held-out share explained 0.959 (36 s)
+planted1_N1000              : 55 waves chosen, prime powers [2], fake [], other 0 [], held-out share explained 1.000 (20 s)
+planted3_N1000              :  8 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 1.000 (3 s)
+planted3_noise_N1000        :  3 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 0.707 (2 s)
+planted3_noise_strong_N1000 :  3 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 0.139 (2 s)
+fake_N1000                  : 30 waves chosen, prime powers [], fake ['11+1/2', '13+1/2', '17+1/2', '19+1/2', '2+1/2', '23+1/2', '29+1/2', '3+1/2', '31+1/2', '37+1/2', '41+1/2', '43+1/2', '47+1/2', '5+1/2', '7+1/2'], other 0 [], held-out share explained 1.000 (9 s)
+gue1_N1000                  : 11 waves chosen, prime powers [128], fake [], other 10 [0.03906, 0.02645, 0.05311, 0.06971, 0.06329, 0.08829], held-out share explained 0.254 (5 s)
+gue2_N1000                  :  8 waves chosen, prime powers [], fake [], other 8 [0.02758, 0.06666, 0.07689, 0.12417, 0.04084, 0.04084], held-out share explained 0.109 (3 s)
+gue3_N1000                  :  2 waves chosen, prime powers [], fake [], other 2 [0.04447, 0.02991], held-out share explained 0.059 (2 s)
+gue4_N1000                  :  6 waves chosen, prime powers [], fake [], other 6 [0.01909, 0.03887, 0.06581, 0.02705, 0.06018, 0.04917], held-out share explained 0.227 (3 s)
+gue5_N1000                  :  4 waves chosen, prime powers [], fake [], other 4 [0.01833, 0.024, 0.03739, 0.04959], held-out share explained 0.173 (2 s)
+--- residual
+{
+ "rms_residual_in_gaps": 0.004095070741222136,
+ "frequency_range": [
+  0.02,
+  6.5
+ ],
+ "largest_amplitude_real": 0.0005680387053394347,
+ "at_frequency": 6.466719693986965,
+ "shuffles": 200,
+ "largest_amplitude_shuffles_median": 0.0005550402404323158,
+ "largest_amplitude_shuffles_95_percent": 0.0006280387295090932,
+ "largest_amplitude_shuffles_max": 0.00074225331457528,
+ "share_of_shuffles_with_a_larger_peak": 0.37,
+ "planted_wave_in_a_shuffled_residual": {
+  "0.0005": {
+   "largest_amplitude": 0.0006642546531817514,
+   "at_frequency": 0.9004969323886727,
+   "found": true,
+   "above_all_200_shuffles": false
+  },
+  "0.0008": {
+   "largest_amplitude": 0.0009515737244636952,
+   "at_frequency": 0.8998689031929604,
+   "found": true,
+   "above_all_200_shuffles": true
+  },
+  "0.0013": {
+   "largest_amplitude": 0.001443014453206795,
+   "at_frequency": 0.8998689031929604,
+   "found": true,
+   "above_all_200_shuffles": true
+  },
+  "0.0026": {
+   "largest_amplitude": 0.0027318293740082257,
+   "at_frequency": 0.8998689031929604,
+   "found": true,
+   "above_all_200_shuffles": true
+  }
+ }
+}
+neighbour correlation -0.48518913099871885 [-0.044919900937296066, 0.040985716027652434] rms halves [0.003194885683923837, 0.004830312002109855]
+resid_real {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.09752394695249045, 'held_out_share_explained_with_12_waves': -0.10297538566107134}
+resid_shuf1 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.08412364057781974, 'held_out_share_explained_with_12_waves': -0.07223105591980628}
+resid_shuf2 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.09947654558913344, 'held_out_share_explained_with_12_waves': -0.1198985045258727}
+resid_shuf3 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.09256298230205229, 'held_out_share_explained_with_12_waves': -0.1023469182256731}
+resid_shuf4 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.09448883195011559, 'held_out_share_explained_with_12_waves': -0.08467320717270366}
+resid_shuf5 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.09747944322911528, 'held_out_share_explained_with_12_waves': -0.11521859903020482}
+resid_shuf6 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.08456804352342795, 'held_out_share_explained_with_12_waves': -0.11905809746209761}
+resid_shuf7 {'waves_selected': 1, 'held_out_share_explained': 0.00014322871115179936, 'frequencies': [5.4541735102975855], 'search_share_explained_with_12_waves': 0.1089375868636494, 'held_out_share_explained_with_12_waves': -0.08261858516481935}
+resid_shuf8 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.08744108642813608, 'held_out_share_explained_with_12_waves': -0.04906709630932338}
+resid_shuf9 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.09243811505860189, 'held_out_share_explained_with_12_waves': -0.10838912016570568}
+resid_shuf10 {'waves_selected': 0, 'held_out_share_explained': 0.0, 'frequencies': [], 'search_share_explained_with_12_waves': 0.09833334162271268, 'held_out_share_explained_with_12_waves': -0.15506021670690884}
+resid_plantA {'waves_selected': 1, 'held_out_share_explained': 0.05833642795210536, 'frequencies': [0.9001342869255576], 'search_share_explained_with_12_waves': 0.13578027310589869, 'held_out_share_explained_with_12_waves': -0.049982844532252324}
+resid_plantB {'waves_selected': 1, 'held_out_share_explained': 0.17754266515035588, 'frequencies': [0.9000743210623433], 'search_share_explained_with_12_waves': 0.25632450047858746, 'held_out_share_explained_with_12_waves': 0.08297600608045574}
+resid_plantC {'waves_selected': 1, 'held_out_share_explained': 0.44600200712380045, 'frequencies': [0.9000391751942033], 'search_share_explained_with_12_waves': 0.5183807898927573, 'held_out_share_explained_with_12_waves': 0.3823117203024642}

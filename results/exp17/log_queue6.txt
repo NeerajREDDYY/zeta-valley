@@ -1,0 +1,3 @@
+sweep zeta c=100 N=850: even 4.8236410e-528 (+, lowest=None) odd nanenan (lowest=None) 2816 bits 477.1s
+sweep zeta c=100 N=950: even 1.1829492e-529 (+, lowest=None) odd nanenan (lowest=None) 2816 bits 592.6s
+QUEUE6 DONE

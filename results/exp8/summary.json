@@ -1,0 +1,511 @@
+{
+ "direct_search": [
+  {
+   "case": "control_1_wave_N100",
+   "seed": 0,
+   "points": 100,
+   "share_of_variance_explained": 0.9999999398013344,
+   "complexity": 6,
+   "prime_powers_found": [
+    2
+   ],
+   "other_frequencies": [],
+   "equation": "sin(x0 * 0.693149) * 0.22507854"
+  },
+  {
+   "case": "control_1_wave_N100",
+   "seed": 1,
+   "points": 100,
+   "share_of_variance_explained": 0.9999999999892177,
+   "complexity": 6,
+   "prime_powers_found": [
+    2
+   ],
+   "other_frequencies": [],
+   "equation": "sin(x0 * -0.6931472) * -0.22507904"
+  },
+  {
+   "case": "control_3_waves_N100",
+   "seed": 0,
+   "points": 100,
+   "share_of_variance_explained": 0.9917174737283044,
+   "complexity": 18,
+   "prime_powers_found": [
+    2,
+    3,
+    5
+   ],
+   "other_frequencies": [],
+   "equation": "(sin(x0 * 1.0986251) + (sin(x0 * 0.6931503) + (sin(x0 * 1.6094531) * 0.6961215))) * 0.20467885"
+  },
+  {
+   "case": "control_3_waves_N100",
+   "seed": 1,
+   "points": 100,
+   "share_of_variance_explained": 0.9917185994254446,
+   "complexity": 18,
+   "prime_powers_found": [
+    2,
+    3,
+    5
+   ],
+   "other_frequencies": [],
+   "equation": "((sin(x0 * 1.6094693) * -0.6974644) + (sin(x0 * -1.0986279) + sin(x0 * -0.69314843))) * -0.20422529"
+  },
+  {
+   "case": "control_3_waves_plus_noise_N100",
+   "seed": 0,
+   "points": 100,
+   "share_of_variance_explained": 0.5760143040284254,
+   "complexity": 27,
+   "prime_powers_found": [],
+   "other_frequencies": [
+    0.0874,
+    1.0,
+    1.6716,
+    1.7018
+   ],
+   "equation": "((sin((x0 + 0.4934959) * -1.7018071) * 0.6292079) + -0.08690704) * (sin(x0 + 0.53139514) + ((sin(x0 * -1.6715813) + sin(x0 * 0.0873973)) * 0.5067366))"
+  },
+  {
+   "case": "control_3_waves_plus_noise_N100",
+   "seed": 1,
+   "points": 100,
+   "share_of_variance_explained": 0.562694726695943,
+   "complexity": 30,
+   "prime_powers_found": [],
+   "other_frequencies": [
+    0.4482,
+    0.6578,
+    1.0,
+    1.7013
+   ],
+   "equation": "((((sin(x0 * 0.6578135) * 0.5298141) * ((sin(x0 * -0.44824025) + sin(x0)) + 0.789021)) + 0.6201935) * sin((x0 + 0.53484684) * -1.7012557)) * sin(x0 + 0.5046956)"
+  },
+  {
+   "case": "zeta_zeros_N100",
+   "seed": 0,
+   "points": 100,
+   "share_of_variance_explained": 0.905752664442257,
+   "complexity": 27,
+   "prime_powers_found": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "other_frequencies": [],
+   "equation": "(((x0 * ((sin(x0 * 1.6094725) + sin(x0 * 1.946312)) * 0.0027902778)) + (sin(x0 * 1.0984707) * 0.7284474)) + sin(x0 * 0.6930675)) * -0.20292255"
+  },
+  {
+   "case": "zeta_zeros_N100",
+   "seed": 1,
+   "points": 100,
+   "share_of_variance_explained": 0.8798730839216918,
+   "complexity": 25,
+   "prime_powers_found": [
+    5,
+    7
+   ],
+   "other_frequencies": [
+    0.2028,
+    0.8958
+   ],
+   "equation": "((sin(x0 * 1.9459184) + sin(x0 * 1.6094664)) * -0.08350325) + ((sin(x0 * -0.8958015) * 0.3541477) * sin((x0 * -0.20280115) + 1.5874281))"
+  },
+  {
+   "case": "random_matrix_N100",
+   "seed": 0,
+   "points": 100,
+   "share_of_variance_explained": 0.5358189414844516,
+   "complexity": 26,
+   "prime_powers_found": [],
+   "other_frequencies": [
+    0.0338,
+    0.0694
+   ],
+   "equation": "(sin(x0 * (x0 + 0.41762543)) * 0.19902787) + (sin(x0 * 0.03383649) * ((sin((x0 * -0.06935875) + 1.4904208) * (x0 * 0.003614171)) + 0.46274614))"
+  },
+  {
+   "case": "random_matrix_N100",
+   "seed": 1,
+   "points": 100,
+   "share_of_variance_explained": 0.5621669472105186,
+   "complexity": 29,
+   "prime_powers_found": [],
+   "other_frequencies": [
+    0.0104,
+    0.1039,
+    0.242,
+    2.5315
+   ],
+   "equation": "((sin(x0 * -0.103941575) * ((x0 * -0.0029680203) + 0.23454489)) + (((sin(x0 * -0.24204308) + sin(x0 * 2.5315483)) * -0.15301654) + 0.8410045)) + sin(x0 * -0.010376901)"
+  },
+  {
+   "case": "control_1_wave_N1000",
+   "seed": 0,
+   "points": 1000,
+   "share_of_variance_explained": 0.9980005768954617,
+   "complexity": 6,
+   "prime_powers_found": [
+    2
+   ],
+   "other_frequencies": [],
+   "equation": "sin(x0 * 0.69320184) * 0.2248651"
+  },
+  {
+   "case": "control_1_wave_N1000",
+   "seed": 1,
+   "points": 1000,
+   "share_of_variance_explained": 0.9999999971408075,
+   "complexity": 6,
+   "prime_powers_found": [
+    2
+   ],
+   "other_frequencies": [],
+   "equation": "sin(x0 * -0.69314724) * -0.22507925"
+  },
+  {
+   "case": "control_3_waves_N1000",
+   "seed": 0,
+   "points": 1000,
+   "share_of_variance_explained": 0.9917719534433315,
+   "complexity": 20,
+   "prime_powers_found": [
+    2,
+    3,
+    5
+   ],
+   "other_frequencies": [],
+   "equation": "((sin(x0 + (x0 * 0.6094276)) * 0.6931478) + (sin(x0 * 1.0986112) + sin(x0 * 0.6931478))) * 0.20483194"
+  },
+  {
+   "case": "control_3_waves_N1000",
+   "seed": 1,
+   "points": 1000,
+   "share_of_variance_explained": 0.9916213024556028,
+   "complexity": 18,
+   "prime_powers_found": [
+    2,
+    3,
+    5
+   ],
+   "other_frequencies": [],
+   "equation": "((sin(x0 * -0.6931488) + (sin(x0 * -1.6094373) * 0.70266247)) + sin(x0 * -1.0986116)) * -0.2065939"
+  },
+  {
+   "case": "control_3_waves_plus_noise_N1000",
+   "seed": 0,
+   "points": 1000,
+   "share_of_variance_explained": 0.1944835513213069,
+   "complexity": 16,
+   "prime_powers_found": [
+    2,
+    3,
+    5
+   ],
+   "other_frequencies": [],
+   "equation": "((sin(x0 * 1.6093665) + sin(x0 * 0.6931332)) + sin(x0 * 1.0984267)) * 0.18663236"
+  },
+  {
+   "case": "control_3_waves_plus_noise_N1000",
+   "seed": 1,
+   "points": 1000,
+   "share_of_variance_explained": 0.19450258519573527,
+   "complexity": 16,
+   "prime_powers_found": [
+    2,
+    3,
+    5
+   ],
+   "other_frequencies": [],
+   "equation": "((sin(x0 * 1.6094633) + sin(x0 * 1.0984267)) + sin(x0 * 0.6931383)) * 0.1867869"
+  },
+  {
+   "case": "zeta_zeros_N1000",
+   "seed": 0,
+   "points": 1000,
+   "share_of_variance_explained": 0.7321669141557277,
+   "complexity": 27,
+   "prime_powers_found": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "other_frequencies": [],
+   "equation": "(sin(x0 * 0.693145) + (((((sin(x0 * 1.3862983) * 0.54989934) + sin(x0 * 1.6094267)) * 0.7040369) + sin(x0 * 1.0986142)) * 0.7634339)) * -0.21767975"
+  },
+  {
+   "case": "zeta_zeros_N1000",
+   "seed": 1,
+   "points": 1000,
+   "share_of_variance_explained": 0.7463271039771646,
+   "complexity": 25,
+   "prime_powers_found": [
+    2,
+    3,
+    5,
+    7
+   ],
+   "other_frequencies": [],
+   "equation": "((sin(x0 * 0.69314456) + (((sin(x0 * 1.6094085) + sin(x0 * 1.9463258)) + 0.03669572) * 0.4803733)) + sin(x0 * 1.098613)) * -0.19158277"
+  },
+  {
+   "case": "random_matrix_N1000",
+   "seed": 0,
+   "points": 1000,
+   "share_of_variance_explained": 0.47864363818891364,
+   "complexity": 28,
+   "prime_powers_found": [],
+   "other_frequencies": [
+    0.0054,
+    0.0158
+   ],
+   "equation": "((sin(x0 * 0.015808808) * -0.14079574) + -0.06539713) + (((sin((x0 * 3.6483987e-5) * x0) + 0.85181445) * sin(x0 * 0.0054206257)) * ((x0 * -0.00048638327) + 0.8343064))"
+  },
+  {
+   "case": "random_matrix_N1000",
+   "seed": 1,
+   "points": 1000,
+   "share_of_variance_explained": 0.45412775412354733,
+   "complexity": 27,
+   "prime_powers_found": [],
+   "other_frequencies": [
+    0.0055,
+    0.0089,
+    0.0454,
+    0.0612
+   ],
+   "equation": "((sin(x0 * -0.005502413) + -0.2849624) + ((sin(x0 * 0.045449074) + sin(x0 * 0.061149783)) * 0.38813233)) * ((sin(x0 * -0.008855403) * 0.54918927) + -0.27642435)"
+  }
+ ],
+ "two_stage": {
+  "all_peaks": {
+   "peaks": 47,
+   "picked_by_pysr": {
+    "complexity": 3,
+    "loss": 0.00039958852,
+    "equation": "0.15924263 / x0"
+   },
+   "loss_of_true_law_exp(-w/2)/pi": 0.0005642387888167445,
+   "variance_of_amplitudes": 0.0018458366590913538,
+   "front": [
+    {
+     "complexity": 1,
+     "loss": 0.001845836,
+     "equation": "0.049917873"
+    },
+    {
+     "complexity": 3,
+     "loss": 0.00039958852,
+     "equation": "0.15924263 / x0"
+    },
+    {
+     "complexity": 5,
+     "loss": 0.00036820825,
+     "equation": "exp(sqrt(x0) * -1.711137)"
+    },
+    {
+     "complexity": 6,
+     "loss": 0.00036155505,
+     "equation": "(0.26677215 / sqrt(x0)) + -0.09817671"
+    },
+    {
+     "complexity": 7,
+     "loss": 0.00035827435,
+     "equation": "(0.27565658 / (x0 + 0.3830709)) + -0.027803455"
+    },
+    {
+     "complexity": 8,
+     "loss": 0.0003581505,
+     "equation": "(-0.43534097 / exp(0.60858107 / x0)) + 0.40895966"
+    },
+    {
+     "complexity": 9,
+     "loss": 0.00032651302,
+     "equation": "((-0.0052285427 / (x0 + -2.013589)) + 0.15836042) / x0"
+    },
+    {
+     "complexity": 10,
+     "loss": 0.000326169,
+     "equation": "0.15650855 / (x0 + (-0.03262157 / log(2.0459216 / x0)))"
+    },
+    {
+     "complexity": 11,
+     "loss": 0.00029730352,
+     "equation": "exp(sqrt(x0 + (-0.026467707 / (x0 + -1.417607))) * -1.684771)"
+    },
+    {
+     "complexity": 12,
+     "loss": 0.00028625227,
+     "equation": "(0.25884852 / sqrt((0.050560802 / (x0 + -2.052605)) + x0)) + -0.0930703"
+    }
+   ]
+  },
+  "peaks_at_primes_only": {
+   "peaks": 34,
+   "picked_by_pysr": {
+    "complexity": 5,
+    "loss": 4.3283904e-11,
+    "equation": "sqrt(0.101297244 / exp(x0))"
+   },
+   "loss_of_true_law_exp(-w/2)/pi": 1.2042732425810847e-10,
+   "variance_of_amplitudes": 0.002047888450199865,
+   "front": [
+    {
+     "complexity": 1,
+     "loss": 0.002047888,
+     "equation": "0.059604164"
+    },
+    {
+     "complexity": 3,
+     "loss": 0.00015856502,
+     "equation": "0.1812151 / x0"
+    },
+    {
+     "complexity": 5,
+     "loss": 4.3283904e-11,
+     "equation": "sqrt(0.101297244 / exp(x0))"
+    },
+    {
+     "complexity": 6,
+     "loss": 3.9313955e-11,
+     "equation": "0.31828544 / exp(x0 / 1.9999188)"
+    },
+    {
+     "complexity": 7,
+     "loss": 3.6418396e-11,
+     "equation": "0.31825855 / sqrt(exp(x0) + -0.0003659533)"
+    },
+    {
+     "complexity": 8,
+     "loss": 3.5266116e-11,
+     "equation": "0.3181409 / (exp(x0 / 2.0003111) + -0.00058975536)"
+    },
+    {
+     "complexity": 9,
+     "loss": 3.5232817e-11,
+     "equation": "(0.31821424 / (sqrt(exp(x0)) + -0.00030189502)) + 4.7784006e-6"
+    },
+    {
+     "complexity": 10,
+     "loss": 3.5161516e-11,
+     "equation": "(0.31814462 / (exp(x0 / 2.0003448) + -0.00057399273)) + -1.9716713e-6"
+    },
+    {
+     "complexity": 12,
+     "loss": 3.505112e-11,
+     "equation": "(0.31822196 / sqrt(exp(x0) + (sqrt(x0) * -0.0008946871))) + 4.7784006e-6"
+    }
+   ]
+  }
+ },
+ "residual_search": {
+  "rms_residual_in_gaps": 0.004095070741222136,
+  "residual": {
+   "share_of_variance_explained_by_most_accurate_formula": 0.04063759408687195,
+   "complexity": 29,
+   "equation": "(((sin(x0 * -0.17806882) + sin(x0 * 0.12850861)) + (sin(x0 * 0.79573715) + -0.28477544)) * ((sin(x0 * 6.218203) * x0) + 6.218203)) * (x0 * 3.1258987e-10)",
+   "frequencies": [
+    0.128509,
+    0.178069,
+    0.795737,
+    6.218203
+   ]
+  },
+  "residual_shuffled": {
+   "share_of_variance_explained_by_most_accurate_formula": 0.024194391622239464,
+   "complexity": 28,
+   "equation": "((((sin(x0 * 0.29915676) + sin(x0 * 1.3072956)) + sin(x0 * (x0 * 0.37731022))) + 0.9654841) * 0.00053946004) * (sin(x0 * 0.3773101) + sin(-0.11363865))",
+   "frequencies": [
+    0.0,
+    0.299157,
+    0.37731,
+    1.307296
+   ]
+  }
+ },
+ "fourier_baseline": {
+  "staircase_first_1000": {
+   "zeros": 1000,
+   "peaks_found": 42,
+   "peaks_at_prime_powers": 41,
+   "peaks_elsewhere": 1,
+   "prime_powers_expected_above_floor": 47,
+   "expected_and_found": 41,
+   "max_frequency_error_at_prime_powers": 0.00014360171992233717,
+   "median_amplitude_ratio_to_theory": 0.9999598293565447
+  },
+  "staircase_first_10000": {
+   "zeros": 10000,
+   "peaks_found": 47,
+   "peaks_at_prime_powers": 47,
+   "peaks_elsewhere": 0,
+   "prime_powers_expected_above_floor": 47,
+   "expected_and_found": 47,
+   "max_frequency_error_at_prime_powers": 6.817179269980045e-07,
+   "median_amplitude_ratio_to_theory": 0.9998291350529086
+  },
+  "staircase_first_100000": {
+   "zeros": 100000,
+   "peaks_found": 47,
+   "peaks_at_prime_powers": 47,
+   "peaks_elsewhere": 0,
+   "prime_powers_expected_above_floor": 47,
+   "expected_and_found": 47,
+   "max_frequency_error_at_prime_powers": 6.940226882079514e-08,
+   "median_amplitude_ratio_to_theory": 0.999880148295285
+  },
+  "at_zeros_first_1000": {
+   "zeros": 1000,
+   "peaks_found": 42,
+   "peaks_at_prime_powers": 8,
+   "peaks_elsewhere": 34,
+   "prime_powers_expected_above_floor": 21,
+   "expected_and_found": 8,
+   "max_frequency_error_at_prime_powers": 0.00019319118585769957,
+   "median_amplitude_ratio_to_theory": 0.9805377112237953
+  },
+  "at_zeros_first_10000": {
+   "zeros": 10000,
+   "peaks_found": 317,
+   "peaks_at_prime_powers": 42,
+   "peaks_elsewhere": 275,
+   "prime_powers_expected_above_floor": 46,
+   "expected_and_found": 41,
+   "max_frequency_error_at_prime_powers": 8.563298930397423e-05,
+   "median_amplitude_ratio_to_theory": 0.595764433292006
+  },
+  "at_zeros_first_100000": {
+   "zeros": 100000,
+   "peaks_found": 655,
+   "peaks_at_prime_powers": 44,
+   "peaks_elsewhere": 611,
+   "prime_powers_expected_above_floor": 47,
+   "expected_and_found": 44,
+   "max_frequency_error_at_prime_powers": 1.0945310737753289e-06,
+   "median_amplitude_ratio_to_theory": 0.8090983892570611
+  }
+ },
+ "fourier_on_random_matrix_levels": {
+  "gue_10000_seed1": {
+   "peaks_found": 29,
+   "largest_amplitude": 0.06631183651891738,
+   "median_amplitude": 0.005586643406251283,
+   "rms_shift": 0.638080258516188
+  },
+  "gue_10000_seed2": {
+   "peaks_found": 33,
+   "largest_amplitude": 0.0866186576610908,
+   "median_amplitude": 0.005563381436930259,
+   "rms_shift": 0.709830130504388
+  },
+  "gue_10000_seed3": {
+   "peaks_found": 36,
+   "largest_amplitude": 0.07176332977075714,
+   "median_amplitude": 0.005405771406114187,
+   "rms_shift": 0.696939243378354
+  }
+ }
+}

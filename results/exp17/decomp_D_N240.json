@@ -1,0 +1,90 @@
+[
+ {
+  "cutoff": "30",
+  "N": 240,
+  "T": 790.3136999999999,
+  "basis_max_frequency": 443.362823296707,
+  "predicted_contribution_of_zeros_above_T": "9.5351224e-30",
+  "sum_of_coefficients_P0": "8.6430546e-14",
+  "landau_term_c_L(c)/sqrt(c)": 0.0,
+  "remainder_from_part_A": "9.533498194e-30",
+  "ratio_remainder_over_prediction": 0.9998296607078689
+ },
+ {
+  "cutoff": "61/2",
+  "N": 240,
+  "T": 790.3136999999999,
+  "basis_max_frequency": 441.21856816497,
+  "predicted_contribution_of_zeros_above_T": "2.773901e-30",
+  "sum_of_coefficients_P0": "-4.7488522e-14",
+  "landau_term_c_L(c)/sqrt(c)": 0.0,
+  "remainder_from_part_A": "2.771058951e-30",
+  "ratio_remainder_over_prediction": 0.9989754324325201
+ },
+ {
+  "cutoff": "123/4",
+  "N": 240,
+  "T": 790.3136999999999,
+  "basis_max_frequency": 440.1672196868405,
+  "predicted_contribution_of_zeros_above_T": "7.6009494e-31",
+  "sum_of_coefficients_P0": "-2.563901e-14",
+  "landau_term_c_L(c)/sqrt(c)": 0.0,
+  "remainder_from_part_A": "7.585558250e-31",
+  "ratio_remainder_over_prediction": 0.9979751016366456
+ },
+ {
+  "cutoff": "31",
+  "N": 240,
+  "T": 790.3136999999999,
+  "basis_max_frequency": 439.1293222506891,
+  "predicted_contribution_of_zeros_above_T": "1.5725323e-31",
+  "sum_of_coefficients_P0": "1.1670421e-14",
+  "landau_term_c_L(c)/sqrt(c)": 0.6167623090176351,
+  "remainder_from_part_A": "1.572333222e-31",
+  "ratio_remainder_over_prediction": 0.9998734029183376
+ },
+ {
+  "cutoff": "32",
+  "N": 240,
+  "T": 790.3136999999999,
+  "basis_max_frequency": 435.1065736154106,
+  "predicted_contribution_of_zeros_above_T": "3.4331794e-24",
+  "sum_of_coefficients_P0": "5.211553e-11",
+  "landau_term_c_L(c)/sqrt(c)": 0.00022669735842751815,
+  "remainder_from_part_A": "3.430016190e-24",
+  "ratio_remainder_over_prediction": 0.9990786353896918
+ },
+ {
+  "cutoff": "65/2",
+  "N": 240,
+  "T": 790.3136999999999,
+  "basis_max_frequency": 433.1687660217823,
+  "predicted_contribution_of_zeros_above_T": "9.2056072e-26",
+  "sum_of_coefficients_P0": "9.5547905e-12",
+  "landau_term_c_L(c)/sqrt(c)": 0.0,
+  "remainder_from_part_A": "9.204871165e-26",
+  "ratio_remainder_over_prediction": 0.9999200449265314
+ },
+ {
+  "cutoff": "67/2",
+  "N": 240,
+  "T": 790.3136999999999,
+  "basis_max_frequency": 429.4304316976448,
+  "predicted_contribution_of_zeros_above_T": "2.7378425e-19",
+  "sum_of_coefficients_P0": "1.4351637e-8",
+  "landau_term_c_L(c)/sqrt(c)": 0.0,
+  "remainder_from_part_A": "2.734554678e-19",
+  "ratio_remainder_over_prediction": 0.9987991193795844
+ },
+ {
+  "cutoff": "34",
+  "N": 240,
+  "T": 790.3136999999999,
+  "basis_max_frequency": 427.6262915253795,
+  "predicted_contribution_of_zeros_above_T": "1.5413689e-21",
+  "sum_of_coefficients_P0": "1.4162649e-9",
+  "landau_term_c_L(c)/sqrt(c)": -0.6535709902102994,
+  "remainder_from_part_A": "1.543090546e-21",
+  "ratio_remainder_over_prediction": 1.001116959087471
+ }
+]

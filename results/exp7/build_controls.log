@@ -1,0 +1,8 @@
+gue        N=  2000 seed=1: h=2.42e-04 points=4.33e+05 build      3s check     6s max level error 1.06e-03 (without top 20: 9.41e-04)
+transplant N=  2000 seed=0: h=2.42e-04 points=4.32e+05 build      2s check     6s max level error 9.91e-04 (without top 20: 9.04e-04)
+picket     N=  2000 seed=0: h=2.42e-04 points=4.32e+05 build      2s check     6s max level error 5.21e-04 (without top 20: 5.09e-04)
+gue        N= 10000 seed=1: h=5.46e-05 points=4.25e+06 build    104s check    54s max level error 7.86e-04 (without top 20: 5.37e-04)
+transplant N= 10000 seed=0: h=5.46e-05 points=4.46e+06 build     97s check    57s max level error 6.65e-04 (without top 20: 6.65e-04)
+picket     N= 10000 seed=0: h=5.46e-05 points=4.28e+06 build     94s check    55s max level error 4.27e-04 (without top 20: 4.26e-04)
+gue        N= 10000 seed=2: h=5.46e-05 points=4.27e+06 build    104s check    53s max level error 7.24e-04 (without top 20: 5.31e-04)
+gue        N= 20000 seed=1: h=2.86e-05 points=1.16e+07 build    497s check   136s max level error 7.62e-04 (without top 20: 6.11e-04)

@@ -1,0 +1,920 @@
+[
+ {
+  "case": "control_1_wave_N100",
+  "points": 100,
+  "seed": 0,
+  "experiment8_prime_powers": [
+   2
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.693149,
+    "amplitude": 0.22507854,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "sin(x0 * 0.693149) * 0.22507854"
+ },
+ {
+  "case": "control_1_wave_N100",
+  "points": 100,
+  "seed": 1,
+  "experiment8_prime_powers": [
+   2
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.6931472,
+    "amplitude": 0.22507904,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "sin(x0 * -0.6931472) * -0.22507904"
+ },
+ {
+  "case": "control_3_waves_N100",
+  "points": 100,
+  "seed": 0,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.6931503,
+    "amplitude": 0.20467884999999997,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0986251,
+    "amplitude": 0.20467884999999997,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094531,
+    "amplitude": 0.142481348080275,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "(sin(x0 * 1.0986251) + (sin(x0 * 0.6931503) + (sin(x0 * 1.6094531) * 0.6961215))) * 0.20467885"
+ },
+ {
+  "case": "control_3_waves_N100",
+  "points": 100,
+  "seed": 1,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.69314843,
+    "amplitude": 0.20422528999999998,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0986279,
+    "amplitude": 0.20422528999999998,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094693,
+    "amplitude": 0.14243986935467598,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "((sin(x0 * 1.6094693) * -0.6974644) + (sin(x0 * -1.0986279) + sin(x0 * -0.69314843))) * -0.20422529"
+ },
+ {
+  "case": "control_3_waves_plus_noise_N100",
+  "points": 100,
+  "seed": 0,
+  "experiment8_prime_powers": [],
+  "experiment8_other_frequencies": [
+   0.0874,
+   1.0,
+   1.6716,
+   1.7018
+  ],
+  "reread_prime_powers": [
+   5,
+   29
+  ],
+  "reread_other_frequencies": [
+   0.03023,
+   0.0874,
+   0.70181,
+   1.0,
+   1.67158,
+   1.7892,
+   2.70181
+  ],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.0302258,
+    "amplitude": 0.15942133596956998,
+    "modulated": false
+   },
+   {
+    "frequency": 0.0873973,
+    "amplitude": 0.04403897796566401,
+    "modulated": false
+   },
+   {
+    "frequency": 0.7018071,
+    "amplitude": 0.3146039500000001,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0,
+    "amplitude": 0.08690704,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6144098,
+    "amplitude": 0.15942133596956998,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6715813,
+    "amplitude": 0.04403897796566401,
+    "modulated": false
+   },
+   {
+    "frequency": 1.7892044,
+    "amplitude": 0.15942133596956998,
+    "modulated": false
+   },
+   {
+    "frequency": 2.7018071,
+    "amplitude": 0.3146039500000001,
+    "modulated": false
+   },
+   {
+    "frequency": 3.3733884,
+    "amplitude": 0.15942133596956998,
+    "modulated": false
+   }
+  ],
+  "changed": true,
+  "equation": "((sin((x0 + 0.4934959) * -1.7018071) * 0.6292079) + -0.08690704) * (sin(x0 + 0.53139514) + ((sin(x0 * -1.6715813) + sin(x0 * 0.0873973)) * 0.5067366))"
+ },
+ {
+  "case": "control_3_waves_plus_noise_N100",
+  "points": 100,
+  "seed": 1,
+  "experiment8_prime_powers": [],
+  "experiment8_other_frequencies": [
+   0.4482,
+   0.6578,
+   1.0,
+   1.7013
+  ],
+  "reread_prime_powers": [],
+  "reread_other_frequencies": [
+   0.04344,
+   0.35907,
+   0.4048,
+   0.49168,
+   0.70126,
+   0.91083,
+   0.95656,
+   1.04344,
+   1.35907,
+   1.5952,
+   1.80731,
+   2.04344,
+   2.35907,
+   2.49168,
+   2.70126,
+   2.91083,
+   3.04344,
+   3.35907,
+   3.80731,
+   4.35907
+  ],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.0434422,
+    "amplitude": 0.10450861274902501,
+    "modulated": false
+   },
+   {
+    "frequency": 0.3590692,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 0.40479805,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 0.49168245,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 0.7012557,
+    "amplitude": 0.3100967499999999,
+    "modulated": false
+   },
+   {
+    "frequency": 0.91082895,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 0.9565578,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0434422,
+    "amplitude": 0.11593944531800916,
+    "modulated": false
+   },
+   {
+    "frequency": 1.3590692,
+    "amplitude": 0.10450861274902501,
+    "modulated": false
+   },
+   {
+    "frequency": 1.59520195,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 1.80730945,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 2.0434422,
+    "amplitude": 0.10450861274902501,
+    "modulated": false
+   },
+   {
+    "frequency": 2.3590692,
+    "amplitude": 0.11593944531800916,
+    "modulated": false
+   },
+   {
+    "frequency": 2.49168245,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 2.7012557,
+    "amplitude": 0.3100967499999999,
+    "modulated": false
+   },
+   {
+    "frequency": 2.91082895,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 3.0434422,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 3.3590692,
+    "amplitude": 0.10450861274902501,
+    "modulated": false
+   },
+   {
+    "frequency": 3.80730945,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   },
+   {
+    "frequency": 4.3590692,
+    "amplitude": 0.0662267625,
+    "modulated": false
+   }
+  ],
+  "changed": true,
+  "equation": "((((sin(x0 * 0.6578135) * 0.5298141) * ((sin(x0 * -0.44824025) + sin(x0)) + 0.789021)) + 0.6201935) * sin((x0 + 0.53484684) * -1.7012557)) * sin(x0 + 0.5046956)"
+ },
+ {
+  "case": "zeta_zeros_N100",
+  "points": 100,
+  "seed": 0,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.6930675,
+    "amplitude": 0.20292254999999998,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0984707,
+    "amplitude": 0.14781840394887003,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094725,
+    "amplitude": 0.08630864528414464,
+    "modulated": true
+   },
+   {
+    "frequency": 1.946312,
+    "amplitude": 0.08630864528414464,
+    "modulated": true
+   }
+  ],
+  "changed": false,
+  "equation": "(((x0 * ((sin(x0 * 1.6094725) + sin(x0 * 1.946312)) * 0.0027902778)) + (sin(x0 * 1.0984707) * 0.7284474)) + sin(x0 * 0.6930675)) * -0.20292255"
+ },
+ {
+  "case": "zeta_zeros_N100",
+  "points": 100,
+  "seed": 1,
+  "experiment8_prime_powers": [
+   5,
+   7
+  ],
+  "experiment8_other_frequencies": [
+   0.2028,
+   0.8958
+  ],
+  "reread_prime_powers": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.69300035,
+    "amplitude": 0.17707384999999998,
+    "modulated": false
+   },
+   {
+    "frequency": 1.09860265,
+    "amplitude": 0.17707384999999998,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094664,
+    "amplitude": 0.08350325000000001,
+    "modulated": false
+   },
+   {
+    "frequency": 1.9459184,
+    "amplitude": 0.08350325000000001,
+    "modulated": false
+   }
+  ],
+  "changed": true,
+  "equation": "((sin(x0 * 1.9459184) + sin(x0 * 1.6094664)) * -0.08350325) + ((sin(x0 * -0.8958015) * 0.3541477) * sin((x0 * -0.20280115) + 1.5874281))"
+ },
+ {
+  "case": "random_matrix_N100",
+  "points": 100,
+  "seed": 0,
+  "experiment8_prime_powers": [],
+  "experiment8_other_frequencies": [
+   0.0338,
+   0.0694
+  ],
+  "reread_prime_powers": [],
+  "reread_other_frequencies": [
+   0.03384,
+   0.03552,
+   0.1032
+  ],
+  "reread_terms_that_are_not_waves": [
+   {
+    "term": "0.19902787*sin(x0**2 + 0.41762543*x0)",
+    "rms": 0.14106344697907863
+   }
+  ],
+  "waves": [
+   {
+    "frequency": 0.03383649,
+    "amplitude": 0.46274614000000003,
+    "modulated": false
+   },
+   {
+    "frequency": 0.03552226,
+    "amplitude": 0.27566796609823,
+    "modulated": true
+   },
+   {
+    "frequency": 0.10319524,
+    "amplitude": 0.27566796609823,
+    "modulated": true
+   }
+  ],
+  "changed": true,
+  "equation": "(sin(x0 * (x0 + 0.41762543)) * 0.19902787) + (sin(x0 * 0.03383649) * ((sin((x0 * -0.06935875) + 1.4904208) * (x0 * 0.003614171)) + 0.46274614))"
+ },
+ {
+  "case": "random_matrix_N100",
+  "points": 100,
+  "seed": 1,
+  "experiment8_prime_powers": [],
+  "experiment8_other_frequencies": [
+   0.0104,
+   0.1039,
+   0.242,
+   2.5315
+  ],
+  "reread_prime_powers": [],
+  "reread_other_frequencies": [
+   0.01038,
+   0.10394,
+   0.24204,
+   2.53155
+  ],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.010376901,
+    "amplitude": 1.0,
+    "modulated": false
+   },
+   {
+    "frequency": 0.103941575,
+    "amplitude": 0.25615394616865117,
+    "modulated": true
+   },
+   {
+    "frequency": 0.24204308,
+    "amplitude": 0.15301654,
+    "modulated": false
+   },
+   {
+    "frequency": 2.5315483,
+    "amplitude": 0.15301654,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "((sin(x0 * -0.103941575) * ((x0 * -0.0029680203) + 0.23454489)) + (((sin(x0 * -0.24204308) + sin(x0 * 2.5315483)) * -0.15301654) + 0.8410045)) + sin(x0 * -0.010376901)"
+ },
+ {
+  "case": "control_1_wave_N1000",
+  "points": 1000,
+  "seed": 0,
+  "experiment8_prime_powers": [
+   2
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.69320184,
+    "amplitude": 0.22486510000000004,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "sin(x0 * 0.69320184) * 0.2248651"
+ },
+ {
+  "case": "control_1_wave_N1000",
+  "points": 1000,
+  "seed": 1,
+  "experiment8_prime_powers": [
+   2
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.69314724,
+    "amplitude": 0.22507925000000004,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "sin(x0 * -0.69314724) * -0.22507925"
+ },
+ {
+  "case": "control_3_waves_N1000",
+  "points": 1000,
+  "seed": 0,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.6931478,
+    "amplitude": 0.20483193999999996,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0986112,
+    "amplitude": 0.20483193999999996,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094276,
+    "amplitude": 0.14197880858073203,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "((sin(x0 + (x0 * 0.6094276)) * 0.6931478) + (sin(x0 * 1.0986112) + sin(x0 * 0.6931478))) * 0.20483194"
+ },
+ {
+  "case": "control_3_waves_N1000",
+  "points": 1000,
+  "seed": 1,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.6931488,
+    "amplitude": 0.20659390000000002,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0986116,
+    "amplitude": 0.20659390000000002,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094373,
+    "amplitude": 0.145165780060933,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "((sin(x0 * -0.6931488) + (sin(x0 * -1.6094373) * 0.70266247)) + sin(x0 * -1.0986116)) * -0.2065939"
+ },
+ {
+  "case": "control_3_waves_plus_noise_N1000",
+  "points": 1000,
+  "seed": 0,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.6931332,
+    "amplitude": 0.18663235999999997,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0984267,
+    "amplitude": 0.18663235999999997,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6093665,
+    "amplitude": 0.18663235999999997,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "((sin(x0 * 1.6093665) + sin(x0 * 0.6931332)) + sin(x0 * 1.0984267)) * 0.18663236"
+ },
+ {
+  "case": "control_3_waves_plus_noise_N1000",
+  "points": 1000,
+  "seed": 1,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   5
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.6931383,
+    "amplitude": 0.18678689999999995,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0984267,
+    "amplitude": 0.18678689999999995,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094633,
+    "amplitude": 0.18678689999999995,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "((sin(x0 * 1.6094633) + sin(x0 * 1.0984267)) + sin(x0 * 0.6931383)) * 0.1867869"
+ },
+ {
+  "case": "zeta_zeros_N1000",
+  "points": 1000,
+  "seed": 0,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   4,
+   5
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.693145,
+    "amplitude": 0.21767974999999995,
+    "modulated": false
+   },
+   {
+    "frequency": 1.0986142,
+    "amplitude": 0.16618410049352497,
+    "modulated": false
+   },
+   {
+    "frequency": 1.3862983,
+    "amplitude": 0.06433807922369061,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094267,
+    "amplitude": 0.11699973894075003,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "(sin(x0 * 0.693145) + (((((sin(x0 * 1.3862983) * 0.54989934) + sin(x0 * 1.6094267)) * 0.7040369) + sin(x0 * 1.0986142)) * 0.7634339)) * -0.21767975"
+ },
+ {
+  "case": "zeta_zeros_N1000",
+  "points": 1000,
+  "seed": 1,
+  "experiment8_prime_powers": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "experiment8_other_frequencies": [],
+  "reread_prime_powers": [
+   2,
+   3,
+   5,
+   7
+  ],
+  "reread_other_frequencies": [],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.69314456,
+    "amplitude": 0.19158276999999996,
+    "modulated": false
+   },
+   {
+    "frequency": 1.098613,
+    "amplitude": 0.19158276999999996,
+    "modulated": false
+   },
+   {
+    "frequency": 1.6094085,
+    "amplitude": 0.092031247448041,
+    "modulated": false
+   },
+   {
+    "frequency": 1.9463258,
+    "amplitude": 0.092031247448041,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "((sin(x0 * 0.69314456) + (((sin(x0 * 1.6094085) + sin(x0 * 1.9463258)) + 0.03669572) * 0.4803733)) + sin(x0 * 1.098613)) * -0.19158277"
+ },
+ {
+  "case": "random_matrix_N1000",
+  "points": 1000,
+  "seed": 0,
+  "experiment8_prime_powers": [],
+  "experiment8_other_frequencies": [
+   0.0054,
+   0.0158
+  ],
+  "reread_prime_powers": [],
+  "reread_other_frequencies": [
+   0.00542,
+   0.01581
+  ],
+  "reread_terms_that_are_not_waves": [
+   {
+    "term": "0.4171532*cos(3.6483987e-5*x0**2 - 0.0054206257*x0)",
+    "rms": 0.30357404271403454
+   },
+   {
+    "term": "-0.4171532*cos(3.6483987e-5*x0**2 + 0.0054206257*x0)",
+    "rms": 0.2934836306937724
+   },
+   {
+    "term": "0.000243191635*x0*cos(3.6483987e-5*x0**2 + 0.0054206257*x0)",
+    "rms": 0.15038078762297236
+   },
+   {
+    "term": "-0.000243191635*x0*cos(3.6483987e-5*x0**2 - 0.0054206257*x0)",
+    "rms": 0.15064200868169345
+   }
+  ],
+  "waves": [
+   {
+    "frequency": 0.005420626,
+    "amplitude": 0.4153099460109863,
+    "modulated": true
+   },
+   {
+    "frequency": 0.015808808,
+    "amplitude": 0.14079574,
+    "modulated": false
+   }
+  ],
+  "changed": false,
+  "equation": "((sin(x0 * 0.015808808) * -0.14079574) + -0.06539713) + (((sin((x0 * 3.6483987e-5) * x0) + 0.85181445) * sin(x0 * 0.0054206257)) * ((x0 * -0.00048638327) + 0.8343064))"
+ },
+ {
+  "case": "random_matrix_N1000",
+  "points": 1000,
+  "seed": 1,
+  "experiment8_prime_powers": [],
+  "experiment8_other_frequencies": [
+   0.0055,
+   0.0089,
+   0.0454,
+   0.0612
+  ],
+  "reread_prime_powers": [],
+  "reread_other_frequencies": [
+   0.00335,
+   0.0055,
+   0.00886,
+   0.01436,
+   0.03659,
+   0.04545,
+   0.05229,
+   0.0543,
+   0.06115,
+   0.07001
+  ],
+  "reread_terms_that_are_not_waves": [],
+  "waves": [
+   {
+    "frequency": 0.00335299,
+    "amplitude": 0.27459463500000003,
+    "modulated": false
+   },
+   {
+    "frequency": 0.005502413,
+    "amplitude": 0.27642435,
+    "modulated": false
+   },
+   {
+    "frequency": 0.008855403,
+    "amplitude": 0.156498292433448,
+    "modulated": false
+   },
+   {
+    "frequency": 0.014357816,
+    "amplitude": 0.27459463500000003,
+    "modulated": false
+   },
+   {
+    "frequency": 0.036593671,
+    "amplitude": 0.10657905548805001,
+    "modulated": false
+   },
+   {
+    "frequency": 0.045449074,
+    "amplitude": 0.10728922703423599,
+    "modulated": false
+   },
+   {
+    "frequency": 0.05229438,
+    "amplitude": 0.10657905548805001,
+    "modulated": false
+   },
+   {
+    "frequency": 0.054304477,
+    "amplitude": 0.10657905548805001,
+    "modulated": false
+   },
+   {
+    "frequency": 0.061149783,
+    "amplitude": 0.10728922703423599,
+    "modulated": false
+   },
+   {
+    "frequency": 0.070005186,
+    "amplitude": 0.10657905548805001,
+    "modulated": false
+   }
+  ],
+  "changed": true,
+  "equation": "((sin(x0 * -0.005502413) + -0.2849624) + ((sin(x0 * 0.045449074) + sin(x0 * 0.061149783)) * 0.38813233)) * ((sin(x0 * -0.008855403) * 0.54918927) + -0.27642435)"
+ }
+]

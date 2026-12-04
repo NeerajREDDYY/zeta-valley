@@ -1,0 +1,9 @@
+{
+ "cutoff": 13,
+ "N": 80,
+ "direction": "ident",
+ "sign": 1,
+ "problem": "no bracket: negative at 1e-1: False, at 1e-140: False",
+ "threshold": null,
+ "seconds": 1.5
+}

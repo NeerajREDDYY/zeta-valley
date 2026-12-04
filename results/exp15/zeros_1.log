@@ -1,0 +1,56 @@
+chi3: chi_3(2,.) order 2, parity a = 1, real True, root number 1.000000-0.000000j (arg +0.000000); zeros in (0.0, 20000.0]
+  324 block edges, count formula integral to 1.09e-11; N(0.000) = 0, N(20000.000) = 25988
+  block 32/323  t = 2745.3  7 s
+  block 64/323  t = 4893.9  20 s
+  block 96/323  t = 6921.1  40 s
+  block 128/323  t = 8875.8  65 s
+  block 160/323  t = 10779.5  95 s
+  block 192/323  t = 12644.3  136 s
+  block 224/323  t = 14477.8  208 s
+  block 256/323  t = 16285.3  297 s
+  block 288/323  t = 18070.5  397 s
+  block 320/323  t = 19836.4  511 s
+  found 25988 zeros, expected 25988; blocks 323, refined 8, mismatched 0; mean offset -0.00001, max |S| at zeros 0.914; smallest gap 0.0421 mean gaps; 529 s
+chi5c_a: chi_5(2,.) order 4, parity a = 1, real False, root number 0.850651+0.525731j (arg +0.553574); zeros in (0.0, 10000.0]
+  158 block edges, count formula integral to 3.64e-12; N(0.000) = 0, N(10000.000) = 12704
+  block 15/157  t = 1418.3  10 s
+  block 30/157  t = 2449.8  26 s
+  block 45/157  t = 3423.8  52 s
+  block 60/157  t = 4363.0  80 s
+  block 75/157  t = 5277.5  114 s
+  block 90/157  t = 6173.2  165 s
+  block 105/157  t = 7053.6  217 s
+  block 120/157  t = 7921.5  276 s
+  block 135/157  t = 8778.5  332 s
+  block 150/157  t = 9626.1  393 s
+  found 12704 zeros, expected 12704; blocks 157, refined 5, mismatched 0; mean offset -0.00003, max |S| at zeros 0.962; smallest gap 0.0669 mean gaps; 428 s
+chi5c_b: chi_5(3,.) order 4, parity a = 1, real False, root number 0.850651-0.525731j (arg -0.553574); zeros in (0.0, 10000.0]
+chi3: cache exists, nothing to do
+chi5c_a: cache exists, nothing to do
+chi5c_b: chi_5(3,.) order 4, parity a = 1, real False, root number 0.850651-0.525731j (arg -0.553574); zeros in (0.0, 10000.0]
+  158 block edges, count formula integral to 3.64e-12; N(0.000) = 0, N(10000.000) = 12703
+  block 15/157  t = 1418.3  15 s
+  block 30/157  t = 2449.8  41 s
+  block 45/157  t = 3423.8  75 s
+  block 60/157  t = 4363.0  125 s
+  block 75/157  t = 5277.5  183 s
+  block 90/157  t = 6173.2  257 s
+  block 105/157  t = 7053.6  338 s
+  block 120/157  t = 7921.5  433 s
+  block 135/157  t = 8778.5  539 s
+  block 150/157  t = 9626.1  670 s
+  found 12703 zeros, expected 12703; blocks 157, refined 7, mismatched 0; mean offset +0.00001, max |S| at zeros 0.984; smallest gap 0.0351 mean gaps; 732 s
+chi7c_a: chi_7(2,.) order 3, parity a = 0, real False, root number 0.895953-0.444148j (arg -0.460224); zeros in (0.0, 10000.0]
+  165 block edges, count formula integral to 5.46e-12; N(0.000) = 0, N(10000.000) = 13239
+  block 16/164  t = 1435.9  34 s
+  block 32/164  t = 2485.8  91 s
+  block 48/164  t = 3479.5  171 s
+  block 64/164  t = 4439.0  270 s
+  block 80/164  t = 5374.3  384 s
+  block 96/164  t = 6290.9  517 s
+  block 112/164  t = 7192.6  678 s
+  block 128/164  t = 8081.8  855 s
+  block 144/164  t = 8960.3  1020 s
+  block 160/164  t = 9829.5  1211 s
+  found 13239 zeros, expected 13239; blocks 164, refined 3, mismatched 0; mean offset +0.00001, max |S| at zeros 0.991; smallest gap 0.0136 mean gaps; 1267 s
+chi7c_b: chi_7(4,.) order 3, parity a = 0, real False, root number 0.895953+0.444148j (arg +0.460224); zeros in (0.0, 10000.0]

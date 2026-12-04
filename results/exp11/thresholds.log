@@ -1,0 +1,69 @@
+{'cutoff': 8, 'N': 40, 'lowest_eigenvalue': '[6.5764648e-33 +/- 2.12e-41]', 'parity': 'even', 'seconds': 1}
+{'cutoff': 8, 'N': 60, 'lowest_eigenvalue': '[5.2111803e-33 +/- 4.93e-41]', 'parity': 'even', 'seconds': 2}
+{'cutoff': 8, 'N': 80, 'lowest_eigenvalue': '[4.9746858e-33 +/- 3.68e-41]', 'parity': 'even', 'seconds': 4}
+{'cutoff': 8, 'N': 120, 'lowest_eigenvalue': '[4.4688729e-33 +/- 4.11e-41]', 'parity': 'even', 'seconds': 14}
+{'cutoff': 13, 'N': 60, 'lowest_eigenvalue': '[1.0135629e-58 +/- 7.18e-67]', 'parity': 'even', 'seconds': 2}
+{'cutoff': 13, 'N': 80, 'lowest_eigenvalue': '[4.4828654e-59 +/- 1.13e-67]', 'parity': 'even', 'seconds': 4}
+{'cutoff': 13, 'N': 120, 'lowest_eigenvalue': '[3.4839882e-59 +/- 6.71e-69]', 'parity': 'even', 'seconds': 13}
+{'cutoff': 13, 'N': 160, 'lowest_eigenvalue': '[3.1234588e-59 +/- 3.27e-67]', 'parity': 'even', 'seconds': 29}
+{'cutoff': 13, 'N': 200, 'lowest_eigenvalue': '[2.8540653e-59 +/- 3.88e-67]', 'parity': 'even', 'seconds': 57}
+{'cutoff': 20, 'N': 80, 'lowest_eigenvalue': '[7.1960162e-91 +/- 4.44e-99]', 'parity': 'even', 'seconds': 5}
+{'cutoff': 20, 'N': 120, 'lowest_eigenvalue': '[2.5047141e-96 +/- 4.30e-104]', 'parity': 'even', 'seconds': 16}
+{'cutoff': 20, 'N': 160, 'lowest_eigenvalue': '[1.6574332e-96 +/- 4.15e-104]', 'parity': 'even', 'seconds': 29}
+{'cutoff': 20, 'N': 200, 'lowest_eigenvalue': '[1.4316520e-96 +/- 2.03e-104]', 'parity': 'even', 'seconds': 55}
+{'cutoff': 8, 'N': 60, 'prime': 2, 'sign': 1, 'digits_fixed': 31.00390625, 'tipping_error': 9.910458562488609e-32, 'bracket_log10': [-31.0, -31.0078125], 'parity_of_negative_state': 'even', 'seconds': 77}
+{'cutoff': 8, 'N': 60, 'prime': 2, 'sign': -1, 'digits_fixed': 28.27734375, 'tipping_error': 5.280271456481318e-29, 'bracket_log10': [-28.2734375, -28.28125], 'parity_of_negative_state': 'odd', 'seconds': 77}
+{'cutoff': 8, 'N': 60, 'prime': 3, 'sign': 1, 'digits_fixed': 28.77734375, 'tipping_error': 1.669768446645562e-29, 'bracket_log10': [-28.7734375, -28.78125], 'parity_of_negative_state': 'even', 'seconds': 72}
+{'cutoff': 8, 'N': 60, 'prime': 3, 'sign': -1, 'digits_fixed': 26.71484375, 'tipping_error': 1.928218520789196e-27, 'bracket_log10': [-26.7109375, -26.71875], 'parity_of_negative_state': 'odd', 'seconds': 78}
+{'cutoff': 8, 'N': 60, 'prime': 5, 'sign': 1, 'digits_fixed': 22.38671875, 'tipping_error': 4.104698380436544e-23, 'bracket_log10': [-22.3828125, -22.390625], 'parity_of_negative_state': 'even', 'seconds': 71}
+{'cutoff': 8, 'N': 60, 'prime': 5, 'sign': -1, 'digits_fixed': 21.08984375, 'tipping_error': 8.131230080630369e-22, 'bracket_log10': [-21.0859375, -21.09375], 'parity_of_negative_state': 'odd', 'seconds': 74}
+{'cutoff': 8, 'N': 60, 'prime': 7, 'sign': 1, 'digits_fixed': 12.25390625, 'tipping_error': 5.573060401273886e-13, 'bracket_log10': [-12.25, -12.2578125], 'parity_of_negative_state': 'even', 'seconds': 71}
+{'cutoff': 8, 'N': 60, 'prime': 7, 'sign': -1, 'digits_fixed': 11.62890625, 'tipping_error': 2.3501400846134894e-12, 'bracket_log10': [-11.625, -11.6328125], 'parity_of_negative_state': 'odd', 'seconds': 76}
+{'cutoff': 8, 'N': 60, 'prime': None, 'sign': 1, 'digits_fixed': 31.00390625, 'tipping_error': 9.910458562488609e-32, 'bracket_log10': [-31.0, -31.0078125], 'parity_of_negative_state': 'even', 'seconds': 77}
+{'cutoff': 8, 'N': 60, 'prime': None, 'sign': -1, 'digits_fixed': 28.29296875, 'tipping_error': 5.093675216780135e-29, 'bracket_log10': [-28.2890625, -28.296875], 'parity_of_negative_state': 'odd', 'seconds': 78}
+{'cutoff': 13, 'N': 80, 'prime': 2, 'sign': 1, 'digits_fixed': 57.12890625, 'tipping_error': 7.431795487839462e-58, 'bracket_log10': [-57.125, -57.1328125], 'parity_of_negative_state': 'even', 'seconds': 167}
+{'cutoff': 13, 'N': 80, 'prime': 2, 'sign': -1, 'digits_fixed': 53.91015625, 'tipping_error': 1.229826225655732e-54, 'bracket_log10': [-53.90625, -53.9140625], 'parity_of_negative_state': 'odd', 'seconds': 187}
+{'cutoff': 13, 'N': 80, 'prime': 3, 'sign': 1, 'digits_fixed': 55.09765625, 'tipping_error': 7.986265609715331e-56, 'bracket_log10': [-55.09375, -55.1015625], 'parity_of_negative_state': 'even', 'seconds': 166}
+{'cutoff': 13, 'N': 80, 'prime': 3, 'sign': -1, 'digits_fixed': 52.50390625, 'tipping_error': 3.133962171418216e-53, 'bracket_log10': [-52.5, -52.5078125], 'parity_of_negative_state': 'odd', 'seconds': 178}
+{'cutoff': 13, 'N': 80, 'prime': 5, 'sign': 1, 'digits_fixed': 49.73046875, 'tipping_error': 1.860078401807282e-50, 'bracket_log10': [-49.7265625, -49.734375], 'parity_of_negative_state': 'even', 'seconds': 165}
+{'cutoff': 13, 'N': 80, 'prime': 5, 'sign': -1, 'digits_fixed': 47.79296875, 'tipping_error': 1.6107615346177146e-48, 'bracket_log10': [-47.7890625, -47.796875], 'parity_of_negative_state': 'odd', 'seconds': 183}
+{'cutoff': 13, 'N': 80, 'prime': 7, 'sign': 1, 'digits_fixed': 43.11328125, 'tipping_error': 7.704043920109092e-44, 'bracket_log10': [-43.109375, -43.1171875], 'parity_of_negative_state': 'even', 'seconds': 165}
+{'cutoff': 13, 'N': 80, 'prime': 7, 'sign': -1, 'digits_fixed': 41.62890625, 'tipping_error': 2.3501400846134892e-42, 'bracket_log10': [-41.625, -41.6328125], 'parity_of_negative_state': 'odd', 'seconds': 175}
+{'cutoff': 13, 'N': 80, 'prime': 11, 'sign': 1, 'digits_fixed': 24.16796875, 'tipping_error': 6.792525070055476e-25, 'bracket_log10': [-24.1640625, -24.171875], 'parity_of_negative_state': 'even', 'seconds': 169}
+{'cutoff': 13, 'N': 80, 'prime': 11, 'sign': -1, 'digits_fixed': 23.44140625, 'tipping_error': 3.6190430562520115e-24, 'bracket_log10': [-23.4375, -23.4453125], 'parity_of_negative_state': 'odd', 'seconds': 180}
+{'cutoff': 13, 'N': 80, 'prime': 13, 'sign': 1, 'problem': 'no bracket: sign at 1e-1 is 1, at 1e-140 is 1'}
+{'cutoff': 13, 'N': 80, 'prime': 13, 'sign': -1, 'problem': 'no bracket: sign at 1e-1 is 1, at 1e-140 is 1'}
+{'cutoff': 13, 'N': 80, 'prime': None, 'sign': 1, 'digits_fixed': 57.13671875, 'tipping_error': 7.299300614350419e-58, 'bracket_log10': [-57.1328125, -57.140625], 'parity_of_negative_state': 'even', 'seconds': 146}
+{'cutoff': 13, 'N': 80, 'prime': None, 'sign': -1, 'digits_fixed': 53.92578125, 'tipping_error': 1.1863661590503345e-54, 'bracket_log10': [-53.921875, -53.9296875], 'parity_of_negative_state': 'odd', 'seconds': 183}
+{'cutoff': 13, 'N': 160, 'prime': 2, 'sign': 1, 'digits_fixed': 57.29296875, 'tipping_error': 5.0936752167801346e-58, 'bracket_log10': [-57.2890625, -57.296875], 'parity_of_negative_state': 'even', 'seconds': 688}
+{'cutoff': 13, 'N': 160, 'prime': 2, 'sign': -1, 'digits_fixed': 54.07421875, 'tipping_error': 8.429100850284559e-55, 'bracket_log10': [-54.0703125, -54.078125], 'parity_of_negative_state': 'odd', 'seconds': 733}
+{'cutoff': 13, 'N': 160, 'prime': 3, 'sign': 1, 'digits_fixed': 55.25390625, 'tipping_error': 5.573060401273887e-56, 'bracket_log10': [-55.25, -55.2578125], 'parity_of_negative_state': 'even', 'seconds': 687}
+{'cutoff': 13, 'N': 160, 'prime': 3, 'sign': -1, 'digits_fixed': 52.66796875, 'tipping_error': 2.1479850285170087e-53, 'bracket_log10': [-52.6640625, -52.671875], 'parity_of_negative_state': 'odd', 'seconds': 727}
+{'cutoff': 13, 'N': 160, 'prime': 5, 'sign': 1, 'digits_fixed': 49.88671875, 'tipping_error': 1.2980195990183811e-50, 'bracket_log10': [-49.8828125, -49.890625], 'parity_of_negative_state': 'even', 'seconds': 685}
+{'cutoff': 13, 'N': 160, 'prime': 5, 'sign': -1, 'digits_fixed': 47.95703125, 'tipping_error': 1.1039991779173976e-48, 'bracket_log10': [-47.953125, -47.9609375], 'parity_of_negative_state': 'odd', 'seconds': 742}
+{'cutoff': 13, 'N': 160, 'prime': 7, 'sign': 1, 'digits_fixed': 43.26953125, 'tipping_error': 5.376117474555825e-44, 'bracket_log10': [-43.265625, -43.2734375], 'parity_of_negative_state': 'even', 'seconds': 683}
+{'cutoff': 13, 'N': 160, 'prime': 7, 'sign': -1, 'digits_fixed': 41.79296875, 'tipping_error': 1.6107615346177147e-42, 'bracket_log10': [-41.7890625, -41.796875], 'parity_of_negative_state': 'odd', 'seconds': 727}
+{'cutoff': 13, 'N': 160, 'prime': 11, 'sign': 1, 'digits_fixed': 24.33203125, 'tipping_error': 4.655525931157958e-25, 'bracket_log10': [-24.328125, -24.3359375], 'parity_of_negative_state': 'even', 'seconds': 613}
+{'cutoff': 13, 'N': 160, 'prime': 11, 'sign': -1, 'digits_fixed': 23.60546875, 'tipping_error': 2.4804544143141137e-24, 'bracket_log10': [-23.6015625, -23.609375], 'parity_of_negative_state': 'odd', 'seconds': 632}
+{'cutoff': 13, 'N': 160, 'prime': 13, 'sign': 1, 'problem': 'no bracket: sign at 1e-1 is 1, at 1e-140 is 1'}
+{'cutoff': 13, 'N': 160, 'prime': 13, 'sign': -1, 'problem': 'no bracket: sign at 1e-1 is 1, at 1e-140 is 1'}
+{'cutoff': 13, 'N': 160, 'prime': None, 'sign': 1, 'digits_fixed': 57.29296875, 'tipping_error': 5.0936752167801346e-58, 'bracket_log10': [-57.2890625, -57.296875], 'parity_of_negative_state': 'even', 'seconds': 505}
+{'cutoff': 13, 'N': 160, 'prime': None, 'sign': -1, 'digits_fixed': 54.08984375, 'tipping_error': 8.131230080630369e-55, 'bracket_log10': [-54.0859375, -54.09375], 'parity_of_negative_state': 'odd', 'seconds': 556}
+{'cutoff': 20, 'N': 120, 'prime': 2, 'sign': 1, 'digits_fixed': 94.41796875, 'tipping_error': 3.819717549283665e-95, 'bracket_log10': [-94.4140625, -94.421875], 'parity_of_negative_state': 'even', 'seconds': 277}
+{'cutoff': 20, 'N': 120, 'prime': 2, 'sign': -1, 'digits_fixed': 90.77734375, 'tipping_error': 1.669768446645562e-91, 'bracket_log10': [-90.7734375, -90.78125], 'parity_of_negative_state': 'odd', 'seconds': 266}
+{'cutoff': 20, 'N': 120, 'prime': 3, 'sign': 1, 'digits_fixed': 92.46484375, 'tipping_error': 3.4289112935751354e-93, 'bracket_log10': [-92.4609375, -92.46875], 'parity_of_negative_state': 'even', 'seconds': 263}
+{'cutoff': 20, 'N': 120, 'prime': 3, 'sign': -1, 'digits_fixed': 89.44921875, 'tipping_error': 3.554522355611888e-90, 'bracket_log10': [-89.4453125, -89.453125], 'parity_of_negative_state': 'odd', 'seconds': 274}
+{'cutoff': 20, 'N': 120, 'prime': 5, 'sign': 1, 'digits_fixed': 87.48828125, 'tipping_error': 3.2487683833702316e-88, 'bracket_log10': [-87.484375, -87.4921875], 'parity_of_negative_state': 'even', 'seconds': 265}
+{'cutoff': 20, 'N': 120, 'prime': 5, 'sign': -1, 'digits_fixed': 85.08984375, 'tipping_error': 8.131230080630369e-86, 'bracket_log10': [-85.0859375, -85.09375], 'parity_of_negative_state': 'odd', 'seconds': 329}
+{'cutoff': 20, 'N': 120, 'prime': 7, 'sign': 1, 'digits_fixed': 81.69921875, 'tipping_error': 1.9988548118735102e-82, 'bracket_log10': [-81.6953125, -81.703125], 'parity_of_negative_state': 'even', 'seconds': 259}
+{'cutoff': 20, 'N': 120, 'prime': 7, 'sign': -1, 'digits_fixed': 79.69921875, 'tipping_error': 1.9988548118735105e-80, 'bracket_log10': [-79.6953125, -79.703125], 'parity_of_negative_state': 'odd', 'seconds': 277}
+{'cutoff': 20, 'N': 120, 'prime': 11, 'sign': 1, 'digits_fixed': 68.01171875, 'tipping_error': 9.733773809039203e-69, 'bracket_log10': [-68.0078125, -68.015625], 'parity_of_negative_state': 'even', 'seconds': 264}
+{'cutoff': 20, 'N': 120, 'prime': 11, 'sign': -1, 'digits_fixed': 66.58203125, 'tipping_error': 2.6179946215854e-67, 'bracket_log10': [-66.578125, -66.5859375], 'parity_of_negative_state': 'odd', 'seconds': 282}
+{'cutoff': 20, 'N': 120, 'prime': 13, 'sign': 1, 'digits_fixed': 59.82421875, 'tipping_error': 1.4989296487202608e-60, 'bracket_log10': [-59.8203125, -59.828125], 'parity_of_negative_state': 'even', 'seconds': 265}
+{'cutoff': 20, 'N': 120, 'prime': 13, 'sign': -1, 'digits_fixed': 58.63671875, 'tipping_error': 2.3082415267613656e-59, 'bracket_log10': [-58.6328125, -58.640625], 'parity_of_negative_state': 'odd', 'seconds': 278}
+{'cutoff': 20, 'N': 120, 'prime': 17, 'sign': 1, 'digits_fixed': 38.44921875, 'tipping_error': 3.554522355611888e-39, 'bracket_log10': [-38.4453125, -38.453125], 'parity_of_negative_state': 'even', 'seconds': 255}
+{'cutoff': 20, 'N': 120, 'prime': 17, 'sign': -1, 'digits_fixed': 37.74609375, 'tipping_error': 1.7943462442492472e-38, 'bracket_log10': [-37.7421875, -37.75], 'parity_of_negative_state': 'odd', 'seconds': 259}
+{'cutoff': 20, 'N': 120, 'prime': 19, 'sign': 1, 'digits_fixed': 21.16796875, 'tipping_error': 6.7925250700554755e-22, 'bracket_log10': [-21.1640625, -21.171875], 'parity_of_negative_state': 'even', 'seconds': 247}
+{'cutoff': 20, 'N': 120, 'prime': 19, 'sign': -1, 'digits_fixed': 20.78515625, 'tipping_error': 1.639999629748447e-21, 'bracket_log10': [-20.78125, -20.7890625], 'parity_of_negative_state': 'odd', 'seconds': 258}
+{'cutoff': 20, 'N': 120, 'prime': None, 'sign': 1, 'digits_fixed': 94.42578125, 'tipping_error': 3.7516192015446386e-95, 'bracket_log10': [-94.421875, -94.4296875], 'parity_of_negative_state': 'even', 'seconds': 246}
+{'cutoff': 20, 'N': 120, 'prime': None, 'sign': -1, 'digits_fixed': 90.80078125, 'tipping_error': 1.5820446994869038e-91, 'bracket_log10': [-90.796875, -90.8046875], 'parity_of_negative_state': 'odd', 'seconds': 236}

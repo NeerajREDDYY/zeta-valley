@@ -1,0 +1,214 @@
+{
+ "key": "direct__zeta_N1000__wide_size30_180s__r1",
+ "kind": "direct",
+ "data": "zeta_N1000",
+ "maxsize": 30,
+ "seconds": 180,
+ "ops": "wide",
+ "rounds": 1,
+ "repeat": 1,
+ "points": 1000,
+ "search_points": 750,
+ "held_out_points": 250,
+ "frequency_resolution": 0.00447110229291342,
+ "variance_search": 0.06694778691311024,
+ "variance_held_out": 0.0678345978022272,
+ "note": "",
+ "threads": 3,
+ "load_average_start": 18.6630859375,
+ "front": [
+  {
+   "complexity": 1,
+   "loss_pysr": 0.066947766,
+   "loss_train": 0.06694778699911855,
+   "loss_test": 0.06783458111840161,
+   "equation": "9.2740665e-6"
+  },
+  {
+   "complexity": 3,
+   "loss_pysr": 0.06694611,
+   "loss_train": 0.06694613021784268,
+   "loss_test": 0.06785581289620457,
+   "equation": "-0.29037577 / x0"
+  },
+  {
+   "complexity": 4,
+   "loss_pysr": 0.06693198,
+   "loss_train": 0.06693199168302574,
+   "loss_test": 0.06787994183149597,
+   "equation": "cos(x0) * 0.005657284"
+  },
+  {
+   "complexity": 5,
+   "loss_pysr": 0.06687322,
+   "loss_train": 0.06687325508975224,
+   "loss_test": 0.0678323204980598,
+   "equation": "0.00019751987 / sin(sqrt(x0))"
+  },
+  {
+   "complexity": 6,
+   "loss_pysr": 0.042858105,
+   "loss_train": 0.04285819160421236,
+   "loss_test": 0.0428726386197,
+   "equation": "sin(x0 * 0.69313574) * -0.20971932"
+  },
+  {
+   "complexity": 7,
+   "loss_pysr": 0.042788837,
+   "loss_train": 0.042788930289088804,
+   "loss_test": 0.04261306704053739,
+   "equation": "sin(sin(x0 * 0.69313574)) * -0.24005687"
+  },
+  {
+   "complexity": 8,
+   "loss_pysr": 0.042788334,
+   "loss_train": 0.04278842607856126,
+   "loss_test": 0.042617914370572475,
+   "equation": "sin(sin(sin(x0 * 0.69313574)) * -0.24005687)"
+  },
+  {
+   "complexity": 9,
+   "loss_pysr": 0.042783402,
+   "loss_train": 0.042783497953011326,
+   "loss_test": 0.042638447116526576,
+   "equation": "(sin(sin(x0 * 0.69313574)) + -0.009181799) * -0.24005687"
+  },
+  {
+   "complexity": 10,
+   "loss_pysr": 0.04278322,
+   "loss_train": 0.042783310996410494,
+   "loss_test": 0.04264074981201694,
+   "equation": "sin((sin(sin(x0 * 0.69313574)) + -0.008681775) * -0.24005687)"
+  },
+  {
+   "complexity": 11,
+   "loss_pysr": 0.03551792,
+   "loss_train": 0.03551795076241533,
+   "loss_test": 0.03424524493959602,
+   "equation": "sin((sin(x0 * -0.40551832) - x0) * 0.6931345) * 0.24167037"
+  },
+  {
+   "complexity": 13,
+   "loss_pysr": 0.03478368,
+   "loss_train": 0.034783765980603454,
+   "loss_test": 0.037770165856693225,
+   "equation": "sin(x0 * 0.69311273) * (0.45727444 - sin(cos(sin(x0 * 0.20278813))))"
+  },
+  {
+   "complexity": 14,
+   "loss_pysr": 0.03468158,
+   "loss_train": 0.03468169010565098,
+   "loss_test": 0.038029714835009186,
+   "equation": "(sin(x0 * 0.6931092) * cos(sin(x0 * 0.20278819) / -0.6926575)) * -0.38815182"
+  },
+  {
+   "complexity": 15,
+   "loss_pysr": 0.034645077,
+   "loss_train": 0.03464519602994818,
+   "loss_test": 0.037948897347465003,
+   "equation": "sin(sin(x0 * 0.6931092)) * (cos(sin(x0 * 0.20278819) / -0.6926575) * -0.44561094)"
+  },
+  {
+   "complexity": 16,
+   "loss_pysr": 0.0340686,
+   "loss_train": 0.03406868547690238,
+   "loss_test": 0.035437579510814235,
+   "equation": "sin(sin(sin(x0 * 0.4055612) - (x0 * 0.4055612)) - (x0 * 0.6931298)) * 0.25005206"
+  },
+  {
+   "complexity": 17,
+   "loss_pysr": 0.030864276,
+   "loss_train": 0.030864393512403963,
+   "loss_test": 0.030100797073331492,
+   "equation": "sin((sin(x0 * -0.40552723) - x0) * 0.69312316) * (cos(sin(x0 * 0.20278819)) * 0.3337256)"
+  },
+  {
+   "complexity": 18,
+   "loss_pysr": 0.029099083,
+   "loss_train": 0.029099146227290765,
+   "loss_test": 0.029380258594619086,
+   "equation": "sin((sin(x0 * -0.4055259) - x0) * 0.6931111) * (sin(cos(sin(x0 * 0.20278819))) - 0.44709986)"
+  },
+  {
+   "complexity": 19,
+   "loss_pysr": 0.02904447,
+   "loss_train": 0.029044465714661457,
+   "loss_test": 0.029573981629422014,
+   "equation": "sin((sin(sin(x0 * -0.4055259)) - x0) * 0.6931111) * (sin(cos(sin(x0 * 0.20278819))) - 0.44709986)"
+  },
+  {
+   "complexity": 20,
+   "loss_pysr": 0.029015178,
+   "loss_train": 0.02901527263085411,
+   "loss_test": 0.029372966344001626,
+   "equation": "sin((sin(sin(x0 * -0.4055283)) - x0) * 0.6931111) * sin(sin(cos(sin(x0 * 0.20278819))) - 0.4352464)"
+  },
+  {
+   "complexity": 21,
+   "loss_pysr": 0.028986875,
+   "loss_train": 0.028986878744025505,
+   "loss_test": 0.029303209249196924,
+   "equation": "sin(sin(sin(cos(sin(x0 * 0.20278819))) - 0.4352464)) * sin((sin(sin(x0 * -0.4055259)) - x0) * 0.6931111)"
+  },
+  {
+   "complexity": 23,
+   "loss_pysr": 0.028068535,
+   "loss_train": 0.028068670999249576,
+   "loss_test": 0.027363854039375055,
+   "equation": "(sin(cos(sin(x0 * 0.20278819))) - 0.4352464) * sin((sin((sin(-0.51012194 * x0) - x0) * 0.40553403) - x0) * 0.6931111)"
+  },
+  {
+   "complexity": 24,
+   "loss_pysr": 0.02802377,
+   "loss_train": 0.028023899297474033,
+   "loss_test": 0.027300973856004072,
+   "equation": "sin(sin(cos(sin(x0 * 0.20278819))) - 0.4352464) * sin((sin((sin(x0 * -0.51012194) - x0) * 0.40553403) - x0) * 0.6931111)"
+  },
+  {
+   "complexity": 25,
+   "loss_pysr": 0.027723996,
+   "loss_train": 0.027724019480210194,
+   "loss_test": 0.02727612810195547,
+   "equation": "(sin(cos(sin(x0 * 0.20278819))) - 0.4352464) * sin((sin((sin(-0.51012194 * (1.1974976 + x0)) - x0) * 0.40553403) - x0) * 0.6931111)"
+  },
+  {
+   "complexity": 26,
+   "loss_pysr": 0.02768931,
+   "loss_train": 0.02768932850939631,
+   "loss_test": 0.02720248532269862,
+   "equation": "sin(sin(cos(sin(x0 * 0.20278819))) - 0.4352464) * sin((sin((sin(-0.51012194 * (1.1974976 + x0)) - x0) * 0.40553403) - x0) * 0.6931111)"
+  },
+  {
+   "complexity": 27,
+   "loss_pysr": 0.027597705,
+   "loss_train": 0.027597793245653084,
+   "loss_test": 0.02719395315231423,
+   "equation": "(sin(cos(sin(x0 * 0.2027882))) - 0.4352464) * sin((sin((sin((x0 * -0.51012194) + 2.3949952) * -0.51012194) - (x0 * 0.405534)) - x0) * 0.6931112)"
+  },
+  {
+   "complexity": 28,
+   "loss_pysr": 0.026859859,
+   "loss_train": 0.02686001676529788,
+   "loss_test": 0.026687781941834857,
+   "equation": "(sin(cos(sin((sin(x0 * -0.51012194) - x0) * 0.2028068))) - 0.4352464) * sin((sin((sin(x0 * -0.51012194) - x0) * 0.40553403) - x0) * 0.6931111)"
+  },
+  {
+   "complexity": 29,
+   "loss_pysr": 0.026848884,
+   "loss_train": 0.02684903998860751,
+   "loss_test": 0.02663288371354204,
+   "equation": "sin((sin((sin(x0 * -0.51012194) - x0) * 0.40553403) - x0) * 0.6931111) * sin(sin(cos(sin((sin(x0 * -0.51012194) - x0) * 0.2028068))) - 0.4352464)"
+  },
+  {
+   "complexity": 30,
+   "loss_pysr": 0.026548162,
+   "loss_train": 0.026548178306821147,
+   "loss_test": 0.026464186950746958,
+   "equation": "(sin(cos(sin((sin(x0 * -0.51011187) - x0) * 0.2028068))) - 0.43524808) * sin((sin((sin((x0 + 0.99991286) * -0.51011187) - x0) * 0.40548575) - x0) * 0.69315356)"
+  }
+ ],
+ "selected": 26,
+ "seconds_used": 181.850830078125,
+ "cpu_seconds_used": 397.40983199999755,
+ "load_average_end": 17.1005859375
+}

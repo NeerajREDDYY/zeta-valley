@@ -1,0 +1,269 @@
+{
+ "regression_general_vs_zeta_code": [
+  {
+   "cutoff": "13",
+   "N": 120,
+   "prec_bits": 600,
+   "entries": 58081,
+   "all_entries_overlap": true,
+   "max_abs_difference_upper": 4.491742943388038e-173
+  },
+  {
+   "cutoff": "27/2",
+   "N": 120,
+   "prec_bits": 600,
+   "entries": 58081,
+   "all_entries_overlap": true,
+   "max_abs_difference_upper": 4.8548852487936684e-173
+  },
+  {
+   "cutoff": "30",
+   "N": 120,
+   "prec_bits": 600,
+   "entries": 58081,
+   "all_entries_overlap": true,
+   "max_abs_difference_upper": 4.2596381268106834e-173
+  }
+ ],
+ "identity_between_the_two_diagonal_forms": [
+  {
+   "cutoff": "13",
+   "abs_difference_upper": 1.6465560647213396e-179
+  },
+  {
+   "cutoff": "30",
+   "abs_difference_upper": 1.2213053451073355e-179
+  },
+  {
+   "cutoff": "123/4",
+   "abs_difference_upper": 1.1228779164305232e-179
+  }
+ ],
+ "ccm_printed_constants": {
+  "L": "log 13",
+  "c_L_as_printed_integral": "0.376008520244",
+  "c_L_required_by_eq_4_11": "0.653688280594",
+  "w_L": "1.47704461602",
+  "printed_closed_form_of_c_plus_w": "2.13073289662",
+  "required_c_plus_w": "2.13073289662",
+  "printed_c_plus_w": "1.85305313627",
+  "closed_form_minus_required": "0.0",
+  "closed_form_minus_printed": "0.277679760351"
+ },
+ "closed_form_vs_quadrature": {
+  "entries": [
+   {
+    "input": "zeta",
+    "cutoff": "13",
+    "n": 0,
+    "m": 0,
+    "abs_difference": 2.839074926176015e-65
+   },
+   {
+    "input": "zeta",
+    "cutoff": "13",
+    "n": 3,
+    "m": 3,
+    "abs_difference": 4.763171735554596e-66
+   },
+   {
+    "input": "zeta",
+    "cutoff": "13",
+    "n": 40,
+    "m": 40,
+    "abs_difference": 2.05596153306887e-65
+   },
+   {
+    "input": "zeta",
+    "cutoff": "13",
+    "n": 1,
+    "m": 5,
+    "abs_difference": 1.0517167520003079e-70
+   },
+   {
+    "input": "zeta",
+    "cutoff": "13",
+    "n": -17,
+    "m": 30,
+    "abs_difference": 8.633924975228919e-68
+   },
+   {
+    "input": "zeta",
+    "cutoff": "123/4",
+    "n": 0,
+    "m": 0,
+    "abs_difference": 3.978992941803827e-66
+   },
+   {
+    "input": "zeta",
+    "cutoff": "123/4",
+    "n": 3,
+    "m": 3,
+    "abs_difference": 2.7858460973346254e-66
+   },
+   {
+    "input": "zeta",
+    "cutoff": "123/4",
+    "n": 40,
+    "m": 40,
+    "abs_difference": 2.977909353269323e-65
+   },
+   {
+    "input": "zeta",
+    "cutoff": "123/4",
+    "n": 1,
+    "m": 5,
+    "abs_difference": 1.38812948154493e-68
+   },
+   {
+    "input": "zeta",
+    "cutoff": "123/4",
+    "n": -17,
+    "m": 30,
+    "abs_difference": 3.3949981407996876e-67
+   },
+   {
+    "input": "chi3",
+    "cutoff": "13",
+    "n": 0,
+    "m": 0,
+    "abs_difference": 2.3432475184372e-66
+   },
+   {
+    "input": "chi3",
+    "cutoff": "13",
+    "n": 3,
+    "m": 3,
+    "abs_difference": 5.73918150707169e-66
+   },
+   {
+    "input": "chi3",
+    "cutoff": "13",
+    "n": 40,
+    "m": 40,
+    "abs_difference": 2.9429870324697356e-65
+   },
+   {
+    "input": "chi3",
+    "cutoff": "13",
+    "n": 1,
+    "m": 5,
+    "abs_difference": 4.100269991907129e-68
+   },
+   {
+    "input": "chi3",
+    "cutoff": "13",
+    "n": -17,
+    "m": 30,
+    "abs_difference": 8.00621077058206e-69
+   },
+   {
+    "input": "chi3",
+    "cutoff": "123/4",
+    "n": 0,
+    "m": 0,
+    "abs_difference": 3.07115205847237e-66
+   },
+   {
+    "input": "chi3",
+    "cutoff": "123/4",
+    "n": 3,
+    "m": 3,
+    "abs_difference": 5.0937289250492374e-67
+   },
+   {
+    "input": "chi3",
+    "cutoff": "123/4",
+    "n": 40,
+    "m": 40,
+    "abs_difference": 4.094959968087282e-65
+   },
+   {
+    "input": "chi3",
+    "cutoff": "123/4",
+    "n": 1,
+    "m": 5,
+    "abs_difference": 1.707985971258082e-69
+   },
+   {
+    "input": "chi3",
+    "cutoff": "123/4",
+    "n": -17,
+    "m": 30,
+    "abs_difference": 2.2101120565801746e-67
+   },
+   {
+    "input": "dh",
+    "cutoff": "13",
+    "n": 0,
+    "m": 0,
+    "abs_difference": 9.720614954387261e-67
+   },
+   {
+    "input": "dh",
+    "cutoff": "13",
+    "n": 3,
+    "m": 3,
+    "abs_difference": 3.094553744347874e-65
+   },
+   {
+    "input": "dh",
+    "cutoff": "13",
+    "n": 40,
+    "m": 40,
+    "abs_difference": 7.254758069062286e-66
+   },
+   {
+    "input": "dh",
+    "cutoff": "13",
+    "n": 1,
+    "m": 5,
+    "abs_difference": 4.100269991907129e-68
+   },
+   {
+    "input": "dh",
+    "cutoff": "13",
+    "n": -17,
+    "m": 30,
+    "abs_difference": 8.00621077058206e-69
+   },
+   {
+    "input": "dh",
+    "cutoff": "123/4",
+    "n": 0,
+    "m": 0,
+    "abs_difference": 2.44150163644247e-67
+   },
+   {
+    "input": "dh",
+    "cutoff": "123/4",
+    "n": 3,
+    "m": 3,
+    "abs_difference": 4.2805923335241505e-65
+   },
+   {
+    "input": "dh",
+    "cutoff": "123/4",
+    "n": 40,
+    "m": 40,
+    "abs_difference": 4.264935064396859e-66
+   },
+   {
+    "input": "dh",
+    "cutoff": "123/4",
+    "n": 1,
+    "m": 5,
+    "abs_difference": 1.707985971258082e-69
+   },
+   {
+    "input": "dh",
+    "cutoff": "123/4",
+    "n": -17,
+    "m": 30,
+    "abs_difference": 2.2101120565801746e-67
+   }
+  ],
+  "max_abs_difference": 4.2805923335241505e-65,
+  "dps": 40
+ }
+}

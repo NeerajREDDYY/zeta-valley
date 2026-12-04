@@ -1,0 +1,36 @@
+{
+ "spec": "fam7_1_tm7749_500000",
+ "q": 7,
+ "k": 1,
+ "t": "-15498/1000000",
+ "N": 120,
+ "c_star": 33.484375,
+ "cutoff": "1093/32",
+ "cutoff_float": 34.15625,
+ "prec_bits": 512,
+ "T_zeros": 190.31369999999998,
+ "n_offline": 1,
+ "blocks": [
+  {
+   "block": "even",
+   "lambda": "[-3.9092408e-24 +/- 1.16e-32]",
+   "lambda_radius_log10": -62.40423831806942,
+   "log10_abs_lambda": -23.407907578512578,
+   "sum_N_j_over_abs_lambda": -2.2552037661831434,
+   "P_over_abs_lambda": 1.2552037661831437,
+   "consistent_sum_below_lambda": true,
+   "zeros": [
+    {
+     "beta": 0.5100031836905551,
+     "gamma": 51.1397198804726,
+     "delta": 0.010003183690555084,
+     "N_j_over_abs_lambda": -2.2552037661831434,
+     "log10_abs_N_j": -23.054721790378018,
+     "sign": "-"
+    }
+   ]
+  }
+ ],
+ "seconds": 1.8,
+ "factor": 1.02
+}

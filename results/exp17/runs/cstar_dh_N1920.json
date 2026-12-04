@@ -1,0 +1,65 @@
+{
+ "mode": "cstar",
+ "spec": "dh",
+ "N": 1920,
+ "c_pos": "2003575/65536",
+ "c_neg": "1001789/32768",
+ "c_pos_float": 30.572128295898438,
+ "c_neg_float": 30.572174072265625,
+ "eigenvalue_at_c_pos": 2.680535004759894e-35,
+ "eigenvalue_at_c_neg": -2.1741941568314178e-33,
+ "cstar_estimate": 30.57212885339586,
+ "evaluations": [
+  {
+   "cutoff": "61/2",
+   "cutoff_float": 30.5,
+   "sign": 1,
+   "eigenvalue": 4.12060586628677e-30,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "123/4",
+   "cutoff_float": 30.75,
+   "sign": -1,
+   "eigenvalue": -5.554976987577899e-30,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "1002913/32768",
+   "cutoff_float": 30.606475830078125,
+   "sign": -1,
+   "eigenvalue": -1.517676283961316e-30,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "500987/16384",
+   "cutoff_float": 30.57781982421875,
+   "sign": -1,
+   "eigenvalue": -2.698794264997507e-31,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "2003357/65536",
+   "cutoff_float": 30.568801879882812,
+   "sign": 1,
+   "eigenvalue": 1.612859182246568e-31,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "1001789/32768",
+   "cutoff_float": 30.572174072265625,
+   "sign": -1,
+   "eigenvalue": -2.1741941568314178e-33,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "2003575/65536",
+   "cutoff_float": 30.572128295898438,
+   "sign": 1,
+   "eigenvalue": 2.680535004759894e-35,
+   "prec_bits": 320
+  }
+ ],
+ "seconds": 2390.0,
+ "note": "signs are certified for an eigenvalue of the even block (Rayleigh quotient and residual); negative at c_neg is rigorous for this N and all larger N; positive definiteness at c_pos is certified separately by a sweep run"
+}

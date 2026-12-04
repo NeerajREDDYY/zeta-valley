@@ -1,0 +1,86 @@
+{
+ "mode": "cstar",
+ "spec": "dh",
+ "N": 60,
+ "c_pos": "253865/8192",
+ "c_neg": "2030931/65536",
+ "c_pos_float": 30.9893798828125,
+ "c_neg_float": 30.989547729492188,
+ "eigenvalue_at_c_pos": 1.748160076731528e-35,
+ "eigenvalue_at_c_neg": -3.0484362114050927e-33,
+ "cstar_estimate": 30.98938083985989,
+ "evaluations": [
+  {
+   "cutoff": "61/2",
+   "cutoff_float": 30.5,
+   "sign": 1,
+   "eigenvalue": 2.4566759629948393e-29,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "123/4",
+   "cutoff_float": 30.75,
+   "sign": 1,
+   "eigenvalue": 6.707708322264694e-30,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "125/4",
+   "cutoff_float": 31.25,
+   "sign": -1,
+   "eigenvalue": -3.861361823254581e-30,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "509007/16384",
+   "cutoff_float": 31.06732177734375,
+   "sign": -1,
+   "eigenvalue": -1.551472528452836e-30,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "1016061/32768",
+   "cutoff_float": 31.007720947265625,
+   "sign": -1,
+   "eigenvalue": -3.725496300084769e-31,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "2030433/65536",
+   "cutoff_float": 30.981948852539062,
+   "sign": 1,
+   "eigenvalue": 1.3897744777965986e-31,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "507723/16384",
+   "cutoff_float": 30.98895263671875,
+   "sign": 1,
+   "eigenvalue": 7.836371535934073e-33,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "1015471/32768",
+   "cutoff_float": 30.989715576171875,
+   "sign": -1,
+   "eigenvalue": -6.111083219974851e-33,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "253865/8192",
+   "cutoff_float": 30.9893798828125,
+   "sign": 1,
+   "eigenvalue": 1.748160076731528e-35,
+   "prec_bits": 320
+  },
+  {
+   "cutoff": "2030931/65536",
+   "cutoff_float": 30.989547729492188,
+   "sign": -1,
+   "eigenvalue": -3.0484362114050927e-33,
+   "prec_bits": 320
+  }
+ ],
+ "seconds": 0.8,
+ "note": "signs are certified for an eigenvalue of the even block (Rayleigh quotient and residual); negative at c_neg is rigorous for this N and all larger N; positive definiteness at c_pos is certified separately by a sweep run"
+}

@@ -1,0 +1,17 @@
+{
+ "cutoff": 13,
+ "N": 160,
+ "direction": "rnd1",
+ "sign": 1,
+ "threshold": 4.7627353005239323e-54,
+ "log10_bracket": [
+  -53.322021484375,
+  -53.322265625
+ ],
+ "negative_counts_just_above": [
+  1,
+  null
+ ],
+ "evaluations": 21,
+ "seconds": 106.8
+}

@@ -1,0 +1,755 @@
+[
+ {
+  "cutoff": "61/2",
+  "cutoff_float": 30.5,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "7.6160272e-30",
+    "lowest_even_proved": true,
+    "lowest_odd": "2.5605143e-25",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 13.3
+ },
+ {
+  "cutoff": "123/4",
+  "cutoff_float": 30.75,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 0,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "3.1479400e-30",
+    "lowest_even_proved": true,
+    "lowest_odd": "4.8035631e-26",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 20.2
+ },
+ {
+  "cutoff": "31",
+  "cutoff_float": 31.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 0,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "1.5068694e-30",
+    "lowest_even_proved": true,
+    "lowest_odd": "2.2108009e-26",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 17.5
+ },
+ {
+  "cutoff": "63/2",
+  "cutoff_float": 31.5,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "3.4992728e-31",
+    "lowest_even_proved": true,
+    "lowest_odd": "4.7001856e-27",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 18.1
+ },
+ {
+  "cutoff": "32",
+  "cutoff_float": 32.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "8.6294597e-32",
+    "lowest_even_proved": true,
+    "lowest_odd": "1.1485876e-27",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 17.8
+ },
+ {
+  "cutoff": "33",
+  "cutoff_float": 33.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "4.0052679e-33",
+    "lowest_even_proved": true,
+    "lowest_odd": "6.4374430e-29",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 17.9
+ },
+ {
+  "cutoff": "34",
+  "cutoff_float": 34.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "1.7289590e-34",
+    "lowest_even_proved": true,
+    "lowest_odd": "3.0242158e-30",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 15.9
+ },
+ {
+  "cutoff": "35",
+  "cutoff_float": 35.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "9.9694912e-36",
+    "lowest_even_proved": true,
+    "lowest_odd": "1.6649288e-31",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 16.9
+ },
+ {
+  "cutoff": "36",
+  "cutoff_float": 36.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "7.5257991e-37",
+    "lowest_even_proved": true,
+    "lowest_odd": "1.0907755e-32",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 19.7
+ },
+ {
+  "cutoff": "38",
+  "cutoff_float": 38.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "1.3534738e-39",
+    "lowest_even_proved": true,
+    "lowest_odd": "3.8804817e-35",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 19.2
+ },
+ {
+  "cutoff": "40",
+  "cutoff_float": 40.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 1,
+    "negative_odd": 0,
+    "prec_bits": 512
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 512,
+    "lowest_even": "7.7105192e-43",
+    "lowest_even_proved": true,
+    "lowest_odd": "2.1264106e-38",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 0,
+   "negative_odd": 0,
+   "prec_bits": 512
+  },
+  "seconds": 24.1
+ },
+ {
+  "cutoff": "42",
+  "cutoff_float": 42.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 1024,
+    "lowest_even": "1.5154950e-45",
+    "lowest_even_proved": true,
+    "lowest_odd": "3.8722666e-41",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 1,
+   "negative_odd": 0,
+   "prec_bits": 1024
+  },
+  "seconds": 37.7
+ },
+ {
+  "cutoff": "44",
+  "cutoff_float": 44.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 2,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 1024,
+    "lowest_even": "3.1314342e-48",
+    "lowest_even_proved": true,
+    "lowest_odd": "1.0384060e-43",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 1,
+   "negative_odd": 1,
+   "prec_bits": 1024
+  },
+  "seconds": 41.2
+ },
+ {
+  "cutoff": "46",
+  "cutoff_float": 46.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 1024,
+    "lowest_even": "9.6356131e-51",
+    "lowest_even_proved": true,
+    "lowest_odd": "2.7289211e-46",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 1,
+   "negative_odd": 1,
+   "prec_bits": 1024
+  },
+  "seconds": 40.2
+ },
+ {
+  "cutoff": "48",
+  "cutoff_float": 48.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 1024,
+    "lowest_even": "1.9287472e-53",
+    "lowest_even_proved": true,
+    "lowest_odd": "7.6986995e-49",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 1,
+   "negative_odd": 1,
+   "prec_bits": 1024
+  },
+  "seconds": 45.8
+ },
+ {
+  "cutoff": "50",
+  "cutoff_float": 50.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 1024,
+    "lowest_even": "6.1470703e-56",
+    "lowest_even_proved": true,
+    "lowest_odd": "2.2458535e-51",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 1,
+   "negative_odd": 1,
+   "prec_bits": 1024
+  },
+  "seconds": 50.7
+ },
+ {
+  "cutoff": "55",
+  "cutoff_float": 55.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 1024,
+    "lowest_even": "1.5174274e-62",
+    "lowest_even_proved": true,
+    "lowest_odd": "1.4456655e-57",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 1,
+   "negative_odd": 1,
+   "prec_bits": 1024
+  },
+  "seconds": 47.1
+ },
+ {
+  "cutoff": "60",
+  "cutoff_float": 60.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 3,
+    "negative_even": 2,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 4,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 5,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 1024,
+    "lowest_even": "7.9845356e-71",
+    "lowest_even_proved": true,
+    "lowest_odd": "5.6472218e-66",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 1,
+   "negative_odd": 1,
+   "prec_bits": 1024
+  },
+  "seconds": 67.9
+ },
+ {
+  "cutoff": "70",
+  "cutoff_float": 70.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 5,
+    "negative_odd": 5,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 4,
+    "negative_odd": 4,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 3,
+    "negative_odd": 3,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 3,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 4,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 5,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 1024,
+    "lowest_even": "1.2489280e-84",
+    "lowest_even_proved": true,
+    "lowest_odd": "8.3636929e-80",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 4,
+   "negative_odd": 4,
+   "prec_bits": 1024
+  },
+  "seconds": 69.8
+ },
+ {
+  "cutoff": "80",
+  "cutoff_float": 80.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 6,
+    "negative_odd": 6,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 5,
+    "negative_odd": 5,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 4,
+    "negative_odd": 4,
+    "prec_bits": 1024
+   },
+   {
+    "quadruples_removed": 3,
+    "negative_even": 3,
+    "negative_odd": 3,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 4,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 5,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 6,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 2048,
+    "lowest_even": "2.2438080e-98",
+    "lowest_even_proved": true,
+    "lowest_odd": "2.3003534e-93",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 5,
+   "negative_odd": 5,
+   "prec_bits": 1024
+  },
+  "seconds": 158.4
+ },
+ {
+  "cutoff": "100",
+  "cutoff_float": 100.0,
+  "N": 240,
+  "removed": [
+   {
+    "quadruples_removed": 0,
+    "negative_even": 6,
+    "negative_odd": 6,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 1,
+    "negative_even": 5,
+    "negative_odd": 5,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 2,
+    "negative_even": 4,
+    "negative_odd": 4,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 3,
+    "negative_even": 3,
+    "negative_odd": 3,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 4,
+    "negative_even": 2,
+    "negative_odd": 2,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 5,
+    "negative_even": 1,
+    "negative_odd": 1,
+    "prec_bits": 2048
+   },
+   {
+    "quadruples_removed": 6,
+    "negative_even": 0,
+    "negative_odd": 0,
+    "prec_bits": 2048,
+    "lowest_even": "6.4681433e-125",
+    "lowest_even_proved": true,
+    "lowest_odd": "9.5785095e-120",
+    "lowest_odd_proved": true
+   }
+  ],
+  "first_quadruple_moved_onto_the_line": {
+   "negative_even": 5,
+   "negative_odd": 5,
+   "prec_bits": 2048
+  },
+  "seconds": 206.4
+ }
+]

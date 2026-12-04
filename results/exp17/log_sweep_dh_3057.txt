@@ -1,0 +1,1 @@
+sweep dh c=3057/100 N=1920: even 1.0290247e-31 (+, lowest=True) odd 2.0754e-25 (lowest=True) 320 bits 1138.3s

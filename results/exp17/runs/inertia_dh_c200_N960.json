@@ -1,0 +1,28 @@
+{
+ "mode": "inertia",
+ "spec": "dh",
+ "cutoff": "200",
+ "cutoff_float": 200.0,
+ "N": 960,
+ "negative_even": 19,
+ "negative_odd": 19,
+ "prec_bits": 4864,
+ "attempts": [
+  [
+   1216,
+   null,
+   null
+  ],
+  [
+   2432,
+   null,
+   null
+  ],
+  [
+   4864,
+   19,
+   19
+  ]
+ ],
+ "seconds": 1115.8
+}

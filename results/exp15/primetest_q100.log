@@ -1,0 +1,8 @@
+q101: q = 101, 357 zeros, heights 1.16 to 299.47, 665131 prime powers up to 10000000, 67 cut-offs; mean offset of the smooth count -0.00004; error without primes 0.303 gaps; 8 s
+q103: q = 103, 358 zeros, heights 1.20 to 299.43, 665131 prime powers up to 10000000, 67 cut-offs; mean offset of the smooth count -0.00161; error without primes 0.302 gaps; 8 s
+q107: q = 107, 360 zeros, heights 1.02 to 299.81, 665131 prime powers up to 10000000, 67 cut-offs; mean offset of the smooth count +0.00203; error without primes 0.299 gaps; 8 s
+q109: q = 109, 361 zeros, heights 1.87 to 299.45, 665131 prime powers up to 10000000, 67 cut-offs; mean offset of the smooth count +0.00026; error without primes 0.306 gaps; 8 s
+q113: q = 113, 362 zeros, heights 1.62 to 299.23, 665131 prime powers up to 10000000, 67 cut-offs; mean offset of the smooth count -0.00179; error without primes 0.303 gaps; 8 s
+q83: q = 83, 348 zeros, heights 1.22 to 299.64, 665131 prime powers up to 10000000, 67 cut-offs; mean offset of the smooth count +0.00109; error without primes 0.298 gaps; 7 s
+q89: q = 89, 351 zeros, heights 1.90 to 299.58, 665131 prime powers up to 10000000, 67 cut-offs; mean offset of the smooth count -0.00163; error without primes 0.299 gaps; 8 s
+q97: q = 97, 355 zeros, heights 2.31 to 299.85, 665131 prime powers up to 10000000, 67 cut-offs; mean offset of the smooth count +0.00021; error without primes 0.300 gaps; 8 s

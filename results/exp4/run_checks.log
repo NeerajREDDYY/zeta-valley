@@ -1,0 +1,15 @@
+true zeros ...
+  chi3  T=790.3 on-line 621, off-line pairs 0, windows consistent: True (12 s)
+  chi4  T=790.3 on-line 657, off-line pairs 0, windows consistent: True (12 s)
+  chi5  T=790.3 on-line 685, off-line pairs 0, windows consistent: True (25 s)
+  dh    T=790.3 on-line 643, off-line pairs 21, windows consistent: True (78 s)
+  dh off-line zeros to 1024 bits: 8 (max |f(rho)| <= 9.0e-318)
+checks ...
+  regression: [('13', True, '4.2e-173'), ('30', True, '3.9e-173'), ('27/2', True, '6.7e-174')]
+  Fourier-side check max diff 3.5e-46; quadrature max diff 4.3e-70
+  zero side zeta  max diff 5.40e-07
+  zero side chi3  max diff 7.11e-06
+  zero side chi4  max diff 6.86e-06
+  zero side chi5  max diff 6.84e-06
+  zero side dh    max diff 5.31e-06
+  DH: kappa 0.284079043840412296; FE max rel diff 2.2e-72; c6 check 2.5e-76

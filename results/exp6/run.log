@@ -1,0 +1,9 @@
+window 1-100: 9380 grid points, 206 s
+window 1e10: 6348 grid points, 217 s
+window 1e8: 16091 grid points, 422 s
+window 1e6: 22071 grid points, 553 s
+window 1e4: 34206 grid points, 644 s
+window 1e5: 26955 grid points, 688 s
+window 1001-2000: 44155 grid points, 815 s
+window 101-1000: 47736 grid points, 836 s
+done

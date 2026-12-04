@@ -1,0 +1,31 @@
+sweep chi3 c=60 N=120: even 1.1483446e-99 (+, lowest=True) odd 4.0880e-95 (lowest=True) 1280 bits 5.1s
+sweep chi3 c=60 N=240: even 4.4913630e-104 (+, lowest=True) odd 2.6002e-99 (lowest=True) 1280 bits 29.2s
+sweep chi3 c=60 N=480: even 3.4362939e-104 (+, lowest=True) odd 2.0118e-99 (lowest=True) 1280 bits 156.3s
+sweep chi5 c=60 N=120: even 5.9335365e-63 (+, lowest=True) odd 1.8929e-58 (lowest=True) 896 bits 3.6s
+sweep chi5 c=60 N=240: even 3.7874311e-63 (+, lowest=True) odd 1.1989e-58 (lowest=True) 896 bits 19.7s
+sweep chi5 c=60 N=480: even 3.2476684e-63 (+, lowest=True) odd 1.0553e-58 (lowest=True) 896 bits 95.3s
+inertia dh c=100 N=120: 3 + 3  1280 bits 0.9s
+inertia dh c=200 N=120: 2 + 2  2432 bits 3.2s
+inertia dh c=100 N=240: 6 + 6  1280 bits 4.9s
+inertia dh c=200 N=240: 5 + 5  4864 bits 34.0s
+inertia dh c=100 N=480: 7 + 7  1280 bits 29.5s
+inertia dh c=200 N=480: 13 + 13  4864 bits 193.7s
+sweep chi3 c=100 N=120: even 4.5052873e-134 (+, lowest=True) odd 1.3107e-129 (lowest=True) 2048 bits 9.0s
+sweep chi3 c=100 N=240: even 1.1829269e-171 (+, lowest=True) odd 1.2868e-166 (lowest=True) 4096 bits 146.3s
+sweep chi3 c=100 N=480: even 2.4801603e-176 (+, lowest=True) odd 4.5275e-171 (lowest=True) 4096 bits 685.5s
+sweep chi4 c=100 N=120: even 5.3438181e-113 (+, lowest=True) odd 2.1578e-108 (lowest=True) 1664 bits 6.4s
+sweep chi4 c=100 N=240: even 4.7944650e-131 (+, lowest=True) odd 6.1876e-126 (lowest=True) 1664 bits 33.3s
+sweep chi4 c=100 N=480: even 2.7703612e-131 (+, lowest=True) odd 3.4647e-126 (lowest=True) 1664 bits 189.1s
+sweep chi5 c=100 N=120: even 4.9200683e-99 (+, lowest=True) odd 2.0532e-94 (lowest=True) 1280 bits 3.7s
+sweep chi5 c=150 N=120: even 1.3566994e-123 (+, lowest=True) odd 4.7510e-119 (lowest=True) 1920 bits 6.7s
+sweep chi5 c=100 N=240: even 1.6623658e-106 (+, lowest=True) odd 1.4728e-101 (lowest=True) 1280 bits 22.1s
+sweep chi5 c=150 N=240: even 2.6939642e-157 (+, lowest=True) odd 3.2875e-152 (lowest=True) 3840 bits 105.0s
+sweep chi5 c=100 N=480: even 1.1304081e-106 (+, lowest=True) odd 9.7097e-102 (lowest=True) 1280 bits 133.4s
+sweep chi5 c=150 N=480: even 4.8037360e-161 (+, lowest=True) odd 9.1108e-156 (lowest=True) 3840 bits 720.7s
+inertia dh c=100 N=960: 7 + 7  1280 bits 200.6s
+inertia dh c=200 N=960: 19 + 19  4864 bits 1115.8s
+sweep chi3 c=100 N=960: even 1.8832401e-176 (+, lowest=True) odd 3.4332e-171 (lowest=True) 4096 bits 3147.8s
+sweep chi5 c=150 N=960: even 3.6179743e-161 (+, lowest=True) odd 7.1333e-156 (lowest=True) 3840 bits 2409.9s
+sweep dh c=61/2 N=2880: even 4.0876027e-30 (+, lowest=None) odd nanenan (lowest=None) 320 bits 672.1s
+sweep dh c=30 N=2880: even 7.7017450e-29 (+, lowest=None) odd nanenan (lowest=None) 320 bits 459.0s
+QUEUE2 DONE

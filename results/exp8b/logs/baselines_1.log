@@ -1,0 +1,36 @@
+--- reread
+control_1_wave_N100                seed 0: Exp. 8 [2] + 0 other  ->  [2] + 0 other 
+control_1_wave_N100                seed 1: Exp. 8 [2] + 0 other  ->  [2] + 0 other 
+control_3_waves_N100               seed 0: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_N100               seed 1: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_plus_noise_N100    seed 0: Exp. 8 [] + 4 other  ->  [5, 29] + 7 other   CHANGED
+control_3_waves_plus_noise_N100    seed 1: Exp. 8 [] + 4 other  ->  [] + 20 other   CHANGED
+zeta_zeros_N100                    seed 0: Exp. 8 [2, 3, 5, 7] + 0 other  ->  [2, 3, 5, 7] + 0 other 
+zeta_zeros_N100                    seed 1: Exp. 8 [5, 7] + 2 other  ->  [2, 3, 5, 7] + 0 other   CHANGED
+random_matrix_N100                 seed 0: Exp. 8 [] + 2 other  ->  [] + 3 other   CHANGED
+random_matrix_N100                 seed 1: Exp. 8 [] + 4 other  ->  [] + 4 other 
+control_1_wave_N1000               seed 0: Exp. 8 [2] + 0 other  ->  [2] + 0 other 
+control_1_wave_N1000               seed 1: Exp. 8 [2] + 0 other  ->  [2] + 0 other 
+control_3_waves_N1000              seed 0: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_N1000              seed 1: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_plus_noise_N1000   seed 0: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_plus_noise_N1000   seed 1: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+zeta_zeros_N1000                   seed 0: Exp. 8 [2, 3, 4, 5] + 0 other  ->  [2, 3, 4, 5] + 0 other 
+zeta_zeros_N1000                   seed 1: Exp. 8 [2, 3, 5, 7] + 0 other  ->  [2, 3, 5, 7] + 0 other 
+random_matrix_N1000                seed 0: Exp. 8 [] + 2 other  ->  [] + 2 other 
+random_matrix_N1000                seed 1: Exp. 8 [] + 4 other  ->  [] + 10 other   CHANGED
+--- fourier
+staircase N=   100: floor 0.0927, 6 peaks, 5 at prime powers, 1 elsewhere; above 2% of variance (0.0435): 5 + 1; stored in Exp. 8: None
+samples   N=   100: floor 0.1977, 1 peaks, 1 at prime powers, 0 elsewhere; above 2% of variance (0.0435): 1 + 0; stored in Exp. 8: None
+staircase N=  1000: floor 0.0030, 42 peaks, 41 at prime powers, 1 elsewhere; above 2% of variance (0.0518): 14 + 0; stored in Exp. 8: [42, 41, 1]
+samples   N=  1000: floor 0.0384, 42 peaks, 8 at prime powers, 34 elsewhere; above 2% of variance (0.0518): 7 + 9; stored in Exp. 8: [42, 8, 34]
+staircase N= 10000: floor 0.0030, 47 peaks, 47 at prime powers, 0 elsewhere; above 2% of variance (0.0578): 11 + 0; stored in Exp. 8: [47, 47, 0]
+samples   N= 10000: floor 0.0060, 317 peaks, 42 at prime powers, 275 elsewhere; above 2% of variance (0.0578): 9 + 0; stored in Exp. 8: [317, 42, 275]
+staircase N=100000: 47 peaks, 47 at prime powers, 0 elsewhere (stored peaks, recounted)
+samples   N=100000: 655 peaks, 44 at prime powers, 611 elsewhere (stored peaks, recounted)
+--- elsewhere
+zeta_first_1000: 8 at prime powers, 34 elsewhere; of these 30 at ln(composite integer) (chance share 0.045), 17 at a sum/difference of strong waves (chance share 0.023), 30 at either
+zeta_first_10000: 42 at prime powers, 275 elsewhere; of these 94 at ln(composite integer) (chance share 0.006), 41 at a sum/difference of strong waves (chance share 0.003), 111 at either
+zeta_first_100000: 44 at prime powers, 611 elsewhere; of these 99 at ln(composite integer) (chance share 0.001), 42 at a sum/difference of strong waves (chance share 0.000), 117 at either
+three_pure_waves_at_first_1000_zeros: 3 at prime powers, 27 elsewhere; of these 17 at ln(composite integer) (chance share 0.045), 11 at a sum/difference of strong waves (chance share 0.023), 20 at either
+three_pure_waves_at_first_10000_zeros: 17 at prime powers, 311 elsewhere; of these 78 at ln(composite integer) (chance share 0.006), 39 at a sum/difference of strong waves (chance share 0.003), 94 at either

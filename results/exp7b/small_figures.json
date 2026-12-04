@@ -1,0 +1,79 @@
+{
+ "two_methods_N500_stored_grid": {
+  "grid_step": 0.019999999999999997,
+  "x_turn": 38.53257098746078,
+  "rows": [
+   {
+    "x_from": 0.0,
+    "x_to": 10.0,
+    "rms_W_fit": 12.236567497998537,
+    "std_W_fit": 12.234716242069089,
+    "rms_difference": 0.6855388464459404,
+    "std_difference": 0.6855370850707713,
+    "difference_over_size": 0.05603211970814256
+   },
+   {
+    "x_from": 2.0,
+    "x_to": 10.0,
+    "rms_W_fit": 12.003245834643867,
+    "std_W_fit": 12.002121876329449,
+    "rms_difference": 0.6715169437429817,
+    "std_difference": 0.6715106123585194,
+    "difference_over_size": 0.055949324567589234
+   },
+   {
+    "x_from": 10.0,
+    "x_to": 20.0,
+    "rms_W_fit": 11.487674430817352,
+    "std_W_fit": 11.487626557729843,
+    "rms_difference": 0.690175231508481,
+    "std_difference": 0.690175114439478,
+    "difference_over_size": 0.060079870369312276
+   },
+   {
+    "x_from": 20.0,
+    "x_to": 30.0,
+    "rms_W_fit": 9.587061390339036,
+    "std_W_fit": 9.586962978994483,
+    "rms_difference": 0.784795409589661,
+    "std_difference": 0.7847677643636046,
+    "difference_over_size": 0.08185780690747113
+   },
+   {
+    "x_from": 0.0,
+    "x_to": 38.53257098746078,
+    "rms_W_fit": 10.149911540202115,
+    "std_W_fit": 10.14991149217171,
+    "rms_difference": 0.8748408237058345,
+    "std_difference": 0.874608786050358,
+    "difference_over_size": 0.08616910469858921
+   }
+  ]
+ },
+ "prediction_test": {
+  "N_where_smallest_change_fit_is_better_than_smooth": [
+   300,
+   350,
+   800,
+   900,
+   950
+  ],
+  "count": 5,
+  "of": 22,
+  "largest_gain_percent": 0.505048458192725,
+  "largest_loss_percent": 4.487423346506425,
+  "ratio_fit_over_smooth_by_distance": {
+   "1": 1.1090679135385049,
+   "2": 1.1883164027413993,
+   "3-5": 1.011048791903257,
+   "6-10": 1.0104827111535912,
+   "11-25": 1.0022335439333745,
+   "26-50": 1.0027685392216217
+  },
+  "smoothest_change_range": [
+   0.3196650876518302,
+   2.1871952732202797
+  ],
+  "largest_fit_error_of_fitted_levels": 6.991740519879386e-10
+ }
+}

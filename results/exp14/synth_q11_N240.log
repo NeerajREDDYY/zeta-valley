@@ -1,0 +1,7 @@
+q11 gamma= 134.960 gap=0.225 delta=3/10     N=240  c* in (100.453125, 100.46875]  even  122s
+q11 gamma= 134.960 gap=0.225 delta=13/100   N=240  c* in (114.46875, 114.484375]  even  129s
+q11 gamma= 177.756 gap=1.224 delta=3/10     N=240  c* in (62.6015625, 62.609375]  even  110s
+q11 gamma= 134.960 gap=0.225 delta=1/100    N=240  c* in (127.4375, 127.453125]  even  144s
+q11 gamma= 177.756 gap=1.224 delta=13/100   N=240  c* in (108.640625, 108.65625]  even  126s
+q11 gamma= 177.756 gap=1.224 delta=1/100    N=240  c* in (161.71875, 161.75]  even  152s
+total 418 s

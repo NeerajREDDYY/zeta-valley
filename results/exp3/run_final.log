@@ -1,0 +1,20 @@
+formula checks ...
+  arch closed form vs quadrature: max diff 5.25e-70
+  explicit formula (zero side):   max diff 1.97e-07
+  structure: {'max_asymmetry': 1.1497018213601788e-86, 'max_parity_violation': 1.1497018213601788e-86, 'max_divided_difference_violation': 4.267157696521473e-87, 'max_b_oddness_violation': 2.133517368486847e-87, 'full_spectrum_equals_union_of_parity_blocks': True}
+  precision   256 bits: not certified (failed to isolate eigenvalues (try higher prec, multiple=True for multiple eigenvalues, or nonstop=True to avoid the exc)
+  precision   384 bits: not certified (could not isolate and certify all 120 zeros)
+  precision   512 bits: certified, err1=2.43629284168752e-55, max rel. radius 3.6e-09, rel. diff to highest 0.0e+00
+  precision   664 bits: certified, err1=2.43629284168752e-55, max rel. radius 9.8e-52, rel. diff to highest 0.0e+00
+  precision  1024 bits: certified, err1=2.43629284168752e-55, max rel. radius 4.5e-152, rel. diff to highest 0.0e+00
+  precision  1536 bits: certified, err1=2.43629284168752e-55, max rel. radius 1.7e-279, rel. diff to highest 0.0e+00
+  precision  2048 bits: certified, err1=2.43629284168752e-55, max rel. radius 0.0e+00, rel. diff to highest 0.0e+00
+runs ...
+
+acceptance: PASSED
+  cutoff 12, N=120: first zero ours 3.4076e-50, published 3.41e-50; ratio ours/published over 50 zeros in [0.9963, 1.0042]
+  cutoff 13, N=120: first zero ours 2.4363e-55, published 2.44e-55; ratio ours/published over 50 zeros in [0.9967, 1.0048]
+  cutoff 14, N=120: first zero ours 1.0652e-60, published 1.07e-60; ratio ours/published over 50 zeros in [0.9955, 1.0041]
+  cutoff 13, N=100: first zero ours 2.60179e-55, Connes letter 2.60179e-55; ratio in [0.1000, 1.0000]
+wrote <repo>/results/exp3/summary.json
+wall time 61 s

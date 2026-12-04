@@ -1,0 +1,185 @@
+check of the approximate functional equation, q = 1009: largest relative difference of |Z| from Arb 0.0e+00; L(0.8 + 12.3i): 0.0e+00
+q1000: moduli [877, 881, 883, 887, 907, 911, 919, 929, 937, 941, 947, 953, 967, 971, 977, 983, 991, 997, 1009, 1013, 1019, 1021, 1031, 1033, 1039, 1049, 1051, 1061, 1063, 1069, 1087, 1091, 1093, 1097, 1103, 1109, 1117, 1123, 1129, 1151]
+  q = 877 (parity 0): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset -0.0012; first zero 0.8689; 37 s
+  q = 881 (parity 0): found 125 zeros to t = 93.00, expected 125; blocks 6, refined 0, mismatched 0; mean offset +0.0028; first zero 1.1750; 36 s
+  q = 883 (parity 1): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset -0.0049; first zero 0.2610; 27 s
+  q = 887 (parity 1): found 125 zeros to t = 93.00, expected 125; blocks 6, refined 0, mismatched 0; mean offset +0.0037; first zero 1.1948; 27 s
+  q = 907 (parity 1): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset -0.0032; first zero 0.2499; 33 s
+  q = 911 (parity 1): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset +0.0040; first zero 1.1686; 35 s
+  q = 919 (parity 1): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset +0.0016; first zero 0.9586; 36 s
+  q = 929 (parity 0): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset +0.0047; first zero 1.1027; 39 s
+  q = 937 (parity 0): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset +0.0029; first zero 1.2024; 35 s
+  q = 941 (parity 0): found 127 zeros to t = 93.00, expected 127; blocks 6, refined 0, mismatched 0; mean offset -0.0047; first zero 0.5501; 32 s
+  q = 947 (parity 1): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset -0.0021; first zero 0.2898; 34 s
+  q = 953 (parity 0): found 126 zeros to t = 93.00, expected 126; blocks 6, refined 0, mismatched 0; mean offset +0.0010; first zero 0.9815; 35 s
+  q = 967 (parity 1): found 127 zeros to t = 93.00, expected 127; blocks 6, refined 0, mismatched 0; mean offset +0.0024; first zero 0.5461; 31 s
+  q = 971 (parity 1): found 127 zeros to t = 93.00, expected 127; blocks 6, refined 0, mismatched 0; mean offset +0.0003; first zero 1.0785; 29 s
+  q = 977 (parity 0): found 127 zeros to t = 93.00, expected 127; blocks 6, refined 0, mismatched 0; mean offset +0.0019; first zero 1.0116; 35 s
+  q = 983 (parity 1): found 127 zeros to t = 93.00, expected 127; blocks 6, refined 1, mismatched 0; mean offset +0.0056; first zero 0.9899; 42 s
+  q = 991 (parity 1): found 127 zeros to t = 93.00, expected 127; blocks 6, refined 0, mismatched 0; mean offset +0.0022; first zero 0.7878; 42 s
+  q = 997 (parity 0): found 127 zeros to t = 93.00, expected 127; blocks 6, refined 0, mismatched 0; mean offset +0.0001; first zero 0.7511; 46 s
+  q = 1009 (parity 0): found 127 zeros to t = 93.00, expected 127; blocks 6, refined 0, mismatched 0; mean offset +0.0028; first zero 1.7195; 46 s
+  q = 1013 (parity 0): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset -0.0014; first zero 0.5936; 43 s
+  q = 1019 (parity 1): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset +0.0015; first zero 0.9018; 41 s
+  q = 1021 (parity 0): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset -0.0004; first zero 1.0670; 39 s
+  q = 1031 (parity 1): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset +0.0050; first zero 1.2357; 39 s
+  q = 1033 (parity 0): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset +0.0041; first zero 1.3233; 40 s
+  q = 1039 (parity 1): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset +0.0019; first zero 1.0668; 36 s
+  q = 1049 (parity 0): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset +0.0026; first zero 1.1474; 30 s
+  q = 1051 (parity 1): found 129 zeros to t = 93.00, expected 129; blocks 6, refined 1, mismatched 0; mean offset -0.0040; first zero 0.4121; 35 s
+  q = 1061 (parity 0): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset -0.0002; first zero 0.9636; 33 s
+  q = 1063 (parity 1): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset +0.0030; first zero 0.9648; 31 s
+  q = 1069 (parity 0): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset -0.0009; first zero 1.0493; 31 s
+  q = 1087 (parity 1): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset -0.0002; first zero 0.3671; 33 s
+  q = 1091 (parity 1): found 129 zeros to t = 93.00, expected 129; blocks 6, refined 0, mismatched 0; mean offset +0.0006; first zero 1.1804; 32 s
+  q = 1093 (parity 0): found 129 zeros to t = 93.00, expected 129; blocks 6, refined 0, mismatched 0; mean offset +0.0001; first zero 1.0482; 31 s
+  q = 1097 (parity 0): found 128 zeros to t = 93.00, expected 128; blocks 6, refined 0, mismatched 0; mean offset +0.0001; first zero 0.6943; 32 s
+  q = 1103 (parity 1): found 129 zeros to t = 93.00, expected 129; blocks 6, refined 0, mismatched 0; mean offset +0.0049; first zero 0.7841; 31 s
+  q = 1109 (parity 0): found 129 zeros to t = 93.00, expected 129; blocks 6, refined 0, mismatched 0; mean offset -0.0026; first zero 0.9131; 30 s
+  q = 1117 (parity 0): found 129 zeros to t = 93.00, expected 129; blocks 6, refined 0, mismatched 0; mean offset -0.0010; first zero 0.9030; 29 s
+  q = 1123 (parity 1): found 130 zeros to t = 93.00, expected 130; blocks 6, refined 0, mismatched 0; mean offset -0.0039; first zero 0.4791; 30 s
+  q = 1129 (parity 0): found 129 zeros to t = 93.00, expected 129; blocks 6, refined 0, mismatched 0; mean offset +0.0036; first zero 1.6798; 28 s
+  q = 1151 (parity 1): found 129 zeros to t = 93.00, expected 129; blocks 7, refined 0, mismatched 0; mean offset +0.0049; first zero 1.3407; 30 s
+check of the approximate functional equation, q = 1009: largest relative difference of |Z| from Arb 0.0e+00; L(0.8 + 12.3i): 0.0e+00
+q100000: moduli [99623, 99643, 99661, 99667, 99679, 99689, 99707, 99709, 99713, 99719, 99721, 99733, 99761, 99767, 99787, 99793, 99809, 99817, 99823, 99829, 99833, 99839, 99859, 99871, 99877, 99881, 99901, 99907, 99923, 99929, 99961, 99971, 99989, 99991, 100003, 100019, 100043, 100049, 100057, 100069, 100103, 100109, 100129, 100151, 100153, 100169, 100183, 100189, 100193, 100207, 100213, 100237, 100267, 100271, 100279, 100291, 100297, 100313, 100333, 100343, 100357, 100361, 100363, 100379]
+  q = 99623 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0362; first zero 0.5615; 71 s
+  q = 99643 (parity 1): found 38 zeros to t = 20.00, expected 38; blocks 2, refined 0, mismatched 0; mean offset -0.0281; first zero 0.3206; 73 s
+  q = 99661 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0115; first zero 0.8008; 72 s
+  q = 99667 (parity 1): found 38 zeros to t = 20.00, expected 38; blocks 2, refined 0, mismatched 0; mean offset -0.0245; first zero 0.2274; 72 s
+  q = 99679 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0004; first zero 0.7315; 70 s
+  q = 99689 (parity 0): found 36 zeros to t = 20.00, expected 36; blocks 2, refined 0, mismatched 0; mean offset -0.0143; first zero 0.6444; 66 s
+  q = 99707 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0087; first zero 0.5790; 59 s
+  q = 99709 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0097; first zero 1.0164; 66 s
+  q = 99713 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0012; first zero 0.5253; 71 s
+  q = 99719 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 1, mismatched 0; mean offset +0.0257; first zero 0.5222; 68 s
+  q = 99721 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0255; first zero 0.8152; 71 s
+  q = 99733 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0113; first zero 0.3059; 72 s
+  q = 99761 (parity 0): found 36 zeros to t = 20.00, expected 36; blocks 2, refined 0, mismatched 0; mean offset -0.0140; first zero 0.7871; 63 s
+  q = 99767 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0326; first zero 0.4134; 45 s
+  q = 99787 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0187; first zero 0.2353; 64 s
+  q = 99793 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0355; first zero 0.8387; 71 s
+  q = 99809 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0098; first zero 0.6142; 61 s
+  q = 99817 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0322; first zero 0.8571; 68 s
+  q = 99823 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0053; first zero 0.5048; 69 s
+  q = 99829 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0114; first zero 0.6597; 60 s
+  q = 99833 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0037; first zero 0.3158; 55 s
+  q = 99839 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0295; first zero 0.8518; 70 s
+  q = 99859 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0235; first zero 0.3015; 70 s
+  q = 99871 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0063; first zero 0.4453; 70 s
+  q = 99877 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0048; first zero 0.4851; 74 s
+  q = 99881 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0006; first zero 0.5129; 72 s
+  q = 99901 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0111; first zero 0.8566; 75 s
+  q = 99907 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0260; first zero 0.1707; 70 s
+  q = 99923 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0112; first zero 0.2353; 68 s
+  q = 99929 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0046; first zero 0.6319; 72 s
+  q = 99961 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 1, mismatched 0; mean offset +0.0309; first zero 1.0304; 76 s
+  q = 99971 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0108; first zero 0.3535; 67 s
+  q = 99989 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0237; first zero 0.3758; 71 s
+  q = 99991 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0036; first zero 0.5388; 70 s
+  q = 100003 (parity 1): found 38 zeros to t = 20.00, expected 38; blocks 2, refined 0, mismatched 0; mean offset -0.0296; first zero 0.3778; 68 s
+  q = 100019 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0145; first zero 0.7647; 68 s
+  q = 100043 (parity 1): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset +0.0093; first zero 0.2895; 67 s
+  q = 100049 (parity 0): found 37 zeros to t = 20.00, expected 37; blocks 2, refined 0, mismatched 0; mean offset -0.0008; first zero 0.6600; 70 s
+./results/exp15/run_chain_2.sh: line 10: 58029 Terminated: 15          $P experiments/exp15_zeros_family.py q100000 3
+delta: 1000000 coefficients in 1 s; first ones [1, -24, 252, -1472, 4830, -6048, -16744, 84480, -113643, -115920, 534612]
+   largest |a_p| (must be <= 2): 1.999199
+   L(Delta, 6) = 0.792122838646 (literature 0.792122838646); Lambda on the line at t = 166.5: real part -0.692019, imaginary part 0.0e+00, radius 1.6e-78
+   L(2 + 3i): formula 1.020448497+0.107075092j, Dirichlet series (20000 terms) 1.020448496+0.107075095j
+  19 block edges, count formula integral to 1.14e-13; N(0.000) = 0, N(450.000) = 472
+  block 1/18  t = 100.0  50 s
+  block 2/18  t = 128.3  50 s
+  block 3/18  t = 154.2  50 s
+  block 4/18  t = 178.7  82 s
+  block 5/18  t = 202.1  103 s
+  block 6/18  t = 224.7  121 s
+  block 7/18  t = 246.7  166 s
+  block 8/18  t = 268.0  200 s
+  block 9/18  t = 288.9  229 s
+  block 10/18  t = 309.4  289 s
+  block 11/18  t = 329.6  336 s
+  block 12/18  t = 349.4  379 s
+  block 13/18  t = 368.9  465 s
+  block 14/18  t = 388.2  522 s
+  block 15/18  t = 407.2  591 s
+  block 16/18  t = 426.0  693 s
+  block 17/18  t = 444.7  769 s
+  block 18/18  t = 450.0  769 s
+   found 472 zeros to t = 450.00, expected 472; blocks 18, refined 0, mismatched 0; mean offset -0.0007; 805 s
+   first zeros: [ 9.222379 13.90755  17.442777 19.656513 22.336104]
+   472 zeros, 78734 prime powers up to 1000000; mean offset of the smooth count -0.00068; error without primes 0.230 gaps
+q100: moduli [83, 89, 97, 101, 103, 107, 109, 113]
+  q = 83 (parity 1): found 348 zeros to t = 300.00, expected 348; blocks 5, refined 0, mismatched 0; mean offset +0.0011; first zero 1.2229; 57 s
+  q = 89 (parity 0): found 351 zeros to t = 300.00, expected 351; blocks 5, refined 0, mismatched 0; mean offset -0.0016; first zero 1.9011; 67 s
+  q = 97 (parity 0): found 355 zeros to t = 300.00, expected 355; blocks 5, refined 0, mismatched 0; mean offset +0.0002; first zero 2.3146; 68 s
+  q = 101 (parity 0): found 357 zeros to t = 300.00, expected 357; blocks 5, refined 0, mismatched 0; mean offset -0.0000; first zero 1.1643; 69 s
+  q = 103 (parity 1): found 358 zeros to t = 300.00, expected 358; blocks 5, refined 0, mismatched 0; mean offset -0.0016; first zero 1.2048; 64 s
+  q = 107 (parity 1): found 360 zeros to t = 300.00, expected 360; blocks 5, refined 0, mismatched 0; mean offset +0.0020; first zero 1.0153; 65 s
+  q = 109 (parity 0): found 361 zeros to t = 300.00, expected 361; blocks 5, refined 0, mismatched 0; mean offset +0.0003; first zero 1.8722; 73 s
+  q = 113 (parity 0): found 362 zeros to t = 300.00, expected 362; blocks 5, refined 0, mismatched 0; mean offset -0.0018; first zero 1.6220; 79 s
+check of the approximate functional equation, q = 1009: largest relative difference of |Z| from Arb 0.0e+00; L(0.8 + 12.3i): 0.0e+00
+q10000: moduli [9829, 9833, 9839, 9851, 9857, 9859, 9871, 9883, 9887, 9901, 9907, 9923, 9929, 9931, 9941, 9949, 9967, 9973, 10007, 10009, 10037, 10039, 10061, 10067, 10069, 10079, 10091, 10093, 10099, 10103, 10111, 10133, 10139, 10141, 10151, 10159, 10163, 10169, 10177, 10181]
+  q = 9829 (parity 0): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset -0.0032; first zero 0.9367; 20 s
+  q = 9833 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 1, mismatched 0; mean offset +0.0004; first zero 0.2378; 23 s
+  q = 9839 (parity 1): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset +0.0212; first zero 0.6515; 24 s
+  q = 9851 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0005; first zero 0.7726; 22 s
+  q = 9857 (parity 0): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset +0.0114; first zero 0.7474; 24 s
+  q = 9859 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0084; first zero 0.4685; 20 s
+  q = 9871 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0118; first zero 0.4997; 23 s
+  q = 9883 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0133; first zero 0.5313; 22 s
+  q = 9887 (parity 1): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset +0.0126; first zero 0.5647; 22 s
+  q = 9901 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0048; first zero 0.6005; 22 s
+  q = 9907 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0164; first zero 0.4218; 24 s
+  q = 9923 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0114; first zero 0.5017; 23 s
+  q = 9929 (parity 0): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset +0.0148; first zero 0.8247; 26 s
+  q = 9931 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0087; first zero 0.5125; 24 s
+  q = 9941 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0097; first zero 0.7182; 23 s
+  q = 9949 (parity 0): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset +0.0011; first zero 1.1572; 24 s
+  q = 9967 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0090; first zero 0.3996; 23 s
+  q = 9973 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0169; first zero 0.2939; 24 s
+  q = 10007 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0195; first zero 0.6178; 24 s
+  q = 10009 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0183; first zero 1.0235; 26 s
+  q = 10037 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0176; first zero 0.5148; 27 s
+  q = 10039 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0195; first zero 0.8108; 26 s
+  q = 10061 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0074; first zero 0.5289; 27 s
+  q = 10067 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0077; first zero 0.3187; 23 s
+  q = 10069 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0062; first zero 0.6841; 20 s
+  q = 10079 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0243; first zero 0.9846; 22 s
+  q = 10091 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0072; first zero 0.6552; 22 s
+  q = 10093 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0134; first zero 0.3495; 24 s
+  q = 10099 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0077; first zero 0.6547; 24 s
+  q = 10103 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0129; first zero 0.3339; 26 s
+  q = 10111 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 1, mismatched 0; mean offset +0.0212; first zero 0.9643; 25 s
+  q = 10133 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0193; first zero 0.4165; 23 s
+  q = 10139 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0005; first zero 0.8682; 21 s
+  q = 10141 (parity 0): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset -0.0022; first zero 0.7478; 23 s
+  q = 10151 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0209; first zero 0.6554; 21 s
+  q = 10159 (parity 1): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0160; first zero 0.6116; 23 s
+  q = 10163 (parity 1): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset -0.0095; first zero 0.7352; 25 s
+  q = 10169 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset +0.0120; first zero 0.9274; 21 s
+  q = 10177 (parity 0): found 46 zeros to t = 30.00, expected 46; blocks 3, refined 0, mismatched 0; mean offset +0.0114; first zero 0.5538; 22 s
+  q = 10181 (parity 0): found 47 zeros to t = 30.00, expected 47; blocks 3, refined 0, mismatched 0; mean offset -0.0121; first zero 0.2621; 20 s
+chi4: cache exists, nothing to do
+chi5: cache exists, nothing to do
+chi7c_b: chi_7(4,.) order 3, parity a = 0, real False, root number 0.895953+0.444148j (arg +0.460224); zeros in (0.0, 10000.0]
+./results/exp15/run_chain_2.sh: line 16: 78344 Terminated: 15          $P experiments/exp15_zeros.py chi7c_b 7 4 0 10000 3
+e11: 1000000 coefficients in 0 s; first ones [1, -2, -1, 2, 1, 2, -2, 0, -2, -2, 1]
+   largest |a_p| (must be <= 2): 1.998152
+   L(E, 1) = 0.253841860856 (literature 0.2538418608559); Lambda on the line at t = 111.0: real part -1.334128, imaginary part 0.0e+00, radius 2.0e-45
+   L(2 + 3i): formula 1.194059316+0.380796720j, Dirichlet series (20000 terms) 1.194059318+0.380796705j
+  14 block edges, count formula integral to 1.14e-13; N(0.000) = 0, N(300.000) = 388
+  block 1/13  t = 100.0  109 s
+  block 2/13  t = 119.8  109 s
+  block 3/13  t = 138.7  109 s
+  block 4/13  t = 156.9  137 s
+  block 5/13  t = 174.7  164 s
+  block 6/13  t = 192.0  224 s
+  block 7/13  t = 209.0  271 s
+  block 8/13  t = 225.7  316 s
+  block 9/13  t = 242.1  388 s
+  block 10/13  t = 258.3  451 s
+  block 11/13  t = 274.2  518 s
+  block 12/13  t = 290.0  595 s
+  block 13/13  t = 300.0  598 s
+   found 388 zeros to t = 300.00, expected 388; blocks 13, refined 0, mismatched 0; mean offset +0.0016; 622 s
+   first zeros: [ 6.362614  8.60354  10.035509 11.451259 13.568639]
+   388 zeros, 78734 prime powers up to 1000000; mean offset of the smooth count +0.00160; error without primes 0.303 gaps

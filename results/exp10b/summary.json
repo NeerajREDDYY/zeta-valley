@@ -1,0 +1,92 @@
+{
+ "N": 2000,
+ "sigma": 0.05,
+ "grid_step": 0.001,
+ "rows": [
+  {
+   "levels": "primes up to 2",
+   "x_from": 2.0,
+   "x_to": 10.0,
+   "share_closed_formula": 0.4130783724443413,
+   "share_built_potential": 0.42947213839770537
+  },
+  {
+   "levels": "primes up to 2",
+   "x_from": 10.0,
+   "x_to": 30.0,
+   "share_closed_formula": 0.5271307725129339,
+   "share_built_potential": 0.5496956072336583
+  },
+  {
+   "levels": "primes up to 2",
+   "x_from": 30.0,
+   "x_to": 60.0,
+   "share_closed_formula": 0.5833586388393652,
+   "share_built_potential": 0.6092544317997759
+  },
+  {
+   "levels": "primes up to 5",
+   "x_from": 2.0,
+   "x_to": 10.0,
+   "share_closed_formula": 0.813221996157943,
+   "share_built_potential": 0.8401650906099289
+  },
+  {
+   "levels": "primes up to 5",
+   "x_from": 10.0,
+   "x_to": 30.0,
+   "share_closed_formula": 0.7912378478688923,
+   "share_built_potential": 0.8624784822680759
+  },
+  {
+   "levels": "primes up to 5",
+   "x_from": 30.0,
+   "x_to": 60.0,
+   "share_closed_formula": 0.7095453289387534,
+   "share_built_potential": 0.8079990380315862
+  },
+  {
+   "levels": "primes up to 13",
+   "x_from": 2.0,
+   "x_to": 10.0,
+   "share_closed_formula": 0.9338650757680924,
+   "share_built_potential": 0.9170615010371583
+  },
+  {
+   "levels": "primes up to 13",
+   "x_from": 10.0,
+   "x_to": 30.0,
+   "share_closed_formula": 0.8053334035979562,
+   "share_built_potential": 0.8996696600110283
+  },
+  {
+   "levels": "primes up to 13",
+   "x_from": 30.0,
+   "x_to": 60.0,
+   "share_closed_formula": 0.7183178629854571,
+   "share_built_potential": 0.8452798128030015
+  },
+  {
+   "levels": "true zeros",
+   "x_from": 2.0,
+   "x_to": 10.0,
+   "share_closed_formula": 0.9584351142833885,
+   "rms_of_smoothed_potential": 5.023296293883794
+  },
+  {
+   "levels": "true zeros",
+   "x_from": 10.0,
+   "x_to": 30.0,
+   "share_closed_formula": 0.8815859894669241,
+   "rms_of_smoothed_potential": 5.004175478324369
+  },
+  {
+   "levels": "true zeros",
+   "x_from": 30.0,
+   "x_to": 60.0,
+   "share_closed_formula": 0.7605930250895324,
+   "rms_of_smoothed_potential": 4.747708458607437
+  }
+ ],
+ "largest_difference_from_stored_exp10": 0.0
+}

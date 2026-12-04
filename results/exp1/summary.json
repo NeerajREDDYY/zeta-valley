@@ -1,0 +1,104 @@
+{
+  "N": 500,
+  "dx": 0.02,
+  "L_fit": 44.0,
+  "L_dress": 70.0,
+  "smooth": {
+    "V0": 9.741230588765479,
+    "V0_exact_root": 9.676906787165864,
+    "smooth_count_at_V0": 0.004455148965514133,
+    "rms_error_first_300": 0.408498008184625,
+    "rms_error_all": 0.3862374187542738,
+    "max_abs_error": 0.9837305972687744,
+    "level_300": 542.5471956135777,
+    "zero_300": 541.8474371212013,
+    "max_abs_wkb_mismatch": 0.050694073741186174,
+    "turning_point_of_level_N": 38.53257098746078
+  },
+  "fit": {
+    "iterations": 7,
+    "history_max_error": [
+      0.9837305972687744,
+      0.4955422319493543,
+      0.10987276144737734,
+      0.005809855685697585,
+      1.723292973565549e-05,
+      1.9304025045130402e-10,
+      5.6559201766503975e-12
+    ],
+    "seconds": 19.149115085601807,
+    "max_abs_level_error": 5.5706550483591855e-12,
+    "max_abs_level_error_on_finer_grid": 2.489741746103391e-11,
+    "fluctuation_min": -41.992148409227426,
+    "fluctuation_max": 41.043387394612985,
+    "fluctuation_rms_inside_turning_point": 10.149911540202115
+  },
+  "dressing": {
+    "seconds": 143.1087667942047,
+    "precision_bits": 8192,
+    "max_certified_radius_of_V": 0.0,
+    "bound_states_compared": 499,
+    "max_abs_level_error": 3.7061909097246826e-11,
+    "max_abs_level_error_odd_n": 3.228706191293895e-11,
+    "max_abs_level_error_even_n": 3.7061909097246826e-11,
+    "max_abs_level_error_second_grid": 3.7120499882803415e-06,
+    "first_three_levels": [
+      14.134725141719883,
+      21.02203963876559,
+      25.01085758014191
+    ],
+    "threshold": 811.1843588465063
+  },
+  "comparison_fit_minus_dressing": {
+    "x<10": {
+      "rms_difference": 0.6855388464459404,
+      "max_abs_difference": 1.6156872506720674,
+      "rms_fluctuation_fit": 12.236567497998537
+    },
+    "10<x<20": {
+      "rms_difference": 0.690175231508481,
+      "max_abs_difference": 1.2906108697994796,
+      "rms_fluctuation_fit": 11.487674430817352
+    },
+    "20<x<30": {
+      "rms_difference": 0.784795409589661,
+      "max_abs_difference": 1.5046436623063073,
+      "rms_fluctuation_fit": 9.587061390339036
+    },
+    "30<x<35": {
+      "rms_difference": 0.9449687842247698,
+      "max_abs_difference": 1.704724748925969,
+      "rms_fluctuation_fit": 6.566238144231274
+    },
+    "35<x<x_turn": {
+      "rms_difference": 1.6303556563796222,
+      "max_abs_difference": 3.5821746043870917,
+      "rms_fluctuation_fit": 2.2996306045057184
+    }
+  },
+  "levels_above_N_preview": {
+    "note": "Method A only. The dressing valley has no levels above N.",
+    "true_zeros": [
+      812.7711083891094,
+      814.045913607511,
+      814.8705396258725,
+      816.7277377143947,
+      818.3806688663617
+    ],
+    "fitted_valley": [
+      812.7564018968558,
+      814.0450107340232,
+      815.3359289361972,
+      816.6215004560145,
+      817.9240793736506
+    ],
+    "smooth_valley": [
+      812.7458352947012,
+      814.0377853399199,
+      815.3293133822233,
+      816.6204216900918,
+      817.9111101571941
+    ]
+  },
+  "total_seconds": 286.16649103164673
+}

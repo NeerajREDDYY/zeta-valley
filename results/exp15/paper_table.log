@@ -1,0 +1,40 @@
+set                 zeros   heights            L         u 0.2-0.6      u 0.6-0.9      u 0.9-1.0      u 1.0-1.3      u 1.3-2.0     u 0.6-2.0
+zeta_low             1853      344.7-  2534.4    4.0- 6.0   0.919 +- 0.012   0.972 +- 0.014   1.026 +- 0.013   1.009 +- 0.011   0.968 +- 0.009   0.981 +- 0.010
+zeta_high           79132    18730.8- 74920.8    8.0- 9.4   0.963 +- 0.001   0.992 +- 0.002   1.025 +- 0.002   1.005 +- 0.002   0.979 +- 0.002   0.997 +- 0.001
+chi3_low              618      115.9-   844.5    4.0- 6.0   0.891 +- 0.012   0.971 +- 0.014   1.117 +- 0.026   0.986 +- 0.019   0.936 +- 0.011   0.983 +- 0.011
+chi3_high           19032     6243.8- 19999.7    8.0- 9.2   0.958 +- 0.003   0.994 +- 0.003   1.054 +- 0.004   0.985 +- 0.003   0.960 +- 0.002   0.996 +- 0.002
+chi4_high            7133     4682.6-  9999.9    8.0- 8.8   0.960 +- 0.005   1.003 +- 0.007   1.080 +- 0.008   0.977 +- 0.005   0.962 +- 0.007   1.003 +- 0.005
+chi5_high            8529     3746.6-  9999.2    8.0- 9.0   0.960 +- 0.005   1.006 +- 0.006   1.055 +- 0.005   1.001 +- 0.004   0.963 +- 0.005   1.006 +- 0.004
+chi5c_a_high         8531     3746.1-  9999.7    8.0- 9.0   0.962 +- 0.005   1.000 +- 0.005   1.056 +- 0.007   0.991 +- 0.004   0.961 +- 0.004   1.000 +- 0.004
+chi5c_b_high         8529     3746.5-  9999.3    8.0- 9.0   0.960 +- 0.004   0.995 +- 0.005   1.056 +- 0.007   0.998 +- 0.005   0.965 +- 0.004   0.999 +- 0.004
+chi7c_a_high        10258     2676.2-  9999.7    8.0- 9.3   0.958 +- 0.004   0.992 +- 0.006   1.035 +- 0.007   0.994 +- 0.005   0.961 +- 0.005   0.994 +- 0.004
+q100                 2828        5.5-   299.8    4.5- 8.6   0.946 +- 0.010   0.987 +- 0.008   1.031 +- 0.009   0.993 +- 0.006   0.964 +- 0.004   0.990 +- 0.005
+q1000                4978        3.2-    93.0    6.3- 9.7   0.975 +- 0.008   0.996 +- 0.010   1.026 +- 0.010   1.006 +- 0.005   0.979 +- 0.006   0.999 +- 0.007
+q10000               1751        2.4-    30.0    8.2-10.8   0.959 +- 0.015   1.012 +- 0.014   1.028 +- 0.014   1.018 +- 0.011   0.960 +- 0.011   1.010 +- 0.010
+q100000              1293        1.9-    20.0   10.3-12.7   1.006 +- 0.023   1.010 +- 0.014   0.995 +- 0.018   1.000 +- 0.018   1.004 +- 0.018   1.006 +- 0.011
+delta                 462       35.2-   450.0    3.5- 8.5   0.882 +- 0.028   0.995 +- 0.014   1.121 +- 0.037   0.945 +- 0.020   0.888 +- 0.020   0.992 +- 0.009
+e11                   378       22.2-   299.3    4.9-10.1   0.902 +- 0.038   1.010 +- 0.031   1.056 +- 0.031   0.999 +- 0.022   0.908 +- 0.026   1.007 +- 0.021
+
+Same window of L: ratio of each set minus ratio of zeta, bins with 0.2 <= u < 2
+   L 7-8  chi3      ( 4762 zeros, t  2297.7- 6243.2) against zeta (t 6892-18730): mean -0.006, rms 0.017, largest 0.035, typical error 0.009, chi^2 = 46.1 for 13 bins
+   L 7-8  chi4      ( 3571 zeros, t  1723.1- 4681.8) against zeta (t 6892-18730): mean -0.002, rms 0.022, largest 0.050, typical error 0.011, chi^2 = 43.8 for 13 bins
+   L 7-8  chi5      ( 2858 zeros, t  1378.7- 3745.8) against zeta (t 6892-18730): mean -0.011, rms 0.019, largest 0.040, typical error 0.013, chi^2 = 35.7 for 13 bins
+   L 7-8  chi5c_a   ( 2857 zeros, t  1378.6- 3745.2) against zeta (t 6892-18730): mean -0.004, rms 0.018, largest 0.041, typical error 0.011, chi^2 = 35.1 for 13 bins
+   L 7-8  chi5c_b   ( 2858 zeros, t  1378.4- 3745.9) against zeta (t 6892-18730): mean -0.012, rms 0.017, largest 0.039, typical error 0.011, chi^2 = 39.0 for 13 bins
+   L 7-8  chi7c_a   ( 2040 zeros, t   986.0- 2675.3) against zeta (t 6892-18730): mean -0.005, rms 0.017, largest 0.031, typical error 0.014, chi^2 = 29.3 for 13 bins
+   L 7-8  q100      ( 1150 zeros, t    61.7-  225.6) against zeta (t 6892-18730): mean -0.015, rms 0.022, largest 0.044, typical error 0.017, chi^2 = 21.0 for 13 bins
+   L 7-8  q1000     (  567 zeros, t     6.3-   21.1) against zeta (t 6892-18730): mean -0.013, rms 0.030, largest 0.060, typical error 0.027, chi^2 = 13.6 for 13 bins
+   L 7-8  delta     (  162 zeros, t   208.3-  342.4) against zeta (t 6892-18730): mean -0.040, rms 0.074, largest 0.135, typical error 0.047, chi^2 = 40.0 for 13 bins
+   L 8-9  chi3      (14652 zeros, t  6243.8-16970.1) against zeta (t 18731-50912): mean -0.007, rms 0.015, largest 0.026, typical error 0.005, chi^2 = 121.6 for 13 bins
+   L 8-9  chi4      ( 7133 zeros, t  4682.6- 9999.9) against zeta (t 18731-50912): mean -0.000, rms 0.021, largest 0.054, typical error 0.008, chi^2 = 92.5 for 13 bins
+   L 8-9  chi5      ( 8529 zeros, t  3746.6- 9999.2) against zeta (t 18731-50912): mean +0.001, rms 0.014, largest 0.029, typical error 0.007, chi^2 = 62.9 for 13 bins
+   L 8-9  chi5c_a   ( 8531 zeros, t  3746.1- 9999.7) against zeta (t 18731-50912): mean -0.002, rms 0.016, largest 0.034, typical error 0.007, chi^2 = 65.4 for 13 bins
+   L 8-9  chi5c_b   ( 8529 zeros, t  3746.5- 9999.3) against zeta (t 18731-50912): mean -0.002, rms 0.014, largest 0.030, typical error 0.007, chi^2 = 53.6 for 13 bins
+   L 8-9  chi7c_a   ( 6280 zeros, t  2676.2- 7273.2) against zeta (t 18731-50912): mean -0.008, rms 0.014, largest 0.030, typical error 0.007, chi^2 = 48.0 for 13 bins
+   L 8-9  q100      ( 1172 zeros, t   165.9-  299.8) against zeta (t 18731-50912): mean -0.001, rms 0.020, largest 0.042, typical error 0.019, chi^2 = 18.8 for 13 bins
+   L 8-9  q1000     ( 1753 zeros, t    16.3-   57.8) against zeta (t 18731-50912): mean +0.010, rms 0.013, largest 0.026, typical error 0.017, chi^2 = 5.6 for 13 bins
+   L 9-10  chi3      ( 4380 zeros, t 16971.1-19999.7) against zeta (t 50913-74921): mean -0.001, rms 0.018, largest 0.037, typical error 0.010, chi^2 = 37.3 for 12 bins
+   L 9-10  chi7c_a   ( 3978 zeros, t  7273.9- 9999.7) against zeta (t 50913-74921): mean -0.007, rms 0.013, largest 0.022, typical error 0.013, chi^2 = 11.1 for 12 bins
+   L 9-10  q1000     ( 2514 zeros, t    44.5-   93.0) against zeta (t 50913-74921): mean +0.008, rms 0.015, largest 0.032, typical error 0.014, chi^2 = 8.4 for 12 bins
+   L 9-10  q10000    (  540 zeros, t     5.1-   14.1) against zeta (t 50913-74921): mean +0.031, rms 0.039, largest 0.075, typical error 0.031, chi^2 = 17.7 for 12 bins
+   L 9-10  e11       (  169 zeros, t   170.8-  281.0) against zeta (t 50913-74921): mean -0.046, rms 0.088, largest 0.171, typical error 0.045, chi^2 = 31.2 for 11 bins

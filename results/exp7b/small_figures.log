@@ -1,0 +1,6 @@
+two methods, 0 < x < 10: W 12.235, difference 0.686 (std 0.686) = 5.6%
+two methods, 2 < x < 10: W 12.002, difference 0.672 (std 0.672) = 5.6%
+two methods, 10 < x < 20: W 11.488, difference 0.690 (std 0.690) = 6.0%
+two methods, 20 < x < 30: W 9.587, difference 0.785 (std 0.785) = 8.2%
+two methods, 0 < x < 38.53: W 10.150, difference 0.875 (std 0.875) = 8.6%
+prediction test: {"N_where_smallest_change_fit_is_better_than_smooth": [300, 350, 800, 900, 950], "count": 5, "of": 22, "largest_gain_percent": 0.505048458192725, "largest_loss_percent": 4.487423346506425, "ratio_fit_over_smooth_by_distance": {"1": 1.1090679135385049, "2": 1.1883164027413993, "3-5": 1.011048791903257, "6-10": 1.0104827111535912, "11-25": 1.0022335439333745, "26-50": 1.0027685392216217}, "smoothest_change_range": [0.3196650876518302, 2.1871952732202797], "largest_fit_error_of_fitted_levels": 6.991740519879386e-10}

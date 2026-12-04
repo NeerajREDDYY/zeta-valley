@@ -1,0 +1,20 @@
+# Python environment (1.9 GB, rebuilt from requirements.txt)
+.venv/
+__pycache__/
+*.pyc
+
+# Papers by other authors (their copyright; not ours to publish)
+papers/
+
+# Large binary intermediate results (1.1 GB; every script can produce them again)
+results/**/*.npz
+results/**/*.npy
+
+# LaTeX build files
+writeup/*.aux
+writeup/*.log
+writeup/*.out
+writeup/*.blg
+
+# macOS
+.DS_Store

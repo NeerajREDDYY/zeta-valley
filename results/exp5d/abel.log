@@ -1,0 +1,11 @@
+A  p=2: displacement of the wall 0.3373 (formula 0.3321)
+A  p=3: displacement of the wall 0.3500 (formula 0.3414)
+A  p=5: displacement of the wall 0.3203 (formula 0.3201)
+A  p=7: displacement of the wall 0.2981 (formula 0.2975)
+B  N=   500: finest wavelength 0.1103; peak near ln 2 at 0.7180 (ln 2 = 0.6931), height 171.0 x median; at ln 3, 4, 5, 7: 1.4, 4.0, 16.7, 17.5; largest peak at 0.7180 (171.0); 99th percentile 57.2
+B  N=  1000: finest wavelength 0.0834; peak near ln 2 at 0.7150 (ln 2 = 0.6931), height 227.7 x median; at ln 3, 4, 5, 7: 1.4, 6.2, 13.1, 14.0; largest peak at 0.7150 (227.7); 99th percentile 44.3
+B  N=  2000: finest wavelength 0.0626; peak near ln 2 at 0.7120 (ln 2 = 0.6931), height 246.7 x median; at ln 3, 4, 5, 7: 2.1, 4.1, 7.6, 10.3; largest peak at 0.7120 (246.7); 99th percentile 40.4
+B  N=  5000: finest wavelength 0.0426; peak near ln 2 at 0.7080 (ln 2 = 0.6931), height 373.1 x median; at ln 3, 4, 5, 7: 1.7, 4.1, 7.8, 12.9; largest peak at 0.7080 (373.1); 99th percentile 43.2
+B  N= 10000: finest wavelength 0.0316; peak near ln 2 at 0.7060 (ln 2 = 0.6931), height 470.8 x median; at ln 3, 4, 5, 7: 1.8, 7.1, 6.8, 9.8; largest peak at 0.7060 (470.8); 99th percentile 43.8
+B  N= 20000: finest wavelength 0.0234; peak near ln 2 at 0.7045 (ln 2 = 0.6931), height 633.0 x median; at ln 3, 4, 5, 7: 2.4, 9.7, 6.6, 8.9; largest peak at 0.7045 (633.0); 99th percentile 47.5
+B  N= 50000: finest wavelength 0.0156; peak near ln 2 at 0.7025 (ln 2 = 0.6931), height 713.0 x median; at ln 3, 4, 5, 7: 4.1, 4.5, 8.2, 24.3; largest peak at 0.7025 (713.0); 99th percentile 51.0

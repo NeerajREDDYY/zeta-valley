@@ -1,0 +1,49 @@
+{
+ "first_50_zeros": {
+  "weil_form_cutoff_13_N120": {
+   "zero_1": 2.43629284169e-55,
+   "zero_25": 1.33274627924e-19,
+   "zero_50": 0.00204444882921
+  },
+  "Prime sum, primes up to 13": {
+   "zero_1": 0.04919121131308657,
+   "zero_25": 0.0650133169615259,
+   "zero_50": 0.013230028268196747,
+   "median": 0.07252980393439401
+  },
+  "Tapered prime sum, primes up to 169": {
+   "zero_1": 0.001253331236386046,
+   "zero_25": 0.009827509870220297,
+   "zero_50": 0.0015523147781664193,
+   "median": 0.00666073572174497
+  },
+  "Prime sum + pole term, primes up to 10 million": {
+   "zero_1": 0.0013592421222110573,
+   "zero_25": 0.002142894558005537,
+   "zero_50": 0.0010883369230327844,
+   "median": 0.0014183302195220904
+  }
+ },
+ "zeros_where_tapered_sum_beats_weil_form_at_cutoff_13": [
+  50
+ ],
+ "zeros_where_plain_sum_beats_weil_form_at_cutoff_13": [],
+ "first_zero_digits_per_unit_cutoff_large_N": 5.364539727589416,
+ "cutoffs_in_that_fit": [
+  12.0,
+  13.0,
+  14.0,
+  16.0,
+  18.0,
+  20.0,
+  22.0,
+  24.0,
+  26.0,
+  28.0,
+  30.0,
+  32.0,
+  36.0,
+  40.0,
+  50.0
+ ]
+}

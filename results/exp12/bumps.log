@@ -1,0 +1,113 @@
+  zeros 50000: level moments in 269 s
+     measured second-order amplitudes: rms 0.1192 mean +0.0730; formula d: rms 0.0902 mean +0.0738; correlation 0.703; left over rms 0.0850
+     product rule over 142 lines that are not prime powers: {"lines": 142, "corr_measured": 0.8302002918234959, "slope_measured": 0.4219522967888132, "corr_formula": 0.8278848074362558, "slope_formula": 0.48277802613166343}
+     sum        6 tau 1.792: product rule +0.2041 measured +0.0692 formula +0.0778 (in the shifts themselves +0.0834)
+     diff     3/2 tau 0.405: product rule -0.2041 measured -0.1343 formula -0.1802 (in the shifts themselves -0.0210)
+     sum       10 tau 2.303: product rule +0.1581 measured +0.0380 formula +0.0402 (in the shifts themselves +0.0814)
+     diff     5/2 tau 0.916: product rule -0.1581 measured -0.1020 formula -0.1197 (in the shifts themselves -0.0370)
+     sum       14 tau 2.639: product rule +0.1336 measured +0.0235 formula +0.0239 (in the shifts themselves +0.0772)
+     diff     7/2 tau 1.253: product rule -0.1336 measured -0.0765 formula -0.0892 (in the shifts themselves -0.0429)
+     sum       15 tau 2.708: product rule +0.1291 measured +0.0231 formula +0.0223 (in the shifts themselves +0.0784)
+     diff     5/3 tau 0.511: product rule -0.1291 measured -0.0993 formula -0.1075 (in the shifts themselves -0.0163)
+     sum        4 tau 1.386: product rule +0.1250 measured +0.0159 formula +0.0083 (in the shifts themselves +0.2700)  [also a prime power]
+     sum       21 tau 3.045: product rule +0.1091 measured +0.0130 formula +0.0118 (in the shifts themselves +0.0735)
+     diff     7/3 tau 0.847: product rule -0.1091 measured -0.0570 formula -0.0809 (in the shifts themselves -0.0228)
+     diff     2/1 tau 0.693: product rule -0.1084 measured -0.0875 formula -0.1383 (in the shifts themselves +0.6854)  [also a prime power]
+     sum       22 tau 3.091: product rule +0.1066 measured +0.0119 formula +0.0102 (in the shifts themselves +0.0709)
+     diff    11/2 tau 1.705: product rule -0.1066 measured -0.0532 formula -0.0574 (in the shifts themselves -0.0464)
+     sum       26 tau 3.258: product rule +0.0981 measured +0.0084 formula +0.0068 (in the shifts themselves +0.0672)
+     diff    13/2 tau 1.872: product rule -0.0981 measured -0.0420 formula -0.0480 (in the shifts themselves -0.0468)
+     sum        8 tau 2.079: product rule +0.0884 measured +0.0154 formula +0.0096 (in the shifts themselves +0.1458)  [also a prime power]
+     diff    11/3 tau 1.299: product rule -0.0870 measured -0.0503 formula -0.0538 (in the shifts themselves -0.0280)
+     diff    17/2 tau 2.140: product rule -0.0857 measured -0.0333 formula -0.0358 (in the shifts themselves -0.0471)
+     diff     7/5 tau 0.336: product rule -0.0845 measured -0.0789 formula -0.0722 (in the shifts themselves -0.0069)
+     sum        9 tau 2.197: product rule +0.0833 measured +0.0021 formula -0.0028 (in the shifts themselves +0.1914)  [also a prime power]
+     diff    19/2 tau 2.251: product rule -0.0811 measured -0.0297 formula -0.0311 (in the shifts themselves -0.0467)
+     diff    13/3 tau 1.466: product rule -0.0801 measured -0.0393 formula -0.0455 (in the shifts themselves -0.0288)
+     diff    23/2 tau 2.442: product rule -0.0737 measured -0.0244 formula -0.0244 (in the shifts themselves -0.0459)
+     noise level: {"measured": 0.0020826932320784156, "formula": 0.0008183489976904827, "delta": 0.00043577657845794715, "m": 0.0021645483534857616}
+  transplant 50000: constant offset of the level count +0.1509 put into the reference
+  transplant 50000: level moments in 317 s
+     measured second-order amplitudes: rms 0.1275 mean +0.0745; formula d: rms 0.0997 mean +0.0762; correlation 0.711; left over rms 0.0902
+     sum        6 tau 1.792: product rule +0.2041 measured +0.0000 formula +0.0006 (in the shifts themselves -0.0093)
+     diff     3/2 tau 0.405: product rule -0.2041 measured +0.0061 formula +0.0024 (in the shifts themselves +0.0003)
+     sum       10 tau 2.303: product rule +0.1581 measured -0.0002 formula -0.0011 (in the shifts themselves +0.0027)
+     diff     5/2 tau 0.916: product rule -0.1581 measured +0.0089 formula +0.0034 (in the shifts themselves -0.0220)
+     sum       14 tau 2.639: product rule +0.1336 measured +0.0011 formula -0.0006 (in the shifts themselves -0.0007)
+     diff     7/2 tau 1.253: product rule -0.1336 measured +0.0035 formula +0.0045 (in the shifts themselves +0.0016)
+     sum       15 tau 2.708: product rule +0.1291 measured +0.0108 formula +0.0052 (in the shifts themselves +0.0073)
+     diff     5/3 tau 0.511: product rule -0.1291 measured -0.0040 formula +0.0002 (in the shifts themselves -0.0001)
+     sum        4 tau 1.386: product rule +0.1250 measured +0.0061 formula -0.0001 (in the shifts themselves -0.0042)  [also a prime power]
+     sum       21 tau 3.045: product rule +0.1091 measured +0.0004 formula -0.0003 (in the shifts themselves -0.0125)
+     diff     7/3 tau 0.847: product rule -0.1091 measured -0.0036 formula -0.0019 (in the shifts themselves -0.0003)
+     diff     2/1 tau 0.693: product rule -0.1084 measured +0.0046 formula +0.0009 (in the shifts themselves +0.0002)  [also a prime power]
+     sum       22 tau 3.091: product rule +0.1066 measured -0.0024 formula -0.0014 (in the shifts themselves +0.0016)
+     diff    11/2 tau 1.705: product rule -0.1066 measured -0.0082 formula -0.0021 (in the shifts themselves +0.0158)
+     sum       26 tau 3.258: product rule +0.0981 measured -0.0012 formula -0.0015 (in the shifts themselves -0.0005)
+     diff    13/2 tau 1.872: product rule -0.0981 measured -0.0030 formula -0.0027 (in the shifts themselves -0.0110)
+     sum        8 tau 2.079: product rule +0.0884 measured -0.0010 formula -0.0018 (in the shifts themselves -0.0190)  [also a prime power]
+     diff    11/3 tau 1.299: product rule -0.0870 measured +0.0050 formula +0.0019 (in the shifts themselves +0.0023)
+     diff    17/2 tau 2.140: product rule -0.0857 measured +0.0031 formula +0.0031 (in the shifts themselves -0.0040)
+     diff     7/5 tau 0.336: product rule -0.0845 measured +0.0112 formula +0.0102 (in the shifts themselves +0.0010)
+     sum        9 tau 2.197: product rule +0.0833 measured +0.0004 formula -0.0006 (in the shifts themselves -0.0131)  [also a prime power]
+     diff    19/2 tau 2.251: product rule -0.0811 measured -0.0049 formula -0.0051 (in the shifts themselves +0.0045)
+     diff    13/3 tau 1.466: product rule -0.0801 measured +0.0096 formula +0.0029 (in the shifts themselves +0.0012)
+     diff    23/2 tau 2.442: product rule -0.0737 measured -0.0019 formula -0.0016 (in the shifts themselves +0.0041)
+     noise level: {"measured": 0.0031570824561563274, "formula": 0.0021737400130242444, "delta": 0.0046073809515076595, "m": 0.007592534257779955}
+  gue 50000: level moments in 321 s
+     measured second-order amplitudes: rms 0.4105 mean +0.0930; formula d: rms 0.1339 mean +0.0963; correlation 0.272; left over rms 0.3956
+     sum        6 tau 1.792: product rule +0.2041 measured +0.0015 formula -0.0056 (in the shifts themselves -0.0083)
+     diff     3/2 tau 0.405: product rule -0.2041 measured -0.0802 formula -0.0082 (in the shifts themselves +0.0523)
+     sum       10 tau 2.303: product rule +0.1581 measured +0.0030 formula +0.0018 (in the shifts themselves +0.0000)
+     diff     5/2 tau 0.916: product rule -0.1581 measured +0.0257 formula +0.0043 (in the shifts themselves -0.0106)
+     sum       14 tau 2.639: product rule +0.1336 measured +0.0204 formula +0.0068 (in the shifts themselves -0.0077)
+     diff     7/2 tau 1.253: product rule -0.1336 measured +0.0064 formula +0.0072 (in the shifts themselves +0.0061)
+     sum       15 tau 2.708: product rule +0.1291 measured -0.0066 formula -0.0015 (in the shifts themselves -0.0008)
+     diff     5/3 tau 0.511: product rule -0.1291 measured -0.0050 formula +0.0117 (in the shifts themselves -0.0232)
+     sum        4 tau 1.386: product rule +0.1250 measured +0.0173 formula +0.0079 (in the shifts themselves -0.0054)  [also a prime power]
+     sum       21 tau 3.045: product rule +0.1091 measured +0.0065 formula +0.0006 (in the shifts themselves -0.0075)
+     diff     7/3 tau 0.847: product rule -0.1091 measured +0.0276 formula -0.0043 (in the shifts themselves -0.0167)
+     diff     2/1 tau 0.693: product rule -0.1084 measured -0.0047 formula +0.0038 (in the shifts themselves +0.0135)  [also a prime power]
+     sum       22 tau 3.091: product rule +0.1066 measured +0.0061 formula +0.0031 (in the shifts themselves +0.0031)
+     diff    11/2 tau 1.705: product rule -0.1066 measured -0.0064 formula -0.0023 (in the shifts themselves -0.0119)
+     sum       26 tau 3.258: product rule +0.0981 measured +0.0101 formula +0.0012 (in the shifts themselves -0.0048)
+     diff    13/2 tau 1.872: product rule -0.0981 measured +0.0072 formula +0.0052 (in the shifts themselves -0.0165)
+     sum        8 tau 2.079: product rule +0.0884 measured +0.0088 formula +0.0004 (in the shifts themselves +0.0024)  [also a prime power]
+     diff    11/3 tau 1.299: product rule -0.0870 measured -0.0144 formula -0.0073 (in the shifts themselves +0.0148)
+     diff    17/2 tau 2.140: product rule -0.0857 measured -0.0108 formula +0.0005 (in the shifts themselves +0.0026)
+     diff     7/5 tau 0.336: product rule -0.0845 measured -0.0564 formula +0.0005 (in the shifts themselves -0.0360)
+     sum        9 tau 2.197: product rule +0.0833 measured -0.0177 formula -0.0107 (in the shifts themselves -0.0071)  [also a prime power]
+     diff    19/2 tau 2.251: product rule -0.0811 measured -0.0179 formula -0.0015 (in the shifts themselves +0.0011)
+     diff    13/3 tau 1.466: product rule -0.0801 measured -0.0109 formula -0.0060 (in the shifts themselves +0.0190)
+     diff    23/2 tau 2.442: product rule -0.0737 measured +0.0023 formula +0.0019 (in the shifts themselves +0.0100)
+     noise level: {"measured": 0.00883460838326345, "formula": 0.0032297195624770717, "delta": 0.008484365603368273, "m": 0.008374952341060476}
+  zeros: spectra in 2 s
+     median power of the true spectrum 9.459e+04; below ln 2 (in medians): true 0.17, first_order 0.00, residual 0.15, second_order_formula 0.11, first_plus_second 0.14, left_over 0.06
+     prime powers (true / first_order / residual / second_order_formula / first_plus_second / left_over): 2: 8.8/10.7/0.8/0.4/6.9/0.6  3: 9.7/12.2/1.0/0.4/8.2/0.7  4: 4.8/3.9/0.4/0.1/4.3/0.4  5: 9.1/11.6/1.1/0.4/7.8/0.8  7: 8.5/10.7/0.9/0.4/7.3/0.7  8: 2.7/1.9/0.3/0.1/2.3/0.2  9: 4.0/3.6/0.3/0.1/3.6/0.3  11: 7.1/8.7/0.6/0.3/6.1/0.4  13: 6.7/8.2/0.5/0.2/5.9/0.3  16: 1.8/1.3/0.2/0.1/1.6/0.1
+     sum       6 tau 1.792 rule +0.204: true 2.03 (bg nan) | first order 0.51 | residual 0.61 (bg nan) | formula 0.55 (bg nan) | first+second 2.09 | left over 0.22
+     diff    3/2 tau 0.405 rule -0.204: true 0.42 (bg 0.11) | first order 0.01 | residual 0.34 (bg 0.10) | formula 0.43 (bg 0.07) | first+second 0.53 | left over 0.10
+     sum      10 tau 2.303 rule +0.158: true 1.79 (bg 0.91) | first order 0.71 | residual 0.36 (bg 0.20) | formula 0.25 (bg 0.12) | first+second 1.79 | left over 0.15
+     diff    5/2 tau 0.916 rule -0.158: true 0.85 (bg 0.30) | first order 0.05 | residual 0.53 (bg 0.21) | formula 0.51 (bg 0.09) | first+second 0.86 | left over 0.12
+     sum      14 tau 2.639 rule +0.134: true 1.74 (bg 0.89) | first order 0.87 | residual 0.24 (bg 0.19) | formula 0.14 (bg 0.10) | first+second 1.68 | left over 0.11
+     diff    7/2 tau 1.253 rule -0.134: true 0.86 (bg 0.39) | first order 0.09 | residual 0.42 (bg 0.17) | formula 0.44 (bg 0.08) | first+second 0.94 | left over 0.13
+     sum      15 tau 2.708 rule +0.129: true 1.76 (bg nan) | first order 0.88 | residual 0.24 (bg nan) | formula 0.12 (bg nan) | first+second 1.63 | left over 0.12
+     diff    5/3 tau 0.511 rule -0.129: true 0.35 (bg 0.24) | first order 0.01 | residual 0.29 (bg 0.16) | formula 0.22 (bg 0.07) | first+second 0.29 | left over 0.07
+     sum      21 tau 3.045 rule +0.109: true 1.53 (bg 0.95) | first order 0.96 | residual 0.14 (bg 0.13) | formula 0.06 (bg 0.06) | first+second 1.44 | left over 0.07
+     diff    7/3 tau 0.847 rule -0.109: true 0.38 (bg 0.32) | first order 0.02 | residual 0.26 (bg 0.22) | formula 0.22 (bg 0.10) | first+second 0.36 | left over 0.11
+     sum      22 tau 3.091 rule +0.107: true 1.91 (bg 1.03) | first order 1.56 | residual 0.17 (bg 0.13) | formula 0.07 (bg 0.06) | first+second 1.74 | left over 0.08
+     diff   11/2 tau 1.705 rule -0.107: true 1.03 (bg 0.63) | first order 0.18 | residual 0.41 (bg 0.20) | formula 0.31 (bg 0.09) | first+second 0.95 | left over 0.13
+     sum      26 tau 3.258 rule +0.098: true 2.01 (bg nan) | first order 1.63 | residual 0.11 (bg nan) | formula 0.04 (bg nan) | first+second 1.85 | left over 0.06
+     diff   13/2 tau 1.872 rule -0.098: true 0.98 (bg 0.57) | first order 0.28 | residual 0.34 (bg 0.22) | formula 0.27 (bg 0.12) | first+second 0.97 | left over 0.13
+     diff   11/3 tau 1.299 rule -0.087: true 0.68 (bg 0.33) | first order 0.08 | residual 0.36 (bg 0.17) | formula 0.31 (bg 0.08) | first+second 0.67 | left over 0.13
+     diff   17/2 tau 2.140 rule -0.086: true 1.02 (bg 0.58) | first order 0.55 | residual 0.30 (bg 0.21) | formula 0.20 (bg 0.10) | first+second 0.93 | left over 0.11
+     bump heights above local background, measured (residual) against formula: {"lines": 45, "corr_measured_excess_with_formula_excess": 0.8555069797525372, "slope_measured_over_formula": 0.7511670744872648, "corr_measured_excess_with_rule_squared": 0.31130795630277214}
+     whole curve, residual against formula (prime powers cut out): {"bins": 196, "corr_residual_with_formula": 0.9286549653953933, "corr_of_logs": 0.9222755135139474, "mean_power_residual_in_medians": 0.2247822388065074, "mean_power_formula_in_medians": 0.1504667441234019, "mean_power_left_over_in_medians": 0.09140238434399156, "below_ln2_bins": 45, "below_ln2_corr": 0.9079980313701779}
+     peak heights at the combination lines, residual against formula: {"lines": 45, "corr_residual_peak_with_formula_peak": 0.8647814827121565, "slope": 1.1927204840662555, "corr_residual_peak_with_rule_squared": 0.19263425783122373}
+  transplant: spectra in 1 s
+     median power of the true spectrum 1.753e+05; below ln 2 (in medians): true 0.13
+     prime powers (true): 2: 0.5  3: 0.5  4: 1.0  5: 0.8  7: 1.1  8: 0.9  9: 1.7  11: 1.4  13: 1.1  16: 1.1
+     combinations (true spectrum only): 6: 1.84  3/2: 0.19  10: 1.08  5/2: 1.18  14: 1.50  7/2: 1.34  15: 1.32  5/3: 0.45  21: 1.13  7/3: 0.53  22: 1.21  11/2: 1.02  26: 1.07  13/2: 0.82  11/3: 1.30  17/2: 1.09
+  gue: spectra in 1 s
+     median power of the true spectrum 1.968e+05; below ln 2 (in medians): true 0.84
+     prime powers (true): 2: 1.0  3: 1.0  4: 1.2  5: 1.0  7: 1.3  8: 1.1  9: 1.2  11: 1.1  13: 1.3  16: 1.1
+     combinations (true spectrum only): 6: 1.10  3/2: 1.03  10: 1.13  5/2: 1.02  14: 1.22  7/2: 1.14  15: 1.14  5/3: 0.97  21: 1.11  7/3: 0.97  22: 1.09  11/2: 1.12  26: 1.08  13/2: 1.24  11/3: 1.07  17/2: 1.23

@@ -1,0 +1,663 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../results/}}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\lmin}{\lambda_{\min}}
+\newcommand{\e}[1]{\times10^{#1}}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}
+
+\title{The Connes--Consani--Moscovici matrix of the Weil form:\\ certified computation, dependence on the matrix size,\\ and controls with zeros off the critical line}
+\author{[AUTHOR NAME]\thanks{[Affiliation and contact to be added.]}}
+\date{Draft of 4 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Connes, Consani and Moscovici approximate the zeros of the Riemann zeta function by the lowest eigenvector of a finite matrix: the Weil quadratic form restricted to test functions supported in $[c^{-1/2},c^{1/2}]$ and to $2N+1$ Fourier modes. We give an independent implementation in ball arithmetic, with closed forms for general gamma factors, certified signs of eigenvalues, and three corrected misprints. The published values at $c\le14$ are converged in $N$ to within a factor $1.4$. Values quoted for large cut-offs at $N=100$ are limited by $N$; a sweep in $N$ at $c=100$ is in the literature, and we add the size needed, $N^*\approx2c\ln c$ ($5$ to $9.5$ times $c$), and the decay there, $5.4$ digits of the smallest eigenvalue per unit of $c$. For the Davenport--Heilbronn function, which has zeros off the critical line, the form is certified not positive for $c\ge30.5722$ and the matrix with $N=1920$ is certified positive definite at $c=30.57$; extrapolation in $N$ puts the sign change at $c^*=30.571$. A zero-by-zero decomposition shows that the first off-line quadruple alone causes it. A family at modulus $7$ gives a second control. The smallest eigenvalue is no more sensitive to the prime weights than to non-arithmetic perturbations of the same size.
+\end{abstract}
+
+\section{Introduction}
+
+\subsection{Background}
+
+Weil~\cite{Weil1952} showed that the Riemann hypothesis is equivalent to the positivity of a quadratic form: the functional of the explicit formula, evaluated on $g\star g^*$ for test functions $g$. The restriction of this form to test functions with support in a fixed compact interval has been studied since Yoshida~\cite{Yoshida1992} and Bombieri~\cite{Bombieri2000}; it involves only the finitely many prime powers below a cut-off. Connes and Consani~\cite{ConnesConsani2021,ConnesConsani2023} studied the restriction to functions supported in $[c^{-1/2},c^{1/2}]$ (they write $c=\lambda^2$) and observed numerically that its smallest eigenvalue is positive and extremely small~\cite[Section~2.5]{ConnesConsani2023}. Connes, Consani and Moscovici~\cite{CCM2025} then restricted further to the span of $2N+1$ Fourier modes, which gives a real symmetric matrix $\tau$ with closed-form entries, and proved: if the smallest eigenvalue of $\tau$ is simple and its eigenvector $\xi$ is even, then all zeros of the Fourier transform of $\xi$ are real (they are the spectrum of a self-adjoint operator; see also~\cite{ConnesVanSuijlekom2025}). Numerically these zeros approximate the zeros of zeta: with $c=13$ the first zero is obtained with an error of $2.4\times10^{-55}$~\cite{CCM2025,Connes2026}.
+
+Two facts frame everything below. First, if the generalised Riemann hypothesis holds for an $L$-function with real coefficients, its Weil form is positive semi-definite on all test functions, hence so is every matrix $\tau$, at every cut-off $c$ and every size $N$. For such inputs a computation of $\tau$ can only confirm positivity; it is a consistency check of the code (and of the hypothesis up to the heights that matter), not a discovery. Second, a test function supported in a window is also supported in every larger window. If the restricted form has a negative direction at cut-off $c$, it has one at every larger cut-off, and for an input with zeros off the critical line there is a threshold
+\[
+  c^*=\inf\{c:\ \text{the form restricted to }[c^{-1/2},c^{1/2}]\text{ is not positive semi-definite}\}.
+\]
+
+\subsection{Earlier numerical work}
+
+The table of~\cite{CCM2025} covers $c=12,13,14$ at $N=120$, and~\cite{Connes2026} lists $c=13$ at $N=100$. Groskin~\cite{Groskin2026} (unrefereed) reproduced these values with numerical quadrature for the archimedean term, went to $c=67$ and $c=100$ at $N=100$, gave a sweep in $N$ at $c=100$, and treated the character modulo $3$; he reported negative eigenvalues that he attributed to the truncation of the quadrature, and later gave a rule that separates such artefacts from genuine negative eigenvalues~\cite{Groskin2026b}. Zhu~\cite{Zhu2026} and Andrews, Connes and La Gatta~\cite{AndrewsConnesLaGatta2026} report large computations for zeta (certified positivity for small windows and a decay law for the smallest eigenvalue; cut-offs up to $300$). The sensitivity of positivity to the arithmetic was first shown in~\cite[Section~2.3]{ConnesConsani2023}: at $c=3$, replacing the prime $2$ by a real number $p$ makes the form indefinite at $p=1.9999$ and at $p=2.0005$. Durmagambetov~\cite{Durmagambetov2026b} (unrefereed) gives certified bounds on how far the weight of each prime power can be moved. For the Davenport--Heilbronn function, which has zeros off the critical line, two unrefereed preprints of 2026 report that the windowed Weil form becomes negative at a moderate window~\cite{Caceres2026,Durmagambetov2026a}; tests of Li's criterion on this function are in the refereed literature~\cite{Voros2020,Bucur2016}. For the preprints~\cite{Groskin2026b,Zhu2026,AndrewsConnesLaGatta2026,Caceres2026,Durmagambetov2026a,Durmagambetov2026b} we have read the abstracts only, and everything we say about them is limited to what the abstracts state.
+
+\subsection{What this paper adds}
+
+All our contributions are numerical.
+\begin{enumerate}
+\item \emph{A certified implementation with closed forms} (Section~\ref{sec:constr}, Appendix~\ref{app:formulas}). The archimedean term is evaluated by digamma and trigamma functions and a geometric series with a rigorous tail bound, for any gamma factor $\Gamma((s+a)/2)$ and conductor; no quadrature is used, all numbers are balls (Arb~\cite{Johansson2017}), and signs of eigenvalues are certified. Three displays of~\cite{CCM2025} are misprinted; the corrected displays are in Appendix~\ref{app:ccm}.
+\item \emph{Dependence on the matrix size} (Section~\ref{sec:N}). The published values at $c\le14$ are converged in $N$ to within a factor $1.4$. Values quoted for large cut-offs at $N=100$~\cite{Groskin2026} are limited by $N$, not by $c$. A sweep in $N$ at $c=100$ is already in~\cite{Groskin2026}; we add the size $N^*(c)$ that is needed and the slope of $\log_{10}\lmin$ in $c$ at converged size.
+\item \emph{Other inputs} (Section~\ref{sec:control}). We run the complete pipeline of~\cite{CCM2025}, including the zeros of $\hat\xi$, on three real Dirichlet characters, on the Davenport--Heilbronn function and on a one-parameter family at modulus $7$. That the form of the Davenport--Heilbronn function loses positivity is not new~\cite{Caceres2026,Durmagambetov2026a}. What we add: a certified bracket for the cut-off of the sign change at fixed $N\le1920$ and an extrapolation of $c^*$; a zero-by-zero decomposition which shows that the first quadruple of off-line zeros alone causes the sign change, although its height is not yet within the range of zeros that the ground state reproduces; the observation that, when $\tau$ is indefinite, the even eigenvector whose eigenvalue is closest to zero still reproduces the zeros, including those off the line; and a correction of the table for the character modulo $3$ in~\cite{Groskin2026}.
+\item \emph{Sensitivity} (Section~\ref{sec:sens}). We confirm and extend~\cite{ConnesConsani2023,Durmagambetov2026b}: thresholds for each prime at three cut-offs, a first-order law with the share $s_p$ of each prime, the effect on the zeros, and a control with perturbations that have nothing to do with primes. The control changes the reading: the weight of the prime $2$ is \emph{not} pinned more sharply than the archimedean term, the pole term or a random symmetric matrix of the same norm.
+\end{enumerate}
+
+\subsection{Status of the numerics}\label{sec:status}
+
+``Certified'' means: proved by ball arithmetic, given the correctness of Arb and of our formulas for the matrix entries. The formulas (Appendix~\ref{app:formulas}) are derived there, but the derivations have not been checked by anyone else and no formal proof of the implementation exists. They were verified numerically as follows; each number is the largest discrepancy found.
+\begin{itemize}
+\item Closed forms of the archimedean term against direct quadrature of the defining integral \eqref{eq:WR}, for zeta, the character modulo $3$ and the Davenport--Heilbronn gamma factor, at $c=13$ and $c=30.75$, thirty entries: $4.3\times10^{-65}$.
+\item The general code against the independent zeta code, all $241^2$ entries at $N=120$ for $c=13$, $13.5$, $30$ (600 bits): the balls overlap in every entry, with radii below $4.9\times10^{-173}$.
+\item The identity \eqref{eq:ident} between the two forms of the diagonal: $1.7\times10^{-179}$.
+\item The matrix against the zero side of the explicit formula \eqref{eq:zeroside}: with the zeros below height $790$, entrywise to between $5\times10^{-7}$ and $7\times10^{-6}$ (and only to $2\times10^{-3}$ if the off-line zeros of the Davenport--Heilbronn function are left out); for the quadratic form on the ground state, to $10^{-33}$ once the zeros above $790$ are included through their mean density (Section~\ref{sec:zerobyzero}).
+\item The published tables (Section~\ref{sec:repro}).
+\end{itemize}
+
+\section{The construction}\label{sec:constr}
+
+\subsection{Inputs and the Weil functional}
+
+An \emph{input} consists of a parity $a\in\{0,1\}$, a conductor $q\ge1$, a number $\delta\in\{0,1\}$ (the order of the pole at $s=1$) and real coefficients $c_L(k)$, $k\ge2$. For an $L$-function $L(s)$ with real Dirichlet coefficients, completed as $(q/\pi)^{s/2}\Gamma\bigl(\tfrac{s+a}2\bigr)L(s)$ and invariant under $s\to1-s$ up to sign, the coefficients are those of $-L'/L(s)=\sum_kc_L(k)k^{-s}$. For zeta, $a=0$, $q=1$, $\delta=1$ and $c_L=\Lambda$, the von Mangoldt function.
+
+We work on the logarithmic scale. For a function $h$ on $\mathbb R$ with compact support let $\hat h(z)=\int h(y)e^{-izy}\,\dd y$ and
+\begin{align}
+  W(h)&=\delta\bigl(\hat h(\tfrac i2)+\hat h(-\tfrac i2)\bigr)-W_{\mathbb R}(h)-\sum_{k\ge2}\frac{c_L(k)}{\sqrt k}\bigl(h(\ln k)+h(-\ln k)\bigr), \label{eq:W}\\
+  W_{\mathbb R}(h)&=\Bigl(\gamma+\ln\frac\pi q\Bigr)h(0)+\int_0^\infty\frac{\bigl(h(x)+h(-x)\bigr)e^{(\frac12-a)x}-2h(0)e^{-x}}{e^x-e^{-x}}\,\dd x, \label{eq:WR}
+\end{align}
+with $\gamma$ Euler's constant. The explicit formula states that, for sufficiently regular $h$,
+\begin{equation}
+  W(h)=\sum_\rho\hat h(g_\rho),\qquad \rho=\tfrac12+ig_\rho, \label{eq:explicit}
+\end{equation}
+the sum over the non-trivial zeros of $L$ with multiplicity, taken symmetrically. (The $g_\rho$ are real exactly for the zeros on the critical line.) Formula \eqref{eq:WR} is the usual archimedean term $-\frac1{2\pi}\int\hat h(t)\bigl[\ln\frac q\pi+\mathrm{Re}\,\psi\bigl(\tfrac{1+2a}4+\tfrac{it}2\bigr)\bigr]\dd t$ rewritten with Gauss's integral for the digamma function $\psi$ (Appendix~\ref{app:formulas}); for zeta it agrees with Eq.~(4.4) of~\cite{CCM2025}.
+
+For $g_1,g_2\in L^2(\mathbb R)$ with compact support the Weil form is $QW(g_1,g_2)=W(h)$ with $h(y)=\int g_1(x+y)\overline{g_2(x)}\,\dd x$, so that $\hat h(z)=\hat g_1(z)\overline{\hat g_2(\bar z)}$. If all $g_\rho$ are real, \eqref{eq:explicit} gives $QW(g,g)=\sum_\rho|\hat g(g_\rho)|^2\ge0$.
+
+\subsection{The matrix}
+
+Let $c>1$ be the cut-off, $L=\ln c$, $w_n=2\pi n/L$, and
+\[
+  V_n(x)=L^{-1/2}\exp\bigl(iw_n(x+\tfrac L2)\bigr)\quad\text{for }|x|\le\tfrac L2,\qquad V_n(x)=0\ \text{otherwise},\qquad n\in\mathbb Z .
+\]
+These functions are an orthonormal basis of $L^2([-L/2,L/2])$; in the variable $u=e^x$ this is the space of functions on $[c^{-1/2},c^{1/2}]$ of~\cite{CCM2025}. The matrix is
+\[
+  \tau_{nm}=QW(V_n,V_m),\qquad |n|,|m|\le N,
+\]
+of size $2N+1$. The letter $N$ is used for this parameter only. The correlation of $V_n$ and $V_m$ enters \eqref{eq:W} only through $\omega_{nm}(y)=h_{nm}(y)+h_{nm}(-y)$, $y\ge0$, and an elementary integration gives, for $0\le y\le L$,
+\begin{equation}
+  \omega_{nm}(y)=\frac{\sin(w_my)-\sin(w_ny)}{\pi(n-m)}\quad(n\ne m),\qquad \omega_{nn}(y)=2\Bigl(1-\frac yL\Bigr)\cos(w_ny), \label{eq:omega}
+\end{equation}
+and $\omega_{nm}(y)=0$ for $y>L$. Hence
+\begin{equation}
+  \tau=\delta\,P-A-\sum_{2\le k<c}\frac{c_L(k)}{\sqrt k}\,\Omega(\ln k), \label{eq:tau}
+\end{equation}
+where $\Omega(y)$ is the matrix with entries $\omega_{nm}(y)$, $P$ is the pole term and $A$ the archimedean term:
+\begin{align}
+  P_{nm}&=\frac{32L\sinh^2(L/4)\,(L^2-16\pi^2nm)}{(L^2+16\pi^2n^2)(L^2+16\pi^2m^2)}, \label{eq:pole}\\
+  A_{nm}&=\frac{\alpha(m)-\alpha(n)}{n-m}\quad(n\ne m),\qquad A_{nn}=\ln\frac\pi q-\mathrm{Re}\,\psi\Bigl(s_2+\frac{i\pi n}L\Bigr)-2\sum_{k\ge0}\frac{e_kc_k}{c_k^2+w_n^2}-2\beta(n), \label{eq:arch}
+\end{align}
+with $s_2=(1+2a)/4$, $c_k=2k+\tfrac12+a$, $e_k=e^{-c_kL}$ and
+\begin{align}
+  \alpha(n)&=\frac1\pi\Bigl[\frac12\,\mathrm{Im}\,\psi\Bigl(s_2+\frac{i\pi n}L\Bigr)-\sum_{k\ge0}\frac{e_kw_n}{c_k^2+w_n^2}\Bigr], \label{eq:alpha}\\
+  \beta(n)&=\frac1L\Bigl[\frac14\,\mathrm{Re}\,\psi'\Bigl(s_2+\frac{i\pi n}L\Bigr)-\sum_{k\ge0}e_k\Bigl(\frac{c_k^2-w_n^2}{(c_k^2+w_n^2)^2}+\frac{Lc_k}{c_k^2+w_n^2}\Bigr)\Bigr]. \label{eq:beta}
+\end{align}
+The series converge geometrically with ratio $e^{-2L}=c^{-2}$; each of the three series, cut after $K$ terms, has a remainder of absolute value at most $(4+2L)\,e^{-(2K+\frac12+a)L}/(1-e^{-2L})$, which is added to the radius of the ball. The pole term \eqref{eq:pole} is Lemma~4.1 of~\cite{CCM2025}; \eqref{eq:arch}--\eqref{eq:beta} are derived in Appendix~\ref{app:formulas}, and for zeta they are equivalent to Proposition~4.3 of~\cite{CCM2025} after the corrections of Appendix~\ref{app:ccm}.
+
+Two remarks on \eqref{eq:tau}. Only prime powers (for a general input: integers $k$ with $c_L(k)\ne0$) below $c$ occur. And a term $k$ enters gradually: on the diagonal it carries the factor $1-\ln k/L$, and $\Omega(L)=0$, so that $k=c$ contributes nothing. At $c=13$ the matrix of zeta is built from the prime powers below $13$, that is $2,3,4,5,7,8,9,11$, and does not contain the prime $13$. As a consequence $\tau$ is a continuous function of $c$, with no jump at primes.
+
+\subsection{Ground state and approximate zeros}
+
+The matrix commutes with the reflection $V_n\mapsto V_{-n}$. In the bases $V_0,(V_n+V_{-n})/\sqrt2$ and $(V_n-V_{-n})/\sqrt2$, $1\le n\le N$, it splits into an even block of size $N+1$ and an odd block of size $N$. We write $\lmin$ for the smallest eigenvalue of $\tau$. If $\lmin$ is simple and its eigenvector $\xi=(\xi_j)_{|j|\le N}$ is even (the hypothesis of~\cite[Theorem~5.10]{CCM2025}), the approximate zeros are the zeros of
+\begin{equation}
+  \hat\xi(z)=\sum_j\xi_j\hat V_j(z)=\frac{2\sin(zL/2)}{\sqrt L}\sum_{|j|\le N}\frac{\xi_j}{z-w_j}, \label{eq:xihat}
+\end{equation}
+other than the trivial ones $w_j$, $|j|>N$. With $w=z^2$ and the normalisation $\sum_j\xi_j=1$ they are the square roots of the $N$ roots of
+\[
+  1+\sum_{n=1}^N\frac{2\xi_nw_n^2}{w-w_n^2}=0 .
+\]
+The \emph{error of zero $k$} is the distance from the $k$th zero of $L$ on the critical line (ordered by height) to the nearest zero of \eqref{eq:xihat}. A zero is called \emph{resolved} if this distance is below $10^{-3}$.
+
+\subsection{The zero side}
+
+By \eqref{eq:explicit} and $\hat V_n(z)=2L^{-1/2}\sin(zL/2)/(z-w_n)$, which is real on the real axis,
+\begin{equation}
+  \tau_{nm}=\sum_\rho\hat V_n(g_\rho)\hat V_m(g_\rho),\qquad \langle x,\tau x\rangle=\sum_\rho\hat x(g_\rho)^2 \label{eq:zeroside}
+\end{equation}
+for a real vector $x$ with $\hat x=\sum_jx_j\hat V_j$. A pair of zeros $\tfrac12\pm i\gamma$ on the line contributes $2\hat x(\gamma)^2\ge0$ to the quadratic form. A quadruple $\beta\pm i\gamma$, $1-\beta\pm i\gamma$ off the line contributes
+\begin{equation}
+  4\,\mathrm{Re}\bigl(\hat x(g)^2\bigr)=4\bigl[(\mathrm{Re}\,\hat x(g))^2-(\mathrm{Im}\,\hat x(g))^2\bigr],\qquad g=\gamma-i(\beta-\tfrac12), \label{eq:quad}
+\end{equation}
+which has either sign; restricted to one parity block it is a quadratic form of rank two and signature $(1,1)$. Negative eigenvalues of $\tau$ can come only from such terms.
+
+\subsection{Certification}
+
+All entries of $\tau$ are computed as balls (midpoint and radius) in Arb, with $256$ to $8192$ bits. Three certificates are used.
+(i) \emph{Enclosure of an eigenvalue.} For an approximate eigenvector $x$ with exactly representable entries, the Rayleigh quotient $\mu$ and the residual norm $r=\|\tau x-\mu x\|/\|x\|$ are evaluated in ball arithmetic; every symmetric matrix inside the ball matrix has an eigenvalue in $[\mu-r,\mu+r]$. This certifies the sign of an eigenvalue.
+(ii) \emph{Counting.} The factorisation $LDL^{T}$ of $\tau-\sigma$ is computed in ball arithmetic without pivoting; if no pivot contains zero, the number of negative pivots is the number of eigenvalues below $\sigma$ (Sylvester's law of inertia), for every matrix in the ball. With $\sigma=0$ this certifies positive definiteness or the number of negative eigenvalues; with $\sigma$ just below and just above $\mu$ it certifies that the eigenvalue of (i) is the smallest and is simple.
+(iii) \emph{Zeros.} The roots of the rational function above are enclosed by certified sign changes (real roots) or by an interval Newton step (complex roots).
+The approximate eigenvectors come from inverse iteration with non-rigorous solves; they are inputs to the certificates, not part of them. If the precision is insufficient a certificate fails and the precision is doubled; it never returns a wrong sign.
+
+The spaces spanned by $V_n$, $|n|\le N$, are nested in $N$ at fixed $c$. Therefore $\lmin(c,N)$ is non-increasing in $N$, and a certified negative eigenvalue at $(c,N)$ proves that the restricted form has a negative direction at this $c$, at every larger $N$, and (in the full space) at every larger cut-off; in particular $c^*\le c$. In the other direction nothing follows: positive definiteness at $(c,N)$ implies it for smaller $N$ only. By~\cite[Corollary~2.4]{ConnesConsani2023}, for zeta the limit of $\lmin(c,N)$ as $N\to\infty$ is the lower bound of the restricted form; we assume without proof that the same holds for the other inputs.
+
+This also answers, for our computations, the question raised in~\cite{Groskin2026,Groskin2026b}, whether negative eigenvalues of a truncated Weil matrix are genuine or artefacts of a truncated archimedean integral: here the archimedean term is not truncated (the tail of the series is inside the balls), the signs are certified, and negativity is inherited by all larger $N$.
+
+\section{Reproduction of published values, and misprints}\label{sec:repro}
+
+With $c=13$ and $N=120$, the setting of the table in~\cite{CCM2025}, the error of the first zero is $2.43629\times10^{-55}$ (published: $2.44\times10^{-55}$), the error of zero $50$ is $2.044\times10^{-3}$, and $\lmin=3.48399\times10^{-59}$. All $150$ entries of the published table ($c=12,13,14$; $50$ zeros each) agree with ours within the rounding of the two or three printed digits (ratios between $0.9955$ and $1.0048$). With $N=100$ we reproduce $46$ of the $50$ errors listed in~\cite{Connes2026} to all six printed digits; the other four (zeros $44$, $45$, $46$, $48$) are exactly ten times larger there, which we take to be a misprint, since our values lie on the smooth trend of the neighbouring zeros and the printed ones do not.
+
+The values of~\cite{Groskin2026} at $N=100$, $13\le c\le67$, are smaller than ours by a factor $1.3$ to $1.5$ ($3.4$ at $c=14$). At $c=13$ our value at $N=100$ equals that of~\cite{Connes2026} to six digits, and the convergence table of~\cite{Groskin2026} in the truncation height of the quadrature is still rising towards it; we therefore attribute the factor to the truncated integral used there, but we did not run that code. For the sweep in $N$ at $c=100$ of~\cite{Groskin2026} we find $\lmin=2.44\e{-191}$, $6.58\e{-248}$, $1.74\e{-294}$, $3.88\e{-334}$ at $N=100,150,200,250$ (there: $1.22\e{-191}$, $6.42\e{-248}$, $4.87\e{-295}$, $2.08\e{-334}$, for the smallest positive even eigenvalue) and the same numbers of correct digits of the first zero where both are given ($242$ and $329$ at $N=150$ and $250$).
+
+For zeta, every matrix we computed is certified positive definite with a simple smallest eigenvalue and an even eigenvector: all cut-offs $2\le c\le100$ at $N=120$ and the runs with larger $N$ of Table~\ref{tab:N} that list errors. (The sweeps behind Table~\ref{tab:Nstar} enclose one eigenvalue of the even block, the one closest to zero, and do not prove that it is the smallest.) The negative eigenvalues reported in~\cite{Groskin2026} for a truncated quadrature do not occur with closed forms, as that author expected.
+
+\paragraph{Misprints.} Three displays of~\cite{CCM2025} between Eq.~(4.11) and Proposition~4.3 are not consistent with each other as printed: a correction term is printed with $1-e^{-x/2}$ where the derivation requires $e^{x/2}-1$; the printed closed form of the sum of two constants equals the required integral, not the printed one; and one definition counts the correction twice. The corrected displays, with numerical values, are in Appendix~\ref{app:ccm}. The corrected form is the one that reproduces the published table, so the computations of~\cite{CCM2025} are not affected.
+
+\section{Dependence on the matrix size}\label{sec:N}
+
+The smallest eigenvalue and the errors of the zeros are functions of both $c$ and $N$ (Table~\ref{tab:N}, Fig.~\ref{fig:N}). At fixed $c$ there are two regimes. Up to a size $N^*(c)$ the eigenvalue falls roughly geometrically in $N$; beyond it, it creeps down slowly (at $c=13$ by a factor $1.38$ from $N=120$ to $640$; at $c=67$ by a factor $2.25$ from $N=560$ to $960$), and we did not reach a value independent of $N$ at any cut-off. To make $N^*$ definite we swept $N$ at nine cut-offs, up to $N_{\max}$ between $12c$ and $53c$ (eigenvalue of the even block, computed in ball arithmetic at $448$ to $2816$ bits), and define
+\[
+  N^*(c)=\text{the smallest }N\text{ of the sweep such that }\lmin(c,N')\le2\,\lmin(c,N_{\max})\text{ for all }N'\ge N .
+\]
+The result is in Table~\ref{tab:Nstar}: $N^*$ is roughly $5c$ to $9c$ (the brackets span $4.3c$ to $9.5c$), and the ratio $N^*/c$ increases slowly with $c$. All the brackets are consistent, to within $7\%$, with the empirical rule
+\[
+  N^*(c)\approx2\,c\ln c ,
+\]
+that is, the largest frequency $2\pi N/L$ of the basis must reach about $4\pi c$. We have no derivation of this rule. It was read off from the sweeps at $c\le67$; the sweep at $c=100$, finished afterwards, is a test: the rule gives $921$ and the bracket found is $(900,950]$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rrcccc}
+\toprule
+$c$ & $N_{\max}$ & $\lmin(c,N_{\max})$ & $N^*$ & $N^*/c$ & $2c\ln c$ \\
+\midrule
+12 & 640 & $4.05\e{-54}$ & $(60,80]$ & $5.0$ to $6.7$ & 60 \\
+13 & 640 & $2.52\e{-59}$ & $(70,80]$ & $5.4$ to $6.2$ & 67 \\
+14 & 640 & $1.11\e{-64}$ & $(60,80]$ & $4.3$ to $5.7$ & 74 \\
+20 & 480 & $1.17\e{-96}$ & $(120,140]$ & $6.0$ to $7.0$ & 120 \\
+30 & 640 & $1.96\e{-150}$ & $(200,220]$ & $6.7$ to $7.3$ & 204 \\
+40 & 640 & $2.30\e{-204}$ & $(300,320]$ & $7.5$ to $8.0$ & 295 \\
+50 & 800 & $1.60\e{-258}$ & $(400,450]$ & $8.0$ to $9.0$ & 391 \\
+67 & 960 & $1.32\e{-350}$ & $(560,600]$ & $8.4$ to $9.0$ & 563 \\
+100 & 1200 & $7.76\e{-530}$ & $(900,950]$ & $9.0$ to $9.5$ & 921 \\
+\bottomrule
+\end{tabular}
+\caption{Zeta: size $N^*$ beyond which the smallest eigenvalue stays within a factor $2$ of its value at the largest size $N_{\max}$ computed. $N^*$ lies in the interval shown, whose ends are consecutive sizes of the sweep. Last column: the empirical rule $N^*\approx2c\ln c$.}
+\label{tab:Nstar}
+\end{table}
+
+Three consequences.
+
+\emph{The published values at $c\le14$ are converged in $N$ to within a factor $1.4$.} For $c=12$, $13$, $14$ the ratio $\lmin(c,120)/\lmin(c,640)$ is $1.27$, $1.38$ and $1.32$, and the errors of the zeros change by the same factor: at $c=13$ the first-zero error is $2.60\e{-55}$ at $N=100$, $2.44\e{-55}$ at $N=120$ and $1.77\e{-55}$ at $N=640$.
+
+\emph{Values quoted for large cut-offs at $N=100$ are limited by $N$.} At $c=67$ the first-zero error is $2.1\e{-168}$ at $N=100$, the setting of~\cite{Groskin2026} (where $1.5\e{-168}$ is reported), $3.2\e{-188}$ at $N=120$, and $3.3\e{-346}$ at $N=560$: the value at $N=100$ measures the matrix size, not the cut-off, and is $178$ orders of magnitude above what $c=67$ allows. That the result at large cut-off depends strongly on $N$ is visible in the sweep at $c=100$ of~\cite{Groskin2026}, which stops at $N=250$, far below $N^*$ (Table~\ref{tab:Nstar}): at $c=100$ we find $\lmin=3.88\e{-334}$ at $N=250$ and $7.76\e{-530}$ at $N=1200$.
+
+\emph{The value at $c=67$, $N=560$ is at the edge of the converged regime, not inside it.} There $\lmin$ still falls by a factor $1.7$ between $N=540$ and $N=560$; beyond that the slow regime takes over ($2.98$, $2.30$, $1.94$, $1.66$, $1.50$, $1.32\e{-350}$ at $N=560$, $600$, $640$, $720$, $800$, $960$). The value at $N=560$ is a factor $2.25$ above the value at $N=960$, which itself still decreases by $14\%$ from $N=800$; the certified first-zero error falls with it, from $3.3\e{-346}$ at $N=560$ to $2.2\e{-346}$ at $N=640$.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{rrccc}
+\toprule
+$c$ & $N$ & $\lmin$ & error of zero 1 & error of zero 50 \\
+\midrule
+13 & 60 & $1.01\e{-58}$ & $7.1\e{-55}$ & $1.6\e{-2}$ \\
+13 & 120 & $3.48\e{-59}$ & $2.4\e{-55}$ & $2.0\e{-3}$ \\
+13 & 640 & $2.52\e{-59}$ & $1.8\e{-55}$ & $1.7\e{-3}$ \\
+30 & 120 & $2.19\e{-135}$ & $2.2\e{-131}$ & $1.9\e{-58}$ \\
+30 & 480 & $2.10\e{-150}$ & $2.0\e{-146}$ & $3.0\e{-76}$ \\
+67 & 100 & $1.14\e{-172}$ & $2.1\e{-168}$ & $3.9\e{-52}$ \\
+67 & 120 & $2.00\e{-192}$ & $3.2\e{-188}$ & $7.0\e{-89}$ \\
+67 & 540 & $5.09\e{-350}$ & $5.7\e{-346}$ & $3.9\e{-269}$ \\
+67 & 560 & $2.98\e{-350}$ & $3.3\e{-346}$ & $2.3\e{-269}$ \\
+67 & 640 & $1.94\e{-350}$ & $2.2\e{-346}$ & $1.5\e{-269}$ \\
+67 & 960 & $1.32\e{-350}$ & & \\
+\bottomrule
+\end{tabular}
+\caption{Zeta: smallest eigenvalue and errors of the first and fiftieth zero at fixed cut-off for several matrix sizes. All rows with errors are certified runs (positive definite, simple even ground state, certified zeros); for the last row only the eigenvalue was computed.}
+\label{tab:N}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{exp17/fig1_matrix_size.png}
+\caption{Zeta. (a) Decimal digits of the smallest eigenvalue lost at size $N$ relative to the largest size computed, against $N/c$. (b) Error of the first zero against the cut-off, at $N=120$ and at $N=\max(240,8c)$; the point at $c=67$ ($N=560$) is at the edge of the converged regime.}
+\label{fig:N}
+\end{figure}
+
+\paragraph{Slope at converged size.} Two rates are used in the literature and should be kept apart. (a) The decay of the smallest eigenvalue: at $N=N_{\max}$, $-\log_{10}\lmin$ is linear in $c$ from $c=12$ to $c=100$ with slope $5.41$ per unit of $c$ ($5.39$ for $c\le67$; largest deviation from the line: $0.6$ digits; the local slopes between consecutive cut-offs of Table~\ref{tab:Nstar} increase slowly: $5.21$, $5.36$, $5.33$, $5.38$, $5.39$, $5.42$, $5.42$, $5.43$). (b) The gain in the first zero: with $N=\max(240,8c)$, $-\log_{10}$ of the first-zero error is linear in $c$ with slope $5.36$ ($5.2$ to $5.4$ locally) from $2.9\e{-50}$ at $c=12$ to $3.6\e{-254}$ at $c=50$. The two rates agree because the first-zero error is close to $10^4\,\lmin$ throughout ($7.0\e3$ at $c=13$, $1.1\e4$ at $c=67$). An exponential decay of the smallest eigenvalue, linear in $c$, was already observed for $c\le9$ in~\cite[Section~2.5]{ConnesConsani2023}, and a decay law is stated in~\cite{Zhu2026}. For inputs of conductor $q$ the natural variable is $c/q$ (Section~\ref{sec:control}). The dependence on $c$ is smooth, with no jump when $c$ passes a prime, because a prime power $k$ enters with the factor $1-\ln k/L$.
+
+\section{Other inputs: Dirichlet $L$-functions and functions with zeros off the line}\label{sec:control}
+
+\subsection{Inputs}
+
+The construction of Section~\ref{sec:constr} was run on the following inputs.
+
+(i) The $L$-functions of the real primitive characters modulo $3$ and $4$ (odd: $a=1$) and modulo $5$ (even: $a=0$), with $c_L(k)=\chi(k)\Lambda(k)$. Under the generalised Riemann hypothesis their matrices are positive semi-definite for all $c$ and $N$, so these runs are consistency checks and cannot discriminate anything.
+
+(ii) The Davenport--Heilbronn function~\cite{DavenportHeilbronn1936,Titchmarsh1986}: the Dirichlet series with the period-$5$ coefficients $1,\kappa,-\kappa,-1,0$, $\kappa=(\sqrt{10-2\sqrt5}-2)/(\sqrt5-1)=0.28407904\ldots$. It is entire, satisfies the functional equation of an odd character modulo $5$ ($a=1$, $q=5$), has no Euler product, and has zeros off the critical line~\cite{Spira1994,BalanzarioSanchezOrtiz2007}. Its coefficients $c_L(k)$ do not vanish at composite $k$ (for example $c_L(6)=(1+\kappa^2)\ln6$) and were obtained by the recursion $a(n)\ln n=\sum_{d\mid n}c_L(d)a(n/d)$ in ball arithmetic.
+
+(iii) A one-parameter family at modulus $7$ with the same construction as (ii) (Section~\ref{sec:family}).
+
+(iv) Zeta with damaged arithmetic (Section~\ref{sec:damaged}).
+
+The positive control of the same conductor as (ii), the character modulo $5$, has the other parity: there is no real odd primitive character modulo $5$. The Davenport--Heilbronn function is a linear combination of $L(s,\chi)$ and $L(s,\bar\chi)$ for the complex odd character $\chi$ modulo $5$, and these two functions are the natural controls. We did not run them. For a complex character the coefficients $\chi(k)\Lambda(k)$ are complex and the zeros are not symmetric under $g\to-g$; the matrix is then complex Hermitian and does not commute with $V_n\mapsto V_{-n}$, so that the notions of even ground state and the real rational function of Section~\ref{sec:constr} do not apply, and our implementation is real throughout. The product $L(s,\chi)L(s,\bar\chi)$ has real coefficients but a gamma factor of degree two. The family (iii) is our answer to this gap: at modulus $7$ there is a real odd character, and it is a member of the family.
+
+For comparison we computed all zeros of the four functions (i), (ii) with $0<\mathrm{Im}\,\rho<790.3$, by sign changes on the critical line, a count by the argument principle in $80$ windows, and Newton iteration off the line: $621$, $657$ and $685$ zeros for the characters, all on the line, and for the Davenport--Heilbronn function $643$ zeros on the line and $21$ quadruples off it, the lowest at $0.80852+85.69935\,i$. The counts and the off-line zeros are numerical, not certified.
+
+\subsection{Small cut-offs: accuracy does not discriminate}
+
+For the Davenport--Heilbronn function the smallest eigenvalue is certified positive and simple, with an even eigenvector, at every cut-off tested up to $30.5$, and the zeros of $\hat\xi$ are certified real and approximate the zeros on the line with an accuracy comparable to that for a genuine $L$-function of the same conductor (Table~\ref{tab:control}). At $c=30$, $N=240$: $\lmin=8.9\e{-29}$ and first zero to $1.8\e{-27}$; for the character modulo $5$: $1.0\e{-30}$ and $2.4\e{-28}$. For all five inputs $\lmin$ falls at nearly the same rate: between $c=13$ and $c=30$ at $N=240$, $-\log_{10}\lmin$ grows by $5.35$ (zeta), $5.35$, $5.30$, $5.38$ (characters modulo $3,4,5$) and $5.28$ (Davenport--Heilbronn) per unit of $c/q$. Zeros are resolved, in the sense of Section~\ref{sec:constr}, up to a height of roughly $10\,c/q$.
+
+This is partly expected. The reality of the zeros of $\hat\xi$ follows from the hypothesis ``simple with even eigenvector'' alone~\cite{CCM2025,ConnesVanSuijlekom2025} and uses no arithmetic. And by \eqref{eq:zeroside} a ground state of short support, whose transform is negligible at large heights, involves mainly the low zeros, where the Davenport--Heilbronn function has none off the line.
+
+\paragraph{The character modulo $3$ in~\cite{Groskin2026}.} For this character~\cite{Groskin2026} reports, with a truncated archimedean integral, negative eigenvalues at $c=23$ and $c=29$ with first-zero errors $2.0\e{-23}$ and $5.4\e{-18}$, and suspects a numerical origin. With closed forms the matrix is certified positive definite with a simple even ground state at both cut-offs, and the first-zero errors are $1.17\e{-34}$ and $2.58\e{-45}$ at $N=100$, and $1.02\e{-34}$ and $2.09\e{-45}$ at $N=240$. (The value of $N$ behind that table is not stated unambiguously; with $N=50$ we find $1.71\e{-34}$ and $7.54\e{-44}$.) At $c=13$ the two computations agree to within a factor $1.5$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrccc}
+\toprule
+input & $c$ & $\lmin$ & error of zero 1 & zeros resolved \\
+\midrule
+zeta & 13 & $2.8\e{-59}$ & $2.0\e{-55}$ & 47 \\
+character mod 3 & 30 & $5.7\e{-50}$ & $3.0\e{-47}$ & $\ge50$ \\
+character mod 3 & 100 & $1.2\e{-171}$ & $7.5\e{-169}$ & $\ge50$ \\
+character mod 5 & 30 & $1.0\e{-30}$ & $2.4\e{-28}$ & 28 \\
+character mod 5 & 150 & $2.7\e{-157}$ & $7.6\e{-155}$ & $\ge50$ \\
+Davenport--Heilbronn & 20 & $3.6\e{-18}$ & $6.7\e{-17}$ & 14 \\
+Davenport--Heilbronn & 30 & $8.9\e{-29}$ & $1.8\e{-27}$ & 28 \\
+Davenport--Heilbronn & 30.5 & $7.6\e{-30}$ & $1.5\e{-28}$ & 29 \\
+Davenport--Heilbronn & 30.75 & $-4.6\e{-30}$ & $9.3\e{-29}$ & 28 \\
+Davenport--Heilbronn & 34 & $-1.9\e{-18}$ & $1.8\e{-18}$ & 24 \\
+Davenport--Heilbronn & 40 & $-2.6\e{-2}$ & $1.1\e{-2}$ & 0 \\
+Davenport--Heilbronn & 200 & $-3.4$ & $9.9\e{-2}$ & 0 \\
+\bottomrule
+\end{tabular}
+\caption{All rows at $N=240$: certified smallest eigenvalue, distance from the first zero on the line to the nearest zero given by the lowest even eigenvector, and number of consecutive zeros matched to $10^{-3}$ (at most $50$ were compared). The rows at $c\ge100$ are not converged in $N$, see Section~\ref{sec:largec}.}
+\label{tab:control}
+\end{table}
+
+\subsection{The cut-off of the sign change}\label{sec:cstar}
+
+At $N=240$ the matrix of the Davenport--Heilbronn function is positive definite at $c=30.5$ ($\lmin=7.6\e{-30}$) and has a negative eigenvalue at $c=30.75$ ($-4.6\e{-30}$). This bracket is a statement about $N=240$. Since $\lmin(c,N)$ decreases with $N$, the true threshold $c^*$ is at most $30.75$, but it could be lower. We therefore followed the even eigenvalue closest to zero in $N$ (Table~\ref{tab:cstar}, Fig.~\ref{fig:cstar}).
+
+\emph{Certified statements.} At $N=1920$ (matrix size $3841$) the matrix is positive definite at $c=30.5$ (even block: $\lmin=4.12\e{-30}$; odd block: $2.4\e{-25}$) and at $c=30.57$ (even block: $\lmin=1.03\e{-31}$; odd block: $2.1\e{-25}$), and has a negative eigenvalue at $c=30.57218$ (precisely, at $c=1001789/32768=30.572174\ldots$). Hence
+\[
+  c^*\le30.57218 .
+\]
+For each $N$ the cut-off $c^*(N)$ at which the even eigenvalue closest to zero changes sign was bracketed to $10^{-4}$ by certified signs; it decreases from $30.989$ at $N=60$ to $30.5721$ at $N=1920$.
+
+\emph{Extrapolation.} We have no proof of positivity at any $c$ for all $N$; what follows is an extrapolation in $N$ and is labelled as such. For $N\ge400$ the eigenvalue at fixed $c$ is described by $\lmin(N)=\lambda_\infty+aN^{-p}$ with $p$ between $2.0$ and $2.2$ (fits on the windows $N\ge400,560,720,800$, with $p$ free or fixed to $2$). The fitted limits are $\lambda_\infty=(7.69\text{ to }7.70)\e{-29}$ at $c=30$ and $\lambda_\infty=(4.04\text{ to }4.07)\e{-30}$ at $c=30.5$ and $\lambda_\infty=(0.5\text{ to }0.6)\e{-31}$ at $c=30.57$, all positive; at $c=30.5$ the value at $N=1920$ is within $2\%$ of the limit. The same extrapolation applied to $c^*(N)$, whose last two steps are $0.0122$ (from $N=480$ to $960$) and $0.0028$ (from $960$ to $1920$), gives
+\[
+  c^*\approx30.571\qquad(\text{extrapolated; range of the fits }30.5694\text{ to }30.5719).
+\]
+\emph{Test of the extrapolation.} After these fits were made we computed the eigenvalue at $N=2880$ (matrix size $5761$; no certificate) at $c=30$, $30.5$, $30.57$ and $30.572$: $+7.7017\e{-29}$, $+4.088\e{-30}$, $+7.82\e{-32}$ and $-1.83\e{-32}$. The law $\lmin=\lambda_\infty+aN^{-p}$ through $N=960$ and $1920$ had predicted $+7.7019\e{-29}$ ($p=2$) or $+7.7032\e{-29}$ ($p=2.2$) at $c=30$, $+4.087\e{-30}$ or $+4.090\e{-30}$ at $c=30.5$, and $+7.76\e{-32}$ or $+8.04\e{-32}$ at $c=30.57$. Linear interpolation between the two values gives $c^*(2880)=30.57162$; the law $c^*(N)=c^*+aN^{-2}$ through $N=960$ and $1920$ had predicted $30.57163$ (and $30.57145$, $30.57177$ with the exponents $1.5$ and $2.5$). With the point at $N=2880$ included, the exponent $2$ gives $c^*=30.5712$ and the exponents $1.5$ and $2.5$ give $30.5710$ and $30.5713$.
+
+We conclude that the form of the Davenport--Heilbronn function is positive semi-definite on $[c^{-1/2},c^{1/2}]$ up to $c^*=30.571$, with an uncertainty of about $0.0005$ that comes from the extrapolation, and not positive beyond; the upper bound $30.57218$ is rigorous, the lower bound is not. In the logarithmic length $L=\ln c$ used in~\cite{Caceres2026} the sign change is at $L=3.420$. The statement there that the form stays positive up to $L\approx3.6$ and is $-0.73$ at $L=4$ is consistent with ours at the level of double precision: we find $\lmin=-5\e{-9}$ at $c=36$ ($L=3.58$), $-0.50$ at $c=50$ and $-0.77$ at $c=55$ ($L=4.007$). The window of~\cite{Durmagambetov2026a}, half-length $1.82$, corresponds to $c=e^{3.64}=38.1$, where our matrix is negative as well.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rccccc}
+\toprule
+$N$ & $c=30$ & $c=30.25$ & $c=30.5$ & $c=30.75$ & $c^*(N)$ \\
+\midrule
+60 & $+137.50$ & & $+24.57$ & $+6.71$ & $30.9894$ \\
+120 & $+96.28$ & $+41.14$ & $+9.80$ & $-3.48$ & $30.6528$ \\
+240 & $+88.53$ & $+36.78$ & $+7.62$ & $-4.56$ & $30.6194$ \\
+480 & $+80.22$ & $+32.03$ & $+5.11$ & $-5.25$ & $30.5871$ \\
+960 & $+77.71$ & $+30.48$ & $+4.30$ & $-5.50$ & $30.5749$ \\
+1920 & $+77.13$ & $+30.12$ & $+4.12$ & $-5.55$ & $30.5721$ \\
+2880 & $+77.02$ & & $+4.09$ & & $30.5716$ \\
+\midrule
+$\infty$ & $+76.9$ & $+30.0$ & $+4.06$ & $-5.57$ & $30.571$ \\
+\bottomrule
+\end{tabular}
+\caption{Davenport--Heilbronn function: even eigenvalue closest to zero, in units of $10^{-30}$, against the matrix parameter $N$, and the cut-off $c^*(N)$ at which it changes sign. Signs are certified up to $N=1920$, where positive definiteness of both blocks is certified at $c=30$, $30.25$, $30.5$ and $30.57$. The row $N=2880$ is not certified and its $c^*$ is a linear interpolation. The last row is an extrapolation from $N\le1920$ (see text).}
+\label{tab:cstar}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{exp17/fig2_dh_sign_change.png}
+\caption{Davenport--Heilbronn function near the sign change. (a) Smallest even eigenvalue against $N$ at three cut-offs. (b) Cut-off at which the eigenvalue changes sign at fixed $N\ge240$ (smaller $N$: Table~\ref{tab:cstar}); the bar at $N=\infty$ is the range of the fits. Open symbols: extrapolation to $N=\infty$ from $N\le1920$; diamond: $N=2880$, computed afterwards.}
+\label{fig:cstar}
+\end{figure}
+
+\subsection{Which zeros cause the sign change}\label{sec:zerobyzero}
+
+At $c=30.75$ the ground state resolves the zeros on the line up to height $62$ only, and the first off-line quadruple is at height $85.7$. To see whether this quadruple is nevertheless the cause of the negative eigenvalue we evaluated the zero side \eqref{eq:zeroside} for the lowest even eigenvector $\xi$ at $N=240$, zero by zero (Table~\ref{tab:decomp}, Fig.~\ref{fig:decomp}): the $643$ pairs on the line contribute $2\hat\xi(\gamma)^2$ each, the $21$ quadruples contribute \eqref{eq:quad}, and the remainder $\lmin$ minus these sums is attributed to the zeros above height $790.3$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rccccc}
+\toprule
+$c$ & $\lmin=\langle\xi,\tau\xi\rangle$ & zeros on the line & quadruples off the line & of which the first & zeros above $790.3$ \\
+\midrule
+30 & $+8.85\e{-29}$ & $1.165\e{-28}$ & $-3.75\e{-29}$ & $-3.47\e{-29}$ & $9.5\e{-30}$ \\
+30.5 & $+7.62\e{-30}$ & $1.344\e{-28}$ & $-1.296\e{-28}$ & $-1.283\e{-28}$ & $2.8\e{-30}$ \\
+30.75 & $-4.56\e{-30}$ & $1.179\e{-28}$ & $-1.232\e{-28}$ & $-1.224\e{-28}$ & $7.6\e{-31}$ \\
+31 & $-7.82\e{-30}$ & $9.85\e{-29}$ & $-1.065\e{-28}$ & $-1.061\e{-28}$ & $1.6\e{-31}$ \\
+32 & $-2.58\e{-24}$ & $3.549\e{-22}$ & $-3.609\e{-22}$ & $-3.589\e{-22}$ & $3.4\e{-24}$ \\
+32.5 & $-1.90\e{-23}$ & $2.953\e{-22}$ & $-3.144\e{-22}$ & $-3.135\e{-22}$ & $9.2\e{-26}$ \\
+33.5 & $-7.44\e{-19}$ & $4.886\e{-17}$ & $-4.988\e{-17}$ & $-4.976\e{-17}$ & $2.7\e{-19}$ \\
+34 & $-1.92\e{-18}$ & $5.285\e{-17}$ & $-5.477\e{-17}$ & $-5.469\e{-17}$ & $1.5\e{-21}$ \\
+\bottomrule
+\end{tabular}
+\caption{Davenport--Heilbronn function, $N=240$: the quadratic form on the lowest even eigenvector, split by \eqref{eq:zeroside} into the contributions of the $643$ zero pairs on the line and the $21$ quadruples off the line below height $790.3$, and the remainder. The last column agrees to $0.2\%$ with the contribution of the zeros above $790.3$ predicted from their mean density.}
+\label{tab:decomp}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{exp17/fig3_zero_by_zero.png}
+\caption{Davenport--Heilbronn function at $c=30.75$, $N=240$. (a) Contribution of each zero below height $200$ to the quadratic form on the lowest even eigenvector (logarithmic scale; the contributions of the quadruples are negative), and $2|\hat\xi(t)|^2$ on the critical line. Dotted line: height up to which zeros are resolved to $10^{-3}$; dashed line: height of the first off-line quadruple. (b) Partial sums of the contributions, in units of $10^{-30}$.}
+\label{fig:decomp}
+\end{figure}
+
+Three things can be read off.
+
+\emph{The split is complete.} The remainder is positive and agrees with an independent estimate of the zeros above $790.3$ (the integral of $2\hat\xi(t)^2$ against the mean density of zeros) to between $0.01\%$ and $0.2\%$ at all eight cut-offs. At $c=30.75$ the zero side therefore reproduces $\lmin$ to about $10^{-33}$, three orders of magnitude below $\lmin$ itself. This is a far sharper test of the matrix and of the list of zeros than the entrywise check of Section~\ref{sec:status}.
+
+\emph{The first quadruple alone causes the sign change.} At $c=30.75$ the zeros on the line contribute $+1.179\e{-28}$, almost all of it from the heights between $62$ and $115$ (the largest single terms, $1.2$ to $1.6\e{-29}$ each, come from zeros $41$ to $47$ at heights $80$ to $92$); the first quadruple contributes $-1.224\e{-28}$, and all other quadruples together $-0.008\e{-28}$. Here $\hat\xi(g)$ has real part $3.3\e{-16}$ and imaginary part $5.5\e{-15}$ at $g=85.699-0.3085\,i$, so that \eqref{eq:quad} is negative. Without the first quadruple the quadratic form on $\xi$ would be $+1.18\e{-28}$. This is not only a statement about one vector: we subtracted from $\tau$ the rank-four term of the first $k$ quadruples and counted negative eigenvalues with certificate (ii) (Table~\ref{tab:remove}). For every cut-off tested from $30.75$ to $38$, removing the first quadruple alone makes both blocks positive definite, and so does moving it onto the critical line (replacing its term by that of two zero pairs at the same height). At larger cut-offs the correspondence between negative eigenvalues and quadruples is no longer one to one: at $c=60$ the count $2+2$ does not change until four quadruples are removed. The positive sign at $c\le c^*$ is not the absence of the quadruple: at $c=30$ it already contributes $-3.5\e{-29}$, against $+1.17\e{-28}$ from the zeros on the line.
+
+\emph{Two detectors of very different sensitivity.} ``Resolved'' means that a zero of $\hat\xi$ lies within $10^{-3}$ of a zero of the function, and at $c=30.75$ this stops at height $62$. The sign of $\lmin$ reacts to contributions of size $10^{-30}$. At height $85.7$ the transform $\hat\xi$ is of size $10^{-15}$, small enough that no zero is located there and large enough that its square decides the sign. That the matrix ``becomes indefinite before the responsible zero is resolved'' is therefore true but less surprising than it sounds: the two statements use thresholds that differ by $27$ orders of magnitude.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rcccccc}
+\toprule
+ & & \multicolumn{4}{c}{first $k$ quadruples removed} & first quadruple \\
+$c$ & $\tau$ & $k=1$ & $k=2$ & $k=4$ & $k=5$ & moved onto the line \\
+\midrule
+30.5 & $0+0$ & & & & & $0+0$ \\
+30.75, 31 & $1+0$ & $0+0$ & & & & $0+0$ \\
+31.5 to 38 & $1+1$ & $0+0$ & & & & $0+0$ \\
+40 & $1+1$ & $1+0$ & $0+0$ & & & $0+0$ \\
+42 & $1+1$ & $1+1$ & $0+0$ & & & $1+0$ \\
+46 to 55 & $2+2$ & $1+1$ & $0+0$ & & & $1+1$ \\
+60 & $2+2$ & $2+2$ & $2+2$ & $1+1$ & $0+0$ & $1+1$ \\
+70 & $5+5$ & $4+4$ & $3+3$ & $1+1$ & $0+0$ & $4+4$ \\
+100 & $6+6$ & $5+5$ & $4+4$ & $2+2$ & $1+1$ & $5+5$ \\
+\bottomrule
+\end{tabular}
+\caption{Davenport--Heilbronn function, $N=240$: certified numbers of negative eigenvalues (even block $+$ odd block) of $\tau$, of $\tau$ minus the contribution \eqref{eq:quad} of the first $k$ off-line quadruples, and of $\tau$ with the first quadruple replaced by two zero pairs on the line at the same height. Cut-offs tested in the ranges: $31.5,32,33,34,35,36,38$ and $46,48,50,55$. At $c=44$ the counts are $2+1$, $1+1$, $0+0$ and $1+1$; at $c=80$ they equal those at $c=100$; at $c=100$ six quadruples must be removed to reach $0+0$.}
+\label{tab:remove}
+\end{table}
+
+\subsection{Larger cut-offs and their dependence on $N$}\label{sec:largec}
+
+The runs at the largest cut-offs of Table~\ref{tab:control} were made at $N=240$. For several of them this is below the size needed for convergence, and we repeated them at other sizes (Table~\ref{tab:largec}).
+
+\emph{Characters.} Positive definiteness with a simple even ground state is certified at every cut-off and size of Table~\ref{tab:largec}. The values of $\lmin$ at $N=240$ are converged to within a factor $2$ for the characters modulo $4$ and $5$ at $c=100$, and are not converged for the character modulo $3$ at $c=100$, where $\lmin$ falls from $1.18\e{-171}$ at $N=240$ to $2.48\e{-176}$ at $N=480$, and for the character modulo $5$ at $c=150$, where it falls from $2.69\e{-157}$ to $4.80\e{-161}$. From $N=480$ to $N=960$ both change by a factor $1.3$ only. The first-zero errors of these two rows of Table~\ref{tab:control} are therefore limited by $N$, as for zeta at $c=67$, $N=100$. The pattern is that of zeta with $c/q$ in place of $c$: in all cases of Table~\ref{tab:largec} the sizes below $2(c/q)\ln c$ are far from converged and the sizes above it are within a factor $2$ of the value at the largest size. This is an observation on six cases, not a rule we can derive. The same holds for the certificate of positivity: it is proved for the sizes listed and, by nesting, for all smaller ones.
+
+\emph{Davenport--Heilbronn function.} Since the bases are nested, the number of negative eigenvalues cannot decrease when $N$ grows, and it does grow (Table~\ref{tab:largec}): at $c=200$ there are $2+2$ negative eigenvalues (even block $+$ odd block) at $N=120$, $5+5$ at $N=240$, $13+13$ at $N=480$ and $19+19$ at $N=960$; at $c=100$ the count is $7+7$ from $N=400$ to $N=960$. The counts in Table~\ref{tab:remove} and below are thus counts at $N=240$ and lower bounds for larger $N$. Two statements do not depend on $N$ in this way: a certified negative eigenvalue at one size persists at all larger sizes, and a certified positive definite matrix at one size implies positive definiteness at all smaller sizes. The converse of the second does not hold: positivity on a subspace says nothing about a larger one. The family of Section~\ref{sec:family} contains an example: for one of its members no negative eigenvalue exists up to $c=156$ at $N=120$, and one is certified at $c=136.3$ at $N=240$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lrrcccc}
+\toprule
+input & $c$ & $2(c/q)\ln c$ & $N=120$ & $N=240$ & $N=480$ & $N=960$ \\
+\midrule
+\multicolumn{7}{l}{\emph{real characters: smallest eigenvalue (certified positive definite)}}\\
+mod 3 & 60 & 164 & $1.15\e{-99}$ & $4.49\e{-104}$ & $3.44\e{-104}$ & \\
+mod 3 & 100 & 307 & $4.51\e{-134}$ & $1.18\e{-171}$ & $2.48\e{-176}$ & $1.88\e{-176}$ \\
+mod 4 & 100 & 230 & $5.34\e{-113}$ & $4.79\e{-131}$ & $2.77\e{-131}$ & \\
+mod 5 & 60 & 98 & $5.93\e{-63}$ & $3.79\e{-63}$ & $3.25\e{-63}$ & \\
+mod 5 & 100 & 184 & $4.92\e{-99}$ & $1.66\e{-106}$ & $1.13\e{-106}$ & \\
+mod 5 & 150 & 301 & $1.36\e{-123}$ & $2.69\e{-157}$ & $4.80\e{-161}$ & $3.62\e{-161}$ \\
+\midrule
+\multicolumn{7}{l}{\emph{Davenport--Heilbronn function (D--H): number of negative eigenvalues, even $+$ odd block (certified)}}\\
+D--H & 70 & 119 & $3+3$ & $5+5$ & & \\
+D--H & 80 & 140 & $3+3$ & $6+6$ & & \\
+D--H & 100 & 184 & $3+3$ & $6+6$ & $7+7$ & $7+7$ \\
+D--H & 150 & 301 & $2+2$ & $5+5$ & & \\
+D--H & 200 & 424 & $2+2$ & $5+5$ & $13+13$ & $19+19$ \\
+\bottomrule
+\end{tabular}
+\caption{Large cut-offs at several matrix sizes. Above: smallest eigenvalue for the real characters. Below: numbers of negative eigenvalues for the Davenport--Heilbronn function (at $c=100$, $N=400$: also $7+7$). Empty entries were not computed.}
+\label{tab:largec}
+\end{table}
+
+\paragraph{The eigenvector closest to zero.} When $\tau$ is indefinite the lowest eigenvector no longer gives zeros: for the Davenport--Heilbronn function the ground state is odd at some cut-offs ($31.5$, $33$, $36$, $44$, $50$, $55$ at $N=240$), the error of the first zero grows from $8.8\e{-25}$ at $c=32$ to $0.011$ at $c=40$, and from $c=40$ on no zero is matched. The information is still in the matrix. Take the even eigenvector whose eigenvalue is closest to zero. Just above the sign change this is still the (now slightly negative) lowest one: at $c=30.75$ it gives the first zero to $9.4\e{-29}$, whereas the eigenvector of the smallest positive even eigenvalue ($4.4\e{-22}$) gives it to $1.4\e{-22}$. At $c=200$, $N=240$, there are five negative eigenvalues in each block, the even eigenvalue closest to zero is $+3.4\e{-189}$, and the Fourier transform of its eigenvector has its first zero within $8.0\e{-188}$ of the first zero on the line and five pairs of certified non-real zeros that agree with the first five off-line zeros to $1.1\e{-137}$, $9.9\e{-120}$, $2.5\e{-88}$, $2.9\e{-83}$ and $1.9\e{-46}$; all $118$ zeros below height $185$ are matched one to one. The finite matrix thus encodes the zeros of its input to exponential accuracy whether or not they lie on the line. What requires positivity is the prescription ``take the minimum'' and the reality of the zeros.
+
+\subsection{A second family of controls at modulus $7$}\label{sec:family}
+
+The Davenport--Heilbronn function is a single example, and its positive control has the other parity. A companion experiment by the same author therefore ran the construction on a one-parameter family at modulus $7$, where a real odd primitive character $\chi_7$ (the Legendre symbol) exists. Let $\chi$ be a complex odd character modulo $7$ with root number $W(\chi)$, let $e^{2i\varphi}=\overline{W(\chi)}$, and
+\[
+  g(s)=\frac{e^{i\varphi}L(s,\chi)+e^{-i\varphi}L(s,\bar\chi)}{2\cos\varphi},\qquad
+  f_t(s)=\frac{L(s,\chi_7)+t\,g(s)}{1+t} .
+\]
+All $f_t$ have real coefficients with $a(1)=1$ and satisfy the functional equation of $L(s,\chi_7)$ ($a=1$, $q=7$); $f_0=L(s,\chi_7)$ is a genuine $L$-function, $f_\infty=g$ is the analogue of the Davenport--Heilbronn function at modulus $7$, and for $t\ne0$ there is no Euler product. The zeros of $f_t$ were located numerically (up to heights between $190$ and $2990$, depending on $t$), and for each $t$ the cut-off $c^*$ of the first negative eigenvalue was bracketed by certified signs at $N=120$, $240$ and in some cases $480$ or $720$. We summarise what bears on the present paper (Table~\ref{tab:family}).
+
+\emph{The positive control of the right parity.} For $t=0$ no negative eigenvalue was found up to $c=156$ at $N=120$ and up to $c=208.75$ at $N=240$, and the ground state is even and simple with real zeros at all cut-offs tested, as it must be under the generalised Riemann hypothesis.
+
+\emph{Loss of positivity.} For each of $39$ members, whose first off-line zero $\beta_1+i\gamma_1$ lies at a height between $5.5$ and $627$, a negative eigenvalue is certified at a cut-off $c^*$ between $2.7$ and $330$ (upper end of a bracket of relative width at most $10^{-3}$ at the size $N$ shown). The ratio $\gamma_1q/c^*$ lies between $7$ and $25$, and between $11$ and $15.3$ for $27$ of the $39$ members; for the Davenport--Heilbronn function it is $85.70\cdot5/30.571=14.0$. There is thus no single constant. Four of the $39$ have their first off-line zero above height $380$ and needed larger matrices: $c^*=210.50$ and $213.31$ for $t=-3/200$ and $-1/80$ ($\gamma_1=383.7$, $N=480$), and $c^*=285.25$ and $330.19$ for $t=1/5$ and $3/20$ ($\gamma_1=602.1$ and $627.5$, $N=720$, one size only). For these four no negative eigenvalue exists up to $c=208.75$ at $N=240$. For the members whose first off-line zero lies above height $770$, and for two members ($t=3/25$, $17/100$) that were not run beyond $N=240$, no negative eigenvalue was found up to $c=156$ ($N=120$) and $208.75$ ($N=240$); this is not a statement of positivity: by the ratio above the sign change is expected at cut-offs from about $350$ upwards, where $N=240$ is far below the size $2(c/q)\ln c$ of Section~\ref{sec:largec}. At fixed $N$ no positive definite matrix was found at a cut-off above a negative one.
+
+\emph{Which zero is responsible.} The decomposition of Section~\ref{sec:zerobyzero}, applied to the eigenvector of the negative eigenvalue just above $c^*$, attributes it to one off-line quadruple in every case examined ($44$ functions: $35$ members of this family, eight members of the analogous families at moduli $11$ and $13$, and the Davenport--Heilbronn function). In $38$ of the $44$ this is the lowest off-line zero; in six it is a higher one that lies further from the line (for instance, for $t=31/100$ the first off-line zero is $0.532+230.5i$ and the responsible one is $0.672+249.7i$). None of the members of Table~\ref{tab:family} is among the six. The height of the first off-line zero is therefore not the right variable in general.
+
+\emph{Dependence on $N$.} The brackets move down with $N$ as in Table~\ref{tab:cstar}, by less than $0.3\%$ between $N=120$ and $N=240$ wherever both exist, with three exceptions at $c^*>120$: for $t=1/4$, $3/10$ and $31/100$ there is no negative eigenvalue up to $c=156$ at $N=120$, while $c^*=136.27$, $127.47$ and $126.75$ at $N=240$ and $135.91$, $127.14$ and $126.38$ at $N=480$. Here $2(c/q)\ln c\approx190$, so that $N=120$ is below the size needed (Section~\ref{sec:largec}).
+
+\emph{How far off the line.} The sign change occurs later when the off-line zero is closer to the line, but only slowly. In a second set of runs one pair of zeros of $L(s,\chi_7)$ near height $51.14$ was replaced by the quadruple $\tfrac12\pm\delta\pm i\gamma$ in the zero side of the matrix: $c^*/q$ is $3.73$, $4.12$, $4.79$, $5.33$ and $6.75$ for $\delta=0.3$, $0.1$, $10^{-2}$, $10^{-3}$ and $10^{-6}$ ($N=120$). A displacement of $10^{-6}$ is detected at a cut-off less than twice the one needed for a displacement of $0.3$. The same holds at heights $113.1$ and $249.8$, and the family itself follows the dependence fitted to these designed cases (measured over predicted $c^*$ between $0.87$ and $1.02$ for the $25$ members whose responsible zero has $\delta\le0.2$). Two consequences: positivity is not always lost before the off-line zero is visible in the spectrum (with $\delta=10^{-3}$ at height $51.14$ the matrix is still positive definite at $c=37.1$, where its ground state already matches $27$ zeros up to height $57$), and just below $c^*$ a member of the family cannot be told from a genuine $L$-function by the sign of the smallest eigenvalue (for $t=1$ at $0.995\,c^*$ it is $+1.25\e{-38}$).
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rcccrcc}
+\toprule
+$t$ & $\beta_1$ & $\gamma_1$ & $c^*$ & $N$ & block & $\gamma_1q/c^*$ \\
+\midrule
+$0$ & \multicolumn{2}{c}{none below $2990$} & none up to $208.75$ & 240 & & \\
+$1/10$ & $0.549$ & $771.8$ & none up to $208.75$ & 240 & & \\
+$1/4$ & $0.599$ & $249.69$ & $135.91$ & 480 & even & $12.9$ \\
+$1/2$ & $0.653$ & $112.96$ & $60.09$ & 240 & even & $13.2$ \\
+$1$ & $0.738$ & $112.90$ & $53.75$ & 240 & even & $14.7$ \\
+$2$ & $0.594$ & $31.59$ & $18.30$ & 240 & even & $12.1$ \\
+$\infty$ & $1.036$ & $31.58$ & $13.01$ & 240 & odd & $17.0$ \\
+$-3$ & $0.936$ & $8.91$ & $4.10$ & 240 & even & $15.2$ \\
+$-3/5$ & $1.566$ & $5.48$ & $2.68$ & 240 & even & $14.3$ \\
+$-1/10$ & $0.885$ & $51.14$ & $24.96$ & 240 & even & $14.3$ \\
+$-1/50$ & $0.586$ & $51.14$ & $29.18$ & 240 & even & $12.3$ \\
+$-1/100$ & $0.517$ & $984.2$ & none up to $208.75$ & 240 & & \\
+\bottomrule
+\end{tabular}
+\caption{The family $f_t$ at modulus $7$ (twelve of $53$ members; $c^*$ is certified for $39$): first zero off the critical line, upper end $c^*$ of the certified bracket of the first negative eigenvalue at the size $N$ shown, parity block in which it occurs, and the ratio $\gamma_1q/c^*$. Zeros are numerical; signs are certified.}
+\label{tab:family}
+\end{table}
+
+\subsection{Zeta with damaged arithmetic}\label{sec:damaged}
+
+Every modification of the prime side of zeta that we tried makes the matrix indefinite, in proportion to its size: with all weights $\ln p$ multiplied by $1+10^{-10}$ at $c=13$ the smallest eigenvalue is $-2.6\e{-10}$ and the first zero is off by $1.4\e{-10}$; with the factor $1.01$, $-0.030$ and $8.4\e{-3}$; with the prime $2$ removed, $-0.56$; with $7$ replaced by $6$, $-0.77$ (all at $N=240$; Section~\ref{sec:sens} gives the thresholds). One case is instructive. When only the largest prime below the cut-off is removed ($11$ at $c=13$, $19$ at $c=20$, $29$ at $c=30$), the ground state is destroyed ($\lmin=-0.55$, $-0.31$, $-0.26$), but another even eigenvector still gives the first zero of zeta to $4\e{-33}$, $1.5\e{-83}$ and $3.7\e{-137}$. A possible reading, which we did not test further: on test functions too short to reach $\ln p$ the damaged form coincides with the form of zeta at a smaller cut-off, and the hierarchy of Section~\ref{sec:sens} shows that the ground state is almost blind to the largest prime.
+
+\section{Sensitivity of the smallest eigenvalue to the prime weights}\label{sec:sens}
+
+The matrix of zeta has a smallest eigenvalue of order $10^{-59}$ at $c=13$. Any error in its entries larger than that can make it indefinite. That positivity is in this sense a sharp test of the arithmetic was shown in~\cite[Section~2.3]{ConnesConsani2023} for the prime $2$ at $c=3$, and~\cite{Durmagambetov2026b} gives certified bounds for the weight of each prime power on windows up to $c=e^{3.64}$. This section is an independent confirmation in the setting of~\cite{CCM2025}, with three additions: the first-order law with the share $s_p$ of each prime, the effect on the zeros, and a control with perturbations that are not arithmetic.
+
+\begin{proposition}\label{prop:first}
+Let $\tau$ be a real symmetric matrix with eigenvalues $0<\lmin<\lambda_2\le\dots$ and unit eigenvector $\xi$ for $\lmin$, let $D$ be real symmetric, $s_D=\langle\xi,D\xi\rangle\ne0$ and $d=\|D\xi-s_D\xi\|$. Let $\epsilon$ have the sign opposite to $s_D$.
+\begin{enumerate}
+\item[(a)] If $|\epsilon|>\lmin/|s_D|$, then $\tau+\epsilon D$ has a negative eigenvalue.
+\item[(b)] If $\lambda_2>\lmin\|D\|/|s_D|$ and $|\epsilon|<(1-\eta)\,\lmin/|s_D|$ with $\eta=\lmin d^2\big/\bigl(s_D^2(\lambda_2-\lmin\|D\|/|s_D|)\bigr)$, then $\tau+\epsilon D$ is positive definite.
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+(a) The Rayleigh quotient of $\xi$ is $\lmin+\epsilon s_D<0$. (b) Write a unit vector as $a\xi+by$ with $y\perp\xi$, $\|y\|=1$. Then $\langle x,(\tau+\epsilon D)x\rangle\ge a^2A-2|ab||\epsilon|d+b^2B$ with $A=\lmin-|\epsilon||s_D|$ and $B=\lambda_2-|\epsilon|\|D\|$, since $|\langle\xi,Dy\rangle|\le d$. This is positive for all $(a,b)\ne0$ if $A>0$, $B>0$ and $AB>\epsilon^2d^2$, which the assumptions imply: $A>\eta\lmin$, $B>\lambda_2-\lmin\|D\|/|s_D|$ and $\epsilon^2d^2<\lmin^2d^2/s_D^2$.
+\end{proof}
+
+So the threshold of indefiniteness in the direction $D$ is $\lmin/|s_D|$ up to the relative correction $\eta$, on the side where $\epsilon s_D<0$; on the other side the ground state moves up and positivity is lost only when another eigenvalue reaches zero. If $D$ commutes with the reflection $V_n\mapsto V_{-n}$, the proposition applies to the even block alone, with $\lambda_2$ its second eigenvalue. The proposition is first-order perturbation theory; the content of this section is the numbers.
+
+\paragraph{Prime weights.} We replaced the weight $\ln p$ of all powers of one prime $p$ by $(1+\epsilon)\ln p$, that is $\tau\to\tau-\epsilon W_p$ with $W_p=\sum_m\ln p\,p^{-m/2}\Omega(m\ln p)$, and located the smallest $|\epsilon|$ of each sign for which the matrix has a negative eigenvalue, by bisection on certified numbers of negative pivots (resolution $0.1\%$). Only the weight is changed here, not the position $\ln p$ of the term; the position is treated below. Table~\ref{tab:sens} gives the thresholds for $\epsilon>0$. They agree with $\lmin/s_p$, $s_p=\langle\xi,W_p\xi\rangle$, to the resolution of the bisection, except for the largest primes below the cut-off, where $\epsilon$ is no longer small ($6.77\e{-25}$ against $7.03\e{-25}$ for $p=11$ at $c=13$; $6.82\e{-22}$ against $8.20\e{-22}$ for $p=19$ at $c=20$). At $c=13$ ($N=80$, $\lmin=4.483\e{-59}$): $s_2=0.0608$, $s_3=5.58\e{-4}$, $s_5=2.39\e{-9}$, $s_7=5.82\e{-16}$, $s_{11}=6.38\e{-35}$. On the ground state the prime $2$ carries $99.1\%$ of the prime side of the form and the largest prime below the cut-off a fraction $10^{-33}$. The thresholds are one-sided: for $\epsilon<0$ the even ground state moves up and the matrix becomes indefinite only when an odd eigenvalue crosses zero, at $1.23\e{-54}$ for $p=2$ ($1670$ times later), $3.14\e{-53}$ for $3$, $1.60\e{-48}$ for $5$, $2.36\e{-42}$ for $7$ and $3.64\e{-24}$ for $11$. In words: at $c=13$ positivity excludes a weight of the prime $2$ that is too large by a relative $7.4\e{-58}$ or too small by $1.2\e{-54}$. All thresholds scale with $\lmin$ and therefore depend on $N$: with $N=160$, $\lmin=3.123\e{-59}$ and the threshold for $p=2$ is $5.14\e{-58}$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{rccc}
+\toprule
+prime $p$ & $c=8$, $N=60$ & $c=13$, $N=80$ & $c=20$, $N=120$ \\
+\midrule
+2 & $9.95\e{-32}$ & $7.38\e{-58}$ & $3.83\e{-95}$ \\
+3 & $1.67\e{-29}$ & $8.04\e{-56}$ & $3.42\e{-93}$ \\
+5 & $4.12\e{-23}$ & $1.87\e{-50}$ & $3.27\e{-88}$ \\
+7 & $5.62\e{-13}$ & $7.69\e{-44}$ & $1.98\e{-82}$ \\
+11 & & $6.77\e{-25}$ & $9.72\e{-69}$ \\
+13 & & & $1.49\e{-60}$ \\
+17 & & & $3.58\e{-39}$ \\
+19 & & & $6.82\e{-22}$ \\
+\midrule
+$\lmin$ & $5.21\e{-33}$ & $4.48\e{-59}$ & $2.50\e{-96}$ \\
+\bottomrule
+\end{tabular}
+\caption{Smallest relative increase $\epsilon>0$ of the weight $\ln p$ of all powers of one prime that gives the matrix of zeta a negative eigenvalue, and the smallest eigenvalue $\lmin$ of the unperturbed matrix. Bisection on certified signs, resolution $0.1\%$.}
+\label{tab:sens}
+\end{table}
+
+\paragraph{Are the primes special? A control.} The same search was run at $c=13$, $N=80$ for perturbations that have nothing to do with the primes (Table~\ref{tab:ctrl}, Fig.~\ref{fig:sens}): the archimedean term scaled by $1+\epsilon$; the pole term scaled by $1+\epsilon$; $\tau+\epsilon R$ for five random symmetric matrices $R$ with Gaussian entries, normalised to operator norm one; and, as a test of the method, $\tau+\epsilon\,\mathrm{Id}$, whose threshold must be $\lmin$ (found: $4.482\e{-59}$). The answer is no. The archimedean term and the pole term are pinned to $3.1\e{-59}$ and $3.0\e{-59}$, twenty-four times more sharply than the weight of the prime $2$; a random symmetric matrix of norm one makes the matrix indefinite at $\epsilon$ between $1.4\e{-57}$ and $6.8\e{-57}$, which is within a factor ten of the threshold for the prime $2$ (whose perturbation has norm $1.21$). In every case the threshold is $\lmin/|s_D|$. The sharpness is thus a property of a matrix with a tiny smallest eigenvalue, and any perturbation that is not nearly orthogonal to the ground state shows it. What is specific to the primes is the hierarchy of the $s_p$, which spans $33$ orders of magnitude at $c=13$ and makes positivity almost blind to the primes just below the cut-off. For the same reason a fictitious weight at a composite number is excluded only weakly if the number is large: adding $\epsilon\ln k\,k^{-1/2}\Omega(\ln k)$ is detected at $\epsilon=2.64\e{-47}$ for $k=6$, $8.66\e{-31}$ for $k=10$ and $3.72\e{-17}$ for $k=12$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{5pt}
+\begin{tabular}{lcccc}
+\toprule
+perturbation $D$ & $\|D\|$ & $s_D$ & threshold, $\epsilon s_D<0$ & threshold, $\epsilon s_D>0$ \\
+\midrule
+identity & $1$ & $1$ & $4.48\e{-59}$ & none \\
+pole term $P$ & $5.89$ & $1.51$ & $2.97\e{-59}$ & $1.14\e{-53}$ \\
+archimedean term $-A$ & $3.49$ & $-1.45$ & $3.09\e{-59}$ & $3.02\e{-50}$ \\
+position of the prime $2$ & $276$ & $0.520$ & $8.62\e{-59}$ & $2.92\e{-55}$ \\
+weight of the prime $2$, $-W_2$ & $1.21$ & $-0.0608$ & $7.38\e{-58}$ & $1.23\e{-54}$ \\
+weight of the prime $3$, $-W_3$ & $1.10$ & $-5.58\e{-4}$ & $8.04\e{-56}$ & $3.14\e{-53}$ \\
+random symmetric 1 & $1$ & $0.0270$ & $1.66\e{-57}$ & $3.5\e{-53}$ \\
+random symmetric 2 & $1$ & $-0.0149$ & $3.00\e{-57}$ & $1.4\e{-53}$ \\
+random symmetric 3 & $1$ & $0.0317$ & $1.42\e{-57}$ & $1.3\e{-46}$ \\
+random symmetric 4 & $1$ & $0.0066$ & $6.78\e{-57}$ & $1.1\e{-54}$ \\
+random symmetric 5 & $1$ & $-0.0101$ & $4.44\e{-57}$ & $2.2\e{-53}$ \\
+\bottomrule
+\end{tabular}
+\caption{Thresholds of indefiniteness of $\tau+\epsilon D$ for the matrix of zeta at $c=13$, $N=80$ ($\lmin=4.483\e{-59}$): smallest $|\epsilon|$ of each sign that gives a negative eigenvalue, operator norm of $D$ and $s_D=\langle\xi,D\xi\rangle$. In every row the threshold on the side $\epsilon s_D<0$ equals $\lmin/|s_D|$ to the three digits shown. For ``position of the prime $2$'', $D$ is the derivative of $\tau$ with respect to $\epsilon$ when $2$ is moved to $2(1+\epsilon)$.}
+\label{tab:ctrl}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\textwidth]{exp17/fig4_sensitivity_controls.png}
+\caption{Thresholds of indefiniteness at $c=13$, $N=80$, for perturbations of the matrix of zeta: the smallest $|\epsilon|$ that gives a negative eigenvalue, for both signs of $\epsilon$, and the first-order value $\lmin/|s_D|$. Gray: random symmetric matrices of norm one.}
+\label{fig:sens}
+\end{figure}
+
+\paragraph{Position of the prime $2$.} Following~\cite[Section~2.3]{ConnesConsani2023} we also moved the prime: the terms $\ln2\cdot2^{-m/2}\Omega(m\ln2)$ are replaced by $\ln2\cdot2^{-m/2}\Omega(m\ln(2(1+\epsilon)))$ (position only), or $2$ is replaced by $2(1+\epsilon)$ everywhere (weight, amplitude and position, as in~\cite{ConnesConsani2023}). At $c=13$, $N=80$ the matrix is indefinite for $\epsilon<-8.62\e{-59}$ and for $\epsilon>2.92\e{-55}$ in the first case, and for $\epsilon<-9.69\e{-59}$ and $\epsilon>3.77\e{-55}$ in the second. Positivity thus confines the position of the prime $2$ about nine times more tightly than its weight. In the setting of~\cite{ConnesConsani2023}, $c=3$, we find $\lmin=5.54\e{-8}$ and a negative eigenvalue for $\epsilon<-2.39\e{-7}$ and for $\epsilon>1.11\e{-5}$ ($N=240$; $-2.41\e{-7}$ and $1.17\e{-5}$ at $N=80$). The number $p$ that replaces $2$ must therefore lie between $2-4.8\e{-7}$ and $2+2.2\e{-5}$, consistent with, and sharper than, the statement of~\cite{ConnesConsani2023} that $p=1.9999$ and $p=2.0005$ are excluded.
+
+\paragraph{Comparison with~\cite{Durmagambetov2026b}.} The abstract of~\cite{Durmagambetov2026b} quotes, for a window of half-length $1.3$: a smallest eigenvalue between $5.0\e{-62}$ and $8.2\e{-62}$, the weight $\Lambda(n)n^{-1/2}$ at $n=2$ pinned from above to $6.6\e{-61}$, and the weight at $n=13$ only to $9.4\e{-12}$. If the half-length $1.3$ corresponds to $c=e^{2.6}=13.46$ in our notation, we find $\lmin=8.02\e{-62}$ at $N=240$ ($9.73\e{-62}$ at $N=120$), a first-order threshold of $6.4\e{-61}$ for the weight at $n=2$ in the same absolute units, and a certified threshold between $5.9\e{-12}$ and $1.15\e{-11}$ for $n=13$. The two computations agree; we could not compare further without the full text.
+
+\paragraph{Effect on the zeros.} While $|\epsilon|$ is of the order of the threshold, the first approximate zero moves linearly in $\epsilon$: by $134\,\epsilon$ for the weight of the prime $2$, $2.4\,\epsilon$ for $3$ and $1.4\e{-5}\epsilon$ for $5$. For larger $\epsilon$ the Fourier transform of the lowest even eigenvector acquires additional real zeros that correspond to no zero of zeta (for $p=2$: one at $4.88$ for $\epsilon=10^{-50}$; four below the first zero for $\epsilon=10^{-10}$), while the true zeros are still present with reduced accuracy: for $\epsilon=10^{-50}$ the errors of zeros $1$ to $3$ are $8.5\e{-50}$, $2.8\e{-47}$ and $1.2\e{-45}$ (the first zero within about $10|\epsilon|$; higher zeros lose more), and for $\epsilon=10^{-10}$ they are $3.7\e{-11}$, $5.7\e{-11}$ and $1.9\e{-11}$.
+
+\section{Remark: comparison with truncated prime sums}\label{sec:sums}
+
+The classical way to obtain zeros of zeta from primes is to cut off the prime sum for the fluctuating part of the zero-counting function and to solve the resulting quantisation condition; see the companion paper on truncated prime sums. Figure~\ref{fig:two} puts the two approaches on the same $50$ zeros. With primes up to $13$ the sharply truncated sum has a median absolute error of $0.073$, and the tapered sum (which uses prime powers up to $169$) $0.0067$. The Weil-form matrix with $c=13$ and $N=120$ is better than the sharp sum for all $50$ zeros and better than the tapered sum for zeros $1$ to $49$; its error rises from $2.4\e{-55}$ at zero $1$ through $1.3\e{-19}$ at zero $25$ to $2.0\e{-3}$ at zero $50$. The sharp sum with primes up to $10^7$ and the pole term reaches $0.0014$. The two methods are in different regimes. The error of the sums falls like a power of the cut-off and is the same for all zeros at a given height. The error of the Weil-form matrix falls exponentially in the cut-off for the low zeros, but each cut-off covers a limited number of zeros: at $c=13$ the error passes $10^{-3}$ near zero $50$, and at $c=5$ the tenth zero already has an error of $0.05$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{exp17/fig5_two_regimes.png}
+\caption{Absolute error of each of the first $50$ zeros of zeta for the Weil-form matrix at three cut-offs ($N=120$) and for three truncated prime sums.}
+\label{fig:two}
+\end{figure}
+
+\section{Limits}\label{sec:limits}
+
+All results are numerical.
+\begin{itemize}
+\item ``Certified'' is relative to Arb and to the formulas of Appendix~\ref{app:formulas}, which were verified numerically (Section~\ref{sec:status}) and not proved formally.
+\item The limit $N\to\infty$ was not reached at any cut-off. $N^*(c)$ is defined relative to the largest size computed, and the eigenvalue still decreases by $0.5\%$ to $29\%$ over the last step of each sweep, so that a larger $N_{\max}$ can move $N^*$ up (at $c=67$, raising $N_{\max}$ from $800$ to $960$ moved the bracket from $(540,560]$ to $(560,600]$). The rule $N^*\approx2c\ln c$ and its analogue with $c/q$ are empirical.
+\item For the Davenport--Heilbronn function the upper bound $c^*\le30.57218$ is rigorous; the value $c^*\approx30.571$ and the statement that the form is positive below it rest on an extrapolation in $N$ from $N\le1920$ (tested at $N=2880$), and on the unproved assumption that $\lmin(c,N)$ tends to the lower bound of the form for this input.
+\item The zeros used on the zero side (counts by the argument principle, off-line zeros by Newton iteration) are numerical, not certified, and the contribution of the zeros above height $790.3$ is an estimate from the mean density. The decomposition of Section~\ref{sec:zerobyzero} was done at $N=240$ only.
+\item At large cut-offs the runs for the characters and for the Davenport--Heilbronn function are not all converged in $N$ (Section~\ref{sec:largec}); numbers of negative eigenvalues depend on $N$.
+\item Only real characters of small modulus, one function without Euler product at modulus $5$ and one family at modulus $7$ were tried. Complex characters were not run.
+\item The thresholds of Section~\ref{sec:sens} depend on $N$ through $\lmin$ and were not extrapolated; five random matrices were used; one prime was changed at a time.
+\item Only the first $50$ zeros were compared.
+\item Of the unrefereed preprints~\cite{Groskin2026b,Zhu2026,AndrewsConnesLaGatta2026,Caceres2026,Durmagambetov2026a,Durmagambetov2026b} only the abstracts were read; the comparisons with them are limited accordingly, and overlaps with their full texts cannot be excluded.
+\end{itemize}
+
+\paragraph{Code and data.} All code and all numbers are in the project repository ([LINK TO BE ADDED]).
+
+\paragraph{Use of AI tools.} The code, the experiments and the first draft of this text were produced with the assistance of an AI system (Claude, Anthropic) working under the direction of the author, who is responsible for the content. [Adapt to the journal's policy.]
+
+\appendix
+
+\section{Closed forms of the archimedean term}\label{app:formulas}
+
+We derive \eqref{eq:WR} and \eqref{eq:arch}--\eqref{eq:beta}. The formulas of this appendix are the ones implemented; they were compared with the code line by line and verified numerically as listed in Section~\ref{sec:status}.
+
+\paragraph{From the digamma function to \eqref{eq:WR}.} In the explicit formula for the completed function $(q/\pi)^{s/2}\Gamma(\frac{s+a}2)L(s)$ the archimedean term is
+\[
+  W_{\mathbb R}(h)=-\frac1{2\pi}\int_{-\infty}^\infty\hat h(t)\Bigl[\ln\frac q\pi+\mathrm{Re}\,\psi\Bigl(s_2+\frac{it}2\Bigr)\Bigr]\dd t,\qquad s_2=\frac{1+2a}4 .
+\]
+Gauss's integral $\psi(z)=\int_0^\infty\bigl[e^{-u}/u-e^{-zu}/(1-e^{-u})\bigr]\dd u$ and $\frac1{2\pi}\int\hat h(t)\cos(tu/2)\,\dd t=\frac12\bigl(h(\frac u2)+h(-\frac u2)\bigr)$ give, with $u=2x$,
+\[
+  -\frac1{2\pi}\int\hat h(t)\,\mathrm{Re}\,\psi\Bigl(s_2+\frac{it}2\Bigr)\dd t=\int_0^\infty\Bigl[\frac{(h(x)+h(-x))\,e^{(\frac12-a)x}}{e^x-e^{-x}}-h(0)\frac{e^{-2x}}x\Bigr]\dd x ,
+\]
+because $e^{-2s_2x}/(1-e^{-2x})=e^{(\frac12-a)x}/(e^x-e^{-x})$. Adding and subtracting $2h(0)e^{-x}/(e^x-e^{-x})$ and using
+\[
+  \int_0^\infty\Bigl[\frac{2e^{-x}}{e^x-e^{-x}}-\frac{e^{-2x}}x\Bigr]\dd x=\int_0^\infty\Bigl[\frac{e^{-u}}{1-e^{-u}}-\frac{e^{-u}}u\Bigr]\dd u=-\psi(1)=\gamma
+\]
+gives \eqref{eq:WR}. For zeta ($a=0$, $q=1$), \eqref{eq:WR} differs from the display of~\cite{CCM2025} (which has $\ln4\pi$ in place of $\ln\pi$ and $2h(0)$ in place of $2h(0)e^{-x}$) by $h(0)\bigl[2\int_0^\infty\frac{1-e^{-x}}{e^x-e^{-x}}\dd x-\ln4\bigr]=0$.
+
+\paragraph{Matrix entries.} For $h=h_{nm}$ we have $h(0)=\delta_{nm}$ and $h(x)+h(-x)=\omega_{nm}(x)$, which vanishes for $x>L$. With $\int_L^\infty e^{-x}/(e^x-e^{-x})\,\dd x=-\frac12\ln(1-e^{-2L})$, \eqref{eq:WR} becomes
+\begin{align*}
+  A_{nm}&=\frac1{\pi(n-m)}\int_0^L\bigl(\sin w_mx-\sin w_nx\bigr)\,\kappa(x)\,\dd x\qquad(n\ne m),\\
+  A_{nn}&=\gamma+\ln\frac\pi q+\ln(1-e^{-2L})+2\int_0^L\Bigl[\Bigl(1-\frac xL\Bigr)\cos(w_nx)\,\kappa(x)-\frac{e^{-x}}{e^x-e^{-x}}\Bigr]\dd x ,
+\end{align*}
+where $\kappa(x)=e^{(\frac12-a)x}/(e^x-e^{-x})=\sum_{k\ge0}e^{-c_kx}$, $c_k=2k+\frac12+a=2(k+s_2)$. Since $w_nL=2\pi n$,
+\begin{align*}
+  \int_0^L\sin(w_nx)e^{-c_kx}\dd x&=\frac{w_n(1-e_k)}{c_k^2+w_n^2},\qquad
+  \int_0^L\cos(w_nx)e^{-c_kx}\dd x=\frac{c_k(1-e_k)}{c_k^2+w_n^2},\\
+  \int_0^Lx\cos(w_nx)e^{-c_kx}\dd x&=\frac{(1-e_k)(c_k^2-w_n^2)}{(c_k^2+w_n^2)^2}-\frac{e_kLc_k}{c_k^2+w_n^2},
+\end{align*}
+with $e_k=e^{-c_kL}$. The parts without $e_k$ are summed with the partial-fraction series
+\begin{gather*}
+  \mathrm{Im}\,\psi(x+iy)=\sum_{k\ge0}\frac y{(k+x)^2+y^2},\qquad
+  \psi'(z)=\sum_{k\ge0}\frac1{(k+z)^2},\\
+  \mathrm{Re}\,\psi(x+iy)=-\gamma+\sum_{k\ge0}\Bigl[\frac1{k+1}-\frac{k+x}{(k+x)^2+y^2}\Bigr],
+\end{gather*}
+at $x=s_2$, $y=w_n/2=\pi n/L$. The off-diagonal entries give $A_{nm}=(\alpha(m)-\alpha(n))/(n-m)$ with $\alpha(n)=\frac1\pi\sum_kw_n(1-e_k)/(c_k^2+w_n^2)$, which is \eqref{eq:alpha}. On the diagonal, $\sum_k\bigl[c_k/(c_k^2+w_n^2)-1/(2k+2)\bigr]=-\frac12\bigl(\mathrm{Re}\,\psi(s_2+i\pi n/L)+\gamma\bigr)$ and $2\sum_ke^{-(2k+2)L}/(2k+2)=-\ln(1-e^{-2L})$; the constants $\gamma$ and $\ln(1-e^{-2L})$ cancel, $\sum_k(c_k^2-w_n^2)/(c_k^2+w_n^2)^2=\frac14\mathrm{Re}\,\psi'(s_2+i\pi n/L)$, and \eqref{eq:arch} with \eqref{eq:beta} follows.
+
+\paragraph{Tail bound.} For $c_k\ge\frac12$ and real $w$: $|w|/(c_k^2+w^2)\le1$, $c_k/(c_k^2+w^2)\le2$, $|c_k^2-w^2|/(c_k^2+w^2)^2\le4$ and $Lc_k/(c_k^2+w^2)\le2L$. Each summand of the three series is therefore at most $(4+2L)e_k$ in absolute value, and $\sum_{k\ge K}e_k=e_K/(1-e^{-2L})$.
+
+\paragraph{Pole term and prime terms.} $\hat V_n(\pm\frac i2)=\pm2iL^{-1/2}\sinh(L/4)/(\pm\frac i2-w_n)$, so that
+\[
+  P_{nm}=\hat V_n(\tfrac i2)\hat V_m(\tfrac i2)+\hat V_n(-\tfrac i2)\hat V_m(-\tfrac i2)=\frac8L\sinh^2\Bigl(\frac L4\Bigr)\frac{\frac14-w_nw_m}{(\frac14+w_n^2)(\frac14+w_m^2)},
+\]
+which is \eqref{eq:pole}. For \eqref{eq:omega}: $h_{nm}(y)=L^{-1}e^{iw_ny}\int_{-L/2}^{L/2-y}e^{i(w_n-w_m)(x+L/2)}\dd x$ for $0\le y\le L$, which equals $(1-y/L)e^{iw_ny}$ for $n=m$ and $(e^{iw_my}-e^{iw_ny})/(2\pi i(n-m))$ otherwise, and $h_{nm}(-y)=\overline{h_{nm}(y)}$.
+
+\section{Corrected displays of the paper \texorpdfstring{\cite{CCM2025}}{of Connes, Consani and Moscovici}}\label{app:ccm}
+
+For zeta ($a=0$, $q=1$, $c_k=2k+\frac12$), Proposition~4.3 of~\cite{CCM2025} writes the diagonal as $A_{nn}=2\gamma_L(n)-2\beta_L(n)$. With $\rho(x)=e^{x/2}/(e^x-e^{-x})$, Eq.~(4.4) of~\cite{CCM2025} gives
+\begin{align}
+  \beta_L(n)&=\frac1L\int_0^Lx\cos(w_nx)\rho(x)\,\dd x, \nonumber\\
+  \gamma_L(n)&=\int_0^L\bigl(\cos(w_nx)-e^{-x/2}\bigr)\rho(x)\,\dd x+w(L),\qquad w(L)=\frac{\gamma+\ln4\pi}2-\frac12\ln\frac{e^L+1}{e^L-1}. \label{eq:gammaL}
+\end{align}
+Splitting $\cos(w_nx)-e^{-x/2}=(\cos(w_nx)-1)+(1-e^{-x/2})$, the correction is
+\begin{equation}
+  c(L)=\int_0^L\bigl(1-e^{-x/2}\bigr)\rho(x)\,\dd x=\int_0^L\frac{e^{x/2}-1}{e^x-e^{-x}}\,\dd x, \label{eq:cL}
+\end{equation}
+and with $u=e^{x/2}$, $\frac{2u}{(u+1)(u^2+1)}=-\frac1{u+1}+\frac{u+1}{u^2+1}$,
+\begin{equation}
+  c(L)+w(L)=\frac12\ln\frac{e^{L/2}-1}{e^{L/2}+1}+\arctan\bigl(e^{L/2}\bigr)-\frac\pi4+\frac\gamma2+\frac12\ln8\pi . \label{eq:cw}
+\end{equation}
+The printed text differs in three places.
+\begin{enumerate}
+\item The correction is printed as $c(L)=\int_0^L(1-e^{-x/2})/(e^x-e^{-x})\,\dd x$, without the factor $e^{x/2}$ of $\rho$. At $L=\ln13$ the printed integral is $0.376008520244$; \eqref{eq:cL} is $0.653688280594$.
+\item The closed form printed for ``$c(L)+w(L)$'' is \eqref{eq:cw}, which is correct for \eqref{eq:cL}: at $L=\ln13$, $w(L)=1.47704461602$ and \eqref{eq:cw} equals $2.13073289662=0.653688280594+1.47704461602$, whereas the printed integral plus $w(L)$ is $1.85305313627$.
+\item The printed definition of $\gamma_L(n)$ adds $c(L)+w(L)$ to the integral of $(\cos(w_nx)-e^{-x/2})\rho(x)$, which already contains the correction. The correct forms are \eqref{eq:gammaL}, or equivalently $\gamma_L(n)=\int_0^L(\cos(w_nx)-1)\rho(x)\,\dd x+c(L)+w(L)$.
+\end{enumerate}
+In closed form,
+\[
+  \gamma_L(n)=-\frac12\,\mathrm{Re}\Bigl[\psi\Bigl(\frac14+\frac{i\pi n}L\Bigr)-\psi\Bigl(\frac14\Bigr)\Bigr]+\sum_{k\ge0}\frac{e_kw_n^2}{c_k(c_k^2+w_n^2)}+c(L)+w(L),
+\]
+and $2\gamma_L(n)-2\beta_L(n)$ equals $A_{nn}$ of \eqref{eq:arch} by the identity
+\begin{equation}
+  \psi\bigl(\tfrac14\bigr)+2\sum_{k\ge0}\frac{e^{-c_kL}}{c_k}+2\bigl(c(L)+w(L)\bigr)=\ln\pi, \label{eq:ident}
+\end{equation}
+which follows from $\sum_ke^{-c_kL}/c_k=\arctan T+\operatorname{artanh}T$ with $T=e^{-L/2}$, $\arctan T+\arctan(1/T)=\frac\pi2$ and $\psi(\frac14)=-\gamma-\frac\pi2-3\ln2$. Numerically the two sides of \eqref{eq:ident} agree to $1.7\times10^{-179}$ at $600$ bits.
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}

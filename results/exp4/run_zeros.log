@@ -1,0 +1,5 @@
+true zeros ...
+  chi3  T=790.3 on-line 621, off-line pairs 0, windows consistent: True (12 s)
+  chi4  T=790.3 on-line 657, off-line pairs 0, windows consistent: True (12 s)
+  chi5  T=790.3 on-line 685, off-line pairs 0, windows consistent: True (25 s)
+  dh    T=790.3 on-line 643, off-line pairs 21, windows consistent: True (78 s)

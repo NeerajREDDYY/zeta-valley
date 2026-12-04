@@ -1,0 +1,17 @@
+{
+ "cutoff": 13,
+ "N": 80,
+ "direction": "p3",
+ "sign": -1,
+ "threshold": 3.1419001776718696e-53,
+ "log10_bracket": [
+  -52.502685546875,
+  -52.5029296875
+ ],
+ "negative_counts_just_above": [
+  0,
+  1
+ ],
+ "evaluations": 21,
+ "seconds": 4.1
+}

@@ -1,0 +1,218 @@
+true zeros ...
+  chi3  T=790.3 on-line 621, off-line pairs 0, windows consistent: True (12 s)
+  chi4  T=790.3 on-line 657, off-line pairs 0, windows consistent: True (12 s)
+  chi5  T=790.3 on-line 685, off-line pairs 0, windows consistent: True (25 s)
+  dh    T=790.3 on-line 643, off-line pairs 21, windows consistent: True (78 s)
+  dh off-line zeros to 1024 bits: 8 (max |f(rho)| <= 9.0e-318)
+checks ...
+  (cached in results/exp4/checks.json; --stage checks recomputes)
+  regression: [('13', True, '4.2e-173'), ('30', True, '3.9e-173'), ('27/2', True, '6.7e-174')]
+  Fourier-side check max diff 3.5e-46; quadrature max diff 4.3e-70
+  zero side zeta  max diff 5.40e-07
+  zero side chi3  max diff 7.11e-06
+  zero side chi4  max diff 6.86e-06
+  zero side chi5  max diff 6.84e-06
+  zero side dh    max diff 5.31e-06
+  DH: kappa 0.284079043840412296; FE max rel diff 2.2e-72; c6 check 2.5e-76
+runs ...
+  197 runs to compute, 0 cached
+  done chi4_c100_N240             prec= 2048 even eps= 4.794e-131 d1=2.649e-129 res= 50   248.8s
+  done chi5_c60_N400              prec= 1024 even eps=  3.360e-63 d1= 8.732e-61 res= 50   474.4s
+  done zeta_c30_N240              prec= 2048 even eps= 3.274e-150 d1=3.197e-146 res= 50   248.6s
+  done dh_c60_N400                prec= 1024 even eps=  -9.509e-1 d1=  5.935e-2 res=  0   748.4s
+  done dh_c150_N240               prec= 2048 even eps=   -2.462e0 d1=  3.053e-1 res=  0   829.3s
+  done dh_c30_N400                prec=  512 even eps=  8.168e-29 d1= 1.654e-27 res= 28   197.4s
+  done chi3_c100_N240             prec= 4096 even eps= 1.183e-171 d1=7.500e-169 res= 50   962.3s
+  done chi5_c150_N240             prec= 4096 even eps= 2.694e-157 d1=7.608e-155 res= 50   983.7s
+  done dh_c32_N400                prec=  512 even eps= -4.953e-24 d1= 1.665e-24 res= 27   326.4s
+  done chi3_c37_N240              prec= 1024 even eps=  1.809e-62 d1= 1.012e-59 res= 50    99.9s
+  done dh_c200_N240               prec= 2048 even eps=   -3.374e0 d1=  9.880e-2 res=  0   867.7s
+  done dh_c34_N400                prec=  512 even eps= -1.922e-18 d1= 1.806e-18 res= 24   330.4s
+  done chi3_c45_N240              prec= 1024 even eps=  7.418e-77 d1= 4.296e-74 res= 50   101.0s
+  done chi4_c45_N240              prec= 1024 even eps=  6.774e-57 d1= 3.509e-55 res= 50   100.8s
+  done dh_c40_N400                prec=  512 even eps=  -2.618e-2 d1=  1.148e-2 res=  0   332.1s
+  done chi4_c60_N240              prec= 1024 even eps=  4.464e-77 d1= 2.381e-75 res= 50   103.5s
+  done chi5_c60_N240              prec= 1024 even eps=  3.787e-63 d1= 9.842e-61 res= 50   102.3s
+  done dh_c50_N400                prec=  512 odd  eps=  -5.044e-1 d1=  1.106e-1 res=  0   331.1s
+  done chi5_c80_N240              prec= 1024 even eps=  7.467e-85 d1= 2.008e-82 res= 50   100.9s
+  done dh_c60_N240                prec= 1024 even eps=  -9.500e-1 d1=  5.862e-2 res=  0   167.6s
+  done chi3_c60_N240              prec= 2048 even eps= 4.491e-104 d1=2.707e-101 res= 50   351.1s
+  done dh_c70_N240                prec= 1024 even eps=   -1.129e0 d1=  3.481e-2 res=  0   170.6s
+  done dh_c80_N240                prec= 1024 even eps=   -1.253e0 d1=  6.694e-3 res=  0   179.7s
+  done dh_c100_N400               prec= 1024 even eps=   -1.435e0 d1=  8.273e-2 res=  0  1489.0s
+  done chi3_c17_N240              prec=  512 even eps=  1.063e-26 d1= 4.713e-24 res= 20    43.6s
+  done chi3_c20_N240              prec=  512 even eps=  4.173e-32 d1= 1.974e-29 res= 27    43.3s
+  done chi5_c100_N400             prec= 2048 even eps= 1.193e-106 d1=3.273e-104 res= 50  1527.9s
+  done chi3_c23_N240              prec=  512 even eps=  2.046e-37 d1= 1.015e-34 res= 34    43.7s
+  done zeta_c13_N240              prec= 1024 even eps=  2.819e-59 d1= 1.972e-55 res= 47   103.7s
+  done zeta_c20_N240              prec= 1024 even eps=  1.342e-96 d1= 1.155e-92 res= 50   102.4s
+  done chi3_c26_N240              prec=  512 even eps=  8.222e-43 d1= 4.232e-40 res= 40    53.1s
+  done chi3_c29_N240              prec=  512 even eps=  3.935e-48 d1= 2.085e-45 res= 49    43.1s
+  done chi3_c100_N120             prec= 2048 even eps= 4.505e-134 d1=3.014e-131 res= 50    34.5s
+  done chi3_c30_N240              prec=  512 even eps=  5.702e-50 d1= 3.046e-47 res= 50    43.5s
+  done chi4_c100_N120             prec= 2048 even eps= 5.344e-113 d1=3.001e-111 res= 50    34.6s
+  done chi4_c30_N240              prec=  512 even eps=  1.073e-36 d1= 5.240e-35 res= 36    43.0s
+  done chi5_c30_N240              prec=  512 even eps=  1.044e-30 d1= 2.366e-28 res= 28    42.8s
+  done chi5_c100_N240             prec= 2048 even eps= 1.662e-106 d1=4.562e-104 res= 50   342.8s
+  done chi5_c34_N240              prec=  512 even eps=  4.461e-35 d1= 1.043e-32 res= 35    43.3s
+  done chi5_c150_N120             prec= 2048 even eps= 1.357e-123 d1=3.985e-121 res= 50    35.0s
+  done chi5_c40_N240              prec=  512 even eps=  1.925e-41 d1= 4.673e-39 res= 45    43.5s
+  done chi5_c50_N240              prec=  512 even eps=  2.893e-52 d1= 7.315e-50 res= 50    42.4s
+  done dh_c28_N240                prec=  512 even eps=  5.828e-27 d1= 1.166e-25 res= 25    42.6s
+  done dh_c30_N240                prec=  512 even eps=  8.853e-29 d1= 1.792e-27 res= 28    41.9s
+  done dh_c100_N240               prec= 1024 even eps=   -1.434e0 d1=  8.287e-2 res=  0   339.2s
+  done dh_c31_N240                prec=  512 even eps= -7.823e-30 d1= 1.598e-28 res= 28    72.0s
+  done dh_c63_2_N240              prec=  512 odd  eps= -1.372e-26 d1= 1.747e-28 res= 28    72.3s
+  done dh_c32_N240                prec=  512 even eps= -2.576e-24 d1= 8.825e-25 res= 27    71.6s
+  done dh_c65_2_N240              prec=  512 even eps= -1.903e-23 d1= 6.302e-24 res= 26    72.8s
+  done dh_c33_N240                prec=  512 odd  eps= -7.038e-21 d1= 6.938e-24 res= 26    71.9s
+  done dh_c67_2_N240              prec=  512 even eps= -7.438e-19 d1= 6.899e-19 res= 25    70.8s
+  done dh_c34_N240                prec=  512 even eps= -1.918e-18 d1= 1.802e-18 res= 24    70.4s
+  done dh_c35_N240                prec=  512 even eps= -4.296e-11 d1= 1.178e-12 res= 25    72.4s
+  done dh_c36_N240                prec=  512 odd  eps=  -5.115e-9 d1= 1.424e-11 res= 26    71.2s
+  done dh_c38_N240                prec=  512 even eps=  -1.478e-4 d1=  3.348e-5 res= 15    71.4s
+  done dh_c40_N240                prec=  512 even eps=  -2.600e-2 d1=  1.141e-2 res=  0    70.8s
+  done dh_c46_N240                prec=  512 even eps=  -3.111e-1 d1=  1.386e-1 res=  0    70.3s
+  done dh_c42_N240                prec=  512 even eps=  -1.448e-1 d1=  1.680e-1 res=  0    81.6s
+  done dh_c44_N240                prec=  512 odd  eps=  -2.473e-1 d1=  1.650e-1 res=  0    81.5s
+  done dh_c48_N240                prec=  512 even eps=  -4.050e-1 d1=  8.658e-2 res=  0    70.9s
+  done zeta_c13_N120              prec= 1024 even eps=  3.484e-59 d1= 2.436e-55 res= 47    13.6s
+  done zeta_c20_N120              prec= 1024 even eps=  2.505e-96 d1= 2.155e-92 res= 50    16.4s
+  done zeta_c30_N120              prec= 2048 even eps= 2.194e-135 d1=2.241e-131 res= 50    34.6s
+  done chi3_c3_N240               prec=  256 even eps=   9.668e-3 d1=  4.431e-1 res=  0    27.3s
+  done dh_c50_N240                prec=  512 odd  eps=  -4.998e-1 d1=  1.105e-1 res=  0    72.4s
+  done chi3_c5_N240               prec=  256 even eps=   7.626e-6 d1=  1.119e-3 res=  0    27.0s
+  done dh_c55_N240                prec=  512 odd  eps=  -7.706e-1 d1=  1.621e-1 res=  0    71.3s
+  done dh_c150_N120               prec= 2048 odd  eps=   -1.890e0 d1=  3.384e-1 res=  0    63.9s
+  done chi3_c7_N240               prec=  256 even eps=   3.075e-9 d1=  7.219e-7 res=  3    27.6s
+  done dh_c200_N120               prec= 2048 odd  eps=   -2.328e0 d1=  1.035e-1 res=  0    63.4s
+  done chi3_c37_N120              prec= 1024 even eps=  2.425e-62 d1= 1.356e-59 res= 50    13.2s
+  done chi3_c45_N120              prec= 1024 even eps=  1.245e-76 d1= 7.209e-74 res= 50    13.3s
+  done chi3_c60_N120              prec= 1024 even eps=  1.148e-99 d1= 6.969e-97 res= 50    13.1s
+  done chi3_c10_N240              prec=  256 even eps=  1.763e-14 d1= 5.753e-12 res=  7    27.1s
+  done chi3_c13_N240              prec=  256 even eps=  1.236e-19 d1= 4.795e-17 res= 13    27.1s
+  done chi4_c45_N120              prec= 1024 even eps=  8.913e-57 d1= 4.616e-55 res= 50    15.7s
+  done chi4_c60_N120              prec= 1024 even eps=  9.309e-77 d1= 4.967e-75 res= 50    13.2s
+  done chi4_c13_N240              prec=  256 even eps=  3.532e-14 d1= 1.362e-12 res=  8    26.5s
+  done chi4_c7_N240               prec=  256 even eps=   1.978e-6 d1=  5.231e-5 res=  1    27.6s
+  done chi4_c20_N240              prec=  256 even eps=  2.082e-23 d1= 9.298e-22 res= 19    26.5s
+  done chi5_c60_N120              prec= 1024 even eps=  5.934e-63 d1= 1.542e-60 res= 50    12.6s
+  done chi5_c80_N120              prec= 1024 even eps=  1.097e-83 d1= 2.954e-81 res= 50    12.7s
+  done chi5_c13_N240              prec=  256 even eps=  2.103e-12 d1= 3.312e-10 res=  7    26.6s
+  done chi5_c7_N240               prec=  256 even eps=   4.899e-6 d1=  4.293e-4 res=  1    27.1s
+  done chi5_c20_N240              prec=  256 even eps=  7.820e-20 d1= 1.545e-17 res= 14    27.0s
+  done dh_c3_N240                 prec=  256 even eps=   2.087e-1 d1=   1.317e0 res=  0    25.8s
+  done dh_c5_N240                 prec=  256 even eps=   5.971e-3 d1=  5.016e-2 res=  0    27.1s
+  done dh_c7_N240                 prec=  256 even eps=   8.581e-5 d1=  9.965e-4 res=  1    26.4s
+  done dh_c10_N240                prec=  256 even eps=   8.140e-8 d1=  1.186e-6 res=  3    27.3s
+  done dh_c16_N240                prec=  256 even eps=  3.401e-14 d1= 5.969e-13 res= 10    26.5s
+  done dh_c13_N240                prec=  256 even eps=  8.058e-11 d1=  1.321e-9 res=  6    27.4s
+  done dh_c20_N240                prec=  256 even eps=  3.578e-18 d1= 6.688e-17 res= 14    26.3s
+  done chi5_c100_N120             prec= 2048 even eps=  4.920e-99 d1= 1.363e-96 res= 50    42.6s
+  done dh_c60_N120                prec= 1024 even eps=  -9.466e-1 d1=  5.583e-2 res=  0    22.3s
+  done dh_c24_N240                prec=  256 even eps=  2.243e-22 d1= 4.364e-21 res= 19    26.4s
+  done dh_c70_N120                prec= 1024 even eps=   -1.126e0 d1=  3.424e-2 res=  0    22.0s
+  done dh_c80_N120                prec= 1024 even eps=   -1.250e0 d1=  7.542e-3 res=  0    23.7s
+  done dh_c100_N120               prec= 1024 even eps=   -1.429e0 d1=  8.390e-2 res=  0    43.7s
+  done zeta_drop2_c13_N240        prec=  256 odd  eps=  -5.553e-1 d1=  6.971e-2 res=  0    45.4s
+  done zeta_scale101_100_c13_N240 prec=  256 even eps=  -2.989e-2 d1=  8.417e-3 res=  0    46.2s
+  done zeta_7to6_c13_N240         prec=  256 even eps=  -7.698e-1 d1=  5.623e-1 res=  0    44.8s
+  done zeta_scale10001_10000_c13_N240 prec=  256 even eps=  -2.918e-4 d1=  1.221e-4 res= 18    46.2s
+  done zeta_scale1000001_1000000_c13_N240 prec=  256 even eps=  -2.773e-6 d1=  5.443e-6 res= 14    46.1s
+  done zeta_drop11_c13_N240       prec=  256 odd  eps=  -5.455e-1 d1=  2.507e-1 res=  0    67.1s
+  done zeta_11to10_c13_N240       prec=  256 odd  eps=  -6.008e-1 d1=  3.384e-1 res=  0    67.7s
+  done zeta_scale10000000001_10000000000_c13_N240 prec=  256 even eps= -2.595e-10 d1= 1.374e-10 res= 22    46.1s
+  done zeta_scale99_100_c13_N240  prec=  256 odd  eps=  -1.909e-2 d1=  3.310e-2 res=  0    45.9s
+  done zeta_drop3_c13_N240        prec=  256 even eps=  -7.180e-1 d1=  3.555e-1 res=  0    45.9s
+  done zeta_drop5_c13_N240        prec=  256 odd  eps=  -7.198e-1 d1=  6.149e-3 res=  0    45.9s
+  done zeta_drop7_c13_N240        prec=  256 odd  eps=  -7.327e-1 d1=  6.060e-1 res=  0    45.9s
+  done zeta_drop2_c20_N240        prec=  256 even eps=  -5.593e-1 d1=  8.424e-2 res=  0    45.9s
+  done zeta_scale101_100_c20_N240 prec=  256 even eps=  -4.169e-2 d1=  9.181e-3 res=  0    45.6s
+  done zeta_7to6_c20_N240         prec=  256 even eps=   -1.079e0 d1=  1.547e-1 res=  0    45.8s
+  done zeta_11to10_c20_N240       prec=  256 even eps=  -8.454e-1 d1=  6.101e-1 res=  0    46.1s
+  done chi3_c17_N120              prec=  512 even eps=  1.146e-26 d1= 5.082e-24 res= 20     5.5s
+  done zeta_drop2_c30_N240        prec=  256 even eps=  -5.629e-1 d1=  9.339e-4 res=  1    45.9s
+  done chi3_c20_N120              prec=  512 even eps=  4.407e-32 d1= 2.084e-29 res= 27     6.9s
+  done chi3_c23_N120              prec=  512 even eps=  2.258e-37 d1= 1.120e-34 res= 34     5.7s
+  done chi3_c26_N120              prec=  512 even eps=  9.489e-43 d1= 4.883e-40 res= 40     5.6s
+  done chi3_c29_N120              prec=  512 even eps=  4.528e-48 d1= 2.399e-45 res= 49     5.6s
+  done chi3_c30_N120              prec=  512 even eps=  6.737e-50 d1= 3.599e-47 res= 50     5.7s
+  done chi4_c30_N120              prec=  512 even eps=  1.243e-36 d1= 6.066e-35 res= 36     5.7s
+  done zeta_scale101_100_c30_N240 prec=  256 even eps=  -5.451e-2 d1=  2.031e-2 res=  0    46.2s
+  done chi5_c30_N120              prec=  512 even eps=  1.103e-30 d1= 2.498e-28 res= 28     7.0s
+  done chi5_c34_N120              prec=  512 even eps=  5.029e-35 d1= 1.176e-32 res= 35     5.7s
+  done zeta_7to6_c30_N240         prec=  256 odd  eps=   -1.355e0 d1=  6.481e-2 res=  0    47.1s
+  done chi5_c40_N120              prec=  512 even eps=  2.218e-41 d1= 5.384e-39 res= 45     5.6s
+  done chi5_c50_N120              prec=  512 even eps=  3.726e-52 d1= 9.420e-50 res= 50     5.4s
+  done dh_c28_N120                prec=  512 even eps=  6.505e-27 d1= 1.301e-25 res= 25     5.5s
+  done dh_c30_N120                prec=  512 even eps=  9.628e-29 d1= 1.949e-27 res= 28     5.6s
+  done dh_c31_N120                prec=  512 even eps= -7.379e-30 d1= 1.507e-28 res= 28     9.6s
+  done dh_c63_2_N120              prec=  512 odd  eps= -1.105e-26 d1= 1.695e-28 res= 28     9.5s
+  done dh_c32_N120                prec=  512 odd  eps= -1.787e-26 d1= 7.386e-27 res= 27     9.5s
+  done zeta_11to10_c30_N240       prec=  256 odd  eps=   -1.044e0 d1=  1.223e-1 res=  0    46.3s
+  done dh_c65_2_N120              prec=  512 even eps= -1.852e-23 d1= 6.132e-24 res= 26    10.8s
+  done dh_c33_N120                prec=  512 odd  eps= -6.165e-21 d1= 6.456e-24 res= 26    10.9s
+  done dh_c35_N120                prec=  512 even eps= -3.143e-11 d1= 8.085e-13 res= 25     9.4s
+  done dh_c67_2_N120              prec=  512 even eps= -4.406e-19 d1= 4.020e-19 res= 25    11.0s
+  done dh_c34_N120                prec=  512 even eps= -1.882e-18 d1= 1.768e-18 res= 24    11.0s
+  done dh_c36_N120                prec=  512 odd  eps=  -4.889e-9 d1= 4.680e-12 res= 25     9.4s
+  done dh_c38_N120                prec=  512 even eps=  -1.239e-4 d1=  2.818e-5 res= 15     9.6s
+  done dh_c40_N120                prec=  512 even eps=  -2.462e-2 d1=  1.086e-2 res=  0     9.6s
+  done dh_c42_N120                prec=  512 even eps=  -1.369e-1 d1=  1.466e-1 res=  0     9.6s
+  done dh_c44_N120                prec=  512 odd  eps=  -2.451e-1 d1=  1.688e-1 res=  0     9.8s
+  done dh_c46_N120                prec=  512 even eps=  -3.093e-1 d1=  1.374e-1 res=  0     9.7s
+  done zeta_c13_N60               prec= 1024 even eps=  1.014e-58 d1= 7.108e-55 res= 46     2.2s
+  done chi3_c3_N120               prec=  256 even eps=   9.670e-3 d1=  4.431e-1 res=  0     3.6s
+  done chi3_c5_N120               prec=  256 even eps=   7.637e-6 d1=  1.120e-3 res=  0     3.6s
+  done dh_c50_N120                prec=  512 odd  eps=  -4.848e-1 d1=  1.100e-1 res=  0     9.5s
+  done chi3_c7_N120               prec=  256 even eps=   3.092e-9 d1=  7.258e-7 res=  3     3.6s
+  done dh_c55_N120                prec=  512 odd  eps=  -7.698e-1 d1=  1.502e-1 res=  0     9.9s
+  done chi3_c10_N120              prec=  256 even eps=  1.820e-14 d1= 5.936e-12 res=  7     3.5s
+  done chi3_c13_N120              prec=  256 even eps=  1.351e-19 d1= 5.237e-17 res= 13     3.6s
+  done chi4_c7_N120               prec=  256 even eps=   1.983e-6 d1=  5.244e-5 res=  1     3.6s
+  done chi4_c13_N120              prec=  256 even eps=  3.676e-14 d1= 1.417e-12 res=  8     3.5s
+  done chi4_c20_N120              prec=  256 even eps=  2.293e-23 d1= 1.023e-21 res= 19     3.5s
+  done chi5_c7_N120               prec=  256 even eps=   4.908e-6 d1=  4.300e-4 res=  1     3.6s
+  done chi5_c13_N120              prec=  256 even eps=  2.139e-12 d1= 3.368e-10 res=  7     3.6s
+  done chi5_c20_N120              prec=  256 even eps=  8.604e-20 d1= 1.698e-17 res= 14     3.6s
+  done dh_c3_N120                 prec=  256 even eps=   2.087e-1 d1=   1.317e0 res=  0     3.4s
+  done dh_c5_N120                 prec=  256 even eps=   5.974e-3 d1=  5.018e-2 res=  0     3.5s
+  done dh_c7_N120                 prec=  256 even eps=   8.594e-5 d1=  9.978e-4 res=  1     3.6s
+  done dh_c10_N120                prec=  256 even eps=   8.176e-8 d1=  1.191e-6 res=  3     3.5s
+  done dh_c13_N120                prec=  256 even eps=  8.177e-11 d1=  1.340e-9 res=  6     3.6s
+  done dh_c16_N120                prec=  256 even eps=  3.543e-14 d1= 6.217e-13 res= 10     3.5s
+  done dh_c20_N120                prec=  256 even eps=  3.912e-18 d1= 7.310e-17 res= 14     3.6s
+  done dh_c60_N60                 prec= 1024 odd  eps=  -8.424e-1 d1=  3.088e-1 res=  0     3.4s
+  done dh_c24_N120                prec=  256 even eps=  2.555e-22 d1= 4.971e-21 res= 19     3.5s
+  done zeta_drop19_c20_N240       prec=  256 odd  eps=  -3.085e-1 d1=  9.005e-3 res=  0   138.1s
+  done zeta_drop2_c13_N120        prec=  256 odd  eps=  -5.553e-1 d1=  7.002e-2 res=  0     6.2s
+  done dh_c48_N120                prec= 1024 even eps=  -4.003e-1 d1=  8.278e-2 res=  0    27.6s
+  done zeta_scale101_100_c13_N120 prec=  256 even eps=  -2.986e-2 d1=  8.526e-3 res=  0     6.2s
+  done zeta_7to6_c13_N120         prec=  256 even eps=  -7.696e-1 d1=  5.654e-1 res=  0     6.1s
+  done zeta_drop11_c13_N120       prec=  256 odd  eps=  -5.415e-1 d1=  2.508e-1 res=  0     9.0s
+  done zeta_scale10001_10000_c13_N120 prec=  256 even eps=  -2.915e-4 d1=  1.241e-4 res= 19     6.0s
+  done zeta_scale1000001_1000000_c13_N120 prec=  256 even eps=  -2.765e-6 d1=  6.597e-6 res= 16     6.0s
+  done zeta_11to10_c13_N120       prec=  256 odd  eps=  -5.995e-1 d1=  3.381e-1 res=  0     9.2s
+  done zeta_scale10000000001_10000000000_c13_N120 prec=  256 even eps= -2.593e-10 d1= 1.352e-10 res= 23     6.0s
+  done zeta_scale99_100_c13_N120  prec=  256 odd  eps=  -1.907e-2 d1=  3.414e-2 res=  0     6.0s
+  done zeta_drop5_c13_N120        prec=  256 odd  eps=  -7.198e-1 d1=  6.193e-3 res=  0     6.1s
+  done zeta_drop3_c13_N120        prec=  256 even eps=  -7.180e-1 d1=  3.562e-1 res=  0     6.2s
+  done zeta_drop7_c13_N120        prec=  256 odd  eps=  -7.326e-1 d1=  6.056e-1 res=  0     6.1s
+  done zeta_drop2_c20_N120        prec=  256 even eps=  -5.592e-1 d1=  8.245e-2 res=  0     6.1s
+  done zeta_scale101_100_c20_N120 prec=  256 even eps=  -4.160e-2 d1=  9.570e-3 res=  0     6.3s
+  done zeta_drop2_c30_N120        prec=  256 even eps=  -5.629e-1 d1=  9.477e-4 res=  1     6.2s
+  done zeta_scale101_100_c30_N120 prec=  256 even eps=  -5.436e-2 d1=  2.191e-2 res=  0     6.4s
+  done dh_c30_N60                 prec=  512 even eps=  1.375e-28 d1= 2.783e-27 res= 27     0.8s
+  done zeta_7to6_c30_N120         prec=  256 odd  eps=   -1.353e0 d1=  6.481e-2 res=  0     6.8s
+  done zeta_7to6_c20_N120         prec=  512 even eps=   -1.078e0 d1=  1.547e-1 res=  0    12.8s
+  done dh_c34_N60                 prec=  512 even eps= -1.251e-18 d1= 1.174e-18 res= 25     1.5s
+  done dh_c13_N60                 prec=  256 even eps=  8.667e-11 d1=  1.419e-9 res=  6     0.5s
+  done dh_c40_N60                 prec=  512 odd  eps=  -1.085e-3 d1=  5.232e-5 res= 15     1.4s
+  done zeta_11to10_c30_N120       prec=  256 odd  eps=   -1.042e0 d1=  1.223e-1 res=  0     6.5s
+  done zeta_drop29_c30_N240       prec=  256 odd  eps=  -2.578e-1 d1=  6.732e-3 res=  0   131.1s
+  done zeta_drop19_c20_N120       prec=  256 odd  eps=  -3.006e-1 d1=  8.457e-3 res=  0    18.7s
+  done zeta_drop29_c30_N120       prec=  256 odd  eps=  -2.462e-1 d1=  5.288e-3 res=  0    24.9s
+  done zeta_11to10_c20_N120       prec= 1024 even eps=  -8.452e-1 d1=  6.106e-1 res=  0    28.3s
+pipeline regression vs exp3 (cutoff 13, N=120): eps 3.48398819933128e-59 vs 3.48398819933128e-59; max rel. diff of 50 errors 0.0e+00
+wrote <repo>/results/exp4/summary.json
+wall time 2124 s

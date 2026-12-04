@@ -1,0 +1,612 @@
+A. ORDER BY ORDER (valleys built with scaled level shifts; exp12a)
+   rd = rms of (level shift x density).  W1..W4 = rms of each order.  corr/share = formula against measured W2.
+   expl = share of everything beyond first order that is explained by the measured W2 / by the formula.
+   zeros      N=   500 rd 0.248 x    2- 10 blur 0.00: W1  11.636 W2  1.278 W3  1.337 W4  0.297 | W1 law 0.9998/0.9994 | W2 formula corr 0.946 share 0.897 | mean W2 +0.214 formula +0.201 W3 -0.027 W4 +0.034 | expl 0.43/0.36
+   zeros      N=   500 rd 0.248 x    2- 10 blur 0.05: W1   4.875 W2  0.829 W3  0.702 W4  0.229 | W1 law 0.9999/1.0000 | W2 formula corr 0.976 share 0.952 | mean W2 +0.212 formula +0.198 W3 -0.022 W4 +0.033 | expl 0.53/0.50
+   zeros      N=   500 rd 0.248 x    2- 10 blur 0.20: W1   0.423 W2  0.315 W3  0.146 W4  0.093 | W1 law 0.9992/1.0000 | W2 formula corr 0.975 share 0.964 | mean W2 +0.188 formula +0.173 W3 -0.015 W4 +0.029 | expl 0.81/0.75
+   zeros      N=   500 rd 0.248 x   10- 30 blur 0.00: W1  10.159 W2  2.238 W3  2.466 W4  1.033 | W1 law 0.9998/0.9994 | W2 formula corr 0.991 share 0.981 | mean W2 +0.022 formula +0.016 W3 -0.019 W4 +0.018 | expl 0.39/0.39
+   zeros      N=   500 rd 0.248 x   10- 30 blur 0.05: W1   4.730 W2  1.416 W3  1.305 W4  0.739 | W1 law 0.9999/1.0000 | W2 formula corr 0.996 share 0.991 | mean W2 +0.022 formula +0.016 W3 -0.017 W4 +0.017 | expl 0.52/0.52
+   zeros      N=   500 rd 0.248 x   10- 30 blur 0.20: W1   0.104 W2  0.292 W3  0.263 W4  0.227 | W1 law 0.9981/0.9998 | W2 formula corr 0.996 share 0.990 | mean W2 +0.027 formula +0.022 W3 -0.014 W4 +0.016 | expl 0.61/0.61
+   zeros      N=  1000 rd 0.259 x    2- 10 blur 0.00: W1  15.112 W2  1.357 W3  1.469 W4  0.299 | W1 law 1.0000/0.9998 | W2 formula corr 0.946 share 0.898 | mean W2 +0.240 formula +0.230 W3 -0.031 W4 +0.035 | expl 0.40/0.37
+   zeros      N=  1000 rd 0.259 x    2- 10 blur 0.05: W1   4.876 W2  0.837 W3  0.696 W4  0.229 | W1 law 0.9999/1.0000 | W2 formula corr 0.976 share 0.951 | mean W2 +0.235 formula +0.226 W3 -0.022 W4 +0.034 | expl 0.53/0.52
+   zeros      N=  1000 rd 0.259 x    2- 10 blur 0.20: W1   0.424 W2  0.329 W3  0.146 W4  0.093 | W1 law 0.9992/1.0000 | W2 formula corr 0.973 share 0.966 | mean W2 +0.212 formula +0.201 W3 -0.015 W4 +0.030 | expl 0.83/0.77
+   zeros      N=  1000 rd 0.259 x   10- 30 blur 0.00: W1  14.118 W2  2.698 W3  2.854 W4  1.081 | W1 law 1.0000/0.9998 | W2 formula corr 0.990 share 0.979 | mean W2 +0.069 formula +0.069 W3 -0.019 W4 +0.022 | expl 0.43/0.42
+   zeros      N=  1000 rd 0.259 x   10- 30 blur 0.05: W1   4.763 W2  1.420 W3  1.257 W4  0.733 | W1 law 0.9999/1.0000 | W2 formula corr 0.995 share 0.989 | mean W2 +0.069 formula +0.068 W3 -0.018 W4 +0.022 | expl 0.54/0.53
+   zeros      N=  1000 rd 0.259 x   10- 30 blur 0.20: W1   0.104 W2  0.296 W3  0.263 W4  0.228 | W1 law 0.9982/1.0000 | W2 formula corr 0.995 share 0.990 | mean W2 +0.075 formula +0.074 W3 -0.015 W4 +0.021 | expl 0.61/0.62
+   zeros      N=  2000 rd 0.269 x    2- 10 blur 0.00: W1  19.052 W2  1.424 W3  1.557 W4  0.300 | W1 law 1.0000/0.9999 | W2 formula corr 0.943 share 0.892 | mean W2 +0.259 formula +0.257 W3 -0.029 W4 +0.035 | expl 0.40/0.39
+   zeros      N=  2000 rd 0.269 x    2- 10 blur 0.05: W1   4.876 W2  0.846 W3  0.694 W4  0.229 | W1 law 0.9999/1.0000 | W2 formula corr 0.975 share 0.950 | mean W2 +0.255 formula +0.253 W3 -0.022 W4 +0.035 | expl 0.53/0.54
+   zeros      N=  2000 rd 0.269 x    2- 10 blur 0.20: W1   0.424 W2  0.341 W3  0.146 W4  0.093 | W1 law 0.9992/1.0000 | W2 formula corr 0.970 share 0.967 | mean W2 +0.232 formula +0.227 W3 -0.015 W4 +0.030 | expl 0.84/0.79
+   zeros      N=  2000 rd 0.269 x   10- 30 blur 0.00: W1  18.765 W2  2.978 W3  3.173 W4  1.097 | W1 law 1.0000/0.9998 | W2 formula corr 0.989 share 0.979 | mean W2 +0.101 formula +0.106 W3 -0.021 W4 +0.025 | expl 0.43/0.42
+   zeros      N=  2000 rd 0.269 x   10- 30 blur 0.05: W1   4.764 W2  1.425 W3  1.245 W4  0.732 | W1 law 0.9999/1.0000 | W2 formula corr 0.995 share 0.989 | mean W2 +0.098 formula +0.103 W3 -0.019 W4 +0.024 | expl 0.55/0.54
+   zeros      N=  2000 rd 0.269 x   10- 30 blur 0.20: W1   0.104 W2  0.303 W3  0.263 W4  0.228 | W1 law 0.9983/1.0000 | W2 formula corr 0.995 share 0.991 | mean W2 +0.103 formula +0.109 W3 -0.016 W4 +0.023 | expl 0.63/0.63
+   zeros      N=  2000 rd 0.269 x   30- 60 blur 0.00: W1  17.143 W2  4.567 W3  4.707 W4  2.345 | W1 law 1.0000/0.9997 | W2 formula corr 0.997 share 0.994 | mean W2 +0.017 formula +0.011 W3 -0.008 W4 +0.011 | expl 0.44/0.43
+   zeros      N=  2000 rd 0.269 x   30- 60 blur 0.05: W1   4.331 W2  1.862 W3  1.679 W4  1.339 | W1 law 0.9999/1.0000 | W2 formula corr 0.998 share 0.997 | mean W2 +0.026 formula +0.019 W3 -0.010 W4 +0.013 | expl 0.52/0.52
+   zeros      N=  2000 rd 0.269 x   30- 60 blur 0.20: W1   0.026 W2  0.235 W3  0.332 W4  0.311 | W1 law 0.9940/0.9994 | W2 formula corr 0.998 share 0.994 | mean W2 +0.031 formula +0.024 W3 -0.010 W4 +0.014 | expl 0.36/0.36
+   zeros      N=  5000 rd 0.281 x    2- 10 blur 0.00: W1  26.778 W2  1.502 W3  1.685 W4  0.303 | W1 law 1.0000/0.9999 | W2 formula corr 0.937 share 0.881 | mean W2 +0.282 formula +0.288 W3 -0.029 W4 +0.036 | expl 0.38/0.36
+   zeros      N=  5000 rd 0.281 x    2- 10 blur 0.05: W1   4.876 W2  0.857 W3  0.693 W4  0.229 | W1 law 0.9999/1.0000 | W2 formula corr 0.970 share 0.943 | mean W2 +0.279 formula +0.285 W3 -0.022 W4 +0.035 | expl 0.54/0.55
+   zeros      N=  5000 rd 0.281 x    2- 10 blur 0.20: W1   0.424 W2  0.358 W3  0.146 W4  0.094 | W1 law 0.9992/1.0000 | W2 formula corr 0.965 share 0.966 | mean W2 +0.257 formula +0.260 W3 -0.015 W4 +0.031 | expl 0.85/0.81
+   zeros      N=  5000 rd 0.281 x   10- 30 blur 0.00: W1  26.923 W2  3.294 W3  3.562 W4  1.107 | W1 law 1.0000/0.9999 | W2 formula corr 0.988 share 0.975 | mean W2 +0.132 formula +0.146 W3 -0.022 W4 +0.027 | expl 0.42/0.41
+   zeros      N=  5000 rd 0.281 x   10- 30 blur 0.05: W1   4.764 W2  1.430 W3  1.240 W4  0.732 | W1 law 0.9999/1.0000 | W2 formula corr 0.994 share 0.988 | mean W2 +0.127 formula +0.141 W3 -0.019 W4 +0.025 | expl 0.55/0.54
+   zeros      N=  5000 rd 0.281 x   10- 30 blur 0.20: W1   0.104 W2  0.315 W3  0.263 W4  0.228 | W1 law 0.9983/1.0000 | W2 formula corr 0.995 share 0.989 | mean W2 +0.132 formula +0.146 W3 -0.017 W4 +0.025 | expl 0.65/0.65
+   zeros      N=  5000 rd 0.281 x   30- 60 blur 0.00: W1  26.057 W2  5.573 W3  5.605 W4  2.421 | W1 law 1.0000/0.9998 | W2 formula corr 0.997 share 0.994 | mean W2 +0.059 formula +0.063 W3 -0.007 W4 +0.016 | expl 0.45/0.45
+   zeros      N=  5000 rd 0.281 x   30- 60 blur 0.05: W1   4.331 W2  1.864 W3  1.660 W4  1.336 | W1 law 0.9999/1.0000 | W2 formula corr 0.998 share 0.996 | mean W2 +0.072 formula +0.076 W3 -0.011 W4 +0.018 | expl 0.53/0.53
+   zeros      N=  5000 rd 0.281 x   30- 60 blur 0.20: W1   0.026 W2  0.246 W3  0.331 W4  0.311 | W1 law 0.9944/0.9996 | W2 formula corr 0.997 share 0.994 | mean W2 +0.078 formula +0.081 W3 -0.011 W4 +0.020 | expl 0.37/0.37
+   transplant N=   500 rd 0.314 x    2- 10 blur 0.00: W1  13.260 W2  2.555 W3  2.056 W4  0.711 | W1 law 0.9989/0.9992 | W2 formula corr 0.913 share 0.835 | mean W2 +0.272 formula +0.327 W3 +0.005 W4 +0.039 | expl 0.36/0.36
+   transplant N=   500 rd 0.314 x    2- 10 blur 0.05: W1   5.865 W2  1.842 W3  1.327 W4  0.580 | W1 law 0.9957/1.0000 | W2 formula corr 0.912 share 0.834 | mean W2 +0.254 formula +0.305 W3 +0.003 W4 +0.037 | expl 0.33/0.34
+   transplant N=   500 rd 0.314 x    2- 10 blur 0.20: W1   2.188 W2  0.768 W3  0.671 W4  0.337 | W1 law 0.9867/1.0000 | W2 formula corr 0.906 share 0.833 | mean W2 +0.230 formula +0.259 W3 -0.010 W4 +0.038 | expl 0.33/0.33
+   transplant N=   500 rd 0.314 x   10- 30 blur 0.00: W1  11.258 W2  3.566 W3  3.318 W4  1.590 | W1 law 0.9992/0.9992 | W2 formula corr 0.978 share 0.956 | mean W2 +0.034 formula -0.003 W3 -0.012 W4 +0.018 | expl 0.46/0.43
+   transplant N=   500 rd 0.314 x   10- 30 blur 0.05: W1   6.265 W2  2.287 W3  1.992 W4  1.220 | W1 law 0.9984/1.0000 | W2 formula corr 0.979 share 0.958 | mean W2 +0.038 formula +0.003 W3 -0.015 W4 +0.019 | expl 0.50/0.47
+   transplant N=   500 rd 0.314 x   10- 30 blur 0.20: W1   1.388 W2  0.900 W3  0.635 W4  0.605 | W1 law 0.9950/1.0000 | W2 formula corr 0.976 share 0.949 | mean W2 +0.045 formula +0.016 W3 -0.019 W4 +0.022 | expl 0.64/0.60
+   transplant N=  2000 rd 0.314 x    2- 10 blur 0.00: W1  20.927 W2  2.735 W3  2.290 W4  0.725 | W1 law 0.9996/0.9998 | W2 formula corr 0.912 share 0.833 | mean W2 +0.318 formula +0.400 W3 +0.006 W4 +0.040 | expl 0.35/0.37
+   transplant N=  2000 rd 0.314 x    2- 10 blur 0.05: W1   5.866 W2  1.849 W3  1.322 W4  0.579 | W1 law 0.9957/1.0000 | W2 formula corr 0.913 share 0.836 | mean W2 +0.300 formula +0.378 W3 +0.002 W4 +0.039 | expl 0.33/0.35
+   transplant N=  2000 rd 0.314 x    2- 10 blur 0.20: W1   2.188 W2  0.779 W3  0.669 W4  0.337 | W1 law 0.9867/1.0000 | W2 formula corr 0.904 share 0.833 | mean W2 +0.276 formula +0.331 W3 -0.010 W4 +0.040 | expl 0.33/0.34
+   transplant N=  2000 rd 0.314 x   10- 30 blur 0.00: W1  19.773 W2  4.544 W3  4.186 W4  1.758 | W1 law 0.9998/0.9997 | W2 formula corr 0.983 share 0.966 | mean W2 +0.115 formula +0.112 W3 -0.014 W4 +0.028 | expl 0.45/0.44
+   transplant N=  2000 rd 0.314 x   10- 30 blur 0.05: W1   6.298 W2  2.286 W3  1.947 W4  1.210 | W1 law 0.9985/1.0000 | W2 formula corr 0.979 share 0.958 | mean W2 +0.119 formula +0.117 W3 -0.019 W4 +0.030 | expl 0.51/0.48
+   transplant N=  2000 rd 0.314 x   10- 30 blur 0.20: W1   1.388 W2  0.899 W3  0.635 W4  0.604 | W1 law 0.9950/1.0000 | W2 formula corr 0.975 share 0.950 | mean W2 +0.126 formula +0.131 W3 -0.024 W4 +0.034 | expl 0.64/0.60
+   transplant N=  2000 rd 0.314 x   30- 60 blur 0.00: W1  18.222 W2  6.161 W3  5.832 W4  4.114 | W1 law 0.9999/0.9997 | W2 formula corr 0.995 share 0.991 | mean W2 +0.005 formula -0.011 W3 -0.004 W4 -0.001 | expl 0.48/0.48
+   transplant N=  2000 rd 0.314 x   30- 60 blur 0.05: W1   6.206 W2  2.668 W3  2.749 W4  3.013 | W1 law 0.9997/1.0000 | W2 formula corr 0.996 share 0.991 | mean W2 +0.015 formula -0.000 W3 -0.005 W4 +0.000 | expl 0.53/0.52
+   transplant N=  2000 rd 0.314 x   30- 60 blur 0.20: W1   0.363 W2  0.642 W3  0.893 W4  1.293 | W1 law 0.9990/0.9999 | W2 formula corr 0.993 share 0.985 | mean W2 +0.024 formula +0.009 W3 -0.005 W4 +0.003 | expl 0.49/0.47
+   transplant N=  5000 rd 0.314 x    2- 10 blur 0.00: W1  27.693 W2  2.808 W3  2.401 W4  0.731 | W1 law 0.9998/0.9997 | W2 formula corr 0.892 share 0.796 | mean W2 +0.341 formula +0.439 W3 +0.007 W4 +0.041 | expl 0.35/0.35
+   transplant N=  5000 rd 0.314 x    2- 10 blur 0.05: W1   5.866 W2  1.852 W3  1.321 W4  0.579 | W1 law 0.9957/1.0000 | W2 formula corr 0.913 share 0.836 | mean W2 +0.323 formula +0.417 W3 +0.002 W4 +0.040 | expl 0.33/0.35
+   transplant N=  5000 rd 0.314 x    2- 10 blur 0.20: W1   2.188 W2  0.789 W3  0.669 W4  0.337 | W1 law 0.9867/1.0000 | W2 formula corr 0.905 share 0.834 | mean W2 +0.299 formula +0.370 W3 -0.010 W4 +0.040 | expl 0.34/0.34
+   transplant N=  5000 rd 0.314 x   10- 30 blur 0.00: W1  27.872 W2  4.833 W3  4.629 W4  1.765 | W1 law 0.9999/0.9997 | W2 formula corr 0.980 share 0.961 | mean W2 +0.145 formula +0.156 W3 -0.015 W4 +0.030 | expl 0.44/0.42
+   transplant N=  5000 rd 0.314 x   10- 30 blur 0.05: W1   6.298 W2  2.283 W3  1.941 W4  1.208 | W1 law 0.9985/1.0000 | W2 formula corr 0.979 share 0.958 | mean W2 +0.149 formula +0.162 W3 -0.019 W4 +0.032 | expl 0.51/0.48
+   transplant N=  5000 rd 0.314 x   10- 30 blur 0.20: W1   1.388 W2  0.902 W3  0.635 W4  0.604 | W1 law 0.9950/1.0000 | W2 formula corr 0.975 share 0.949 | mean W2 +0.157 formula +0.175 W3 -0.024 W4 +0.035 | expl 0.64/0.61
+   transplant N=  5000 rd 0.314 x   30- 60 blur 0.00: W1  27.185 W2  7.284 W3  6.867 W4  4.172 | W1 law 1.0000/0.9997 | W2 formula corr 0.995 share 0.990 | mean W2 +0.055 formula +0.059 W3 -0.007 W4 +0.005 | expl 0.48/0.47
+   transplant N=  5000 rd 0.314 x   30- 60 blur 0.05: W1   6.206 W2  2.666 W3  2.729 W4  3.010 | W1 law 0.9997/1.0000 | W2 formula corr 0.996 share 0.991 | mean W2 +0.065 formula +0.068 W3 -0.006 W4 +0.007 | expl 0.53/0.53
+   transplant N=  5000 rd 0.314 x   30- 60 blur 0.20: W1   0.363 W2  0.643 W3  0.893 W4  1.293 | W1 law 0.9990/0.9999 | W2 formula corr 0.993 share 0.986 | mean W2 +0.074 formula +0.078 W3 -0.006 W4 +0.009 | expl 0.49/0.47
+   guefast    N=   500 rd 0.307 x    2- 10 blur 0.00: W1  13.858 W2  2.277 W3  2.486 W4  1.080 | W1 law 0.9997/0.9997 | W2 formula corr 0.926 share 0.856 | mean W2 +0.286 formula +0.249 W3 -0.019 W4 +0.035 | expl 0.39/0.30
+   guefast    N=   500 rd 0.307 x    2- 10 blur 0.05: W1   6.086 W2  1.707 W3  1.712 W4  0.938 | W1 law 0.9988/1.0000 | W2 formula corr 0.942 share 0.880 | mean W2 +0.283 formula +0.246 W3 -0.014 W4 +0.033 | expl 0.41/0.32
+   guefast    N=   500 rd 0.307 x    2- 10 blur 0.20: W1   1.428 W2  0.903 W3  0.550 W4  0.465 | W1 law 0.9926/1.0000 | W2 formula corr 0.973 share 0.914 | mean W2 +0.269 formula +0.237 W3 -0.014 W4 +0.035 | expl 0.75/0.66
+   guefast    N=   500 rd 0.307 x   10- 30 blur 0.00: W1  11.237 W2  3.995 W3  3.145 W4  1.979 | W1 law 0.9995/0.9994 | W2 formula corr 0.985 share 0.970 | mean W2 +0.024 formula +0.032 W3 -0.011 W4 +0.028 | expl 0.58/0.55
+   guefast    N=   500 rd 0.307 x   10- 30 blur 0.05: W1   5.584 W2  2.364 W3  1.630 W4  1.363 | W1 law 0.9986/1.0000 | W2 formula corr 0.984 share 0.967 | mean W2 +0.024 formula +0.031 W3 -0.014 W4 +0.027 | expl 0.68/0.64
+   guefast    N=   500 rd 0.307 x   10- 30 blur 0.20: W1   1.119 W2  0.831 W3  0.573 W4  0.570 | W1 law 0.9929/1.0000 | W2 formula corr 0.968 share 0.937 | mean W2 +0.023 formula +0.028 W3 -0.012 W4 +0.022 | expl 0.73/0.67
+   guefast    N=  1000 rd 0.294 x    2- 10 blur 0.00: W1  16.294 W2  1.869 W3  2.612 W4  1.495 | W1 law 0.9999/0.9995 | W2 formula corr 0.949 share 0.900 | mean W2 +0.097 formula +0.140 W3 -0.035 W4 -0.001 | expl 0.25/0.24
+   guefast    N=  1000 rd 0.294 x    2- 10 blur 0.05: W1   5.540 W2  1.369 W3  1.691 W4  1.344 | W1 law 0.9992/1.0000 | W2 formula corr 0.977 share 0.949 | mean W2 +0.101 formula +0.144 W3 -0.027 W4 -0.001 | expl 0.30/0.38
+   guefast    N=  1000 rd 0.294 x    2- 10 blur 0.20: W1   1.059 W2  0.802 W3  0.843 W4  0.897 | W1 law 0.9945/1.0000 | W2 formula corr 0.983 share 0.951 | mean W2 +0.115 formula +0.157 W3 -0.020 W4 +0.002 | expl 0.55/0.72
+   guefast    N=  1000 rd 0.294 x   10- 30 blur 0.00: W1  14.930 W2  3.645 W3  4.013 W4  2.134 | W1 law 0.9999/0.9997 | W2 formula corr 0.986 share 0.971 | mean W2 +0.083 formula +0.105 W3 -0.002 W4 +0.021 | expl 0.35/0.35
+   guefast    N=  1000 rd 0.294 x   10- 30 blur 0.05: W1   5.420 W2  2.024 W3  2.040 W4  1.586 | W1 law 0.9991/1.0000 | W2 formula corr 0.987 share 0.973 | mean W2 +0.080 formula +0.102 W3 -0.006 W4 +0.020 | expl 0.39/0.40
+   guefast    N=  1000 rd 0.294 x   10- 30 blur 0.20: W1   0.838 W2  0.676 W3  0.557 W4  0.621 | W1 law 0.9898/1.0000 | W2 formula corr 0.976 share 0.948 | mean W2 +0.076 formula +0.098 W3 -0.009 W4 +0.019 | expl 0.63/0.63
+   guefast    N=  2000 rd 0.316 x    2- 10 blur 0.00: W1  22.467 W2  2.611 W3  3.524 W4  1.534 | W1 law 0.9999/0.9999 | W2 formula corr 0.936 share 0.882 | mean W2 +0.568 formula +0.507 W3 -0.149 W4 +0.223 | expl 0.15/0.19
+   guefast    N=  2000 rd 0.316 x    2- 10 blur 0.05: W1   6.433 W2  1.636 W3  2.023 W4  1.164 | W1 law 0.9993/1.0000 | W2 formula corr 0.946 share 0.906 | mean W2 +0.558 formula +0.497 W3 -0.152 W4 +0.214 | expl 0.19/0.26
+   guefast    N=  2000 rd 0.316 x    2- 10 blur 0.20: W1   1.098 W2  0.840 W3  0.538 W4  0.449 | W1 law 0.9909/1.0000 | W2 formula corr 0.925 share 0.905 | mean W2 +0.526 formula +0.474 W3 -0.124 W4 +0.191 | expl 0.70/0.76
+   guefast    N=  2000 rd 0.316 x   10- 30 blur 0.00: W1  19.563 W2  4.429 W3  4.521 W4  2.256 | W1 law 0.9999/0.9997 | W2 formula corr 0.989 share 0.978 | mean W2 +0.002 formula +0.055 W3 +0.043 W4 -0.053 | expl 0.41/0.39
+   guefast    N=  2000 rd 0.316 x   10- 30 blur 0.05: W1   5.593 W2  2.260 W3  2.018 W4  1.685 | W1 law 0.9989/1.0000 | W2 formula corr 0.990 share 0.979 | mean W2 -0.003 formula +0.050 W3 +0.049 W4 -0.046 | expl 0.47/0.47
+   guefast    N=  2000 rd 0.316 x   10- 30 blur 0.20: W1   0.942 W2  0.690 W3  0.608 W4  0.696 | W1 law 0.9928/1.0000 | W2 formula corr 0.973 share 0.938 | mean W2 +0.006 formula +0.056 W3 +0.042 W4 -0.035 | expl 0.60/0.59
+   guefast    N=  2000 rd 0.316 x   30- 60 blur 0.00: W1  19.120 W2  6.245 W3  6.358 W4  3.368 | W1 law 0.9999/0.9997 | W2 formula corr 0.995 share 0.990 | mean W2 +0.057 formula +0.051 W3 -0.041 W4 +0.038 | expl 0.39/0.39
+   guefast    N=  2000 rd 0.316 x   30- 60 blur 0.05: W1   5.435 W2  2.535 W3  2.243 W4  1.836 | W1 law 0.9994/1.0000 | W2 formula corr 0.994 share 0.987 | mean W2 +0.064 formula +0.058 W3 -0.034 W4 +0.032 | expl 0.45/0.44
+   guefast    N=  2000 rd 0.316 x   30- 60 blur 0.20: W1   0.535 W2  0.757 W3  0.562 W4  0.572 | W1 law 0.9884/1.0000 | W2 formula corr 0.978 share 0.954 | mean W2 +0.065 formula +0.059 W3 -0.028 W4 +0.027 | expl 0.50/0.49
+   guefast    N=  5000 rd 0.330 x    2- 10 blur 0.00: W1  26.589 W2  2.546 W3  3.297 W4  1.635 | W1 law 1.0000/0.9998 | W2 formula corr 0.927 share 0.863 | mean W2 +0.458 formula +0.483 W3 -0.143 W4 +0.171 | expl 0.21/0.10
+   guefast    N=  5000 rd 0.330 x    2- 10 blur 0.05: W1   6.287 W2  1.735 W3  2.001 W4  1.439 | W1 law 0.9993/1.0000 | W2 formula corr 0.958 share 0.914 | mean W2 +0.470 formula +0.494 W3 -0.136 W4 +0.172 | expl 0.27/0.19
+   guefast    N=  5000 rd 0.330 x    2- 10 blur 0.20: W1   1.279 W2  0.942 W3  0.784 W4  0.724 | W1 law 0.9945/1.0000 | W2 formula corr 0.958 share 0.897 | mean W2 +0.458 formula +0.485 W3 -0.134 W4 +0.176 | expl 0.70/0.75
+   guefast    N=  5000 rd 0.330 x   10- 30 blur 0.00: W1  28.784 W2  5.001 W3  5.136 W4  2.937 | W1 law 0.9999/0.9997 | W2 formula corr 0.983 share 0.966 | mean W2 +0.064 formula +0.109 W3 +0.016 W4 +0.000 | expl 0.44/0.44
+   guefast    N=  5000 rd 0.330 x   10- 30 blur 0.05: W1   5.712 W2  2.515 W3  2.293 W4  2.265 | W1 law 0.9989/1.0000 | W2 formula corr 0.986 share 0.971 | mean W2 +0.061 formula +0.106 W3 +0.017 W4 +0.001 | expl 0.53/0.54
+   guefast    N=  5000 rd 0.330 x   10- 30 blur 0.20: W1   1.009 W2  0.974 W3  0.924 W4  1.111 | W1 law 0.9918/1.0000 | W2 formula corr 0.977 share 0.950 | mean W2 +0.072 formula +0.117 W3 +0.014 W4 +0.008 | expl 0.65/0.67
+   guefast    N=  5000 rd 0.330 x   30- 60 blur 0.00: W1  27.002 W2  7.925 W3  6.766 W4  3.706 | W1 law 0.9999/0.9998 | W2 formula corr 0.996 share 0.992 | mean W2 +0.090 formula +0.124 W3 +0.004 W4 +0.009 | expl 0.51/0.50
+   guefast    N=  5000 rd 0.330 x   30- 60 blur 0.05: W1   5.571 W2  2.498 W3  2.373 W4  2.254 | W1 law 0.9992/1.0000 | W2 formula corr 0.994 share 0.987 | mean W2 +0.096 formula +0.130 W3 +0.003 W4 +0.007 | expl 0.49/0.47
+   guefast    N=  5000 rd 0.330 x   30- 60 blur 0.20: W1   0.656 W2  0.745 W3  0.660 W4  0.785 | W1 law 0.9902/1.0000 | W2 formula corr 0.980 share 0.959 | mean W2 +0.098 formula +0.132 W3 -0.000 W4 +0.004 | expl 0.58/0.53
+
+A2. LEVEL SHIFTS, exact second order (sinc-DVR, N <= 2000) against the formula d_n; and the matrix model
+   zeros      N=  500: rms m2 0.1580 m3 0.0898 m4 0.0614 | formula with orbit fraction: corr 0.9846 rms diff 0.0223 mean diff -0.0163 | without: corr 0.9895 mean diff -0.0934 | matrix model corr a2 0.990 a3 0.798 a4 0.931
+   zeros      N= 1000: rms m2 0.1508 m3 0.0918 m4 0.0628 | formula with orbit fraction: corr 0.9901 rms diff 0.0169 mean diff -0.0110 | without: corr 0.9929 mean diff -0.0876 | matrix model corr a2 0.993 a3 0.793 a4 0.919
+   zeros      N= 2000: rms m2 0.1438 m3 0.0922 m4 0.0643 | formula with orbit fraction: corr 0.9933 rms diff 0.0131 mean diff -0.0066 | without: corr 0.9952 mean diff -0.0816 | matrix model corr a2 0.995 a3 0.786 a4 0.912
+   transplant N=  500: rms m2 0.2410 m3 0.1482 m4 0.1024 | formula with orbit fraction: corr 0.9543 rms diff 0.0604 mean diff +0.0032 | without: corr 0.9483 mean diff -0.1402 | matrix model corr a2 0.945 a3 0.503 a4 0.664
+   transplant N= 2000: rms m2 0.1950 m3 0.1481 m4 0.1476 | formula with orbit fraction: corr 0.9778 rms diff 0.0359 mean diff +0.0064 | without: corr 0.9789 mean diff -0.1127 | matrix model corr a2 0.975 a3 0.655 a4 0.886
+   guefast    N=  500: rms m2 0.2453 m3 0.1359 m4 0.1106 | formula with orbit fraction: corr 0.9646 rms diff 0.0542 mean diff -0.0022 | without: corr 0.9574 mean diff -0.1202 | matrix model corr a2 0.953 a3 0.483 a4 0.703
+   guefast    N= 1000: rms m2 0.2093 m3 0.1536 m4 0.1318 | formula with orbit fraction: corr 0.9629 rms diff 0.0489 mean diff -0.0027 | without: corr 0.9613 mean diff -0.1186 | matrix model corr a2 0.962 a3 0.737 a4 0.864
+   guefast    N= 2000: rms m2 0.2089 m3 0.1450 m4 0.1112 | formula with orbit fraction: corr 0.9794 rms diff 0.0358 mean diff +0.0030 | without: corr 0.9822 mean diff -0.1071 | matrix model corr a2 0.980 a3 0.697 a4 0.831
+
+A3. MORE FROM exp12a: remainders after each order; kernel check with exact second-order level shifts; pair terms; lowest levels
+   zeros      N=   500 x from    2 blur 0.00: beyond first order  1.825, after W2  1.380, after W3  0.277, after W4  0.206 | W1 law left-over plain 0.206 uniform 0.400 | floor rms 0.4610 mean -0.0171 | kernel check corr 0.980495 | pair terms: corr 0.809 fitted coefficient 1.015 share of W2 0.897 -> 0.964
+   zeros      N=   500 x from    2 blur 0.05: beyond first order  1.025, after W2  0.706, after W3  0.210, after W4  0.130 | W1 law left-over plain 0.078 uniform 0.030 | floor rms 0.0147 mean -0.0154 | kernel check corr 0.999966 | pair terms: corr 0.882 fitted coefficient 0.860 share of W2 0.952 -> 0.989
+   zeros      N=   500 x from    2 blur 0.20: beyond first order  0.354, after W2  0.153, after W3  0.096, after W4  0.039 | W1 law left-over plain 0.018 uniform 0.003 | floor rms 0.0074 mean -0.0154 | kernel check corr 0.999984 | pair terms: corr 0.669 fitted coefficient 0.393 share of W2 0.964 -> 0.979
+   zeros      N=   500 x from   10 blur 0.00: beyond first order  3.186, after W2  2.495, after W3  0.899, after W4  0.688 | W1 law left-over plain 0.221 uniform 0.341 | floor rms 0.5220 mean -0.0044 | kernel check corr 0.994809 | pair terms: corr 0.700 fitted coefficient 0.926 share of W2 0.981 -> 0.990
+   zeros      N=   500 x from   10 blur 0.05: beyond first order  1.768, after W2  1.231, after W3  0.611, after W4  0.416 | W1 law left-over plain 0.071 uniform 0.032 | floor rms 0.0814 mean -0.0057 | kernel check corr 0.999844 | pair terms: corr 0.862 fitted coefficient 0.886 share of W2 0.991 -> 0.998
+   zeros      N=   500 x from   10 blur 0.20: beyond first order  0.371, after W2  0.233, after W3  0.187, after W4  0.114 | W1 law left-over plain 0.007 uniform 0.002 | floor rms 0.0010 mean -0.0061 | kernel check corr 0.999996 | pair terms: corr 0.567 fitted coefficient 0.420 share of W2 0.990 -> 0.993
+   zeros      N=   500 mean second-order shift, exact / formula: levels 1-10 0.329 / 0.234; 11-40 0.227 / 0.192; 41-200 0.130 / 0.115
+   zeros      N=  1000 x from    2 blur 0.00: beyond first order  1.971, after W2  1.525, after W3  0.282, after W4  0.216 | W1 law left-over plain 0.116 uniform 0.277 | floor rms 0.4117 mean -0.0153 | kernel check corr 0.975520 | pair terms: corr 0.772 fitted coefficient 0.961 share of W2 0.898 -> 0.959
+   zeros      N=  1000 x from    2 blur 0.05: beyond first order  1.019, after W2  0.700, after W3  0.209, after W4  0.130 | W1 law left-over plain 0.078 uniform 0.030 | floor rms 0.0074 mean -0.0154 | kernel check corr 0.999984 | pair terms: corr 0.885 fitted coefficient 0.872 share of W2 0.951 -> 0.989
+   zeros      N=  1000 x from    2 blur 0.20: beyond first order  0.367, after W2  0.153, after W3  0.097, after W4  0.039 | W1 law left-over plain 0.018 uniform 0.004 | floor rms 0.0074 mean -0.0154 | kernel check corr 0.999986 | pair terms: corr 0.667 fitted coefficient 0.405 share of W2 0.966 -> 0.981
+   zeros      N=  1000 x from   10 blur 0.00: beyond first order  3.897, after W2  2.938, after W3  0.965, after W4  0.733 | W1 law left-over plain 0.129 uniform 0.296 | floor rms 0.4297 mean -0.0064 | kernel check corr 0.995463 | pair terms: corr 0.785 fitted coefficient 1.000 share of W2 0.979 -> 0.992
+   zeros      N=  1000 x from   10 blur 0.05: beyond first order  1.740, after W2  1.179, after W3  0.604, after W4  0.409 | W1 law left-over plain 0.065 uniform 0.018 | floor rms 0.0031 mean -0.0063 | kernel check corr 0.999994 | pair terms: corr 0.908 fitted coefficient 0.927 share of W2 0.989 -> 0.998
+   zeros      N=  1000 x from   10 blur 0.20: beyond first order  0.370, after W2  0.231, after W3  0.187, after W4  0.113 | W1 law left-over plain 0.006 uniform 0.001 | floor rms 0.0009 mean -0.0063 | kernel check corr 0.999997 | pair terms: corr 0.569 fitted coefficient 0.458 share of W2 0.990 -> 0.993
+   zeros      N=  1000 mean second-order shift, exact / formula: levels 1-10 0.350 / 0.260; 11-40 0.250 / 0.219; 41-200 0.159 / 0.148
+   zeros      N=  2000 x from    2 blur 0.00: beyond first order  2.081, after W2  1.612, after W3  0.282, after W4  0.219 | W1 law left-over plain 0.130 uniform 0.308 | floor rms 0.3715 mean -0.0167 | kernel check corr 0.978960 | pair terms: corr 0.809 fitted coefficient 1.002 share of W2 0.892 -> 0.963
+   zeros      N=  2000 x from    2 blur 0.05: beyond first order  1.018, after W2  0.697, after W3  0.209, after W4  0.130 | W1 law left-over plain 0.078 uniform 0.030 | floor rms 0.0073 mean -0.0154 | kernel check corr 0.999985 | pair terms: corr 0.889 fitted coefficient 0.886 share of W2 0.950 -> 0.989
+   zeros      N=  2000 x from    2 blur 0.20: beyond first order  0.378, after W2  0.153, after W3  0.097, after W4  0.039 | W1 law left-over plain 0.018 uniform 0.004 | floor rms 0.0074 mean -0.0155 | kernel check corr 0.999986 | pair terms: corr 0.673 fitted coefficient 0.418 share of W2 0.967 -> 0.982
+   zeros      N=  2000 x from   10 blur 0.00: beyond first order  4.323, after W2  3.278, after W3  0.977, after W4  0.760 | W1 law left-over plain 0.152 uniform 0.405 | floor rms 0.3780 mean -0.0062 | kernel check corr 0.995473 | pair terms: corr 0.775 fitted coefficient 0.993 share of W2 0.979 -> 0.991
+   zeros      N=  2000 x from   10 blur 0.05: beyond first order  1.738, after W2  1.167, after W3  0.604, after W4  0.408 | W1 law left-over plain 0.064 uniform 0.018 | floor rms 0.0009 mean -0.0063 | kernel check corr 0.999995 | pair terms: corr 0.912 fitted coefficient 0.931 share of W2 0.989 -> 0.998
+   zeros      N=  2000 x from   10 blur 0.20: beyond first order  0.378, after W2  0.231, after W3  0.187, after W4  0.113 | W1 law left-over plain 0.006 uniform 0.001 | floor rms 0.0009 mean -0.0063 | kernel check corr 0.999997 | pair terms: corr 0.587 fitted coefficient 0.459 share of W2 0.991 -> 0.994
+   zeros      N=  2000 mean second-order shift, exact / formula: levels 1-10 0.374 / 0.285; 11-40 0.271 / 0.245; 41-200 0.182 / 0.177
+   zeros      N=  5000 x from    2 blur 0.00: beyond first order  2.210, after W2  1.740, after W3  0.283, after W4  0.225 | W1 law left-over plain 0.096 uniform 0.461 | floor rms 0.3287 mean -0.0160 | pair terms: corr 0.808 fitted coefficient 0.983 share of W2 0.881 -> 0.959
+   zeros      N=  5000 x from    2 blur 0.05: beyond first order  1.023, after W2  0.695, after W3  0.209, after W4  0.129 | W1 law left-over plain 0.078 uniform 0.030 | floor rms 0.0073 mean -0.0154 | pair terms: corr 0.904 fitted coefficient 0.916 share of W2 0.943 -> 0.989
+   zeros      N=  5000 x from    2 blur 0.20: beyond first order  0.395, after W2  0.152, after W3  0.097, after W4  0.039 | W1 law left-over plain 0.018 uniform 0.004 | floor rms 0.0074 mean -0.0155 | pair terms: corr 0.682 fitted coefficient 0.447 share of W2 0.966 -> 0.982
+   zeros      N=  5000 x from   10 blur 0.00: beyond first order  4.876, after W2  3.701, after W3  0.990, after W4  0.788 | W1 law left-over plain 0.130 uniform 0.461 | floor rms 0.3306 mean -0.0060 | pair terms: corr 0.747 fitted coefficient 0.999 share of W2 0.975 -> 0.989
+   zeros      N=  5000 x from   10 blur 0.05: beyond first order  1.738, after W2  1.161, after W3  0.603, after W4  0.407 | W1 law left-over plain 0.064 uniform 0.018 | floor rms 0.0009 mean -0.0063 | pair terms: corr 0.917 fitted coefficient 0.944 share of W2 0.988 -> 0.998
+   zeros      N=  5000 x from   10 blur 0.20: beyond first order  0.388, after W2  0.231, after W3  0.188, after W4  0.113 | W1 law left-over plain 0.006 uniform 0.001 | floor rms 0.0009 mean -0.0063 | pair terms: corr 0.588 fitted coefficient 0.485 share of W2 0.989 -> 0.992
+   transplant N=   500 x from    2 blur 0.00: beyond first order  3.895, after W2  3.118, after W3  1.777, after W4  1.481 | W1 law left-over plain 0.629 uniform 0.526 | floor rms 0.4624 mean +0.2503 | kernel check corr 0.990823 | pair terms: corr 0.846 fitted coefficient 0.786 share of W2 0.835 -> 0.953
+   transplant N=   500 x from    2 blur 0.05: beyond first order  2.928, after W2  2.396, after W3  1.585, after W4  1.321 | W1 law left-over plain 0.559 uniform 0.032 | floor rms 0.0397 mean +0.2522 | kernel check corr 0.999983 | pair terms: corr 0.831 fitted coefficient 0.705 share of W2 0.834 -> 0.948
+   transplant N=   500 x from    2 blur 0.20: beyond first order  1.771, after W2  1.449, after W3  1.024, after W4  0.802 | W1 law left-over plain 0.437 uniform 0.008 | floor rms 0.0378 mean +0.2524 | kernel check corr 0.999995 | pair terms: corr 0.584 fitted coefficient 0.347 share of W2 0.833 -> 0.889
+   transplant N=   500 x from   10 blur 0.00: beyond first order  5.536, after W2  4.085, after W3  2.043, after W4  1.570 | W1 law left-over plain 0.449 uniform 0.462 | floor rms 0.5222 mean +0.1768 | kernel check corr 0.994659 | pair terms: corr 0.864 fitted coefficient 0.912 share of W2 0.956 -> 0.989
+   transplant N=   500 x from   10 blur 0.05: beyond first order  3.307, after W2  2.342, after W3  1.406, after W4  1.085 | W1 law left-over plain 0.353 uniform 0.038 | floor rms 0.0825 mean +0.1755 | kernel check corr 0.999801 | pair terms: corr 0.930 fitted coefficient 0.843 share of W2 0.958 -> 0.994
+   transplant N=   500 x from   10 blur 0.20: beyond first order  1.214, after W2  0.730, after W3  0.640, after W4  0.474 | W1 law left-over plain 0.172 uniform 0.004 | floor rms 0.0139 mean +0.1751 | kernel check corr 0.999999 | pair terms: corr 0.917 fitted coefficient 0.724 share of W2 0.949 -> 0.991
+   transplant N=   500 mean second-order shift, exact / formula: levels 1-10 0.356 / 0.512; 11-40 0.285 / 0.323; 41-200 0.161 / 0.170
+   transplant N=  2000 x from    2 blur 0.00: beyond first order  4.132, after W2  3.327, after W3  1.806, after W4  1.511 | W1 law left-over plain 0.574 uniform 0.439 | floor rms 0.3732 mean +0.2525 | kernel check corr 0.992010 | pair terms: corr 0.852 fitted coefficient 0.810 share of W2 0.833 -> 0.953
+   transplant N=  2000 x from    2 blur 0.05: beyond first order  2.921, after W2  2.391, after W3  1.583, after W4  1.321 | W1 law left-over plain 0.559 uniform 0.031 | floor rms 0.0379 mean +0.2538 | kernel check corr 0.999990 | pair terms: corr 0.826 fitted coefficient 0.698 share of W2 0.836 -> 0.947
+   transplant N=  2000 x from    2 blur 0.20: beyond first order  1.771, after W2  1.448, after W3  1.024, after W4  0.802 | W1 law left-over plain 0.438 uniform 0.008 | floor rms 0.0381 mean +0.2539 | kernel check corr 0.999995 | pair terms: corr 0.583 fitted coefficient 0.344 share of W2 0.833 -> 0.888
+   transplant N=  2000 x from   10 blur 0.00: beyond first order  6.623, after W2  4.900, after W3  2.137, after W4  1.668 | W1 law left-over plain 0.388 uniform 0.480 | floor rms 0.3783 mean +0.1761 | kernel check corr 0.996620 | pair terms: corr 0.868 fitted coefficient 0.912 share of W2 0.966 -> 0.992
+   transplant N=  2000 x from   10 blur 0.05: beyond first order  3.268, after W2  2.291, after W3  1.392, after W4  1.076 | W1 law left-over plain 0.351 uniform 0.020 | floor rms 0.0142 mean +0.1760 | kernel check corr 0.999996 | pair terms: corr 0.924 fitted coefficient 0.817 share of W2 0.958 -> 0.994
+   transplant N=  2000 x from   10 blur 0.20: beyond first order  1.211, after W2  0.729, after W3  0.640, after W4  0.474 | W1 law left-over plain 0.171 uniform 0.003 | floor rms 0.0142 mean +0.1760 | kernel check corr 0.999999 | pair terms: corr 0.909 fitted coefficient 0.716 share of W2 0.950 -> 0.991
+   transplant N=  2000 mean second-order shift, exact / formula: levels 1-10 0.396 / 0.578; 11-40 0.330 / 0.392; 41-200 0.216 / 0.252
+   transplant N=  5000 x from    2 blur 0.00: beyond first order  4.254, after W2  3.425, after W3  1.816, after W4  1.519 | W1 law left-over plain 0.574 uniform 0.732 | floor rms 0.3307 mean +0.2531 | pair terms: corr 0.782 fitted coefficient 0.820 share of W2 0.796 -> 0.920
+   transplant N=  5000 x from    2 blur 0.05: beyond first order  2.923, after W2  2.390, after W3  1.583, after W4  1.321 | W1 law left-over plain 0.559 uniform 0.031 | floor rms 0.0379 mean +0.2537 | pair terms: corr 0.826 fitted coefficient 0.698 share of W2 0.836 -> 0.946
+   transplant N=  5000 x from    2 blur 0.20: beyond first order  1.776, after W2  1.448, after W3  1.024, after W4  0.802 | W1 law left-over plain 0.437 uniform 0.008 | floor rms 0.0381 mean +0.2539 | pair terms: corr 0.580 fitted coefficient 0.343 share of W2 0.834 -> 0.887
+   transplant N=  5000 x from   10 blur 0.00: beyond first order  7.165, after W2  5.378, after W3  2.162, after W4  1.711 | W1 law left-over plain 0.390 uniform 0.633 | floor rms 0.3309 mean +0.1762 | pair terms: corr 0.812 fitted coefficient 0.908 share of W2 0.961 -> 0.987
+   transplant N=  5000 x from   10 blur 0.05: beyond first order  3.263, after W2  2.286, after W3  1.390, after W4  1.075 | W1 law left-over plain 0.351 uniform 0.020 | floor rms 0.0142 mean +0.1759 | pair terms: corr 0.925 fitted coefficient 0.818 share of W2 0.958 -> 0.994
+   transplant N=  5000 x from   10 blur 0.20: beyond first order  1.215, after W2  0.729, after W3  0.639, after W4  0.474 | W1 law left-over plain 0.171 uniform 0.003 | floor rms 0.0142 mean +0.1759 | pair terms: corr 0.911 fitted coefficient 0.719 share of W2 0.949 -> 0.991
+   guefast    N=   500 x from    2 blur 0.00: beyond first order  3.158, after W2  2.463, after W3  0.776, after W4  0.729 | W1 law left-over plain 0.347 uniform 0.325 | floor rms 0.4610 mean -0.0171 | kernel check corr 0.985298 | pair terms: corr 0.820 fitted coefficient 0.762 share of W2 0.856 -> 0.953
+   guefast    N=   500 x from    2 blur 0.05: beyond first order  2.056, after W2  1.585, after W3  0.618, after W4  0.601 | W1 law left-over plain 0.299 uniform 0.036 | floor rms 0.0147 mean -0.0154 | kernel check corr 0.999977 | pair terms: corr 0.824 fitted coefficient 0.646 share of W2 0.880 -> 0.961
+   guefast    N=   500 x from    2 blur 0.20: beyond first order  1.007, after W2  0.504, after W3  0.352, after W4  0.256 | W1 law left-over plain 0.192 uniform 0.007 | floor rms 0.0074 mean -0.0154 | kernel check corr 0.999995 | pair terms: corr 0.711 fitted coefficient 0.344 share of W2 0.914 -> 0.957
+   guefast    N=   500 x from   10 blur 0.00: beyond first order  5.219, after W2  3.376, after W3  1.836, after W4  1.229 | W1 law left-over plain 0.351 uniform 0.397 | floor rms 0.5220 mean -0.0044 | kernel check corr 0.996073 | pair terms: corr 0.858 fitted coefficient 0.967 share of W2 0.970 -> 0.992
+   guefast    N=   500 x from   10 blur 0.05: beyond first order  3.008, after W2  1.698, after W3  1.302, after W4  0.764 | W1 law left-over plain 0.295 uniform 0.026 | floor rms 0.0814 mean -0.0057 | kernel check corr 0.999872 | pair terms: corr 0.941 fitted coefficient 0.933 share of W2 0.967 -> 0.996
+   guefast    N=   500 x from   10 blur 0.20: beyond first order  0.994, after W2  0.516, after W3  0.530, after W4  0.318 | W1 law left-over plain 0.152 uniform 0.003 | floor rms 0.0010 mean -0.0061 | kernel check corr 0.999998 | pair terms: corr 0.853 fitted coefficient 0.800 share of W2 0.937 -> 0.983
+   guefast    N=   500 mean second-order shift, exact / formula: levels 1-10 0.311 / 0.347; 11-40 0.370 / 0.338; 41-200 0.167 / 0.168
+   guefast    N=  1000 x from    2 blur 0.00: beyond first order  2.885, after W2  2.495, after W3  0.906, after W4  0.881 | W1 law left-over plain 0.237 uniform 0.525 | floor rms 0.4117 mean -0.0153 | kernel check corr 0.981222 | pair terms: corr 0.725 fitted coefficient 0.718 share of W2 0.900 -> 0.952
+   guefast    N=  1000 x from    2 blur 0.05: beyond first order  1.653, after W2  1.388, after W3  0.801, after W4  0.728 | W1 law left-over plain 0.220 uniform 0.037 | floor rms 0.0074 mean -0.0154 | kernel check corr 0.999979 | pair terms: corr 0.794 fitted coefficient 0.536 share of W2 0.949 -> 0.981
+   guefast    N=  1000 x from    2 blur 0.20: beyond first order  0.677, after W2  0.453, after W3  0.524, after W4  0.432 | W1 law left-over plain 0.119 uniform 0.008 | floor rms 0.0074 mean -0.0154 | kernel check corr 0.999985 | pair terms: corr 0.704 fitted coefficient 0.368 share of W2 0.951 -> 0.974
+   guefast    N=  1000 x from   10 blur 0.00: beyond first order  5.140, after W2  4.146, after W3  1.679, after W4  1.445 | W1 law left-over plain 0.257 uniform 0.376 | floor rms 0.4297 mean -0.0064 | kernel check corr 0.996784 | pair terms: corr 0.856 fitted coefficient 0.896 share of W2 0.971 -> 0.992
+   guefast    N=  1000 x from   10 blur 0.05: beyond first order  2.410, after W2  1.889, after W3  1.109, after W4  0.966 | W1 law left-over plain 0.229 uniform 0.019 | floor rms 0.0031 mean -0.0063 | kernel check corr 0.999995 | pair terms: corr 0.907 fitted coefficient 0.793 share of W2 0.973 -> 0.995
+   guefast    N=  1000 x from   10 blur 0.20: beyond first order  0.809, after W2  0.492, after W3  0.425, after W4  0.359 | W1 law left-over plain 0.135 uniform 0.002 | floor rms 0.0009 mean -0.0063 | kernel check corr 0.999999 | pair terms: corr 0.785 fitted coefficient 0.530 share of W2 0.948 -> 0.979
+   guefast    N=  1000 mean second-order shift, exact / formula: levels 1-10 0.700 / 0.510; 11-40 0.231 / 0.230; 41-200 0.193 / 0.199
+   guefast    N=  2000 x from    2 blur 0.00: beyond first order  3.689, after W2  3.397, after W3  0.967, after W4  1.092 | W1 law left-over plain 0.254 uniform 0.370 | floor rms 0.3715 mean -0.0167 | kernel check corr 0.984296 | pair terms: corr 0.826 fitted coefficient 0.883 share of W2 0.882 -> 0.962
+   guefast    N=  2000 x from    2 blur 0.05: beyond first order  2.045, after W2  1.836, after W3  0.759, after W4  0.797 | W1 law left-over plain 0.235 uniform 0.038 | floor rms 0.0073 mean -0.0154 | kernel check corr 0.999986 | pair terms: corr 0.866 fitted coefficient 0.766 share of W2 0.906 -> 0.976
+   guefast    N=  2000 x from    2 blur 0.20: beyond first order  0.988, after W2  0.542, after W3  0.395, after W4  0.297 | W1 law left-over plain 0.150 uniform 0.007 | floor rms 0.0074 mean -0.0155 | kernel check corr 0.999993 | pair terms: corr 0.740 fitted coefficient 0.521 share of W2 0.905 -> 0.955
+   guefast    N=  2000 x from   10 blur 0.00: beyond first order  6.674, after W2  5.145, after W3  2.235, after W4  1.685 | W1 law left-over plain 0.298 uniform 0.492 | floor rms 0.3780 mean -0.0062 | kernel check corr 0.996868 | pair terms: corr 0.823 fitted coefficient 0.882 share of W2 0.978 -> 0.993
+   guefast    N=  2000 x from   10 blur 0.05: beyond first order  2.980, after W2  2.165, after W3  1.477, after W4  1.041 | W1 law left-over plain 0.261 uniform 0.019 | floor rms 0.0009 mean -0.0063 | kernel check corr 0.999995 | pair terms: corr 0.895 fitted coefficient 0.736 share of W2 0.979 -> 0.995
+   guefast    N=  2000 x from   10 blur 0.20: beyond first order  0.909, after W2  0.578, after W3  0.552, after W4  0.420 | W1 law left-over plain 0.144 uniform 0.002 | floor rms 0.0009 mean -0.0063 | kernel check corr 0.999999 | pair terms: corr 0.845 fitted coefficient 0.520 share of W2 0.938 -> 0.979
+   guefast    N=  2000 mean second-order shift, exact / formula: levels 1-10 0.502 / 0.431; 11-40 0.385 / 0.350; 41-200 0.224 / 0.242
+   guefast    N=  5000 x from    2 blur 0.00: beyond first order  3.464, after W2  3.083, after W3  1.117, after W4  0.819 | W1 law left-over plain 0.259 uniform 0.471 | floor rms 0.3287 mean -0.0160 | pair terms: corr 0.798 fitted coefficient 0.885 share of W2 0.863 -> 0.950
+   guefast    N=  5000 x from    2 blur 0.05: beyond first order  1.782, after W2  1.525, after W3  0.964, after W4  0.607 | W1 law left-over plain 0.244 uniform 0.038 | floor rms 0.0073 mean -0.0154 | pair terms: corr 0.929 fitted coefficient 0.794 share of W2 0.914 -> 0.988
+   guefast    N=  5000 x from    2 blur 0.20: beyond first order  0.769, after W2  0.423, after W3  0.447, after W4  0.290 | W1 law left-over plain 0.139 uniform 0.008 | floor rms 0.0074 mean -0.0155 | pair terms: corr 0.898 fitted coefficient 0.652 share of W2 0.897 -> 0.979
+   guefast    N=  5000 x from   10 blur 0.00: beyond first order  7.404, after W2  5.544, after W3  2.683, after W4  2.060 | W1 law left-over plain 0.303 uniform 0.678 | floor rms 0.3306 mean -0.0060 | pair terms: corr 0.781 fitted coefficient 0.949 share of W2 0.966 -> 0.987
+   guefast    N=  5000 x from   10 blur 0.05: beyond first order  3.088, after W2  2.121, after W3  1.990, after W4  1.235 | W1 law left-over plain 0.266 uniform 0.020 | floor rms 0.0009 mean -0.0063 | pair terms: corr 0.934 fitted coefficient 0.844 share of W2 0.971 -> 0.996
+   guefast    N=  5000 x from   10 blur 0.20: beyond first order  1.060, after W2  0.629, after W3  0.880, after W4  0.479 | W1 law left-over plain 0.141 uniform 0.003 | floor rms 0.0009 mean -0.0063 | pair terms: corr 0.906 fitted coefficient 0.666 share of W2 0.950 -> 0.989
+
+B. RESIDUAL R = true wiggle - first-order law, stored valleys (exp12b)
+   R/W = rms R / rms W.  share1 = share of the wiggle explained by first order (plain law), share2 = with the second-order formula.
+   R expl = correlation and share of R explained by the formula; red = reduction of rms R in percent.
+   zeros      N=   500 abs x   2.0-  10.0 blur 0.00: rms W  11.994 R  1.973 R/W  16.4% mean R +0.207 (formula +0.201) | share1 0.973 share2 0.978 | R expl corr 0.459 share 0.196 red 10%
+   zeros      N=   500 abs x   2.0-  10.0 blur 0.05: rms W   5.040 R  1.027 R/W  20.4% mean R +0.212 (formula +0.198) | share1 0.958 share2 0.978 | R expl corr 0.675 share 0.476 red 28%
+   zeros      N=   500 abs x   2.0-  10.0 blur 0.20: rms W   0.569 R  0.351 R/W  61.7% mean R +0.189 (formula +0.173) | share1 0.619 share2 0.904 | R expl corr 0.806 share 0.749 red 50%
+   zeros      N=   500 abs x  10.0-  30.0 blur 0.00: rms W  10.621 R  3.155 R/W  29.7% mean R +0.012 (formula +0.016) | share1 0.912 share2 0.941 | R expl corr 0.585 share 0.330 red 18%
+   zeros      N=   500 abs x  10.0-  30.0 blur 0.05: rms W   4.952 R  1.745 R/W  35.2% mean R +0.011 (formula +0.016) | share1 0.876 share2 0.938 | R expl corr 0.710 share 0.498 red 29%
+   zeros      N=   500 abs x  10.0-  30.0 blur 0.20: rms W   0.424 R  0.372 R/W  87.8% mean R +0.020 (formula +0.022) | share1 0.230 share2 0.699 | R expl corr 0.780 share 0.609 red 37%
+   zeros      N=   500 rel x   3.9-  19.3 blur 0.00: rms W  11.886 R  2.598 R/W  21.9% mean R +0.093 (formula +0.091) | share1 0.952 share2 0.965 | R expl corr 0.541 share 0.276 red 15%
+   zeros      N=   500 rel x   3.9-  19.3 blur 0.05: rms W   5.012 R  1.334 R/W  26.6% mean R +0.097 (formula +0.092) | share1 0.929 share2 0.964 | R expl corr 0.705 share 0.494 red 29%
+   zeros      N=   500 rel x   3.9-  19.3 blur 0.20: rms W   0.472 R  0.353 R/W  74.8% mean R +0.108 (formula +0.099) | share1 0.441 share2 0.815 | R expl corr 0.797 share 0.669 red 42%
+   zeros      N=   500 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.12  0.10:0.15  0.19:0.20  0.27:0.23  0.35:0.26  0.43:0.24  0.52:0.35  0.60:0.34  0.68:0.37  0.77:0.48
+   zeros      N=  1000 abs x   2.0-  10.0 blur 0.00: rms W  15.536 R  2.031 R/W  13.1% mean R +0.235 (formula +0.230) | share1 0.983 share2 0.988 | R expl corr 0.521 share 0.272 red 15%
+   zeros      N=  1000 abs x   2.0-  10.0 blur 0.05: rms W   5.028 R  1.021 R/W  20.3% mean R +0.238 (formula +0.226) | share1 0.959 share2 0.979 | R expl corr 0.686 share 0.497 red 29%
+   zeros      N=  1000 abs x   2.0-  10.0 blur 0.20: rms W   0.566 R  0.364 R/W  64.3% mean R +0.216 (formula +0.201) | share1 0.587 share2 0.905 | R expl corr 0.805 share 0.771 red 52%
+   zeros      N=  1000 abs x  10.0-  30.0 blur 0.00: rms W  14.739 R  3.865 R/W  26.2% mean R +0.065 (formula +0.069) | share1 0.931 share2 0.956 | R expl corr 0.606 share 0.361 red 20%
+   zeros      N=  1000 abs x  10.0-  30.0 blur 0.05: rms W   5.002 R  1.722 R/W  34.4% mean R +0.064 (formula +0.068) | share1 0.881 share2 0.942 | R expl corr 0.721 share 0.514 red 30%
+   zeros      N=  1000 abs x  10.0-  30.0 blur 0.20: rms W   0.416 R  0.370 R/W  88.9% mean R +0.074 (formula +0.074) | share1 0.209 share2 0.702 | R expl corr 0.779 share 0.623 red 39%
+   zeros      N=  1000 rel x   5.8-  28.8 blur 0.00: rms W  14.895 R  3.618 R/W  24.3% mean R +0.121 (formula +0.102) | share1 0.941 share2 0.963 | R expl corr 0.616 share 0.374 red 21%
+   zeros      N=  1000 rel x   5.8-  28.8 blur 0.05: rms W   5.006 R  1.644 R/W  32.8% mean R +0.116 (formula +0.100) | share1 0.892 share2 0.950 | R expl corr 0.736 share 0.539 red 32%
+   zeros      N=  1000 rel x   5.8-  28.8 blur 0.20: rms W   0.432 R  0.370 R/W  85.6% mean R +0.111 (formula +0.099) | share1 0.268 share2 0.737 | R expl corr 0.779 share 0.641 red 40%
+   zeros      N=  1000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.09  0.10:0.16  0.19:0.22  0.27:0.23  0.35:0.29  0.43:0.32  0.52:0.33  0.60:0.37  0.68:0.38  0.77:0.48
+   zeros      N=  2000 abs x   2.0-  10.0 blur 0.00: rms W  19.487 R  2.124 R/W  10.9% mean R +0.253 (formula +0.257) | share1 0.988 share2 0.991 | R expl corr 0.524 share 0.274 red 15%
+   zeros      N=  2000 abs x   2.0-  10.0 blur 0.05: rms W   5.023 R  1.019 R/W  20.3% mean R +0.258 (formula +0.252) | share1 0.959 share2 0.980 | R expl corr 0.693 share 0.511 red 30%
+   zeros      N=  2000 abs x   2.0-  10.0 blur 0.20: rms W   0.563 R  0.374 R/W  66.3% mean R +0.236 (formula +0.227) | share1 0.560 share2 0.906 | R expl corr 0.804 share 0.787 red 54%
+   zeros      N=  2000 abs x  10.0-  30.0 blur 0.00: rms W  19.448 R  4.270 R/W  22.0% mean R +0.097 (formula +0.106) | share1 0.952 share2 0.970 | R expl corr 0.611 share 0.368 red 21%
+   zeros      N=  2000 abs x  10.0-  30.0 blur 0.05: rms W   5.004 R  1.721 R/W  34.4% mean R +0.094 (formula +0.103) | share1 0.882 share2 0.943 | R expl corr 0.724 share 0.520 red 31%
+   zeros      N=  2000 abs x  10.0-  30.0 blur 0.20: rms W   0.416 R  0.377 R/W  90.7% mean R +0.104 (formula +0.109) | share1 0.178 share2 0.698 | R expl corr 0.776 share 0.632 red 39%
+   zeros      N=  2000 abs x  30.0-  60.0 blur 0.00: rms W  18.091 R  6.397 R/W  35.4% mean R +0.010 (formula +0.011) | share1 0.875 share2 0.925 | R expl corr 0.635 share 0.398 red 22%
+   zeros      N=  2000 abs x  30.0-  60.0 blur 0.05: rms W   4.748 R  2.324 R/W  49.0% mean R +0.020 (formula +0.019) | share1 0.760 share2 0.883 | R expl corr 0.719 share 0.513 red 30%
+   zeros      N=  2000 abs x  30.0-  60.0 blur 0.20: rms W   0.547 R  0.536 R/W  98.1% mean R +0.028 (formula +0.024) | share1 0.037 share2 0.383 | R expl corr 0.631 share 0.359 red 20%
+   zeros      N=  2000 rel x   8.6-  42.9 blur 0.00: rms W  19.248 R  4.906 R/W  25.5% mean R +0.111 (formula +0.100) | share1 0.935 share2 0.961 | R expl corr 0.637 share 0.402 red 23%
+   zeros      N=  2000 rel x   8.6-  42.9 blur 0.05: rms W   4.902 R  1.808 R/W  36.9% mean R +0.112 (formula +0.099) | share1 0.864 share2 0.937 | R expl corr 0.737 share 0.534 red 32%
+   zeros      N=  2000 rel x   8.6-  42.9 blur 0.20: rms W   0.428 R  0.402 R/W  93.9% mean R +0.107 (formula +0.096) | share1 0.118 share2 0.620 | R expl corr 0.734 share 0.569 red 34%
+   zeros      N=  2000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.10  0.10:0.17  0.19:0.21  0.27:0.26  0.35:0.30  0.43:0.33  0.52:0.36  0.60:0.43  0.68:0.43  0.77:0.46
+   zeros      N=  5000 abs x   2.0-  10.0 blur 0.00: rms W  27.181 R  2.210 R/W   8.1% mean R +0.278 (formula +0.288) | share1 0.993 share2 0.995 | R expl corr 0.517 share 0.261 red 14%
+   zeros      N=  5000 abs x   2.0-  10.0 blur 0.05: rms W   5.021 R  1.025 R/W  20.4% mean R +0.282 (formula +0.285) | share1 0.958 share2 0.980 | R expl corr 0.695 share 0.520 red 31%
+   zeros      N=  5000 abs x   2.0-  10.0 blur 0.20: rms W   0.563 R  0.390 R/W  69.3% mean R +0.261 (formula +0.260) | share1 0.519 share2 0.905 | R expl corr 0.801 share 0.802 red 55%
+   zeros      N=  5000 abs x  10.0-  30.0 blur 0.00: rms W  27.714 R  4.831 R/W  17.4% mean R +0.129 (formula +0.146) | share1 0.970 share2 0.980 | R expl corr 0.602 share 0.358 red 20%
+   zeros      N=  5000 abs x  10.0-  30.0 blur 0.05: rms W   5.005 R  1.721 R/W  34.4% mean R +0.124 (formula +0.141) | share1 0.882 share2 0.944 | R expl corr 0.726 share 0.524 red 31%
+   zeros      N=  5000 abs x  10.0-  30.0 blur 0.20: rms W   0.416 R  0.387 R/W  92.9% mean R +0.134 (formula +0.146) | share1 0.137 share2 0.697 | R expl corr 0.776 share 0.649 red 41%
+   zeros      N=  5000 abs x  30.0-  60.0 blur 0.00: rms W  27.511 R  7.835 R/W  28.5% mean R +0.058 (formula +0.064) | share1 0.919 share2 0.953 | R expl corr 0.651 share 0.421 red 24%
+   zeros      N=  5000 abs x  30.0-  60.0 blur 0.05: rms W   4.749 R  2.312 R/W  48.7% mean R +0.072 (formula +0.076) | share1 0.763 share2 0.886 | R expl corr 0.723 share 0.519 red 31%
+   zeros      N=  5000 abs x  30.0-  60.0 blur 0.20: rms W   0.547 R  0.541 R/W  99.1% mean R +0.079 (formula +0.081) | share1 0.019 share2 0.383 | R expl corr 0.632 share 0.371 red 21%
+   zeros      N=  5000 rel x  14.5-  72.3 blur 0.00: rms W  27.432 R  7.604 R/W  27.7% mean R +0.100 (formula +0.100) | share1 0.923 share2 0.954 | R expl corr 0.639 share 0.404 red 23%
+   zeros      N=  5000 rel x  14.5-  72.3 blur 0.05: rms W   4.729 R  2.218 R/W  46.9% mean R +0.096 (formula +0.096) | share1 0.780 share2 0.897 | R expl corr 0.731 share 0.531 red 31%
+   zeros      N=  5000 rel x  14.5-  72.3 blur 0.20: rms W   0.495 R  0.489 R/W  98.7% mean R +0.094 (formula +0.091) | share1 0.026 share2 0.434 | R expl corr 0.648 share 0.419 red 24%
+   zeros      N=  5000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.10  0.10:0.18  0.19:0.23  0.27:0.28  0.35:0.33  0.43:0.36  0.52:0.39  0.60:0.41  0.68:0.44  0.77:0.49
+   zeros      N= 10000 abs x   2.0-  10.0 blur 0.00: rms W  34.674 R  2.307 R/W   6.7% mean R +0.295 (formula +0.311) | share1 0.996 share2 0.997 | R expl corr 0.507 share 0.248 red 13%
+   zeros      N= 10000 abs x   2.0-  10.0 blur 0.05: rms W   5.019 R  1.028 R/W  20.5% mean R +0.298 (formula +0.309) | share1 0.958 share2 0.980 | R expl corr 0.695 share 0.524 red 31%
+   zeros      N= 10000 abs x   2.0-  10.0 blur 0.20: rms W   0.563 R  0.401 R/W  71.3% mean R +0.277 (formula +0.283) | share1 0.492 share2 0.903 | R expl corr 0.797 share 0.809 red 56%
+   zeros      N= 10000 abs x  10.0-  30.0 blur 0.00: rms W  36.109 R  5.156 R/W  14.3% mean R +0.150 (formula +0.172) | share1 0.980 share2 0.987 | R expl corr 0.596 share 0.351 red 19%
+   zeros      N= 10000 abs x  10.0-  30.0 blur 0.05: rms W   5.004 R  1.720 R/W  34.4% mean R +0.144 (formula +0.166) | share1 0.882 share2 0.944 | R expl corr 0.727 share 0.526 red 31%
+   zeros      N= 10000 abs x  10.0-  30.0 blur 0.20: rms W   0.416 R  0.394 R/W  94.7% mean R +0.154 (formula +0.171) | share1 0.104 share2 0.697 | R expl corr 0.777 share 0.661 red 42%
+   zeros      N= 10000 abs x  30.0-  60.0 blur 0.00: rms W  35.974 R  8.618 R/W  24.0% mean R +0.081 (formula +0.093) | share1 0.943 share2 0.967 | R expl corr 0.648 share 0.417 red 24%
+   zeros      N= 10000 abs x  30.0-  60.0 blur 0.05: rms W   4.749 R  2.312 R/W  48.7% mean R +0.096 (formula +0.106) | share1 0.763 share2 0.886 | R expl corr 0.724 share 0.521 red 31%
+   zeros      N= 10000 abs x  30.0-  60.0 blur 0.20: rms W   0.548 R  0.547 R/W  99.8% mean R +0.103 (formula +0.111) | share1 0.004 share2 0.382 | R expl corr 0.631 share 0.379 red 21%
+   zeros      N= 10000 rel x  21.3- 106.7 blur 0.00: rms W  35.714 R 10.241 R/W  28.7% mean R +0.077 (formula +0.081) | share1 0.918 share2 0.953 | R expl corr 0.660 share 0.432 red 25%
+   zeros      N= 10000 rel x  21.3- 106.7 blur 0.05: rms W   4.353 R  2.266 R/W  52.0% mean R +0.080 (formula +0.084) | share1 0.729 share2 0.879 | R expl corr 0.748 share 0.553 red 33%
+   zeros      N= 10000 rel x  21.3- 106.7 blur 0.20: rms W   0.513 R  0.510 R/W  99.5% mean R +0.083 (formula +0.085) | share1 0.011 share2 0.439 | R expl corr 0.695 share 0.432 red 25%
+   zeros      N= 10000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.11  0.10:0.19  0.19:0.25  0.27:0.30  0.35:0.34  0.43:0.37  0.52:0.41  0.60:0.44  0.68:0.47  0.77:0.49
+   zeros      N= 20000 abs x   2.0-  10.0 blur 0.00: rms W  45.115 R  2.381 R/W   5.3% mean R +0.313 (formula +0.334) | share1 0.997 share2 0.998 | R expl corr 0.463 share 0.174 red 9%
+   zeros      N= 20000 abs x   2.0-  10.0 blur 0.05: rms W   5.017 R  1.031 R/W  20.6% mean R +0.314 (formula +0.332) | share1 0.958 share2 0.980 | R expl corr 0.695 share 0.529 red 31%
+   zeros      N= 20000 abs x   2.0-  10.0 blur 0.20: rms W   0.563 R  0.413 R/W  73.4% mean R +0.294 (formula +0.306) | share1 0.462 share2 0.901 | R expl corr 0.794 share 0.815 red 57%
+   zeros      N= 20000 abs x  10.0-  30.0 blur 0.00: rms W  46.610 R  5.426 R/W  11.6% mean R +0.166 (formula +0.196) | share1 0.986 share2 0.991 | R expl corr 0.588 share 0.340 red 19%
+   zeros      N= 20000 abs x  10.0-  30.0 blur 0.05: rms W   5.004 R  1.719 R/W  34.4% mean R +0.161 (formula +0.190) | share1 0.882 share2 0.944 | R expl corr 0.727 share 0.527 red 31%
+   zeros      N= 20000 abs x  10.0-  30.0 blur 0.20: rms W   0.417 R  0.401 R/W  96.3% mean R +0.170 (formula +0.195) | share1 0.073 share2 0.696 | R expl corr 0.778 share 0.672 red 43%
+   zeros      N= 20000 abs x  30.0-  60.0 blur 0.00: rms W  47.019 R  9.361 R/W  19.9% mean R +0.101 (formula +0.119) | share1 0.960 share2 0.977 | R expl corr 0.645 share 0.414 red 23%
+   zeros      N= 20000 abs x  30.0-  60.0 blur 0.05: rms W   4.748 R  2.313 R/W  48.7% mean R +0.115 (formula +0.132) | share1 0.763 share2 0.886 | R expl corr 0.724 share 0.521 red 31%
+   zeros      N= 20000 abs x  30.0-  60.0 blur 0.20: rms W   0.548 R  0.551 R/W 100.5% mean R +0.123 (formula +0.138) | share1 -0.011 share2 0.381 | R expl corr 0.631 share 0.388 red 22%
+   zeros      N= 20000 rel x  31.4- 157.1 blur 0.00: rms W  46.840 R 14.126 R/W  30.2% mean R +0.076 (formula +0.083) | share1 0.909 share2 0.948 | R expl corr 0.660 share 0.432 red 25%
+   zeros      N= 20000 rel x  31.4- 157.1 blur 0.05: rms W   4.015 R  2.574 R/W  64.1% mean R +0.080 (formula +0.084) | share1 0.589 share2 0.802 | R expl corr 0.722 share 0.519 red 31%
+   zeros      N= 20000 rel x  31.4- 157.1 blur 0.20: rms W   0.615 R  0.614 R/W  99.9% mean R +0.078 (formula +0.082) | share1 0.002 share2 0.330 | R expl corr 0.640 share 0.329 red 18%
+   zeros      N= 20000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.11  0.10:0.20  0.19:0.26  0.27:0.30  0.35:0.35  0.43:0.39  0.52:0.41  0.60:0.44  0.68:0.48  0.77:0.49
+   zeros      N= 50000 abs x   2.0-  10.0 blur 0.00: rms W  64.452 R  2.465 R/W   3.8% mean R +0.332 (formula +0.363) | share1 0.999 share2 0.999 | R expl corr 0.460 share 0.166 red 9%
+   zeros      N= 50000 abs x   2.0-  10.0 blur 0.05: rms W   5.018 R  1.038 R/W  20.7% mean R +0.333 (formula +0.361) | share1 0.957 share2 0.980 | R expl corr 0.695 share 0.533 red 32%
+   zeros      N= 50000 abs x   2.0-  10.0 blur 0.20: rms W   0.564 R  0.429 R/W  76.0% mean R +0.314 (formula +0.336) | share1 0.423 share2 0.897 | R expl corr 0.791 share 0.822 red 58%
+   zeros      N= 50000 abs x  10.0-  30.0 blur 0.00: rms W  66.287 R  5.772 R/W   8.7% mean R +0.187 (formula +0.226) | share1 0.992 share2 0.995 | R expl corr 0.573 share 0.322 red 18%
+   zeros      N= 50000 abs x  10.0-  30.0 blur 0.05: rms W   5.004 R  1.721 R/W  34.4% mean R +0.181 (formula +0.219) | share1 0.882 share2 0.944 | R expl corr 0.728 share 0.528 red 31%
+   zeros      N= 50000 abs x  10.0-  30.0 blur 0.20: rms W   0.417 R  0.411 R/W  98.5% mean R +0.191 (formula +0.225) | share1 0.031 share2 0.696 | R expl corr 0.780 share 0.686 red 44%
+   zeros      N= 50000 abs x  30.0-  60.0 blur 0.00: rms W  66.782 R 10.124 R/W  15.2% mean R +0.123 (formula +0.151) | share1 0.977 share2 0.986 | R expl corr 0.635 share 0.401 red 23%
+   zeros      N= 50000 abs x  30.0-  60.0 blur 0.05: rms W   4.749 R  2.314 R/W  48.7% mean R +0.138 (formula +0.163) | share1 0.763 share2 0.887 | R expl corr 0.725 share 0.522 red 31%
+   zeros      N= 50000 abs x  30.0-  60.0 blur 0.20: rms W   0.548 R  0.556 R/W 101.5% mean R +0.145 (formula +0.169) | share1 -0.031 share2 0.379 | R expl corr 0.630 share 0.397 red 22%
+   zeros      N= 50000 rel x  52.2- 261.0 blur 0.00: rms W  67.578 R 21.205 R/W  31.4% mean R +0.075 (formula +0.078) | share1 0.902 share2 0.946 | R expl corr 0.676 share 0.454 red 26%
+   zeros      N= 50000 rel x  52.2- 261.0 blur 0.05: rms W   3.359 R  2.606 R/W  77.6% mean R +0.076 (formula +0.079) | share1 0.398 share2 0.703 | R expl corr 0.712 share 0.507 red 30%
+   zeros      N= 50000 rel x  52.2- 261.0 blur 0.20: rms W   0.614 R  0.616 R/W 100.2% mean R +0.075 (formula +0.078) | share1 -0.004 share2 0.326 | R expl corr 0.673 share 0.329 red 18%
+   zeros      N= 50000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.12  0.10:0.21  0.19:0.27  0.27:0.32  0.35:0.36  0.43:0.40  0.52:0.44  0.60:0.46  0.68:0.49  0.77:0.52
+   transplant N=   500 abs x   2.0-  10.0 blur 0.00: rms W  14.017 R  3.864 R/W  27.6% mean R +0.313 (formula +0.326) | share1 0.924 share2 0.947 | R expl corr 0.552 share 0.304 red 17%
+   transplant N=   500 abs x   2.0-  10.0 blur 0.05: rms W   6.502 R  2.889 R/W  44.4% mean R +0.291 (formula +0.305) | share1 0.803 share2 0.865 | R expl corr 0.557 share 0.318 red 17%
+   transplant N=   500 abs x   2.0-  10.0 blur 0.20: rms W   2.788 R  1.674 R/W  60.0% mean R +0.257 (formula +0.259) | share1 0.639 share2 0.728 | R expl corr 0.491 share 0.246 red 13%
+   transplant N=   500 abs x  10.0-  30.0 blur 0.00: rms W  12.473 R  5.532 R/W  44.4% mean R +0.049 (formula -0.003) | share1 0.803 share2 0.885 | R expl corr 0.645 share 0.415 red 23%
+   transplant N=   500 abs x  10.0-  30.0 blur 0.05: rms W   6.725 R  3.336 R/W  49.6% mean R +0.048 (formula +0.003) | share1 0.754 share2 0.870 | R expl corr 0.687 share 0.470 red 27%
+   transplant N=   500 abs x  10.0-  30.0 blur 0.20: rms W   1.702 R  1.232 R/W  72.4% mean R +0.047 (formula +0.016) | share1 0.476 share2 0.798 | R expl corr 0.793 share 0.615 red 38%
+   transplant N=   500 rel x   3.9-  19.3 blur 0.00: rms W  13.247 R  4.709 R/W  35.5% mean R +0.059 (formula +0.100) | share1 0.874 share2 0.929 | R expl corr 0.662 share 0.438 red 25%
+   transplant N=   500 rel x   3.9-  19.3 blur 0.05: rms W   6.475 R  3.082 R/W  47.6% mean R +0.052 (formula +0.095) | share1 0.773 share2 0.881 | R expl corr 0.693 share 0.475 red 28%
+   transplant N=   500 rel x   3.9-  19.3 blur 0.20: rms W   2.122 R  1.283 R/W  60.4% mean R +0.047 (formula +0.089) | share1 0.635 share2 0.780 | R expl corr 0.639 share 0.399 red 22%
+   transplant N=   500 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.19  0.10:0.29  0.19:0.28  0.27:0.35  0.35:0.44  0.43:0.41  0.52:0.43  0.60:0.47  0.68:0.61  0.77:0.76
+   transplant N=  2000 abs x   2.0-  10.0 blur 0.00: rms W  21.588 R  4.100 R/W  19.0% mean R +0.367 (formula +0.400) | share1 0.964 share2 0.975 | R expl corr 0.559 share 0.314 red 17%
+   transplant N=  2000 abs x   2.0-  10.0 blur 0.05: rms W   6.502 R  2.884 R/W  44.3% mean R +0.344 (formula +0.377) | share1 0.803 share2 0.868 | R expl corr 0.564 share 0.327 red 18%
+   transplant N=  2000 abs x   2.0-  10.0 blur 0.20: rms W   2.787 R  1.677 R/W  60.2% mean R +0.309 (formula +0.331) | share1 0.638 share2 0.731 | R expl corr 0.496 share 0.258 red 14%
+   transplant N=  2000 abs x  10.0-  30.0 blur 0.00: rms W  21.032 R  6.605 R/W  31.4% mean R +0.146 (formula +0.112) | share1 0.901 share2 0.943 | R expl corr 0.647 share 0.418 red 24%
+   transplant N=  2000 abs x  10.0-  30.0 blur 0.05: rms W   6.755 R  3.294 R/W  48.8% mean R +0.144 (formula +0.117) | share1 0.762 share2 0.877 | R expl corr 0.696 share 0.484 red 28%
+   transplant N=  2000 abs x  10.0-  30.0 blur 0.20: rms W   1.694 R  1.229 R/W  72.6% mean R +0.142 (formula +0.131) | share1 0.474 share2 0.798 | R expl corr 0.790 share 0.616 red 38%
+   transplant N=  2000 abs x  30.0-  60.0 blur 0.00: rms W  19.477 R  8.416 R/W  43.2% mean R -0.006 (formula -0.011) | share1 0.813 share2 0.900 | R expl corr 0.683 share 0.465 red 27%
+   transplant N=  2000 abs x  30.0-  60.0 blur 0.05: rms W   6.371 R  3.395 R/W  53.3% mean R +0.004 (formula -0.000) | share1 0.716 share2 0.863 | R expl corr 0.722 share 0.518 red 31%
+   transplant N=  2000 abs x  30.0-  60.0 blur 0.20: rms W   1.013 R  0.935 R/W  92.3% mean R +0.019 (formula +0.009) | share1 0.148 share2 0.551 | R expl corr 0.688 share 0.473 red 27%
+   transplant N=  2000 rel x   8.6-  42.9 blur 0.00: rms W  20.834 R  7.358 R/W  35.3% mean R +0.095 (formula +0.086) | share1 0.875 share2 0.931 | R expl corr 0.666 share 0.443 red 25%
+   transplant N=  2000 rel x   8.6-  42.9 blur 0.05: rms W   6.656 R  3.469 R/W  52.1% mean R +0.098 (formula +0.086) | share1 0.728 share2 0.860 | R expl corr 0.697 share 0.486 red 28%
+   transplant N=  2000 rel x   8.6-  42.9 blur 0.20: rms W   1.472 R  1.087 R/W  73.8% mean R +0.105 (formula +0.090) | share1 0.455 share2 0.776 | R expl corr 0.766 share 0.588 red 36%
+   transplant N=  2000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.18  0.10:0.25  0.19:0.30  0.27:0.37  0.35:0.42  0.43:0.42  0.52:0.42  0.60:0.46  0.68:0.50  0.77:0.53
+   transplant N= 10000 abs x   2.0-  10.0 blur 0.00: rms W  36.051 R  4.322 R/W  12.0% mean R +0.411 (formula +0.466) | share1 0.986 share2 0.990 | R expl corr 0.524 share 0.270 red 15%
+   transplant N= 10000 abs x   2.0-  10.0 blur 0.05: rms W   6.500 R  2.887 R/W  44.4% mean R +0.384 (formula +0.443) | share1 0.803 share2 0.868 | R expl corr 0.564 share 0.330 red 18%
+   transplant N= 10000 abs x   2.0-  10.0 blur 0.20: rms W   2.791 R  1.688 R/W  60.5% mean R +0.350 (formula +0.396) | share1 0.634 share2 0.731 | R expl corr 0.498 share 0.265 red 14%
+   transplant N= 10000 abs x  10.0-  30.0 blur 0.00: rms W  37.449 R  7.457 R/W  19.9% mean R +0.198 (formula +0.185) | share1 0.960 share2 0.976 | R expl corr 0.623 share 0.388 red 22%
+   transplant N= 10000 abs x  10.0-  30.0 blur 0.05: rms W   6.759 R  3.289 R/W  48.7% mean R +0.197 (formula +0.190) | share1 0.763 share2 0.878 | R expl corr 0.696 share 0.485 red 28%
+   transplant N= 10000 abs x  10.0-  30.0 blur 0.20: rms W   1.694 R  1.235 R/W  72.9% mean R +0.195 (formula +0.204) | share1 0.468 share2 0.797 | R expl corr 0.788 share 0.618 red 38%
+   transplant N= 10000 abs x  30.0-  60.0 blur 0.00: rms W  37.723 R 10.909 R/W  28.9% mean R +0.073 (formula +0.092) | share1 0.916 share2 0.953 | R expl corr 0.667 share 0.444 red 25%
+   transplant N= 10000 abs x  30.0-  60.0 blur 0.05: rms W   6.370 R  3.374 R/W  53.0% mean R +0.085 (formula +0.102) | share1 0.720 share2 0.867 | R expl corr 0.727 share 0.525 red 31%
+   transplant N= 10000 abs x  30.0-  60.0 blur 0.20: rms W   1.008 R  0.935 R/W  92.7% mean R +0.100 (formula +0.112) | share1 0.140 share2 0.552 | R expl corr 0.688 share 0.479 red 28%
+   transplant N= 10000 rel x  21.3- 106.7 blur 0.00: rms W  36.926 R 12.269 R/W  33.2% mean R +0.100 (formula +0.084) | share1 0.890 share2 0.937 | R expl corr 0.661 share 0.432 red 25%
+   transplant N= 10000 rel x  21.3- 106.7 blur 0.05: rms W   6.301 R  3.398 R/W  53.9% mean R +0.104 (formula +0.088) | share1 0.709 share2 0.842 | R expl corr 0.681 share 0.456 red 26%
+   transplant N= 10000 rel x  21.3- 106.7 blur 0.20: rms W   1.050 R  0.980 R/W  93.3% mean R +0.103 (formula +0.089) | share1 0.129 share2 0.494 | R expl corr 0.646 share 0.420 red 24%
+   transplant N= 10000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.16  0.10:0.26  0.19:0.29  0.27:0.35  0.35:0.37  0.43:0.40  0.52:0.44  0.60:0.46  0.68:0.47  0.77:0.51
+   transplant N= 50000 abs x   2.0-  10.0 blur 0.00: rms W  68.130 R  4.474 R/W   6.6% mean R +0.450 (formula +0.521) | share1 0.996 share2 0.996 | R expl corr 0.466 share 0.176 red 9%
+   transplant N= 50000 abs x   2.0-  10.0 blur 0.05: rms W   6.499 R  2.893 R/W  44.5% mean R +0.422 (formula +0.499) | share1 0.802 share2 0.868 | R expl corr 0.564 share 0.332 red 18%
+   transplant N= 50000 abs x   2.0-  10.0 blur 0.20: rms W   2.790 R  1.695 R/W  60.7% mean R +0.388 (formula +0.452) | share1 0.631 share2 0.731 | R expl corr 0.498 share 0.271 red 15%
+   transplant N= 50000 abs x  10.0-  30.0 blur 0.00: rms W  65.448 R  7.959 R/W  12.2% mean R +0.234 (formula +0.242) | share1 0.985 share2 0.990 | R expl corr 0.599 share 0.357 red 20%
+   transplant N= 50000 abs x  10.0-  30.0 blur 0.05: rms W   6.757 R  3.289 R/W  48.7% mean R +0.233 (formula +0.247) | share1 0.763 share2 0.878 | R expl corr 0.696 share 0.486 red 28%
+   transplant N= 50000 abs x  10.0-  30.0 blur 0.20: rms W   1.693 R  1.240 R/W  73.2% mean R +0.231 (formula +0.261) | share1 0.464 share2 0.797 | R expl corr 0.788 share 0.621 red 38%
+   transplant N= 50000 abs x  30.0-  60.0 blur 0.00: rms W  68.236 R 12.319 R/W  18.1% mean R +0.115 (formula +0.154) | share1 0.967 share2 0.981 | R expl corr 0.648 share 0.419 red 24%
+   transplant N= 50000 abs x  30.0-  60.0 blur 0.05: rms W   6.370 R  3.373 R/W  52.9% mean R +0.127 (formula +0.163) | share1 0.720 share2 0.867 | R expl corr 0.727 share 0.526 red 31%
+   transplant N= 50000 abs x  30.0-  60.0 blur 0.20: rms W   1.007 R  0.939 R/W  93.3% mean R +0.142 (formula +0.173) | share1 0.130 share2 0.553 | R expl corr 0.689 share 0.486 red 28%
+   transplant N= 50000 rel x  52.2- 261.0 blur 0.00: rms W  68.576 R 22.824 R/W  33.3% mean R +0.075 (formula +0.077) | share1 0.889 share2 0.940 | R expl corr 0.682 share 0.462 red 27%
+   transplant N= 50000 rel x  52.2- 261.0 blur 0.05: rms W   4.641 R  3.080 R/W  66.4% mean R +0.075 (formula +0.076) | share1 0.559 share2 0.790 | R expl corr 0.729 share 0.524 red 31%
+   transplant N= 50000 rel x  52.2- 261.0 blur 0.20: rms W   0.702 R  0.699 R/W  99.6% mean R +0.077 (formula +0.077) | share1 0.009 share2 0.376 | R expl corr 0.621 share 0.371 red 21%
+   transplant N= 50000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.15  0.10:0.23  0.19:0.29  0.27:0.34  0.35:0.39  0.43:0.42  0.52:0.45  0.60:0.48  0.68:0.51  0.77:0.54
+   picket     N=   500 abs x   2.0-  10.0 blur 0.00: rms W   0.461 R  0.461 R/W 100.1% mean R -0.017 (formula -0.000) | share1 -0.001 share2 -0.001 | R expl corr -0.016 share -0.000 red -0%
+   picket     N=   500 abs x   2.0-  10.0 blur 0.05: rms W   0.015 R  0.021 R/W 141.2% mean R -0.015 (formula -0.000) | share1 -0.993 share2 -1.093 | R expl corr -0.465 share -0.050 red -2%
+   picket     N=   500 abs x   2.0-  10.0 blur 0.20: rms W   0.007 R  0.016 R/W 220.4% mean R -0.015 (formula -0.000) | share1 -3.857 share2 -4.246 | R expl corr -0.955 share -0.080 red -4%
+   picket     N=   500 abs x  10.0-  30.0 blur 0.00: rms W   0.522 R  0.522 R/W 100.0% mean R -0.005 (formula +0.000) | share1 0.000 share2 0.000 | R expl corr -0.005 share -0.000 red -0%
+   picket     N=   500 abs x  10.0-  30.0 blur 0.05: rms W   0.081 R  0.082 R/W 100.2% mean R -0.006 (formula +0.000) | share1 -0.005 share2 -0.005 | R expl corr -0.017 share 0.000 red 0%
+   picket     N=   500 abs x  10.0-  30.0 blur 0.20: rms W   0.001 R  0.006 R/W 664.0% mean R -0.006 (formula +0.000) | share1 -43.091 share2 -42.468 | R expl corr -0.993 share 0.014 red 1%
+   picket     N=   500 rel x   3.9-  19.3 blur 0.00: rms W   0.474 R  0.474 R/W 100.0% mean R -0.009 (formula +0.000) | share1 -0.000 share2 -0.000 | R expl corr -0.001 share -0.000 red -0%
+   picket     N=   500 rel x   3.9-  19.3 blur 0.05: rms W   0.024 R  0.026 R/W 106.3% mean R -0.009 (formula +0.000) | share1 -0.129 share2 -0.138 | R expl corr -0.104 share -0.008 red -0%
+   picket     N=   500 rel x   3.9-  19.3 blur 0.20: rms W   0.003 R  0.009 R/W 308.0% mean R -0.009 (formula +0.000) | share1 -8.484 share2 -9.080 | R expl corr -0.977 share -0.063 red -3%
+   picket     N=   500 profile of rms R / rms W against x/x_turn (unblurred): 0.02:1.01  0.10:1.00  0.19:1.00  0.27:1.00  0.35:1.00  0.43:1.00  0.52:1.00  0.60:1.00  0.68:1.00  0.77:1.00
+   picket     N=  2000 abs x   2.0-  10.0 blur 0.00: rms W   0.371 R  0.372 R/W 100.1% mean R -0.016 (formula -0.000) | share1 -0.002 share2 -0.002 | R expl corr -0.016 share -0.000 red -0%
+   picket     N=  2000 abs x   2.0-  10.0 blur 0.05: rms W   0.007 R  0.016 R/W 222.5% mean R -0.015 (formula -0.000) | share1 -3.950 share2 -4.393 | R expl corr -0.962 share -0.089 red -4%
+   picket     N=  2000 abs x   2.0-  10.0 blur 0.20: rms W   0.007 R  0.016 R/W 220.4% mean R -0.015 (formula -0.000) | share1 -3.859 share2 -4.291 | R expl corr -0.960 share -0.089 red -4%
+   picket     N=  2000 abs x  10.0-  30.0 blur 0.00: rms W   0.378 R  0.378 R/W 100.0% mean R -0.006 (formula +0.000) | share1 -0.000 share2 -0.000 | R expl corr 0.000 share -0.000 red -0%
+   picket     N=  2000 abs x  10.0-  30.0 blur 0.05: rms W   0.001 R  0.006 R/W 680.3% mean R -0.006 (formula +0.000) | share1 -45.275 share2 -47.678 | R expl corr -0.997 share -0.052 red -3%
+   picket     N=  2000 abs x  10.0-  30.0 blur 0.20: rms W   0.001 R  0.006 R/W 680.0% mean R -0.006 (formula +0.000) | share1 -45.235 share2 -47.636 | R expl corr -0.997 share -0.052 red -3%
+   picket     N=  2000 abs x  30.0-  60.0 blur 0.00: rms W   0.418 R  0.419 R/W 100.0% mean R -0.004 (formula +0.000) | share1 -0.000 share2 -0.000 | R expl corr -0.003 share 0.000 red 0%
+   picket     N=  2000 abs x  30.0-  60.0 blur 0.05: rms W   0.001 R  0.005 R/W 517.5% mean R -0.005 (formula +0.000) | share1 -25.779 share2 -25.065 | R expl corr -0.222 share 0.027 red 1%
+   picket     N=  2000 abs x  30.0-  60.0 blur 0.20: rms W   0.000 R  0.005 R/W 1946.5% mean R -0.005 (formula +0.000) | share1 -377.881 share2 -367.410 | R expl corr -0.990 share 0.028 red 1%
+   picket     N=  2000 rel x   8.6-  42.9 blur 0.00: rms W   0.385 R  0.385 R/W 100.0% mean R -0.006 (formula +0.000) | share1 -0.000 share2 -0.000 | R expl corr -0.001 share -0.000 red -0%
+   picket     N=  2000 rel x   8.6-  42.9 blur 0.05: rms W   0.001 R  0.006 R/W 498.6% mean R -0.006 (formula +0.000) | share1 -23.858 share2 -24.845 | R expl corr -0.992 share -0.040 red -2%
+   picket     N=  2000 rel x   8.6-  42.9 blur 0.20: rms W   0.001 R  0.006 R/W 498.7% mean R -0.006 (formula +0.000) | share1 -23.871 share2 -24.859 | R expl corr -0.993 share -0.040 red -2%
+   picket     N=  2000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:1.00  0.10:1.00  0.19:1.00  0.27:1.00  0.35:1.00  0.43:1.00  0.52:1.00  0.60:1.00  0.68:1.00  0.77:1.00
+   picket     N= 10000 abs x   2.0-  10.0 blur 0.00: rms W   0.302 R  0.302 R/W 100.1% mean R -0.015 (formula -0.000) | share1 -0.002 share2 -0.003 | R expl corr -0.009 share -0.000 red -0%
+   picket     N= 10000 abs x   2.0-  10.0 blur 0.05: rms W   0.007 R  0.016 R/W 222.3% mean R -0.015 (formula -0.000) | share1 -3.943 share2 -4.400 | R expl corr -0.963 share -0.093 red -5%
+   picket     N= 10000 abs x   2.0-  10.0 blur 0.20: rms W   0.007 R  0.016 R/W 220.3% mean R -0.015 (formula -0.000) | share1 -3.852 share2 -4.298 | R expl corr -0.962 share -0.092 red -4%
+   picket     N= 10000 abs x  10.0-  30.0 blur 0.00: rms W   0.303 R  0.303 R/W 100.0% mean R -0.006 (formula +0.000) | share1 -0.000 share2 -0.000 | R expl corr -0.002 share -0.000 red -0%
+   picket     N= 10000 abs x  10.0-  30.0 blur 0.05: rms W   0.001 R  0.006 R/W 675.1% mean R -0.006 (formula +0.000) | share1 -44.572 share2 -48.040 | R expl corr -0.999 share -0.076 red -4%
+   picket     N= 10000 abs x  10.0-  30.0 blur 0.20: rms W   0.001 R  0.006 R/W 674.8% mean R -0.006 (formula +0.000) | share1 -44.535 share2 -47.999 | R expl corr -0.999 share -0.076 red -4%
+   picket     N= 10000 abs x  30.0-  60.0 blur 0.00: rms W   0.307 R  0.307 R/W 100.0% mean R -0.005 (formula +0.000) | share1 -0.000 share2 -0.000 | R expl corr -0.001 share -0.000 red -0%
+   picket     N= 10000 abs x  30.0-  60.0 blur 0.05: rms W   0.000 R  0.005 R/W 1703.5% mean R -0.005 (formula +0.000) | share1 -289.200 share2 -296.908 | R expl corr -1.000 share -0.027 red -1%
+   picket     N= 10000 abs x  30.0-  60.0 blur 0.20: rms W   0.000 R  0.005 R/W 1703.7% mean R -0.005 (formula +0.000) | share1 -289.253 share2 -296.963 | R expl corr -1.000 share -0.027 red -1%
+   picket     N= 10000 rel x  21.3- 106.7 blur 0.00: rms W   0.314 R  0.314 R/W 100.0% mean R -0.004 (formula +0.000) | share1 -0.000 share2 -0.000 | R expl corr -0.001 share -0.000 red -0%
+   picket     N= 10000 rel x  21.3- 106.7 blur 0.05: rms W   0.001 R  0.004 R/W 796.6% mean R -0.004 (formula +0.000) | share1 -62.462 share2 -63.503 | R expl corr -1.000 share -0.016 red -1%
+   picket     N= 10000 rel x  21.3- 106.7 blur 0.20: rms W   0.001 R  0.004 R/W 796.6% mean R -0.004 (formula +0.000) | share1 -62.461 share2 -63.502 | R expl corr -1.000 share -0.016 red -1%
+   picket     N= 10000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:1.00  0.10:1.00  0.19:1.00  0.27:1.00  0.35:1.00  0.43:1.00  0.52:1.00  0.60:1.00  0.68:1.00  0.77:1.00
+   gue        N=   500 abs x   2.0-  10.0 blur 0.00: rms W  14.944 R  8.371 R/W  56.0% mean R -1.053 (formula +0.729) | share1 0.686 share2 0.664 | R expl corr 0.494 share -0.070 red -3%
+   gue        N=   500 abs x   2.0-  10.0 blur 0.05: rms W   7.804 R  5.671 R/W  72.7% mean R -1.055 (formula +0.728) | share1 0.472 share2 0.372 | R expl corr 0.601 share -0.188 red -9%
+   gue        N=   500 abs x   2.0-  10.0 blur 0.20: rms W   4.138 R  3.045 R/W  73.6% mean R -1.094 (formula +0.700) | share1 0.459 share2 0.496 | R expl corr 0.799 share 0.069 red 4%
+   gue        N=   500 abs x  10.0-  30.0 blur 0.00: rms W  13.429 R 11.031 R/W  82.1% mean R +0.617 (formula +0.079) | share1 0.325 share2 0.462 | R expl corr 0.585 share 0.203 red 11%
+   gue        N=   500 abs x  10.0-  30.0 blur 0.05: rms W   7.964 R  7.370 R/W  92.5% mean R +0.614 (formula +0.087) | share1 0.144 share2 0.265 | R expl corr 0.576 share 0.142 red 7%
+   gue        N=   500 abs x  10.0-  30.0 blur 0.20: rms W   3.737 R  3.286 R/W  87.9% mean R +0.601 (formula +0.094) | share1 0.227 share2 0.364 | R expl corr 0.665 share 0.177 red 9%
+   gue        N=   500 rel x   3.9-  19.3 blur 0.00: rms W  14.589 R 10.455 R/W  71.7% mean R -1.233 (formula +0.431) | share1 0.486 share2 0.530 | R expl corr 0.488 share 0.084 red 4%
+   gue        N=   500 rel x   3.9-  19.3 blur 0.05: rms W   8.081 R  6.822 R/W  84.4% mean R -1.209 (formula +0.417) | share1 0.287 share2 0.238 | R expl corr 0.496 share -0.069 red -3%
+   gue        N=   500 rel x   3.9-  19.3 blur 0.20: rms W   3.855 R  3.046 R/W  79.0% mean R -1.207 (formula +0.350) | share1 0.375 share2 0.406 | R expl corr 0.736 share 0.049 red 2%
+   gue        N=   500 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.23  0.10:0.68  0.19:0.64  0.27:0.65  0.35:0.88  0.43:0.78  0.52:0.68  0.60:1.18  0.68:1.01  0.77:0.76
+   gue        N=  2000 abs x   2.0-  10.0 blur 0.00: rms W  23.279 R 10.715 R/W  46.0% mean R +3.528 (formula +1.824) | share1 0.788 share2 0.827 | R expl corr 0.529 share 0.183 red 10%
+   gue        N=  2000 abs x   2.0-  10.0 blur 0.05: rms W   7.006 R  5.847 R/W  83.5% mean R +3.554 (formula +1.811) | share1 0.303 share2 -0.023 | R expl corr 0.384 share -0.469 red -21%
+   gue        N=  2000 abs x   2.0-  10.0 blur 0.20: rms W   2.227 R  3.816 R/W 171.3% mean R +3.519 (formula +1.781) | share1 -1.936 share2 -2.464 | R expl corr 0.044 share -0.180 red -9%
+   gue        N=  2000 abs x  10.0-  30.0 blur 0.00: rms W  21.589 R 16.051 R/W  74.4% mean R -3.096 (formula +0.836) | share1 0.447 share2 0.260 | R expl corr 0.455 share -0.339 red -16%
+   gue        N=  2000 abs x  10.0-  30.0 blur 0.05: rms W   8.181 R  8.296 R/W 101.4% mean R -3.110 (formula +0.829) | share1 -0.028 share2 -1.305 | R expl corr 0.401 share -1.241 red -50%
+   gue        N=  2000 abs x  10.0-  30.0 blur 0.20: rms W   3.562 R  4.927 R/W 138.3% mean R -3.106 (formula +0.847) | share1 -0.913 share2 -2.465 | R expl corr 0.492 share -0.811 red -35%
+   gue        N=  2000 abs x  30.0-  60.0 blur 0.00: rms W  21.941 R 27.607 R/W 125.8% mean R -4.878 (formula -0.202) | share1 -0.583 share2 -0.926 | R expl corr 0.281 share -0.217 red -10%
+   gue        N=  2000 abs x  30.0-  60.0 blur 0.05: rms W   8.539 R 10.399 R/W 121.8% mean R -4.887 (formula -0.174) | share1 -0.483 share2 -1.662 | R expl corr 0.344 share -0.795 red -34%
+   gue        N=  2000 abs x  30.0-  60.0 blur 0.20: rms W   4.154 R  6.185 R/W 148.9% mean R -4.875 (formula -0.170) | share1 -1.217 share2 -1.950 | R expl corr 0.671 share -0.331 red -15%
+   gue        N=  2000 rel x   8.6-  43.0 blur 0.00: rms W  22.088 R 21.071 R/W  95.4% mean R -4.433 (formula +0.250) | share1 0.090 share2 -0.233 | R expl corr 0.332 share -0.355 red -16%
+   gue        N=  2000 rel x   8.6-  43.0 blur 0.05: rms W   8.434 R  9.763 R/W 115.7% mean R -4.456 (formula +0.239) | share1 -0.340 share2 -1.989 | R expl corr 0.373 share -1.231 red -49%
+   gue        N=  2000 rel x   8.6-  43.0 blur 0.20: rms W   4.000 R  6.282 R/W 157.0% mean R -4.437 (formula +0.257) | share1 -1.466 share2 -2.951 | R expl corr 0.587 share -0.602 red -27%
+   gue        N=  2000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.40  0.10:0.67  0.19:0.65  0.27:0.89  0.35:1.16  0.43:1.25  0.52:1.37  0.60:1.24  0.68:1.34  0.77:1.27
+   gue        N= 10000 abs x   2.0-  10.0 blur 0.00: rms W  37.815 R  6.765 R/W  17.9% mean R +1.151 (formula +1.792) | share1 0.968 share2 0.982 | R expl corr 0.722 share 0.434 red 25%
+   gue        N= 10000 abs x   2.0-  10.0 blur 0.05: rms W   6.629 R  4.007 R/W  60.4% mean R +1.133 (formula +1.774) | share1 0.635 share2 0.672 | R expl corr 0.567 share 0.102 red 5%
+   gue        N= 10000 abs x   2.0-  10.0 blur 0.20: rms W   3.136 R  2.298 R/W  73.3% mean R +1.131 (formula +1.806) | share1 0.463 share2 0.159 | R expl corr 0.204 share -0.566 red -25%
+   gue        N= 10000 abs x  10.0-  30.0 blur 0.00: rms W  38.034 R 25.217 R/W  66.3% mean R -5.163 (formula +0.632) | share1 0.560 share2 0.384 | R expl corr 0.168 share -0.401 red -18%
+   gue        N= 10000 abs x  10.0-  30.0 blur 0.05: rms W   8.615 R  9.759 R/W 113.3% mean R -5.138 (formula +0.646) | share1 -0.283 share2 -2.216 | R expl corr 0.144 share -1.506 red -58%
+   gue        N= 10000 abs x  10.0-  30.0 blur 0.20: rms W   3.319 R  5.745 R/W 173.1% mean R -5.159 (formula +0.613) | share1 -1.996 share2 -2.147 | R expl corr 0.557 share -0.050 red -2%
+   gue        N= 10000 abs x  30.0-  60.0 blur 0.00: rms W  40.633 R 23.258 R/W  57.2% mean R +1.975 (formula +0.680) | share1 0.672 share2 0.766 | R expl corr 0.636 share 0.287 red 16%
+   gue        N= 10000 abs x  30.0-  60.0 blur 0.05: rms W   9.614 R  9.448 R/W  98.3% mean R +1.945 (formula +0.661) | share1 0.034 share2 -0.365 | R expl corr 0.425 share -0.413 red -19%
+   gue        N= 10000 abs x  30.0-  60.0 blur 0.20: rms W   5.282 R  4.250 R/W  80.5% mean R +1.981 (formula +0.648) | share1 0.353 share2 0.154 | R expl corr 0.372 share -0.306 red -14%
+   gue        N= 10000 rel x  21.3- 106.7 blur 0.00: rms W  40.340 R 28.306 R/W  70.2% mean R +1.264 (formula +0.250) | share1 0.508 share2 0.623 | R expl corr 0.627 share 0.233 red 12%
+   gue        N= 10000 rel x  21.3- 106.7 blur 0.05: rms W  10.503 R 10.319 R/W  98.2% mean R +1.278 (formula +0.267) | share1 0.035 share2 -0.371 | R expl corr 0.468 share -0.420 red -19%
+   gue        N= 10000 rel x  21.3- 106.7 blur 0.20: rms W   5.011 R  4.686 R/W  93.5% mean R +1.287 (formula +0.300) | share1 0.126 share2 -0.004 | R expl corr 0.605 share -0.149 red -7%
+   gue        N= 10000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.41  0.10:0.71  0.19:0.56  0.27:0.69  0.35:0.74  0.43:0.84  0.52:1.12  0.60:1.00  0.68:1.02  0.77:1.01
+   gue_split  N=   500 abs x   2.0-  10.0 blur 0.00: rms W  14.944 R  8.423 R/W  56.4% mean R +0.437 (formula +0.241) | share1 0.682 share2 -2.002 | R expl corr 0.329 share -8.448 red -207%
+   gue_split  N=   500 abs x   2.0-  10.0 blur 0.05: rms W   7.804 R  5.598 R/W  71.7% mean R +0.441 (formula +0.248) | share1 0.485 share2 -0.061 | R expl corr 0.478 share -1.062 red -44%
+   gue_split  N=   500 abs x   2.0-  10.0 blur 0.20: rms W   4.138 R  2.257 R/W  54.6% mean R +0.386 (formula +0.237) | share1 0.702 share2 0.766 | R expl corr 0.499 share 0.212 red 11%
+   gue_split  N=   500 abs x  10.0-  30.0 blur 0.00: rms W  13.429 R 16.803 R/W 125.1% mean R +0.150 (formula +0.027) | share1 -0.566 share2 -2.531 | R expl corr 0.474 share -1.255 red -50%
+   gue_split  N=   500 abs x  10.0-  30.0 blur 0.05: rms W   7.964 R 10.425 R/W 130.9% mean R +0.150 (formula +0.027) | share1 -0.714 share2 -0.010 | R expl corr 0.703 share 0.411 red 23%
+   gue_split  N=   500 abs x  10.0-  30.0 blur 0.20: rms W   3.737 R  3.002 R/W  80.3% mean R +0.131 (formula +0.027) | share1 0.355 share2 0.727 | R expl corr 0.762 share 0.577 red 35%
+   gue_split  N=   500 rel x   3.9-  19.3 blur 0.00: rms W  14.589 R 14.407 R/W  98.7% mean R +0.357 (formula +0.152) | share1 0.025 share2 -2.192 | R expl corr 0.484 share -2.274 red -81%
+   gue_split  N=   500 rel x   3.9-  19.3 blur 0.05: rms W   8.081 R  8.958 R/W 110.9% mean R +0.311 (formula +0.152) | share1 -0.229 share2 0.019 | R expl corr 0.685 share 0.202 red 11%
+   gue_split  N=   500 rel x   3.9-  19.3 blur 0.20: rms W   3.855 R  2.513 R/W  65.2% mean R +0.221 (formula +0.135) | share1 0.575 share2 0.763 | R expl corr 0.667 share 0.443 red 25%
+   gue_split  N=   500 profile of rms R / rms W against x/x_turn (unblurred): 0.02:0.13  0.10:0.27  0.19:0.91  0.27:0.98  0.35:1.21  0.43:1.27  0.52:1.38  0.60:1.50  0.68:1.40  0.77:1.52
+   gue_split  N=  2000 abs x   2.0-  10.0 blur 0.00: rms W  23.279 R 25.639 R/W 110.1% mean R +0.501 (formula +0.401) | share1 -0.213 share2 -2.503 | R expl corr 0.300 share -1.888 red -70%
+   gue_split  N=  2000 abs x   2.0-  10.0 blur 0.05: rms W   7.006 R 10.331 R/W 147.5% mean R +0.534 (formula +0.419) | share1 -1.175 share2 -0.650 | R expl corr 0.541 share 0.241 red 13%
+   gue_split  N=  2000 abs x   2.0-  10.0 blur 0.20: rms W   2.227 R  1.280 R/W  57.5% mean R +0.482 (formula +0.437) | share1 0.670 share2 0.734 | R expl corr 0.492 share 0.195 red 10%
+   gue_split  N=  2000 abs x  10.0-  30.0 blur 0.00: rms W  21.589 R 29.728 R/W 137.7% mean R -0.032 (formula +0.098) | share1 -0.896 share2 -3.175 | R expl corr 0.300 share -1.202 red -48%
+   gue_split  N=  2000 abs x  10.0-  30.0 blur 0.05: rms W   8.181 R  9.154 R/W 111.9% mean R -0.017 (formula +0.091) | share1 -0.252 share2 -0.328 | R expl corr 0.401 share -0.061 red -3%
+   gue_split  N=  2000 abs x  10.0-  30.0 blur 0.20: rms W   3.562 R  1.988 R/W  55.8% mean R -0.000 (formula +0.076) | share1 0.689 share2 0.390 | R expl corr -0.011 share -0.958 red -40%
+   gue_split  N=  2000 abs x  30.0-  60.0 blur 0.00: rms W  21.941 R 28.218 R/W 128.6% mean R +0.110 (formula +0.071) | share1 -0.654 share2 -3.230 | R expl corr 0.208 share -1.557 red -60%
+   gue_split  N=  2000 abs x  30.0-  60.0 blur 0.05: rms W   8.539 R  9.226 R/W 108.0% mean R +0.094 (formula +0.064) | share1 -0.167 share2 -0.416 | R expl corr 0.339 share -0.213 red -10%
+   gue_split  N=  2000 abs x  30.0-  60.0 blur 0.20: rms W   4.154 R  1.770 R/W  42.6% mean R +0.107 (formula +0.061) | share1 0.818 share2 0.717 | R expl corr 0.122 share -0.558 red -25%
+   gue_split  N=  2000 rel x   8.6-  43.0 blur 0.00: rms W  22.088 R 30.035 R/W 136.0% mean R +0.035 (formula +0.084) | share1 -0.849 share2 -3.040 | R expl corr 0.280 share -1.185 red -48%
+   gue_split  N=  2000 rel x   8.6-  43.0 blur 0.05: rms W   8.434 R  9.081 R/W 107.7% mean R +0.023 (formula +0.079) | share1 -0.159 share2 -0.372 | R expl corr 0.336 share -0.184 red -9%
+   gue_split  N=  2000 rel x   8.6-  43.0 blur 0.20: rms W   4.000 R  2.016 R/W  50.4% mean R +0.035 (formula +0.086) | share1 0.746 share2 0.528 | R expl corr 0.004 share -0.861 red -36%
+   gue_split  N=  2000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:1.03  0.10:1.52  0.19:1.46  0.27:1.13  0.35:1.29  0.43:1.35  0.52:1.29  0.60:1.25  0.68:1.24  0.77:1.34
+   gue_split  N= 10000 abs x   2.0-  10.0 blur 0.00: rms W  37.815 R 60.488 R/W 160.0% mean R +0.499 (formula +0.193) | share1 -1.559 share2 -0.038 | R expl corr 0.800 share 0.594 red 36%
+   gue_split  N= 10000 abs x   2.0-  10.0 blur 0.05: rms W   6.629 R  7.443 R/W 112.3% mean R +0.422 (formula +0.183) | share1 -0.261 share2 -0.574 | R expl corr 0.381 share -0.249 red -12%
+   gue_split  N= 10000 abs x   2.0-  10.0 blur 0.20: rms W   3.136 R  1.702 R/W  54.3% mean R +0.471 (formula +0.110) | share1 0.705 share2 0.537 | R expl corr 0.360 share -0.571 red -25%
+   gue_split  N= 10000 abs x  10.0-  30.0 blur 0.00: rms W  38.034 R 53.747 R/W 141.3% mean R +0.367 (formula +0.162) | share1 -0.997 share2 -3.020 | R expl corr 0.404 share -1.013 red -42%
+   gue_split  N= 10000 abs x  10.0-  30.0 blur 0.05: rms W   8.615 R  9.974 R/W 115.8% mean R +0.339 (formula +0.181) | share1 -0.340 share2 -0.698 | R expl corr 0.372 share -0.267 red -13%
+   gue_split  N= 10000 abs x  10.0-  30.0 blur 0.20: rms W   3.319 R  2.236 R/W  67.4% mean R +0.291 (formula +0.227) | share1 0.546 share2 0.160 | R expl corr 0.226 share -0.850 red -36%
+   gue_split  N= 10000 abs x  30.0-  60.0 blur 0.00: rms W  40.633 R 58.521 R/W 144.0% mean R -0.027 (formula +0.139) | share1 -1.074 share2 -2.184 | R expl corr 0.340 share -0.535 red -24%
+   gue_split  N= 10000 abs x  30.0-  60.0 blur 0.05: rms W   9.614 R  9.327 R/W  97.0% mean R +0.023 (formula +0.138) | share1 0.059 share2 -0.183 | R expl corr 0.305 share -0.257 red -12%
+   gue_split  N= 10000 abs x  30.0-  60.0 blur 0.20: rms W   5.282 R  2.647 R/W  50.1% mean R +0.063 (formula +0.136) | share1 0.749 share2 0.701 | R expl corr 0.207 share -0.190 red -9%
+   gue_split  N= 10000 rel x  21.3- 106.7 blur 0.00: rms W  40.340 R 54.010 R/W 133.9% mean R -0.049 (formula +0.103) | share1 -0.793 share2 -2.019 | R expl corr 0.343 share -0.684 red -30%
+   gue_split  N= 10000 rel x  21.3- 106.7 blur 0.05: rms W  10.503 R  9.724 R/W  92.6% mean R -0.051 (formula +0.103) | share1 0.143 share2 -0.179 | R expl corr 0.249 share -0.375 red -17%
+   gue_split  N= 10000 rel x  21.3- 106.7 blur 0.20: rms W   5.011 R  2.614 R/W  52.2% mean R -0.056 (formula +0.106) | share1 0.728 share2 0.733 | R expl corr 0.354 share 0.019 red 1%
+   gue_split  N= 10000 profile of rms R / rms W against x/x_turn (unblurred): 0.02:1.62  0.10:1.25  0.19:1.49  0.27:1.41  0.35:1.28  0.43:1.22  0.52:1.34  0.60:1.35  0.68:1.17  0.77:1.27
+
+C. COMBINATION LINES, N = 50000 (exp12c)
+   zeros: second-order amplitude of the levels [5000, 30000]: rms measured 0.1192, formula 0.0902, correlation 0.703; mean measured +0.0730 formula +0.0738; noise level of a line 0.0021
+      product rule test: {"lines": 142, "corr_measured": 0.8302002918234959, "slope_measured": 0.4219522967888132, "corr_formula": 0.8278848074362558, "slope_formula": 0.48277802613166343}
+      142 lines that are not prime powers: corr with product rule +0.830, slope +0.422, rms measured amplitude 0.0280
+      refined rule, mean 1/(pi density) = 0.2562:
+        all              valley_second_order_measured_vs_rule_times_(1-tau_u): corr +0.952 slope +0.766; formula_vs_rule_times_(1-tau_u): corr +0.985 slope +0.898; in_the_shifts_vs_rule_times_tau_u: corr +0.994 slope +0.918; total_(shifts+valley)_vs_rule: corr +0.979 slope +0.830; measured_vs_formula: corr +0.960 slope +0.848  (142 lines)
+        sum_lines        valley_second_order_measured_vs_rule_times_(1-tau_u): corr +0.966 slope +0.626; formula_vs_rule_times_(1-tau_u): corr +0.973 slope +0.665; in_the_shifts_vs_rule_times_tau_u: corr +0.989 slope +0.891; total_(shifts+valley)_vs_rule: corr +0.983 slope +0.794; measured_vs_formula: corr +0.998 slope +0.941  (11 lines)
+        difference_lines valley_second_order_measured_vs_rule_times_(1-tau_u): corr +0.941 slope +0.786; formula_vs_rule_times_(1-tau_u): corr +0.995 slope +0.932; in_the_shifts_vs_rule_times_tau_u: corr +0.989 slope +0.946; total_(shifts+valley)_vs_rule: corr +0.950 slope +0.846; measured_vs_formula: corr +0.947 slope +0.841  (131 lines)
+      sum        6 tau 1.792: rule +0.2041 | valley, second order: rule x (1 - tau u) +0.1104 measured +0.0692 formula +0.0778 | in the shifts: rule x tau u +0.0937 measured +0.0834 | total +0.1527
+      diff     3/2 tau 0.405: rule -0.2041 | valley, second order: rule x (1 - tau u) -0.1829 measured -0.1343 formula -0.1802 | in the shifts: rule x tau u -0.0212 measured -0.0210 | total -0.1553
+      sum       10 tau 2.303: rule +0.1581 | valley, second order: rule x (1 - tau u) +0.0648 measured +0.0380 formula +0.0402 | in the shifts: rule x tau u +0.0933 measured +0.0814 | total +0.1195
+      diff     5/2 tau 0.916: rule -0.1581 | valley, second order: rule x (1 - tau u) -0.1210 measured -0.1020 formula -0.1197 | in the shifts: rule x tau u -0.0371 measured -0.0370 | total -0.1389
+      sum       14 tau 2.639: rule +0.1336 | valley, second order: rule x (1 - tau u) +0.0433 measured +0.0235 formula +0.0239 | in the shifts: rule x tau u +0.0903 measured +0.0772 | total +0.1007
+      diff     7/2 tau 1.253: rule -0.1336 | valley, second order: rule x (1 - tau u) -0.0907 measured -0.0765 formula -0.0892 | in the shifts: rule x tau u -0.0429 measured -0.0429 | total -0.1194
+      sum       15 tau 2.708: rule +0.1291 | valley, second order: rule x (1 - tau u) +0.0395 measured +0.0231 formula +0.0223 | in the shifts: rule x tau u +0.0896 measured +0.0784 | total +0.1015
+      diff     5/3 tau 0.511: rule -0.1291 | valley, second order: rule x (1 - tau u) -0.1122 measured -0.0993 formula -0.1075 | in the shifts: rule x tau u -0.0169 measured -0.0163 | total -0.1156
+      sum       21 tau 3.045: rule +0.1091 | valley, second order: rule x (1 - tau u) +0.0240 measured +0.0130 formula +0.0118 | in the shifts: rule x tau u +0.0851 measured +0.0735 | total +0.0865
+      diff     7/3 tau 0.847: rule -0.1091 | valley, second order: rule x (1 - tau u) -0.0854 measured -0.0570 formula -0.0809 | in the shifts: rule x tau u -0.0237 measured -0.0228 | total -0.0798
+      sum       22 tau 3.091: rule +0.1066 | valley, second order: rule x (1 - tau u) +0.0222 measured +0.0119 formula +0.0102 | in the shifts: rule x tau u +0.0844 measured +0.0709 | total +0.0827
+      diff    11/2 tau 1.705: rule -0.1066 | valley, second order: rule x (1 - tau u) -0.0600 measured -0.0532 formula -0.0574 | in the shifts: rule x tau u -0.0466 measured -0.0464 | total -0.0997
+      sum       26 tau 3.258: rule +0.0981 | valley, second order: rule x (1 - tau u) +0.0162 measured +0.0084 formula +0.0068 | in the shifts: rule x tau u +0.0818 measured +0.0672 | total +0.0756
+      diff    13/2 tau 1.872: rule -0.0981 | valley, second order: rule x (1 - tau u) -0.0510 measured -0.0420 formula -0.0480 | in the shifts: rule x tau u -0.0470 measured -0.0468 | total -0.0888
+      prime powers (first-order theory | in the shifts | second order measured | formula | product rule): 2: 0.707|+0.685|-0.088|-0.138|-0.108  3: 0.577|+0.555|-0.078|-0.102|-0.054  4: 0.250|+0.270|+0.016|+0.008|+0.073  5: 0.447|+0.425|-0.062|-0.076|-0.024  7: 0.378|+0.355|-0.048|-0.062|-0.013  8: 0.118|+0.146|+0.015|+0.010|+0.060  9: 0.167|+0.191|+0.002|-0.003|+0.063  11: 0.302|+0.277|-0.033|-0.044|-0.007
+   transplant: second-order amplitude of the levels [5000, 30000]: rms measured 0.1275, formula 0.0997, correlation 0.711; mean measured +0.0745 formula +0.0762; noise level of a line 0.0032
+      142 lines that are not prime powers: corr with product rule +0.021, slope -0.002, rms measured amplitude 0.0058
+      refined rule, mean 1/(pi density) = 0.2562:
+        all              valley_second_order_measured_vs_rule_times_(1-tau_u): corr -0.037 slope -0.011; formula_vs_rule_times_(1-tau_u): corr -0.105 slope -0.015; in_the_shifts_vs_rule_times_tau_u: corr -0.093 slope -0.042; total_(shifts+valley)_vs_rule: corr -0.030 slope -0.017; measured_vs_formula: corr +0.597 slope +0.851  (142 lines)
+        sum_lines        valley_second_order_measured_vs_rule_times_(1-tau_u): corr -0.068 slope +0.028; formula_vs_rule_times_(1-tau_u): corr +0.031 slope +0.009; in_the_shifts_vs_rule_times_tau_u: corr +0.279 slope -0.026; total_(shifts+valley)_vs_rule: corr +0.040 slope -0.005; measured_vs_formula: corr +0.907 slope +1.451  (11 lines)
+        difference_lines valley_second_order_measured_vs_rule_times_(1-tau_u): corr -0.092 slope -0.017; formula_vs_rule_times_(1-tau_u): corr -0.143 slope -0.018; in_the_shifts_vs_rule_times_tau_u: corr -0.037 slope -0.058; total_(shifts+valley)_vs_rule: corr +0.017 slope -0.023; measured_vs_formula: corr +0.588 slope +0.833  (131 lines)
+      sum        6 tau 1.792: rule +0.2041 | valley, second order: rule x (1 - tau u) +0.1104 measured +0.0000 formula +0.0006 | in the shifts: rule x tau u +0.0937 measured -0.0093 | total -0.0093
+      diff     3/2 tau 0.405: rule -0.2041 | valley, second order: rule x (1 - tau u) -0.1829 measured +0.0061 formula +0.0024 | in the shifts: rule x tau u -0.0212 measured +0.0003 | total +0.0063
+      sum       10 tau 2.303: rule +0.1581 | valley, second order: rule x (1 - tau u) +0.0648 measured -0.0002 formula -0.0011 | in the shifts: rule x tau u +0.0933 measured +0.0027 | total +0.0026
+      diff     5/2 tau 0.916: rule -0.1581 | valley, second order: rule x (1 - tau u) -0.1210 measured +0.0089 formula +0.0034 | in the shifts: rule x tau u -0.0371 measured -0.0220 | total -0.0132
+      sum       14 tau 2.639: rule +0.1336 | valley, second order: rule x (1 - tau u) +0.0433 measured +0.0011 formula -0.0006 | in the shifts: rule x tau u +0.0903 measured -0.0007 | total +0.0004
+      diff     7/2 tau 1.253: rule -0.1336 | valley, second order: rule x (1 - tau u) -0.0907 measured +0.0035 formula +0.0045 | in the shifts: rule x tau u -0.0429 measured +0.0016 | total +0.0051
+      sum       15 tau 2.708: rule +0.1291 | valley, second order: rule x (1 - tau u) +0.0395 measured +0.0108 formula +0.0052 | in the shifts: rule x tau u +0.0896 measured +0.0073 | total +0.0181
+      diff     5/3 tau 0.511: rule -0.1291 | valley, second order: rule x (1 - tau u) -0.1122 measured -0.0040 formula +0.0002 | in the shifts: rule x tau u -0.0169 measured -0.0001 | total -0.0041
+      sum       21 tau 3.045: rule +0.1091 | valley, second order: rule x (1 - tau u) +0.0240 measured +0.0004 formula -0.0003 | in the shifts: rule x tau u +0.0851 measured -0.0125 | total -0.0120
+      diff     7/3 tau 0.847: rule -0.1091 | valley, second order: rule x (1 - tau u) -0.0854 measured -0.0036 formula -0.0019 | in the shifts: rule x tau u -0.0237 measured -0.0003 | total -0.0039
+      sum       22 tau 3.091: rule +0.1066 | valley, second order: rule x (1 - tau u) +0.0222 measured -0.0024 formula -0.0014 | in the shifts: rule x tau u +0.0844 measured +0.0016 | total -0.0007
+      diff    11/2 tau 1.705: rule -0.1066 | valley, second order: rule x (1 - tau u) -0.0600 measured -0.0082 formula -0.0021 | in the shifts: rule x tau u -0.0466 measured +0.0158 | total +0.0076
+      sum       26 tau 3.258: rule +0.0981 | valley, second order: rule x (1 - tau u) +0.0162 measured -0.0012 formula -0.0015 | in the shifts: rule x tau u +0.0818 measured -0.0005 | total -0.0018
+      diff    13/2 tau 1.872: rule -0.0981 | valley, second order: rule x (1 - tau u) -0.0510 measured -0.0030 formula -0.0027 | in the shifts: rule x tau u -0.0470 measured -0.0110 | total -0.0140
+      prime powers (first-order theory | in the shifts | second order measured | formula | product rule): 2: 0.707|+0.000|+0.005|+0.001|-0.108  3: 0.577|+0.003|+0.005|+0.007|-0.054  4: 0.250|-0.004|+0.006|-0.000|+0.073  5: 0.447|-0.001|+0.004|-0.000|-0.024  7: 0.378|-0.014|+0.001|-0.001|-0.013  8: 0.118|-0.019|-0.001|-0.002|+0.060  9: 0.167|-0.013|+0.000|-0.001|+0.063  11: 0.302|-0.015|-0.001|-0.001|-0.007
+   gue: second-order amplitude of the levels [5000, 30000]: rms measured 0.4105, formula 0.1339, correlation 0.272; mean measured +0.0930 formula +0.0963; noise level of a line 0.0088
+      142 lines that are not prime powers: corr with product rule +0.138, slope +0.046, rms measured amplitude 0.0192
+      refined rule, mean 1/(pi density) = 0.2562:
+        all              valley_second_order_measured_vs_rule_times_(1-tau_u): corr +0.181 slope +0.094; formula_vs_rule_times_(1-tau_u): corr -0.006 slope -0.002; in_the_shifts_vs_rule_times_tau_u: corr -0.037 slope -0.016; total_(shifts+valley)_vs_rule: corr +0.110 slope +0.034; measured_vs_formula: corr +0.344 slope +1.190  (142 lines)
+        sum_lines        valley_second_order_measured_vs_rule_times_(1-tau_u): corr -0.046 slope +0.060; formula_vs_rule_times_(1-tau_u): corr -0.516 slope -0.005; in_the_shifts_vs_rule_times_tau_u: corr -0.487 slope -0.029; total_(shifts+valley)_vs_rule: corr -0.224 slope +0.012; measured_vs_formula: corr +0.539 slope +1.670  (11 lines)
+        difference_lines valley_second_order_measured_vs_rule_times_(1-tau_u): corr +0.183 slope +0.099; formula_vs_rule_times_(1-tau_u): corr -0.012 slope -0.002; in_the_shifts_vs_rule_times_tau_u: corr -0.013 slope -0.002; total_(shifts+valley)_vs_rule: corr +0.127 slope +0.043; measured_vs_formula: corr +0.339 slope +1.178  (131 lines)
+      sum        6 tau 1.792: rule +0.2041 | valley, second order: rule x (1 - tau u) +0.1104 measured +0.0015 formula -0.0056 | in the shifts: rule x tau u +0.0937 measured -0.0083 | total -0.0068
+      diff     3/2 tau 0.405: rule -0.2041 | valley, second order: rule x (1 - tau u) -0.1829 measured -0.0802 formula -0.0082 | in the shifts: rule x tau u -0.0212 measured +0.0523 | total -0.0279
+      sum       10 tau 2.303: rule +0.1581 | valley, second order: rule x (1 - tau u) +0.0648 measured +0.0030 formula +0.0018 | in the shifts: rule x tau u +0.0933 measured +0.0000 | total +0.0031
+      diff     5/2 tau 0.916: rule -0.1581 | valley, second order: rule x (1 - tau u) -0.1210 measured +0.0257 formula +0.0043 | in the shifts: rule x tau u -0.0371 measured -0.0106 | total +0.0151
+      sum       14 tau 2.639: rule +0.1336 | valley, second order: rule x (1 - tau u) +0.0433 measured +0.0204 formula +0.0068 | in the shifts: rule x tau u +0.0903 measured -0.0077 | total +0.0127
+      diff     7/2 tau 1.253: rule -0.1336 | valley, second order: rule x (1 - tau u) -0.0907 measured +0.0064 formula +0.0072 | in the shifts: rule x tau u -0.0429 measured +0.0061 | total +0.0126
+      sum       15 tau 2.708: rule +0.1291 | valley, second order: rule x (1 - tau u) +0.0395 measured -0.0066 formula -0.0015 | in the shifts: rule x tau u +0.0896 measured -0.0008 | total -0.0073
+      diff     5/3 tau 0.511: rule -0.1291 | valley, second order: rule x (1 - tau u) -0.1122 measured -0.0050 formula +0.0117 | in the shifts: rule x tau u -0.0169 measured -0.0232 | total -0.0281
+      sum       21 tau 3.045: rule +0.1091 | valley, second order: rule x (1 - tau u) +0.0240 measured +0.0065 formula +0.0006 | in the shifts: rule x tau u +0.0851 measured -0.0075 | total -0.0010
+      diff     7/3 tau 0.847: rule -0.1091 | valley, second order: rule x (1 - tau u) -0.0854 measured +0.0276 formula -0.0043 | in the shifts: rule x tau u -0.0237 measured -0.0167 | total +0.0108
+      sum       22 tau 3.091: rule +0.1066 | valley, second order: rule x (1 - tau u) +0.0222 measured +0.0061 formula +0.0031 | in the shifts: rule x tau u +0.0844 measured +0.0031 | total +0.0092
+      diff    11/2 tau 1.705: rule -0.1066 | valley, second order: rule x (1 - tau u) -0.0600 measured -0.0064 formula -0.0023 | in the shifts: rule x tau u -0.0466 measured -0.0119 | total -0.0183
+      sum       26 tau 3.258: rule +0.0981 | valley, second order: rule x (1 - tau u) +0.0162 measured +0.0101 formula +0.0012 | in the shifts: rule x tau u +0.0818 measured -0.0048 | total +0.0053
+      diff    13/2 tau 1.872: rule -0.0981 | valley, second order: rule x (1 - tau u) -0.0510 measured +0.0072 formula +0.0052 | in the shifts: rule x tau u -0.0470 measured -0.0165 | total -0.0094
+      prime powers (first-order theory | in the shifts | second order measured | formula | product rule): 2: 0.707|+0.013|-0.005|+0.004|-0.108  3: 0.577|+0.009|-0.026|+0.005|-0.054  4: 0.250|-0.005|+0.017|+0.008|+0.073  5: 0.447|-0.015|+0.003|+0.004|-0.024  7: 0.378|+0.004|-0.007|+0.005|-0.013  8: 0.118|+0.002|+0.009|+0.000|+0.060  9: 0.167|-0.007|-0.018|-0.011|+0.063  11: 0.302|+0.002|-0.010|-0.005|-0.007
+   spectrum zeros: below ln 2 (in medians of the true spectrum): true 0.173, first_order 0.002, residual 0.149, second_order_formula 0.113, first_plus_second 0.140, left_over 0.060
+      bump_height_test: {"lines": 45, "corr_measured_excess_with_formula_excess": 0.8555069797525372, "slope_measured_over_formula": 0.7511670744872648, "corr_measured_excess_with_rule_squared": 0.31130795630277214}
+      curve_test: {"bins": 196, "corr_residual_with_formula": 0.9286549653953933, "corr_of_logs": 0.9222755135139474, "mean_power_residual_in_medians": 0.2247822388065074, "mean_power_formula_in_medians": 0.1504667441234019, "mean_power_left_over_in_medians": 0.09140238434399156, "below_ln2_bins": 45, "below_ln2_corr": 0.9079980313701779}
+      peak_height_test: {"lines": 45, "corr_residual_peak_with_formula_peak": 0.8647814827121565, "slope": 1.1927204840662555, "corr_residual_peak_with_rule_squared": 0.19263425783122373}
+      height of the ln 2 ridge in the true spectrum: 8.750 medians. 'ratio' = height / height of the ln 2 ridge; product rule predicts (rule / A1(2))^2 = 2 rule^2
+      sum       6 tau 1.792 rule +0.204: true 2.027 first order 0.505 residual 0.612 formula 0.546 left over 0.219 | ratio: residual 0.0700 formula 0.0624 product rule 0.0833
+      diff    3/2 tau 0.405 rule -0.204: true 0.420 first order 0.006 residual 0.338 formula 0.427 left over 0.096 | ratio: residual 0.0387 formula 0.0488 product rule 0.0833
+      sum      10 tau 2.303 rule +0.158: true 1.793 first order 0.714 residual 0.357 formula 0.252 left over 0.147 | ratio: residual 0.0408 formula 0.0288 product rule 0.0500
+      diff    5/2 tau 0.916 rule -0.158: true 0.852 first order 0.047 residual 0.526 formula 0.509 left over 0.121 | ratio: residual 0.0602 formula 0.0582 product rule 0.0500
+      sum      14 tau 2.639 rule +0.134: true 1.738 first order 0.868 residual 0.241 formula 0.142 left over 0.112 | ratio: residual 0.0275 formula 0.0162 product rule 0.0357
+      diff    7/2 tau 1.253 rule -0.134: true 0.855 first order 0.095 residual 0.421 formula 0.443 left over 0.133 | ratio: residual 0.0481 formula 0.0506 product rule 0.0357
+      sum      15 tau 2.708 rule +0.129: true 1.759 first order 0.876 residual 0.244 formula 0.125 left over 0.117 | ratio: residual 0.0279 formula 0.0142 product rule 0.0333
+      diff    5/3 tau 0.511 rule -0.129: true 0.355 first order 0.005 residual 0.285 formula 0.218 left over 0.073 | ratio: residual 0.0326 formula 0.0250 product rule 0.0333
+      sum      21 tau 3.045 rule +0.109: true 1.532 first order 0.964 residual 0.141 formula 0.064 left over 0.065 | ratio: residual 0.0161 formula 0.0073 product rule 0.0238
+      diff    7/3 tau 0.847 rule -0.109: true 0.385 first order 0.018 residual 0.263 formula 0.223 left over 0.112 | ratio: residual 0.0300 formula 0.0255 product rule 0.0238
+      sum      22 tau 3.091 rule +0.107: true 1.906 first order 1.558 residual 0.175 formula 0.073 left over 0.084 | ratio: residual 0.0200 formula 0.0084 product rule 0.0227
+      diff   11/2 tau 1.705 rule -0.107: true 1.029 first order 0.176 residual 0.414 formula 0.314 left over 0.135 | ratio: residual 0.0473 formula 0.0359 product rule 0.0227
+      sum      26 tau 3.258 rule +0.098: true 2.007 first order 1.627 residual 0.109 formula 0.042 left over 0.065 | ratio: residual 0.0125 formula 0.0049 product rule 0.0192
+      diff   13/2 tau 1.872 rule -0.098: true 0.985 first order 0.281 residual 0.336 formula 0.272 left over 0.132 | ratio: residual 0.0383 formula 0.0310 product rule 0.0192
+   spectrum transplant: below ln 2 (in medians of the true spectrum): true 0.132
+      height of the ln 2 ridge in the true spectrum: 0.455 medians. 'ratio' = height / height of the ln 2 ridge; product rule predicts (rule / A1(2))^2 = 2 rule^2
+      sum       6 tau 1.792: true 1.845 (background nan)
+      diff    3/2 tau 0.405: true 0.185 (background 0.105)
+      sum      10 tau 2.303: true 1.080 (background 0.912)
+      diff    5/2 tau 0.916: true 1.176 (background 0.562)
+      sum      14 tau 2.639: true 1.501 (background 0.920)
+      diff    7/2 tau 1.253: true 1.336 (background 0.576)
+      sum      15 tau 2.708: true 1.315 (background nan)
+      diff    5/3 tau 0.511: true 0.453 (background 1.574)
+      sum      21 tau 3.045: true 1.133 (background 1.154)
+      diff    7/3 tau 0.847: true 0.530 (background 0.376)
+      sum      22 tau 3.091: true 1.206 (background 1.107)
+      diff   11/2 tau 1.705: true 1.023 (background 0.611)
+      sum      26 tau 3.258: true 1.072 (background nan)
+      diff   13/2 tau 1.872: true 0.818 (background 1.107)
+   spectrum gue: below ln 2 (in medians of the true spectrum): true 0.841
+      height of the ln 2 ridge in the true spectrum: 0.975 medians. 'ratio' = height / height of the ln 2 ridge; product rule predicts (rule / A1(2))^2 = 2 rule^2
+      sum       6 tau 1.792: true 1.105 (background nan)
+      diff    3/2 tau 0.405: true 1.031 (background 0.869)
+      sum      10 tau 2.303: true 1.130 (background 1.078)
+      diff    5/2 tau 0.916: true 1.016 (background 0.881)
+      sum      14 tau 2.639: true 1.217 (background 1.121)
+      diff    7/2 tau 1.253: true 1.145 (background 1.007)
+      sum      15 tau 2.708: true 1.140 (background nan)
+      diff    5/3 tau 0.511: true 0.972 (background 0.858)
+      sum      21 tau 3.045: true 1.112 (background 1.115)
+      diff    7/3 tau 0.847: true 0.974 (background 0.876)
+      sum      22 tau 3.091: true 1.089 (background 1.084)
+      diff   11/2 tau 1.705: true 1.117 (background 0.994)
+      sum      26 tau 3.258: true 1.082 (background nan)
+      diff   13/2 tau 1.872: true 1.239 (background 1.065)
+
+D. DRIFT of the blurred valley when levels are added (exp12d); window x 2-10
+   zeros         500 ->   1000: measured +0.0254 / +0.0258  formula +0.0283 / +0.0283  simple formula +0.0247  first-order part +0.0003 / +0.0000   (blur 0.05 / 0.2)
+   zeros        1000 ->   2000: measured +0.0196 / +0.0202  formula +0.0262 / +0.0262  simple formula +0.0244  first-order part -0.0000 / -0.0000   (blur 0.05 / 0.2)
+   zeros        2000 ->   5000: measured +0.0249 / +0.0253  formula +0.0327 / +0.0327  simple formula +0.0315  first-order part +0.0000 / -0.0000   (blur 0.05 / 0.2)
+   zeros        5000 ->  10000: measured +0.0157 / +0.0160  formula +0.0236 / +0.0236  simple formula +0.0232  first-order part -0.0000 / -0.0000   (blur 0.05 / 0.2)
+   zeros       10000 ->  20000: measured +0.0158 / +0.0163  formula +0.0229 / +0.0229  simple formula +0.0227  first-order part +0.0000 / +0.0000   (blur 0.05 / 0.2)
+   zeros       20000 ->  50000: measured +0.0199 / +0.0203  formula +0.0293 / +0.0293  simple formula +0.0291  first-order part +0.0000 / -0.0000   (blur 0.05 / 0.2)
+   zeros       50000 -> 100000: measured +0.0132 / +0.0137  formula +0.0214 / +0.0214  simple formula +0.0214  first-order part -0.0000 / +0.0000   (blur 0.05 / 0.2)
+   zeros      heights (blur 0.2): N=500: +0.1835 (formula +0.1725, first order -0.0033)  N=1000: +0.2093 (formula +0.2008, first order -0.0033)  N=2000: +0.2295 (formula +0.2270, first order -0.0033)  N=5000: +0.2548 (formula +0.2597, first order -0.0033)  N=10000: +0.2708 (formula +0.2833, first order -0.0033)  N=20000: +0.2871 (formula +0.3063, first order -0.0033)  N=50000: +0.3074 (formula +0.3355, first order -0.0033)  N=100000: +0.3211 (formula +0.3569, first order -0.0033)
+   picket        500 ->   2000: measured -0.0000 / -0.0001  formula +0.0000 / +0.0000  simple formula +0.0000  first-order part -0.0000 / -0.0000   (blur 0.05 / 0.2)
+   picket       2000 ->  10000: measured -0.0000 / -0.0000  formula +0.0000 / +0.0000  simple formula +0.0000  first-order part -0.0000 / +0.0000   (blur 0.05 / 0.2)
+   picket     heights (blur 0.2): N=500: -0.0153 (formula -0.0000, first order +0.0001)  N=2000: -0.0154 (formula -0.0000, first order +0.0001)  N=10000: -0.0154 (formula -0.0000, first order +0.0001)
+   transplant    500 ->   2000: measured +0.0472 / +0.0473  formula +0.0720 / +0.0718  simple formula +0.0645  first-order part -0.0001 / -0.0000   (blur 0.05 / 0.2)
+   transplant   2000 ->  10000: measured +0.0400 / +0.0404  formula +0.0657 / +0.0657  simple formula +0.0638  first-order part +0.0000 / +0.0000   (blur 0.05 / 0.2)
+   transplant  10000 ->  50000: measured +0.0376 / +0.0376  formula +0.0556 / +0.0556  simple formula +0.0552  first-order part -0.0000 / -0.0000   (blur 0.05 / 0.2)
+   transplant heights (blur 0.2): N=500: +0.5699 (formula +0.2589, first order +0.3286)  N=2000: +0.6172 (formula +0.3308, first order +0.3286)  N=10000: +0.6576 (formula +0.3965, first order +0.3286)  N=50000: +0.6953 (formula +0.4521, first order +0.3286)
+   guefast       500 ->   1000: measured +0.0269 / +0.0265  formula +0.0394 / +0.0395  simple formula +0.0346  first-order part +0.0000 / +0.0000   (blur 0.05 / 0.2)
+   guefast      1000 ->   2000: measured +0.0347 / +0.0341  formula +0.0344 / +0.0344  simple formula +0.0320  first-order part -0.0000 / +0.0000   (blur 0.05 / 0.2)
+   guefast      2000 ->   5000: measured +0.0265 / +0.0267  formula +0.0447 / +0.0447  simple formula +0.0430  first-order part +0.0000 / -0.0000   (blur 0.05 / 0.2)
+   guefast      5000 ->  10000: measured +0.0182 / +0.0180  formula +0.0298 / +0.0298  simple formula +0.0293  first-order part -0.0000 / -0.0000   (blur 0.05 / 0.2)
+   guefast     10000 ->  20000: measured +0.0192 / +0.0190  formula +0.0302 / +0.0302  simple formula +0.0299  first-order part -0.0000 / -0.0000   (blur 0.05 / 0.2)
+   guefast    heights (blur 0.2): N=500: +0.3545 (formula +0.3013, first order -0.0077)  N=1000: +0.3810 (formula +0.3408, first order -0.0077)  N=2000: +0.4151 (formula +0.3752, first order -0.0077)  N=5000: +0.4418 (formula +0.4199, first order -0.0077)  N=10000: +0.4598 (formula +0.4497, first order -0.0077)  N=20000: +0.4788 (formula +0.4799, first order -0.0077)
+   gue           500 ->   1000: measured +0.0269 / +0.0264  formula +0.0394 / +0.0395  simple formula +0.0346  first-order part +0.0000 / +0.0000   (blur 0.05 / 0.2)
+   gue          1000 ->   2000: measured +0.0351 / +0.0344  formula +0.0344 / +0.0344  simple formula +0.0320  first-order part -0.0000 / +0.0000   (blur 0.05 / 0.2)
+   gue          2000 ->   5000: measured +0.0266 / +0.0268  formula +0.0447 / +0.0447  simple formula +0.0430  first-order part +0.0000 / -0.0000   (blur 0.05 / 0.2)
+   gue          5000 ->  10000: measured +0.0182 / +0.0179  formula +0.0298 / +0.0298  simple formula +0.0293  first-order part -0.0000 / -0.0000   (blur 0.05 / 0.2)
+   gue         10000 ->  20000: measured +0.0191 / +0.0190  formula +0.0302 / +0.0302  simple formula +0.0299  first-order part -0.0000 / -0.0000   (blur 0.05 / 0.2)
+   gue        heights (blur 0.2): N=500: +1.6882 (formula +0.3013, first order +1.3084)  N=1000: +1.7146 (formula +0.3408, first order +1.3084)  N=2000: +1.7490 (formula +0.3752, first order +1.3084)  N=5000: +1.7758 (formula +0.4199, first order +1.3084)  N=10000: +1.7938 (formula +0.4497, first order +1.3084)  N=20000: +1.8128 (formula +0.4799, first order +1.3084)
+   sum of shift^2 / (2E) up to level N: {"500": 0.17585167194604082, "1000": 0.20058769716388059, "2000": 0.22494187870648907, "5000": 0.2564199483796379, "10000": 0.27963586421058506, "20000": 0.3023299379442349, "50000": 0.33144991442536065, "100000": 0.35282175597088744}
+   growth law of the shifts: <(density x shift)^2> = a + b ln ln(E/2pi), b = 1/(2 pi^2) = 0.0507, fitted a = -0.0115; free fit slope 0.0496; check {"model_levels_10000_to_100000": 0.07315104480522236, "data_levels_10000_to_100000": 0.07318589176030238}
+   N = 10^5: total 0.353, per doubling of N 0.0262
+   N = 10^6: total 0.420, per doubling of N 0.0231
+   N = 10^9: total 0.593, per doubling of N 0.0173
+   N = 10^12: total 0.733, per doubling of N 0.0139
+   N = 10^22: total 1.073, per doubling of N 0.0087
+   N = 10^100: total 2.173, per doubling of N 0.0026
+   squares only: extra rise after N = 50,000: 10^5: +0.021, 10^6: +0.089, 10^9: +0.261, 10^12: +0.401, 10^22: +0.742, 10^100: +1.841
+
+E. DRIFT WITH THE PAIR TERMS KEPT (exp12e): rise = blur[(sum of new delta_l g_l)^2]; window x 2-10, blur 0.2 (and x 10-20)
+   zeros         500 ->   1000: measured +0.0258 squares only +0.0270 with pair terms +0.0239 old x new -0.0005 | x 10-20: measured +0.0330 squares only +0.0323 with pair terms +0.0268
+   zeros        1000 ->   2000: measured +0.0202 squares only +0.0256 with pair terms +0.0192 old x new -0.0000 | x 10-20: measured +0.0269 squares only +0.0280 with pair terms +0.0242
+   zeros        2000 ->   5000: measured +0.0253 squares only +0.0323 with pair terms +0.0248 old x new -0.0000 | x 10-20: measured +0.0279 squares only +0.0338 with pair terms +0.0258
+   zeros        5000 ->  10000: measured +0.0160 squares only +0.0235 with pair terms +0.0162 old x new -0.0004 | x 10-20: measured +0.0184 squares only +0.0240 with pair terms +0.0173
+   zeros       10000 ->  20000: measured +0.0163 squares only +0.0228 with pair terms +0.0159 old x new +0.0001 | x 10-20: measured +0.0166 squares only +0.0231 with pair terms +0.0161
+   zeros       20000 ->  50000: measured +0.0203 squares only +0.0292 with pair terms +0.0198 old x new -0.0001 | x 10-20: measured +0.0207 squares only +0.0294 with pair terms +0.0205
+   zeros       50000 -> 100000: measured +0.0137 squares only +0.0214 with pair terms +0.0140 old x new +0.0001 | x 10-20: measured +0.0144 squares only +0.0215 with pair terms +0.0141
+   zeros      mean ratio measured / prediction: squares only 0.751, with pair terms 1.023
+   transplant    500 ->   2000: measured +0.0473 squares only +0.0691 with pair terms +0.0449 old x new -0.0003 | x 10-20: measured +0.0687 squares only +0.0794 with pair terms +0.0576
+   transplant   2000 ->  10000: measured +0.0404 squares only +0.0650 with pair terms +0.0400 old x new -0.0005 | x 10-20: measured +0.0504 squares only +0.0674 with pair terms +0.0467
+   transplant  10000 ->  50000: measured +0.0376 squares only +0.0555 with pair terms +0.0372 old x new +0.0000 | x 10-20: measured +0.0398 squares only +0.0560 with pair terms +0.0384
+   transplant mean ratio measured / prediction: squares only 0.662, with pair terms 1.025
+   guefast       500 ->   1000: measured +0.0265 squares only +0.0377 with pair terms +0.0245 old x new +0.0005 | x 10-20: measured +0.0335 squares only +0.0450 with pair terms +0.0276
+   guefast      1000 ->   2000: measured +0.0341 squares only +0.0336 with pair terms +0.0310 old x new +0.0009 | x 10-20: measured +0.0324 squares only +0.0368 with pair terms +0.0266
+   guefast      2000 ->   5000: measured +0.0267 squares only +0.0441 with pair terms +0.0260 old x new -0.0001 | x 10-20: measured +0.0306 squares only +0.0462 with pair terms +0.0274
+   guefast      5000 ->  10000: measured +0.0180 squares only +0.0296 with pair terms +0.0172 old x new +0.0003 | x 10-20: measured +0.0223 squares only +0.0303 with pair terms +0.0215
+   guefast     10000 ->  20000: measured +0.0190 squares only +0.0301 with pair terms +0.0187 old x new +0.0002 | x 10-20: measured +0.0151 squares only +0.0304 with pair terms +0.0147
+   guefast    mean ratio measured / prediction: squares only 0.713, with pair terms 1.054
+   zeros, levels    500-  1000: mean square of (density x shift) 0.0735; power at the alternating frequency P 0.0779 +- 0.0872; ratio 1.059
+   zeros, levels   1000-  3000: mean square of (density x shift) 0.0795; power at the alternating frequency P 0.0862 +- 0.0263; ratio 1.083
+   zeros, levels   3000- 10000: mean square of (density x shift) 0.0869; power at the alternating frequency P 0.0554 +- 0.0099; ratio 0.638
+   zeros, levels  10000- 30000: mean square of (density x shift) 0.0935; power at the alternating frequency P 0.0646 +- 0.0080; ratio 0.691
+   zeros, levels  30000-100000: mean square of (density x shift) 0.0994; power at the alternating frequency P 0.0675 +- 0.0047; ratio 0.679
+   P used = 0.0684;  law: rise = P pi [ln ln(E/2pi)] = 0.215 x change of ln ln(E / 2 pi)
+   zeros    500 ->   1000: measured +0.0258, one-number law +0.0234, constant implied by the measured step 0.0754
+   zeros   1000 ->   2000: measured +0.0202, one-number law +0.0216, constant implied by the measured step 0.0641
+   zeros   2000 ->   5000: measured +0.0253, one-number law +0.0261, constant implied by the measured step 0.0664
+   zeros   5000 ->  10000: measured +0.0160, one-number law +0.0181, constant implied by the measured step 0.0604
+   zeros  10000 ->  20000: measured +0.0163, one-number law +0.0169, constant implied by the measured step 0.0658
+   zeros  20000 ->  50000: measured +0.0203, one-number law +0.0207, constant implied by the measured step 0.0670
+   zeros  50000 -> 100000: measured +0.0137, one-number law +0.0146, constant implied by the measured step 0.0643
+   N = 10^6: extra rise after N = 100000: +0.043, per doubling of N 0.0141
+   N = 10^9: extra rise after N = 100000: +0.139, per doubling of N 0.0088
+   N = 10^12: extra rise after N = 100000: +0.206, per doubling of N 0.0063
+   N = 10^22: extra rise after N = 100000: +0.345, per doubling of N 0.0032
+   N = 10^100: extra rise after N = 100000: +0.683, per doubling of N 0.0007

@@ -1,0 +1,123 @@
+{
+ "key": "direct__fakegue_N1000__sin_size30_180s__r1",
+ "kind": "direct",
+ "data": "fakegue_N1000",
+ "maxsize": 30,
+ "seconds": 180,
+ "ops": "sin",
+ "rounds": 1,
+ "repeat": 1,
+ "points": 1000,
+ "search_points": 750,
+ "held_out_points": 250,
+ "frequency_resolution": 0.00447143991057406,
+ "variance_search": 0.08220334438914174,
+ "variance_held_out": 0.08371777222687114,
+ "note": "the fake-prime waves sampled at random-matrix levels (sample 1) instead of at the zeros",
+ "threads": 3,
+ "load_average_start": 21.4169921875,
+ "front": [
+  {
+   "complexity": 1,
+   "loss_pysr": 0.08220333,
+   "loss_train": 0.08220334454798846,
+   "loss_test": 0.0837182135587856,
+   "equation": "1.2603441e-5"
+  },
+  {
+   "complexity": 3,
+   "loss_pysr": 0.0821971,
+   "loss_train": 0.0821971181612911,
+   "loss_test": 0.08388106679429598,
+   "equation": "x0 * 2.809917e-6"
+  },
+  {
+   "complexity": 4,
+   "loss_pysr": 0.08203637,
+   "loss_train": 0.0820363849572936,
+   "loss_test": 0.08328662359230228,
+   "equation": "sin(x0) * 0.01819003"
+  },
+  {
+   "complexity": 6,
+   "loss_pysr": 0.053644665,
+   "loss_train": 0.053644706222787365,
+   "loss_test": 0.059316739955585486,
+   "equation": "sin(x0 * 0.9163853) * -0.23534743"
+  },
+  {
+   "complexity": 8,
+   "loss_pysr": 0.05356719,
+   "loss_train": 0.05356723033005119,
+   "loss_test": 0.059746833179553906,
+   "equation": "sin((x0 + 0.07923898) * 0.9163285) * -0.23520654"
+  },
+  {
+   "complexity": 11,
+   "loss_pysr": 0.038935497,
+   "loss_train": 0.03893554771705936,
+   "loss_test": 0.043919708047956675,
+   "equation": "(sin(x0 * 1.2527483) + sin(x0 * 0.9163648)) * -0.20715046"
+  },
+  {
+   "complexity": 13,
+   "loss_pysr": 0.038133062,
+   "loss_train": 0.03813307937949105,
+   "loss_test": 0.043396584153905154,
+   "equation": "((sin(x0 * 1.2527403) * 0.76944447) + sin(x0 * 0.91636544)) * -0.23328473"
+  },
+  {
+   "complexity": 15,
+   "loss_pysr": 0.03809262,
+   "loss_train": 0.03809267528794046,
+   "loss_test": 0.04352542721207027,
+   "equation": "((sin(x0 * 1.2527604) * 0.76944953) + sin((x0 + 0.0536101) * 0.9163344)) * -0.2329846"
+  },
+  {
+   "complexity": 16,
+   "loss_pysr": 0.030296026,
+   "loss_train": 0.030296033594133832,
+   "loss_test": 0.030662258657040153,
+   "equation": "(sin(x0 * 1.7046452) + (sin(x0 * 0.9163426) + sin(x0 * 1.2527616))) * -0.18349093"
+  },
+  {
+   "complexity": 18,
+   "loss_pysr": 0.028556181,
+   "loss_train": 0.028556123084142057,
+   "loss_test": 0.02974462040307137,
+   "equation": "(sin(x0 * 0.9163426) + ((sin(x0 * 1.7046449) + sin(x0 * 1.2527782)) * 0.69083947)) * -0.2296786"
+  },
+  {
+   "complexity": 20,
+   "loss_pysr": 0.028216006,
+   "loss_train": 0.028216008369270573,
+   "loss_test": 0.029702028522509076,
+   "equation": "(sin(x0 * 0.9163426) + (((sin(x0 * 1.7046452) * 0.7952388) + sin(x0 * 1.2527782)) * 0.76385134)) * -0.23174387"
+  },
+  {
+   "complexity": 23,
+   "loss_pysr": 0.02614489,
+   "loss_train": 0.02614467922363617,
+   "loss_test": 0.026984938995360065,
+   "equation": "((sin(x0 * 1.2527782) + sin(x0 * 0.9163426)) + ((sin(x0 * 1.7046452) + sin(x0 * 2.4427075)) * 0.56347865)) * -0.20715046"
+  },
+  {
+   "complexity": 25,
+   "loss_pysr": 0.024308788,
+   "loss_train": 0.024308983594835274,
+   "loss_test": 0.025083743125466025,
+   "equation": "(((((sin(x0 * 1.7046449) + sin(x0 * 1.2527782)) * 1.7046449) + sin(x0 * 2.0142586)) * 0.4063895) + sin(x0 * 0.9163426)) * -0.2296786"
+  },
+  {
+   "complexity": 29,
+   "loss_pysr": 0.024005236,
+   "loss_train": 0.02400511827959437,
+   "loss_test": 0.024884061618301066,
+   "equation": "((((sin(x0 * 1.2527782) + (sin(x0 * 1.7046452) * 0.76385134)) + (sin((x0 * 2.4427075) + -0.4200426) * 0.5033684)) * 0.7822509) + sin(x0 * 0.9163426)) * -0.23174387"
+  }
+ ],
+ "selected": 13,
+ "seconds_used": 180.34266591072083,
+ "cpu_seconds_used": 331.79930199999995,
+ "load_average_end": 29.55908203125
+}

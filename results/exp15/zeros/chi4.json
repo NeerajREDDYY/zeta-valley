@@ -1,0 +1,22 @@
+{
+ "first_index": 1,
+ "t_start": 0.0,
+ "t_end": 10000.0,
+ "expected_total": 12349,
+ "found_total": 12349,
+ "blocks": 153,
+ "blocks_refined": 6,
+ "mismatched_blocks": [],
+ "max_edge_fraction": 1.8189894035458565e-12,
+ "evaluations": 188192,
+ "name": "chi4",
+ "q": 4,
+ "l": 3,
+ "order": 2,
+ "parity": 1,
+ "arg_root_number": 0.0,
+ "seconds": 683.9057321548462,
+ "mean_offset": -1.5646939774300594e-05,
+ "max_abs_offset": 0.8700962824641465,
+ "min_gap_in_mean_gaps": 0.03333149000327596
+}

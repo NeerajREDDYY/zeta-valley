@@ -1,0 +1,201 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../results/}}
+\newcommand{\dd}{\mathrm{d}}
+\makeatletter
+\newcommand{\tab}[1]{\@@input ../results/exp8b/tex/#1.tex }
+\makeatother
+
+\title{Can symbolic regression find the primes in the Riemann zeros?\\ A controlled test of PySR against classical fits}
+\author{[AUTHOR NAME]\thanks{[Affiliation and contact to be added.]}}
+\date{Draft of 4 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The distance of the Riemann zeros from their smooth positions is a sum of waves, one for each prime power, with known frequencies $\ln p^m$ and known amplitudes. We ask how many of the $47$ such waves with frequency below $5$ a symbolic-regression tool (PySR) recovers from the first $1000$ zeros, under rules fixed before the runs, with controls, and against classical fits on the same points. One formula of size up to $100$, searched for with up to an hour of processor time, contains $2$ to $8$ prime powers; at size $100$ it also contains up to $20$ waves that are not prime powers. Fitting ten formulas one after the other, each to what the earlier ones left, gives $22$ prime powers in both of two runs, with $9$ and $10$ other waves. A classical greedy fit of waves to the same points under the same rules gives $41$ prime powers and no other wave in under a minute, and so does a Fourier transform of the counts of zeros. In the controls, symbolic regression finds planted waves, also under noise of the size found in the real data, and reports no prime power for random-matrix levels in $20$ of $20$ runs. For waves at false frequencies $\ln(p+\tfrac12)$ sampled at the zeros it reports the prime $2$ in $1$ of $4$ runs; we trace this to the sampling points, which themselves carry the primes. Given a table of the $47$ peaks with frequency and power as variables, it returns the amplitude law $e^{-w/2}/(\pi m)$ to $4$ parts in $10^4$ in $5$ of $5$ runs. A search of what is left after removing the primes finds no wave, while a planted wave of $0.0013$ gaps is found. Symbolic regression here confirms known structure; it does not compete with a least-squares fit of waves.
+\end{abstract}
+
+\section{Setting}
+
+The nontrivial zeros of the Riemann zeta function are complex numbers $\tfrac12+i\gamma_n$; we use only their heights $0<\gamma_1<\gamma_2<\dots$ (computed with Arb~\cite{Johansson2017}). On average the number of zeros below height $t$ is a smooth, explicitly known function $\bar N(t)=\theta(t)/\pi+1$, where $\theta$ is the Riemann--Siegel theta function. The zeros do not sit exactly where this smooth count puts them. Our data are the pairs $(\gamma_n,d_n)$ with
+\begin{equation}
+  d_n=(n-\tfrac12)-\bar N(\gamma_n),
+\end{equation}
+the distance of zero number $n$ from its smooth position, in units of the mean gap between zeros. The truth is known~\cite{Titchmarsh1986}: $d_n=S(\gamma_n)$, where $S(t)=N(t)-\bar N(t)$ is the fluctuating part of the count of zeros, and
+\begin{equation}
+  S(t)\;\sim\;-\sum_{p}\sum_{m\ge1}\frac{1}{\pi\,m\,p^{m/2}}\,\sin(t\,m\ln p). \label{eq:truth}
+\end{equation}
+In words: each prime power $p^m$ contributes one wave, of frequency $w=\ln p^m$ and amplitude $1/(\pi m p^{m/2})$; for primes ($m=1$) the amplitude is $e^{-w/2}/\pi$. The sum does not converge and is a statement about the spectrum of $S$. That a Fourier transform of the zeros shows the primes is classical~\cite{BerryKeating1999}. Below $w=5$ there are $47$ prime powers ($34$ primes and $13$ higher powers, up to $e^5\approx148$), with amplitudes from $0.225$ ($p=2$) down to $0.0040$ ($2^7$).
+
+The question is how many of these $47$ frequencies a method recovers from the first $N$ pairs $(\gamma_n,d_n)$, and how many frequencies it reports that are not there. We ask it of a symbolic-regression tool, PySR~\cite{Cranmer2023}, and of classical fits, with the same rules and the same controls for both.
+
+\section{Rules, fixed before the runs}\label{sec:rules}
+
+A first version of this experiment chose its formulas and its matching rule after looking at results, and read frequencies off the formulas in a way that failed for products of sines. All symbolic-regression numbers in this note come from new runs under the following rules, which were fixed before these runs.
+
+\begin{description}\itemsep0pt
+\item[Hold-out.] A fixed random quarter of the $N$ points is never shown to the search.
+\item[Selection.] A run returns a list of formulas, one per size. We take the formula with the smallest squared error on the held-out quarter.
+\item[Reading.] We expand the chosen formula so that products of sines become sums of waves ($\sin a\sin b=\tfrac12[\cos(a-b)-\cos(a+b)]$), and collect, for each frequency, the amplitude of the wave. A wave counts if its amplitude is at least $0.003$ gaps, the floor of the Fourier baseline below.
+\item[Matching.] A wave counts as the prime power $p^m<e^5$ if its frequency is within a quarter of the frequency resolution $\delta=2\pi/(\gamma_N-\gamma_1)$ of $\ln p^m$ ($\delta=0.0283$ for $N=100$ and $0.0045$ for $N=1000$). Every other counted wave is an ``other wave'', that is, a false one, except waves with frequency below $\delta/4$, which are trends.
+\end{description}
+
+Two things were added after the first results. Waves slower than $\delta/4$ were first counted as other waves; calling them trends changes no count of prime powers. And the control with fake waves at random-matrix levels (Section~\ref{sec:controls}) was made to explain one result of the other controls.
+
+A wave at a random frequency between $0.5$ and $2.6$ passes the matching rule by chance with probability $6\%$ for $N=100$ and $1\%$ for $N=1000$ ($13\%$ and $2\%$ between $0.05$ and $5$).
+
+\section{Classical baselines}\label{sec:classical}
+
+\paragraph{Fourier transform of the zero counts.} The function $S(t)$ jumps by one at each zero. Its Fourier amplitude at frequency $w$ therefore needs only the list of zeros: with a Hann taper $W$ over the range of the data, the amplitude is $|c(w)|$ with
+\begin{equation}
+  c(w)=\frac{2}{\int W\,\dd t}\Bigl[\frac{1}{iw}\sum_nW(\gamma_n)\,e^{-iw\gamma_n}-\int W(t)\,\bar N(t)\,e^{-iwt}\,\dd t\Bigr],
+\end{equation}
+on a grid of frequencies from $0.05$ to $5$ in steps of $\delta/4$. The second term, the transform of the smooth count, matters only at low frequencies: without it there is one false peak for $N=100$ (at $w=0.068$) and one for $N=1000$ (at $w=0.052$), with it there is none. Peaks are local maxima of $|c|$ above a floor (the larger of $0.003$ and six times the median of $|c|$), taken strongest first and at least $6\delta$ apart. The value $0.003$ was set knowing that the weakest of the $47$ prime powers has amplitude $0.0040$; the counts for $N\ge1000$ are the same for any floor from $0.001$ to $0.004$, but with six times the median alone there are $12$ false peaks for $N=1000$ and $381$ for $N=10^4$. This baseline uses all $N$ zeros (there is nothing to select, so nothing is held out) and it uses the knowledge that the data are positions of points.
+
+\paragraph{Fourier transform of the samples.} The same transform applied to the samples $d_n$ (each weighted by its gap) is much worse: for $N=1000$ it has $8$ peaks at prime powers and $34$ elsewhere. The peaks elsewhere are not noise. Of the $34$, $30$ lie at $\ln$ of an integer that is not a prime power, such as $\ln35=\ln5+\ln7$ and $\ln22=\ln2+\ln11$ ($4.5\%$ of the frequency axis is that close to such a value); for $10^5$ zeros, $488$ of the $611$ peaks elsewhere lie at $\ln$ of an integer or of a fraction with denominator $2,3,5$ or $7$ (chance share $1.7\%$). They are sums and differences of prime frequencies. Three pure waves sampled at the zeros give the same kind of peaks ($27$ for $N=1000$): the sampling points themselves carry the primes, and sampling multiplies the two.
+
+\paragraph{Greedy fit of waves to the samples.} This is the classical method closest to what symbolic regression is asked to do, and it follows the rules of Section~\ref{sec:rules}. On the search points: find the frequency that most reduces the squared error (least-squares periodogram, frequencies up to $5$), refit all frequencies, amplitudes and phases found so far together, subtract, and repeat. The number of waves is the one with the smallest held-out error. One run takes under a second for $N=100$ and $50$ seconds for $N=1000$, on one core.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+ & $N=100$ & $N=1000$ & $N=10{,}000$ \\
+\midrule
+\tab{table_likeforlike}
+\bottomrule
+\end{tabular}
+\caption{Prime powers found (of $47$ below $e^5$), and in brackets the number of other, false waves, from the first $N$ zeros. For symbolic regression the range over the runs is given. $^{a}$\,Uses all $N$ points; the other rows use three quarters of them for the search and one quarter to choose the model.}
+\label{tab:like}
+\end{table}
+
+Table~\ref{tab:like} and Fig.~\ref{fig:spectrum} give the result. From $1000$ zeros both classical methods find $41$ of the $47$ prime powers and nothing else. They miss different ones: the transform of the counts misses $81,103,109,125,128,139$, the greedy fit $32,64,81,121,125,128$. The greedy result depends a little on which quarter is held out. Over ten other random quarters it finds $39$ to $41$ prime powers and $0$ to $3$ other waves for $N=1000$ (the usual other wave is at $4.9333$, next to $\ln139=4.9345$ but outside the tolerance), and $4$ to $12$ prime powers and $0$ to $7$ other waves for $N=100$. The fitted amplitudes are below those of~\eqref{eq:truth}: $0.220$ against $0.225$ for $p=2$, $0.129$ against $0.142$ for $p=5$, $0.076$ against $0.096$ for $p=11$. So a fit to the samples should not be judged by the theoretical amplitudes.
+
+\paragraph{Random-matrix levels.} As a surrogate without primes we use eigenvalues of random Hermitian matrices (unfolded $\beta=2$ ensemble~\cite{DumitriuEdelman2002}, mapped to the density of the zeros), which are conjectured to share the local statistics of the zeros. The transform of the counts of three samples of $10^4$ such levels has $29$ to $36$ peaks above its floor (which is $0.033$ there, six times the median), all at frequencies below $0.62<\ln2$. If the floor of the zeros, $0.003$, is used instead, there are $837$ to $865$ peaks, of which $1$ to $4$ are at prime powers; $2.6$ are expected by chance. The gray curve in Fig.~\ref{fig:spectrum} shows one sample.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{exp8b/fig1_spectrum.png}
+\caption{Below: Fourier amplitude of the count of the first $10{,}000$ zeros (blue), the theoretical amplitudes of the $47$ prime powers below $e^5$ (circles), and the same transform for random-matrix levels (gray). Above: the prime powers found from the first $1000$ zeros by symbolic regression (green: the five runs of $180$\,s at size $30$ taken together; the best single run, at size $60$ with $1800$\,s; one run of ten rounds) and by the classical greedy fit (black).}
+\label{fig:spectrum}
+\end{figure}
+
+\section{Symbolic regression}
+
+We used PySR~\cite{Cranmer2023} version 2.7.3 with $24$ populations of $40$ formulas and the operators $+$, $\times$, $\sin$ (no sine inside a sine). The task is to find $d$ as a function of $t$ from the search points. The size of a formula is the number of its operators, constants and variables. A run is stopped after a fixed time on $3$ threads. Runs with several threads are not reproducible, so we speak of repeats, not seeds. The machine was shared and busy, so equal times on the clock are not equal amounts of search. We therefore give the processor time: $190$ to $400$ seconds for a run of $180$\,s, $630$ to $1120$ for a run of $600$\,s, and about $3780$ for a run of $1800$\,s (seven early runs of $180$\,s have no record). All $118$ runs together took $11$ hours on the clock and $20$ hours of processor time. A second tool (Operon) could not be installed.
+
+\subsection{Controls and zeros at formula size 30}\label{sec:controls}
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{llllc}
+\toprule
+ & & \multicolumn{2}{c}{symbolic regression (one entry per run)} & greedy fit \\
+data & $N$ & prime powers found & other waves & prime powers (+ other) \\
+\midrule
+\tab{table_controls}
+\bottomrule
+\end{tabular}
+\caption{Symbolic regression with formulas of size at most $30$ and $180$\,s per run, and the greedy classical fit, on the same data with the same rules. Planted waves have the frequencies and amplitudes of $p=2$, or of $p=2,3,5$, and are sampled at the zeros. ``Noise'' is Gaussian noise with the standard deviation of what the three waves leave of the real data ($0.098$ gaps for $N=100$, $0.144$ for $N=1000$); ``noise $\times3$--$5$'' has standard deviation $0.448$ and $0.475$. ``Fake primes'' are $15$ waves at the frequencies $\ln(p+\tfrac12)$, $p\le47$, with amplitudes $1/(\pi\sqrt p)$; ``found'' counts these (fake) and matches with real prime powers (true). Random-matrix levels: five samples with the linear trend removed, two runs each.}
+\label{tab:controls}
+\end{table}
+
+Table~\ref{tab:controls} lists the runs.
+
+\paragraph{Planted waves.} One or three planted waves are found in all $8$ runs, with no other wave. With noise of the size found in the real data, the three waves are still found in $4$ of $4$ runs; one run adds three other waves. With noise three to five times stronger, the runs with $100$ points find one of the three waves or none, and the runs with $1000$ points find all three or one.
+
+\paragraph{Random-matrix levels.} No run reports a prime power ($20$ of $20$). The formulas contain $0$ to $11$ other waves. All of them are slow (frequency below $0.24$), except for one small wave of frequency $1.0$ (amplitude $0.006$) in the two runs on one sample. The greedy fit reports no prime power in $9$ of its $10$ fits; the tenth has $10$ other waves and one match, with $2^7=128$, where $0.2$ chance matches are expected.
+
+\paragraph{Fake primes.} The runs find the $3$ or $4$ strongest fake waves. Three of the four runs report no real prime power. The fourth, with $1000$ points, contains a wave of frequency $0.69310$ and amplitude $0.044$, which matches $\ln2=0.69315$. This is not a chance match, and it is not a property of the search. The data are sampled at the zeros. Over the zeros two waves $\sin at$ and $\sin bt$ are not independent when $a+b$ is the logarithm of a prime power, because the sum $\sum_n\cos((a+b)\gamma_n)$ is then large; this is the mechanism of Section~\ref{sec:classical}. For $a=\ln(p+\tfrac12)$ and $b=\ln2$ we have $a+b=\ln(2p+1)$, and $2p+1$ is a prime for $p=2,3,5$. So a fit that leaves some fake waves out can use a wave at $\ln2$ to describe a part of them. We checked this in three ways. (i) A single fake wave, sampled at the first $1000$ zeros and fitted by least squares with a wave at $\ln2$, gives amplitude $0.028$, $0.027$, $0.020$ for $p=2,3,5$ (where $2p+1=5,7,11$), $0.005$ to $0.013$ for the other $p$ with $2p+1$ a prime power, and at most $0.004$ for the $p$ with $2p+1$ not a prime power. (ii) With the three strongest fake waves in a least-squares model, adding a wave at $\ln2$ gives amplitude $0.043$ and lowers the held-out error from $0.0360$ to $0.0343$; adding a wave at $\ln1.9$, $\ln2.1$ or $\ln3$ changes the error by $1\%$ or less. (iii) For the same fake waves sampled at random-matrix levels, the wave at $\ln2$ has amplitude $0.006$ and does not lower the error, and symbolic regression reports no real prime power in $4$ of $4$ runs. The greedy fit at the zeros, which goes on until all $15$ fake waves are in the model, reports no real prime power either. The lesson is that a control sampled at the zeros is not free of primes: with an incomplete model, a wave at a prime frequency can honestly improve the fit of data that contain no such wave.
+
+\paragraph{Zeros.} With $100$ zeros, all $5$ runs return the waves of $2,3,5,7$ and no other wave, and explain $81$ to $84\%$ of the held-out variance; the greedy fit returns $2,3,4,5,7$ and explains $84\%$. With $1000$ zeros, the runs return $3$ or $4$ prime powers ($2$ and $3$ in every run, $5$ in four, $4$ in two) and $0$ to $2$ other waves, and explain $54$ to $71\%$; the greedy fit returns $41$ prime powers and explains $96\%$. So at this size and time, more data did not give more primes.
+
+\subsection{Larger formulas and longer searches}\label{sec:grid}
+
+A sum of $k$ waves with free frequencies costs $5k+1$ symbols if all waves share one amplitude factor, and more if they do not. A formula of size $30$ therefore holds at most $5$ waves, one of size $60$ at most $11$, one of size $100$ at most $19$ (more only through products of sines). Table~\ref{tab:grid} and Fig.~\ref{fig:size} show what the search finds from the first $1000$ zeros.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrclllcl}
+\toprule
+size & seconds & processor & runs & found & other & size & held-out & prime powers found \\
+limit & & seconds & & per run & per run & chosen & share & in any run \\
+\midrule
+\tab{table_grid}
+\bottomrule
+\end{tabular}
+\caption{Symbolic regression on the first $1000$ zeros: prime powers found and other waves per run, for three size limits and three run times. ``Processor seconds'' and ``held-out share'' (share of the held-out variance explained) are medians over the runs. The runs with the wider set of operators are read from the spectrum of the formula on a fine grid, because such formulas cannot be expanded into waves.}
+\label{tab:grid}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{exp8b/fig2_size_time.png}
+\caption{Prime powers found from the first $1000$ zeros by each run of symbolic regression, against the processor time of the run (small random offsets separate equal points). Dotted lines: the largest number of waves that fits in the size limit. Dashed line: the classical greedy fit.}
+\label{fig:size}
+\end{figure}
+
+\paragraph{Size.} At size $30$ the two long runs reach the ceiling of $5$ waves, all at prime powers. At size $60$ and $100$ the ceiling is never reached: the runs find $3$ to $8$ and $2$ to $7$ prime powers. Size $100$ is not better than size $60$, and its formulas contain up to $20$ other waves, because a product of sines is a cheap way to write several waves at once, most of them not at prime powers. Some of the other waves lie within one resolution of a prime power but outside the tolerance of a quarter.
+
+\paragraph{Time.} The median number of prime powers for $180$, $600$ and $1800$\,s is $3,4,5$ at size $30$, $4,5,6.5$ at size $60$ and $3,5,5$ at size $100$. Thirteen times more processor time adds about two prime powers. The longest runs are only two per size, so their spread is not known. Two still longer runs ($6000$\,s) were planned and not made.
+
+\paragraph{Frequencies and amplitudes.} The frequencies of the waves counted as prime powers are within $0.0011$ of $\ln p^m$ by the matching rule; in the two long runs at size $30$ they are right to $0.00012$. The amplitudes are rough: at size $30$ they are $0.36$ to $1.2$ times the value in~\eqref{eq:truth}, because the formulas save symbols by giving several waves the same factor. For example, one formula gives the waves of $2$ and $3$ the common amplitude $0.191$ (theory: $0.225$ and $0.184$).
+
+\paragraph{More operators.} With $+,-,\times,/,\sin,\cos,\exp,\ln$ and the square root, three runs each at size $30$ and $60$ find $2$ to $5$ prime powers and $3$ to $19$ other waves. One of the matches (with $125$) is likely a chance match: the three runs at size $30$ have $36$ other waves in all, and with a chance of $2\%$ each, $0.8$ such matches are expected.
+
+\paragraph{Ten formulas, one after the other.} The classical greedy fit owes its strength to its loop: fit, subtract, fit again. We gave symbolic regression the same loop: ten rounds of $180$\,s at size $30$; after each round the chosen formula is subtracted from the data, and each formula is read by the rules of Section~\ref{sec:rules}. Both runs find $22$ prime powers: all prime powers up to $19$ except $16$, then $23,29,31,37,41,43,47,53,59,67$, and $71$ in one run, $79$ in the other. They also contain $9$ and $10$ other waves, of which $2$ and $3$ are within one resolution of a prime power, and explain $93\%$ of the held-out variance. The later rounds add little (in one run, rounds $8$ and $10$ add nothing). The processor time is about $3900$ seconds, the same as one run of $1800$\,s and about $80$ times that of the greedy fit.
+
+\subsection{Two-stage search}\label{sec:two}
+
+A different use of the tool is to give it the result of the classical analysis and ask for the law. We took the $47$ peaks of the transform of the counts of $10^5$ zeros and made a table of frequency $w$, power $m$ and measured amplitude. Finding the peaks, matching them to prime powers and writing down $m$ was done by us; this is where most of the discovery lies. With $w$ and $m$ as variables, the operators $+,\times,/,\exp,\ln$ and the square root, size at most $15$, $90$\,s, and $11$ of the $47$ peaks held out, all $5$ runs return the true law $e^{-w/2}/(\pi m)$ with small extra terms, for example
+\[
+  \frac{0.31826}{m\,\sqrt{e^{w}+0.00026/(w-1.80)}}\,.
+\]
+(This one, like one other, has a pole between two peaks, at $w=1.80$; it is right on the peaks and wrong next to the pole.) On the $47$ peaks the chosen formulas differ from the true law by at most $2.7$ to $4.3$ parts in $10^4$; the leading constants are $0.31826$ to $0.31836$ ($1/\pi=0.31831$). Their held-out error ($3.9$ to $4.2\times10^{-6}$) is below that of the true law ($5.9\times10^{-6}$), so the extra terms fit the small errors of the measured peaks. With the $34$ primes only and $w$ as the one variable, both of $2$ runs return $0.3182\,e^{-w/2}$ with an extra term of relative size $10^{-4}$. The tool gives the number $0.3183$, not the symbol $1/\pi$.
+
+\subsection{What is left after the primes?}\label{sec:residual}
+
+We took the first $2000$ zeros and subtracted from each the position predicted by a tapered sum over prime powers (taper parameter $X=1000$, terms up to $10^6$) of the kind studied in~\cite{Gonek2012,GonekHughesKeating2007}. What is left has root-mean-square size $0.0041$ gaps. Is there a formula in $t$ for it? Here the search points are the odd-numbered zeros and the held-out points the even-numbered ones. The controls are the same numbers in shuffled order (ten shuffles), where nothing can be found, and shuffled numbers plus a planted wave of frequency $0.9$.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & & \multicolumn{4}{c}{symbolic regression} & greedy fit \\
+data & runs & search points & same, held out & chosen, held out & wave & held out \\
+\midrule
+\tab{table_residual}
+\bottomrule
+\end{tabular}
+\caption{Search for a formula for what is left after the primes (first $2000$ zeros; symbolic regression at size $30$, $180$\,s). Numbers are the share of the variance explained, in per cent: median (lowest, highest) over the runs. ``Wave'': runs in which the planted wave is in the chosen formula. ``Search points'': the most accurate formula on the points it was fitted to; ``same, held out'': the same formula on the held-out points; ``chosen, held out'': the formula chosen by the rule of Section~\ref{sec:rules}. Negative numbers mean worse than a constant.}
+\label{tab:residual}
+\end{table}
+
+Table~\ref{tab:residual} gives the result. On its own search points the most accurate formula explains $7\%$ of the real remainder and $3$ to $7\%$ of a shuffled one; on the held-out points these formulas are worse than a constant in every run. The chosen formula explains $0.0$ to $0.1\%$ for the real remainder and $0.0$ to $0.2\%$ for the shuffles. So the search finds nothing in the real remainder that it does not also ``find'' in shuffled numbers. It is able to find something: a planted wave of amplitude $0.0013$ gaps (a third of the rms size of the remainder) is found in $2$ of $2$ runs and explains $5.8\%$ of the held-out variance; larger waves are found as well. The classical tools agree. The greedy fit chooses no wave for the real remainder and finds all three planted waves. In a periodogram of all $2000$ points (frequencies up to $6.5$) the largest amplitude of the real remainder is $0.00057$, the median over $200$ shuffles is $0.00056$, and $37\%$ of the shuffles have a larger peak; a planted wave of amplitude $0.0008$ lies above all $200$ shuffles.
+
+This does not mean that the remainder is white noise. Neighbouring values are strongly anticorrelated: the correlation is $-0.49$ (shuffles: within $\pm0.045$), and it is $-0.46$ to $-0.52$ in each quarter of the data. It is the same, $-0.49$ to $-0.52$, for five values of $X$ from $13$ to $3162$, so it is a property of truncated prime sums and not a sign of new arithmetic. The remainder also grows with height (rms $0.0032$ in the first half, $0.0048$ in the second). A search for a formula in $t$ is not built to see either property.
+
+\section{Related work}
+
+The formula~\eqref{eq:truth} is classical~\cite{Titchmarsh1986}, and the peaks of the Fourier transform of the zeros at the logarithms of the prime powers are the starting point of the spectral view of the zeros~\cite{BerryKeating1999}; nothing in Section~\ref{sec:classical} is new mathematics. Truncated prime sums of the kind used in Section~\ref{sec:residual} are studied in~\cite{Gonek2012,GonekHughesKeating2007}. PySR is described in~\cite{Cranmer2023}. This note does not survey the work on machine learning for number-theoretic data or the benchmarks of symbolic regression; its only claim is the comparison reported here.
+
+\section{Conclusion and limits}
+
+From the first $1000$ zeros, one formula found by symbolic regression contains $2$ to $8$ of the $47$ prime powers; ten formulas in a row contain $22$; a least-squares fit of waves to the same points, chosen by the same held-out rule, contains $41$, at a small fraction of the cost. Symbolic regression passes most controls: it finds planted waves under realistic noise and reports no primes for random-matrix levels. The one false prime in the fake-prime control comes from sampling at the zeros and would mislead any method that stops at an incomplete model. Given the classical peaks, the tool recovers the amplitude law. It found nothing beyond the primes. We see no evidence here that symbolic regression discovers arithmetic structure that a Fourier transform does not show more easily and more completely.
+
+\paragraph{Limits.} One tool, and one fixed hold-out quarter for all its runs. Two to five runs per setting; the longest setting has two. The machine was busy, so the processor time per run varies by a factor of up to 1.8 within a setting, and seven runs have no record of it. Symbolic regression was not run on $10^4$ zeros. Larger budgets (much longer runs, many more populations) were not tried, and the two runs of $6000$\,s that were planned were not made. The greedy fit knows that the answer is a sum of waves; symbolic regression with $+,\times,\sin$ was given nearly the same hint, but has to pay for each wave in symbols. The floor of $0.003$ and the tolerance of a quarter resolution were chosen with the known answer in mind; the same values are used for all methods.
+
+\paragraph{Code and data.} All code and results are in the project repository ([LINK TO BE ADDED]).
+
+\paragraph{Use of AI tools.} The code, the experiments and the first draft of this text were produced with the assistance of an AI system (Claude, Anthropic) working under the direction of the author, who is responsible for the content. [Adapt to the venue's policy.]
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}

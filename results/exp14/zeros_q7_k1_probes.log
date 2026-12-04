@@ -1,0 +1,12 @@
+t=-15498/1000000 T= 190.3 on-line   130 off-line pairs    1 complete=True real-axis count 0.000      3 s
+t=-154416/10000000 T= 190.3 on-line   130 off-line pairs    1 complete=True real-axis count 0.000      3 s
+t=-1543667/100000000 T= 190.3 on-line   130 off-line pairs    1 complete=True real-axis count 0.000      3 s
+t=31714/100000 T= 390.3 on-line   309 off-line pairs    3 complete=True real-axis count -0.000      9 s
+t=31657/100000 T= 390.3 on-line   309 off-line pairs    3 complete=True real-axis count 0.000      8 s
+t=3165191/10000000 T= 390.3 on-line   309 off-line pairs    3 complete=True real-axis count 0.000      8 s
+t=-19946/100000 T= 190.3 on-line   110 off-line pairs   11 complete=True real-axis count 0.000      3 s
+t=-199162/1000000 T= 190.3 on-line   110 off-line pairs   11 complete=True real-axis count 0.000      4 s
+t=-1991278/10000000 T= 190.3 on-line   110 off-line pairs   11 complete=True real-axis count -0.000      3 s
+t=2256/10000 T= 590.3 on-line   514 off-line pairs    1 complete=True real-axis count 0.000     18 s
+t=22341/100000 T= 590.3 on-line   514 off-line pairs    1 complete=True real-axis count 0.000     16 s
+written zeros_summary for 53 values of t

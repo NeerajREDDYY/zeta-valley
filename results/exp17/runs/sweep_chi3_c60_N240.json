@@ -1,0 +1,37 @@
+{
+ "mode": "sweep",
+ "spec": "chi3",
+ "cutoff": "60",
+ "cutoff_float": 60.0,
+ "N": 240,
+ "matrix_size": 481,
+ "prec_bits": 1280,
+ "attempts": [
+  [
+   640,
+   "undecided"
+  ],
+  [
+   1280,
+   "ok"
+  ]
+ ],
+ "even": {
+  "eigenvalue": "4.49136306866514e-104",
+  "residual": "6.19e-169",
+  "sign": 1,
+  "proved_lowest": true,
+  "eigenvalues_below_sigma": 0,
+  "solves": 8
+ },
+ "odd": {
+  "eigenvalue": "2.60029377372691e-99",
+  "residual": "4.34e-161",
+  "sign": 1,
+  "proved_lowest": true,
+  "eigenvalues_below_sigma": 0,
+  "solves": 8
+ },
+ "certified": true,
+ "seconds": 29.2
+}

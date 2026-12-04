@@ -1,0 +1,38 @@
+== zeros
+     500 ->   1000 (x 2-10, blur 0.2): measured +0.0258 | squares only +0.0270 | with pair terms +0.0239 | old x new -0.0005
+    1000 ->   2000 (x 2-10, blur 0.2): measured +0.0202 | squares only +0.0256 | with pair terms +0.0192 | old x new -0.0000
+    2000 ->   5000 (x 2-10, blur 0.2): measured +0.0253 | squares only +0.0323 | with pair terms +0.0248 | old x new -0.0000
+    5000 ->  10000 (x 2-10, blur 0.2): measured +0.0160 | squares only +0.0235 | with pair terms +0.0162 | old x new -0.0004
+   10000 ->  20000 (x 2-10, blur 0.2): measured +0.0163 | squares only +0.0228 | with pair terms +0.0159 | old x new +0.0001
+   20000 ->  50000 (x 2-10, blur 0.2): measured +0.0203 | squares only +0.0292 | with pair terms +0.0198 | old x new -0.0001
+   50000 -> 100000 (x 2-10, blur 0.2): measured +0.0137 | squares only +0.0214 | with pair terms +0.0140 | old x new +0.0001
+  mean ratio measured / prediction: squares only 0.751, with pair terms 1.023
+== transplant
+     500 ->   2000 (x 2-10, blur 0.2): measured +0.0473 | squares only +0.0691 | with pair terms +0.0449 | old x new -0.0003
+    2000 ->  10000 (x 2-10, blur 0.2): measured +0.0404 | squares only +0.0650 | with pair terms +0.0400 | old x new -0.0005
+   10000 ->  50000 (x 2-10, blur 0.2): measured +0.0376 | squares only +0.0555 | with pair terms +0.0372 | old x new +0.0000
+  mean ratio measured / prediction: squares only 0.662, with pair terms 1.025
+== guefast
+     500 ->   1000 (x 2-10, blur 0.2): measured +0.0265 | squares only +0.0377 | with pair terms +0.0245 | old x new +0.0005
+    1000 ->   2000 (x 2-10, blur 0.2): measured +0.0341 | squares only +0.0336 | with pair terms +0.0310 | old x new +0.0009
+    2000 ->   5000 (x 2-10, blur 0.2): measured +0.0267 | squares only +0.0441 | with pair terms +0.0260 | old x new -0.0001
+    5000 ->  10000 (x 2-10, blur 0.2): measured +0.0180 | squares only +0.0296 | with pair terms +0.0172 | old x new +0.0003
+   10000 ->  20000 (x 2-10, blur 0.2): measured +0.0190 | squares only +0.0301 | with pair terms +0.0187 | old x new +0.0002
+  mean ratio measured / prediction: squares only 0.713, with pair terms 1.054
+  levels    500-  1000: mean square of density x shift 0.0735, power at the alternating frequency 0.0779 (+-0.0872), ratio 1.059
+  levels   1000-  3000: mean square of density x shift 0.0795, power at the alternating frequency 0.0862 (+-0.0263), ratio 1.083
+  levels   3000- 10000: mean square of density x shift 0.0869, power at the alternating frequency 0.0554 (+-0.0099), ratio 0.638
+  levels  10000- 30000: mean square of density x shift 0.0935, power at the alternating frequency 0.0646 (+-0.0080), ratio 0.691
+  levels  30000-100000: mean square of density x shift 0.0994, power at the alternating frequency 0.0675 (+-0.0047), ratio 0.679
+     500 ->   1000: measured +0.0258; one-number law sum P / (2 density^2 E) = +0.0234; constant implied by the measured step 0.0754
+    1000 ->   2000: measured +0.0202; one-number law sum P / (2 density^2 E) = +0.0216; constant implied by the measured step 0.0641
+    2000 ->   5000: measured +0.0253; one-number law sum P / (2 density^2 E) = +0.0261; constant implied by the measured step 0.0664
+    5000 ->  10000: measured +0.0160; one-number law sum P / (2 density^2 E) = +0.0181; constant implied by the measured step 0.0604
+   10000 ->  20000: measured +0.0163; one-number law sum P / (2 density^2 E) = +0.0169; constant implied by the measured step 0.0658
+   20000 ->  50000: measured +0.0203; one-number law sum P / (2 density^2 E) = +0.0207; constant implied by the measured step 0.0670
+   50000 -> 100000: measured +0.0137; one-number law sum P / (2 density^2 E) = +0.0146; constant implied by the measured step 0.0643
+  N = 10^6: extra rise after N = 100000: +0.043; per doubling of N 0.0141
+  N = 10^9: extra rise after N = 100000: +0.139; per doubling of N 0.0088
+  N = 10^12: extra rise after N = 100000: +0.206; per doubling of N 0.0063
+  N = 10^22: extra rise after N = 100000: +0.345; per doubling of N 0.0032
+  N = 10^100: extra rise after N = 100000: +0.683; per doubling of N 0.0007

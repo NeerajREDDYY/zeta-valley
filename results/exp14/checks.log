@@ -1,0 +1,22 @@
+1. {'b_q5': ['1.00000000000000000000000000000', '0.284079043840412296028291832393', '-0.284079043840412296028291832393', '-1.00000000000000000000000000000', '0'], 'kappa_closed_form': '0.284079043840412296028291832393', 'max_abs_diff_upper': 3.285938260269557e-76}
+2. t=0      cutoff 13: even 5.83e-07 odd 1.03e-08 | off-line omitted: 5.83e-07 (pairs 0)
+2. t=0      cutoff 40: even 1.55e-06 odd 3.78e-09 | off-line omitted: 1.55e-06 (pairs 0)
+2. t=1      cutoff 13: even 3.05e-05 odd 3.46e-06 | off-line omitted: 6.20e-04 (pairs 7)
+2. t=1      cutoff 40: even 5.53e-06 odd 1.38e-06 | off-line omitted: 1.44e-03 (pairs 7)
+2. t=inf    cutoff 13: even 4.41e-05 odd 3.49e-06 | off-line omitted: 1.97e-03 (pairs 22)
+2. t=inf    cutoff 40: even 3.46e-05 odd 1.43e-06 | off-line omitted: 3.24e-02 (pairs 22)
+2. t=1/10   cutoff 13: even 9.47e-07 odd 1.15e-07 | off-line omitted: 7.39e-06 (pairs 3)
+2. t=1/10   cutoff 40: even 5.92e-06 odd 4.37e-08 | off-line omitted: 1.54e-05 (pairs 3)
+2. t=-1/10  cutoff 13: even 5.92e-06 odd 3.42e-06 | off-line omitted: 5.89e-04 (pairs 11)
+2. t=-1/10  cutoff 40: even 1.56e-05 odd 1.26e-06 | off-line omitted: 1.57e-03 (pairs 11)
+2. t=-3/10  cutoff 13: even 8.66e-05 odd 2.63e-05 | off-line omitted: 5.26e+00 (pairs 22)
+2. t=-3/10  cutoff 40: even 1.32e-04 odd 7.38e-06 | off-line omitted: 1.10e+00 (pairs 22)
+3. {'t': 'inf', 'cutoff': '12', 'N': 60, 'inertia_neg_even': 0, 'inertia_neg_odd': 0, 'lowest_eigenvalue': '[3.8990024e-7 +/- 2.32e-15]', 'agree': True}
+3. {'t': 'inf', 'cutoff': '14', 'N': 60, 'inertia_neg_even': 1, 'inertia_neg_odd': 1, 'lowest_eigenvalue': '[-0.0034418464 +/- 6.30e-12]', 'agree': True}
+3. {'t': '1', 'cutoff': '50', 'N': 60, 'inertia_neg_even': 0, 'inertia_neg_odd': 0, 'lowest_eigenvalue': '[1.0436500e-34 +/- 2.67e-42]', 'agree': True}
+3. {'t': '1', 'cutoff': '56', 'N': 60, 'inertia_neg_even': 0, 'inertia_neg_odd': 0, 'lowest_eigenvalue': '[3.0650792e-39 +/- 2.71e-47]', 'agree': True}
+3. {'t': '-1/10', 'cutoff': '24', 'N': 60, 'inertia_neg_even': 0, 'inertia_neg_odd': 0, 'lowest_eigenvalue': '[2.1798996e-15 +/- 2.73e-23]', 'agree': True}
+3. {'t': '-1/10', 'cutoff': '26', 'N': 60, 'inertia_neg_even': 1, 'inertia_neg_odd': 1, 'lowest_eigenvalue': '[-2.4866262e-15 +/- 4.01e-25]', 'agree': True}
+3. {'t': '0', 'cutoff': '40', 'N': 60, 'inertia_neg_even': 0, 'inertia_neg_odd': 0, 'lowest_eigenvalue': '[2.0876719e-27 +/- 2.11e-35]', 'agree': True}
+3. {'t': '-3/5', 'cutoff': '5/2', 'N': 60, 'inertia_neg_even': 0, 'inertia_neg_odd': 0, 'lowest_eigenvalue': '[0.19025636 +/- 1.24e-9]', 'agree': True}
+3. {'t': '-3/5', 'cutoff': '3', 'N': 60, 'inertia_neg_even': 1, 'inertia_neg_odd': 0, 'lowest_eigenvalue': '[-0.23723420 +/- 1.64e-9]', 'agree': True}

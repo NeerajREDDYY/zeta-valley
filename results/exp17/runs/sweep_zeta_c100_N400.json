@@ -1,0 +1,26 @@
+{
+ "mode": "sweep",
+ "spec": "zeta",
+ "cutoff": "100",
+ "cutoff_float": 100.0,
+ "N": 400,
+ "matrix_size": 801,
+ "prec_bits": 2816,
+ "attempts": [
+  [
+   2816,
+   "ok"
+  ]
+ ],
+ "even": {
+  "eigenvalue": "6.12702490339566e-423",
+  "residual": "1.51e-492",
+  "sign": 1,
+  "proved_lowest": null,
+  "eigenvalues_below_sigma": null,
+  "solves": 8
+ },
+ "odd": null,
+ "certified": false,
+ "seconds": 84.6
+}

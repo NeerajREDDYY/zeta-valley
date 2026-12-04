@@ -1,0 +1,94 @@
+\begin{thebibliography}{10}
+
+\bibitem{BerryKeating1999}
+M.~V. Berry and J.~P. Keating.
+\newblock The {R}iemann zeros and eigenvalue asymptotics.
+\newblock {\em SIAM Rev.}, 41:236--266, 1999.
+
+\bibitem{Gonek2012}
+S.~M. Gonek.
+\newblock Finite {E}uler products and the {R}iemann hypothesis.
+\newblock {\em Trans. Amer. Math. Soc.}, 364:2157--2191, 2012.
+\newblock CHECK volume and pages.
+
+\bibitem{GonekHughesKeating2007}
+S.~M. Gonek, C.~P. Hughes, and J.~P. Keating.
+\newblock A hybrid {E}uler-{H}adamard product formula for the {R}iemann zeta
+  function.
+\newblock {\em Duke Math. J.}, 136:507--549, 2007.
+\newblock CHECK volume and pages.
+
+\bibitem{FrancaLeClair2014}
+Guilherme Fran{\c c}a and Andr{\'e} LeClair.
+\newblock On the validity of the {E}uler product inside the critical strip,
+  2014.
+\newblock arXiv:1410.3520.
+
+\bibitem{LeClair2021}
+Andr{\'e} LeClair.
+\newblock {R}iemann hypothesis and random walks: the zeta case.
+\newblock {\em Symmetry}, 13:2014, 2021.
+
+\bibitem{Keppeler2001}
+Stefan Keppeler.
+\newblock Level spacings and periodic orbits.
+\newblock {\em Phys. Rev. E}, 64:027201, 2001.
+\newblock CHECK author's given name.
+
+\bibitem{Doron1995}
+E.~Doron.
+\newblock Do spectral trace formulae converge?, 1995.
+\newblock arXiv:chao-dyn/9502025. CHECK author list.
+
+\bibitem{Ghosh2022}
+Aditya Ghosh.
+\newblock Report: Statistics of approximations to zeroes of $\zeta$-function
+  via truncated symmetrized {E}uler products, 2022.
+\newblock arXiv:2211.11042.
+
+\bibitem{CCM2025}
+Alain Connes, Caterina Consani, and Henri Moscovici.
+\newblock Zeta spectral triples, 2025.
+\newblock arXiv:2511.22755.
+
+\bibitem{Connes2026}
+Alain Connes.
+\newblock The {R}iemann hypothesis: Past, present and a letter through time,
+  2026.
+\newblock arXiv:2602.04022.
+
+\bibitem{ConnesVanSuijlekom2025}
+Alain Connes and Walter~D. van Suijlekom.
+\newblock Quadratic forms, real zeros and echoes of the spectral action, 2025.
+\newblock arXiv:2511.23257.
+
+\bibitem{Groskin2026}
+Akiva Groskin.
+\newblock High-precision approximation of {R}iemann zeros via the truncated
+  {W}eil form, 2026.
+\newblock arXiv:2605.20224.
+
+\bibitem{Johansson2017}
+Fredrik Johansson.
+\newblock Arb: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock {\em IEEE Trans. Comput.}, 66:1281--1292, 2017.
+
+\bibitem{DumitriuEdelman2002}
+Ioana Dumitriu and Alan Edelman.
+\newblock Matrix models for beta ensembles.
+\newblock {\em J. Math. Phys.}, 43:5830--5847, 2002.
+
+\bibitem{DavenportHeilbronn1936}
+H.~Davenport and H.~Heilbronn.
+\newblock On the zeros of certain {D}irichlet series.
+\newblock {\em J. London Math. Soc.}, 11:181--185, 307--312, 1936.
+\newblock CHECK pages.
+
+\bibitem{Titchmarsh1986}
+E.~C. Titchmarsh.
+\newblock {\em The Theory of the {R}iemann Zeta-Function}.
+\newblock Oxford University Press, 2nd edition, 1986.
+\newblock Revised by D. R. Heath-Brown.
+
+\end{thebibliography}

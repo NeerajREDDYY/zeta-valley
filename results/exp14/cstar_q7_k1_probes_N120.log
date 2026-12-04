@@ -1,0 +1,10 @@
+fam7_1_tm9973_50000    N= 120  c* in (9.0703125, 9.0712890625]  first block even  evals 32    9 s
+fam7_1_tm7749_500000   N= 120  c* in (33.48046875, 33.484375]  first block even  evals 54    16 s
+fam7_1_tm9651_625000   N= 120  c* in (35.62890625, 35.6328125]  first block even  evals 55    16 s
+fam7_1_tm1543667_100000000 N= 120  c* in (37.296875, 37.30078125]  first block even  evals 56    17 s
+fam7_1_tm99581_500000  N= 120  c* in (10.1796875, 10.181640625]  first block even  evals 33    9 s
+fam7_1_t31657_100000   N= 120  c* in (71.4296875, 71.4375]  first block even  evals 67    20 s
+fam7_1_t3165191_10000000 N= 120  c* in (73.8125, 73.8203125]  first block even  evals 68    20 s
+fam7_1_t15857_50000    N= 120  c* in (68.8515625, 68.859375]  first block even  evals 67    20 s
+fam7_1_tm995639_5000000 N= 120  c* in (11.78125, 11.783203125]  first block even  evals 35    9 s
+total 24 s

@@ -1,0 +1,8 @@
+fam7_1_t31_100     N=480 c=128.906 (c*=126.375) even lambda=[-1.1720855e-86 +/- 1.75e-94]  sum N_j/|lambda| = -15.08  P/|lambda| = 14.08  0.672+249.67i: -15; 0.532+230.53i: -0.109
+fam7_1_t31_100     N=480 c=128.906 (c*=126.375) odd  lambda=[-1.5205102e-90 +/- 2.06e-98]  sum N_j/|lambda| = -14.69  P/|lambda| = 13.69  0.672+249.67i: -14.6; 0.532+230.53i: -0.116
+fam7_1_t1_4        N=480 c=138.625 (c*=135.906) even lambda=[-5.9822442e-94 +/- 2.31e-102]  sum N_j/|lambda| = -8.629  P/|lambda| = 7.629  0.599+249.69i: -8.63
+fam7_1_t1_4        N=480 c=138.625 (c*=135.906) odd  lambda=[-7.8963146e-98 +/- 4.97e-106]  sum N_j/|lambda| = -8.371  P/|lambda| = 7.371  0.599+249.69i: -8.37
+fam7_1_t3_10       N=480 c=129.688 (c*=127.141) even lambda=[-2.5421191e-87 +/- 1.80e-95]  sum N_j/|lambda| = -15.17  P/|lambda| = 14.17  0.663+249.67i: -15.2
+fam7_1_t3_10       N=480 c=129.688 (c*=127.141) odd  lambda=[-3.3040740e-91 +/- 1.44e-99]  sum N_j/|lambda| = -15.96  P/|lambda| = 14.96  0.663+249.67i: -16
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

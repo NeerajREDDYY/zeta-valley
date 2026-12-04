@@ -1,0 +1,156 @@
+A {
+ "primitive_root": 2,
+ "parity_a": 1,
+ "chi_R": [
+  1,
+  -1,
+  1,
+  1,
+  1,
+  -1,
+  -1,
+  -1,
+  1,
+  -1,
+  0
+ ],
+ "chi_R_equals_legendre_symbol": true,
+ "chi_R_from_exponent_formula_max_diff": 1.2627974830488766e-76,
+ "chi_k_multiplicative_max_defect": 6.315182051401521e-76,
+ "chi_k_order": 10,
+ "chi_k(-1)": "-1.000000000",
+ "conj_pair_max_defect": 3.411344901089794e-76,
+ "gauss_sum": [
+  "-0.9553018779843698435274415934490394335236",
+  "3.176066485752389937154763761685318473652"
+ ],
+ "abs_tau_sq_minus_q_upper": 1.421036065923287e-74,
+ "W": [
+  "0.9576200765875756197390386915189704229609",
+  "0.2880343537087300362605809781857620178752"
+ ],
+ "abs_W_minus_1_upper": 6.710362765455389e-76,
+ "W_real_character_minus_1_upper": 5.0853965436597304e-76,
+ "phi": "-0.1460867826924141524032165877179077560229",
+ "tan_phi": "-0.1471349610445439262748722265581522245676",
+ "b": [
+  "1.000000000000000000000000000000000000000",
+  "0.8955007545735578814996520246974634174980",
+  "0.1690833308987003474348422913154988862974",
+  "0.4489506578511945007697445430501392314229",
+  "-0.7225332341763369667049348096681747002223",
+  "0.7225332341763369667049348096681747002223",
+  "-0.4489506578511945007697445430501392314229",
+  "-0.1690833308987003474348422913154988862974",
+  "-0.8955007545735578814996520246974634174980",
+  "-1.000000000000000000000000000000000000000",
+  "0"
+ ],
+ "b_antisymmetry_max_defect": 8.421197397800866e-76
+}
+B {
+ "conrey_number_chi_k": 2,
+ "conrey_number_chi_R": 10,
+ "points": [
+  {
+   "s": "(0.3+7.7j)",
+   "abs_diff_chi_k_upper": 3.5700837974782006e-75,
+   "abs_diff_chi_R_upper": 3.5309178148938873e-75
+  },
+  {
+   "s": "(1.4+31.25j)",
+   "abs_diff_chi_k_upper": 4.108792797343319e-75,
+   "abs_diff_chi_R_upper": 6.648370601745997e-75
+  },
+  {
+   "s": "(0.5+100j)",
+   "abs_diff_chi_k_upper": 1.8776457687654993e-74,
+   "abs_diff_chi_R_upper": 1.3497382027854723e-74
+  },
+  {
+   "s": "(-0.6+3.1j)",
+   "abs_diff_chi_k_upper": 6.781125670523839e-74,
+   "abs_diff_chi_R_upper": 5.747206486025663e-74
+  },
+  {
+   "s": "(0.8+400j)",
+   "abs_diff_chi_k_upper": 1.935718420863586e-73,
+   "abs_diff_chi_R_upper": 7.17498821450238e-74
+  }
+ ]
+}
+C [
+ {
+  "s": "(0.3+7.7j)",
+  "relative_difference_upper": 2.226511685089263e-74
+ },
+ {
+  "s": "(1.4+31.25j)",
+  "relative_difference_upper": 3.3351686782696243e-74
+ },
+ {
+  "s": "(0.5+100j)",
+  "relative_difference_upper": 4.3083588363896436e-73
+ },
+ {
+  "s": "(-0.6+3.1j)",
+  "relative_difference_upper": 1.1993516736300688e-74
+ },
+ {
+  "s": "(0.8+400j)",
+  "relative_difference_upper": 1.8911829609989477e-73
+ }
+]
+D worst relative difference (upper bound) over 18 t and 7 points: 8.98e-73
+E [{'phi_shift': 0.01, 'relative_difference_lower_bound': 0.01625227785344202}, {'phi_shift': 1e-06, 'relative_difference_lower_bound': 1.6268775369225837e-06}]
+F [
+ {
+  "t": "inf",
+  "s": "(20+3j)",
+  "terms": 3000,
+  "abs_diff_upper": 1.1040653869755075e-70,
+  "tail_bound": 4.528376827567012e-68
+ },
+ {
+  "t": "inf",
+  "s": "(12-5j)",
+  "terms": 20000,
+  "abs_diff_upper": 9.097100237335018e-53,
+  "tail_bound": 4.4389204545454546e-49
+ },
+ {
+  "t": "1",
+  "s": "(20+3j)",
+  "terms": 3000,
+  "abs_diff_upper": 8.632360301629942e-71,
+  "tail_bound": 4.528376827567012e-68
+ },
+ {
+  "t": "1",
+  "s": "(12-5j)",
+  "terms": 20000,
+  "abs_diff_upper": 7.66580922724852e-53,
+  "tail_bound": 4.4389204545454546e-49
+ },
+ {
+  "t": "1/10",
+  "s": "(20+3j)",
+  "terms": 3000,
+  "abs_diff_upper": 2.4724718729553483e-70,
+  "tail_bound": 4.528376827567012e-68
+ },
+ {
+  "t": "1/10",
+  "s": "(12-5j)",
+  "terms": 20000,
+  "abs_diff_upper": 2.1380900819191104e-52,
+  "tail_bound": 4.4389204545454546e-49
+ }
+]
+G t=0 c6 in [0, 3.56e-77], c10 in [0, 7.02e-77], series diff 3.3e-23, max|c|/log n 1.000
+G t=1/100 c6 in [0.0175, 0.0175], c10 in [0.0817, 0.0817], series diff 3.3e-23, max|c|/log n 1.000
+G t=1/10 c6 in [0.14, 0.14], c10 in [0.695, 0.695], series diff 3.2e-23, max|c|/log n 1.000
+G t=1 c6 in [0.194, 0.194], c10 in [2.29, 2.29], series diff 1.7e-23, max|c|/log n 1.000
+G t=inf c6 in [1.02, 1.02], c10 in [0.813, 0.813], series diff 2.1e-23, max|c|/log n 1.000
+H [{"t": "inf", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "10", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "3", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/2", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "3/10", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/5", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/10", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/20", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "3/100", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/50", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/100", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "1/300", "max_abs_a": 1.0, "sigma0": 1.73, "amax_times_(zeta(sigma0)-1)_upper": 0.9975451911156316}, {"t": "-1/100", "max_abs_a": 1.0191464722684198, "sigma0": 1.74, "amax_times_(zeta(sigma0)-1)_upper": 0.9984438921968379}, {"t": "-1/10", "max_abs_a": 1.2106111949526175, "sigma0": 1.85, "amax_times_(zeta(sigma0)-1)_upper": 0.9829150950187989}, {"t": "-3/10", "max_abs_a": 1.8123574662458106, "sigma0": 2.12, "amax_times_(zeta(sigma0)-1)_upper": 0.988112165621241}, {"t": "-3", "max_abs_a": 1.8432511318603368, "sigma0": 2.13, "amax_times_(zeta(sigma0)-1)_upper": 0.9915178296814352}, {"t": "-10", "max_abs_a": 1.1061119495261755, "sigma0": 1.79, "amax_times_(zeta(sigma0)-1)_upper": 0.9926314587474249}]
+written <repo>/results/exp14/construction_q11_k1.json

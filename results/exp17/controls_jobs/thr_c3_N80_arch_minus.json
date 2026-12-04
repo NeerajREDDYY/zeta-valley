@@ -1,0 +1,17 @@
+{
+ "cutoff": 3,
+ "N": 80,
+ "direction": "arch",
+ "sign": -1,
+ "threshold": 0.005970366290897905,
+ "log10_bracket": [
+  -2.223876953125,
+  -2.22412109375
+ ],
+ "negative_counts_just_above": [
+  1,
+  0
+ ],
+ "evaluations": 22,
+ "seconds": 4.2
+}

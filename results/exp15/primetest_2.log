@@ -1,0 +1,2 @@
+chi5c_b: q = 5, 12703 zeros, heights 4.13 to 9999.30, 665124 prime powers up to 10000000, 65 cut-offs; mean offset of the smooth count +0.00001; error without primes 0.290 gaps; 420 s
+chi7c_a: q = 7, 13239 zeros, heights 4.36 to 9999.65, 665126 prime powers up to 10000000, 66 cut-offs; mean offset of the smooth count +0.00001; error without primes 0.298 gaps; 425 s

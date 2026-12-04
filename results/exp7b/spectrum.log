@@ -1,0 +1,13 @@
+N=   500: cut-off    57.0  drop across it 4.06 orders; second band 4.42, beyond 9.49 orders below the plateau
+N=  1000: cut-off    75.4  drop across it 4.46 orders; second band 4.70, beyond 9.96 orders below the plateau
+N=  2000: cut-off   100.3  drop across it 4.53 orders; second band 4.77, beyond 10.19 orders below the plateau
+N=  5000: cut-off   147.6  drop across it 4.87 orders; second band 5.05, beyond 10.48 orders below the plateau
+N= 10000: cut-off   198.8  drop across it 4.89 orders; second band 5.17, beyond 10.80 orders below the plateau
+N= 20000: cut-off   268.7  drop across it 5.12 orders; second band 5.33, beyond 11.15 orders below the plateau
+N= 50000: cut-off   402.2  drop across it 5.27 orders; second band 5.48, beyond 11.49 orders below the plateau
+N=   500 against N=50000: band-averaged power differs by 2.2% (median), 7.4% (largest) in 12 bands from q = 2 to 51
+N=  1000 against N=50000: band-averaged power differs by 2.2% (median), 7.9% (largest) in 12 bands from q = 2 to 51
+N=  2000 against N=50000: band-averaged power differs by 2.3% (median), 8.8% (largest) in 12 bands from q = 2 to 51
+N=  5000 against N=50000: band-averaged power differs by 1.6% (median), 6.5% (largest) in 12 bands from q = 2 to 51
+N= 10000 against N=50000: band-averaged power differs by 0.9% (median), 4.5% (largest) in 12 bands from q = 2 to 51
+N= 20000 against N=50000: band-averaged power differs by 0.5% (median), 2.7% (largest) in 12 bands from q = 2 to 51

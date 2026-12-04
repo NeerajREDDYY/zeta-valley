@@ -1,0 +1,138 @@
+{
+ "A_wall_displacement": [
+  {
+   "p": 2,
+   "amplitude_numerical": 0.3372788804994809,
+   "amplitude_formula_sqrt_lnp_over_pi_p": 0.33214123513398003
+  },
+  {
+   "p": 3,
+   "amplitude_numerical": 0.34995117984606816,
+   "amplitude_formula_sqrt_lnp_over_pi_p": 0.3414181954563737
+  },
+  {
+   "p": 5,
+   "amplitude_numerical": 0.3202961532529516,
+   "amplitude_formula_sqrt_lnp_over_pi_p": 0.3200937358733458
+  },
+  {
+   "p": 7,
+   "amplitude_numerical": 0.29811004777136946,
+   "amplitude_formula_sqrt_lnp_over_pi_p": 0.2974660696304418
+  }
+ ],
+ "B_transform_against_V": [
+  {
+   "N": 500,
+   "finest_wavelength": 0.1103037020606942,
+   "median_power": 50.890428420601,
+   "peak_near_ln2_position": 0.7180000000000004,
+   "peak_near_ln2_minus_ln2": 0.02485281944005513,
+   "peak_near_ln2_over_median": 170.95982112963617,
+   "at_ln2_exactly_over_median": 3.6218307805666803,
+   "max_within_0.02_of_ln3_over_median": 1.37351761980557,
+   "max_within_0.02_of_ln4_over_median": 4.0083435925085045,
+   "max_within_0.02_of_ln5_over_median": 16.72694473135811,
+   "max_within_0.02_of_ln7_over_median": 17.47573800480618,
+   "largest_peak_position": 0.7180000000000004,
+   "largest_peak_over_median": 170.95982112963617,
+   "p99_over_median": 57.16965636519408
+  },
+  {
+   "N": 1000,
+   "finest_wavelength": 0.0833861712008381,
+   "median_power": 98.48564931682,
+   "peak_near_ln2_position": 0.7150000000000003,
+   "peak_near_ln2_minus_ln2": 0.021852819440055016,
+   "peak_near_ln2_over_median": 227.65704221823304,
+   "at_ln2_exactly_over_median": 0.466469905690525,
+   "max_within_0.02_of_ln3_over_median": 1.3694303593078347,
+   "max_within_0.02_of_ln4_over_median": 6.194574531163512,
+   "max_within_0.02_of_ln5_over_median": 13.113104872689968,
+   "max_within_0.02_of_ln7_over_median": 13.983210407837385,
+   "largest_peak_position": 0.7150000000000003,
+   "largest_peak_over_median": 227.65704221823304,
+   "p99_over_median": 44.25619724669262
+  },
+  {
+   "N": 2000,
+   "finest_wavelength": 0.06264063393691253,
+   "median_power": 200.92242767785848,
+   "peak_near_ln2_position": 0.7120000000000004,
+   "peak_near_ln2_minus_ln2": 0.018852819440055124,
+   "peak_near_ln2_over_median": 246.74147533019922,
+   "at_ln2_exactly_over_median": 0.4290639634281817,
+   "max_within_0.02_of_ln3_over_median": 2.1049905539476317,
+   "max_within_0.02_of_ln4_over_median": 4.128342282493639,
+   "max_within_0.02_of_ln5_over_median": 7.565329595205874,
+   "max_within_0.02_of_ln7_over_median": 10.254740106776676,
+   "largest_peak_position": 0.7120000000000004,
+   "largest_peak_over_median": 246.74147533019922,
+   "p99_over_median": 40.367610849937044
+  },
+  {
+   "N": 5000,
+   "finest_wavelength": 0.04256345011293363,
+   "median_power": 423.8562715572215,
+   "peak_near_ln2_position": 0.7080000000000004,
+   "peak_near_ln2_minus_ln2": 0.01485281944005512,
+   "peak_near_ln2_over_median": 373.0518701795711,
+   "at_ln2_exactly_over_median": 1.476189784524978,
+   "max_within_0.02_of_ln3_over_median": 1.7330511647105562,
+   "max_within_0.02_of_ln4_over_median": 4.0596851700629895,
+   "max_within_0.02_of_ln5_over_median": 7.798362526629906,
+   "max_within_0.02_of_ln7_over_median": 12.855403908609206,
+   "largest_peak_position": 0.7080000000000004,
+   "largest_peak_over_median": 373.0518701795711,
+   "p99_over_median": 43.16176257126848
+  },
+  {
+   "N": 10000,
+   "finest_wavelength": 0.03160968294358609,
+   "median_power": 758.8242548733251,
+   "peak_near_ln2_position": 0.7060000000000004,
+   "peak_near_ln2_minus_ln2": 0.012852819440055119,
+   "peak_near_ln2_over_median": 470.77493095095264,
+   "at_ln2_exactly_over_median": 0.7365989940935016,
+   "max_within_0.02_of_ln3_over_median": 1.836867344701003,
+   "max_within_0.02_of_ln4_over_median": 7.147998546912807,
+   "max_within_0.02_of_ln5_over_median": 6.826185522211741,
+   "max_within_0.02_of_ln7_over_median": 9.76542066114969,
+   "largest_peak_position": 0.7060000000000004,
+   "largest_peak_over_median": 470.77493095095264,
+   "p99_over_median": 43.76198631374778
+  },
+  {
+   "N": 20000,
+   "finest_wavelength": 0.02338588498230359,
+   "median_power": 1360.5604997976059,
+   "peak_near_ln2_position": 0.7045000000000003,
+   "peak_near_ln2_minus_ln2": 0.011352819440055062,
+   "peak_near_ln2_over_median": 633.0054499558023,
+   "at_ln2_exactly_over_median": 0.36913885613834485,
+   "max_within_0.02_of_ln3_over_median": 2.4125178232162034,
+   "max_within_0.02_of_ln4_over_median": 9.680735456772794,
+   "max_within_0.02_of_ln5_over_median": 6.605256559368116,
+   "max_within_0.02_of_ln7_over_median": 8.941490308013178,
+   "largest_peak_position": 0.7045000000000003,
+   "largest_peak_over_median": 633.0054499558023,
+   "p99_over_median": 47.49343014626785
+  },
+  {
+   "N": 50000,
+   "finest_wavelength": 0.01562349519551882,
+   "median_power": 2932.2529995599925,
+   "peak_near_ln2_position": 0.7025000000000003,
+   "peak_near_ln2_minus_ln2": 0.00935281944005506,
+   "peak_near_ln2_over_median": 712.9626654964712,
+   "at_ln2_exactly_over_median": 0.02438814376878088,
+   "max_within_0.02_of_ln3_over_median": 4.075637260674447,
+   "max_within_0.02_of_ln4_over_median": 4.520239609201899,
+   "max_within_0.02_of_ln5_over_median": 8.19862988813619,
+   "max_within_0.02_of_ln7_over_median": 24.320613166101555,
+   "largest_peak_position": 0.7025000000000003,
+   "largest_peak_over_median": 712.9626654964712,
+   "p99_over_median": 51.00623022247684
+  }
+ ]
+}

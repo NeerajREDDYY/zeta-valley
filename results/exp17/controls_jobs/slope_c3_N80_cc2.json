@@ -1,0 +1,14 @@
+{
+ "cutoff": 3,
+ "N": 80,
+ "direction": "cc2",
+ "lambda_min": "5.57915429617e-8",
+ "lambda_min_proved_lowest": true,
+ "lowest_odd": "1.6150270e-5",
+ "s": "0.2315628817",
+ "s_float": 0.2315628817350359,
+ "operator_norm": 216.78591595999754,
+ "alignment_s_over_norm": 0.0010681638643802167,
+ "predicted_threshold": 2.409347411106078e-07,
+ "predicted_sign_of_e": -1
+}

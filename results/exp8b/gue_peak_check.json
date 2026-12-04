@@ -1,0 +1,45 @@
+{
+ "1": {
+  "peaks": 29,
+  "floor": 0.03351986043750772,
+  "median_amplitude": 0.0055866434062512875,
+  "at_prime_powers": 0,
+  "freq_min": 0.053663955195843764,
+  "freq_median": 0.1498898583769771,
+  "freq_max": 0.34683338489791826,
+  "largest_amplitude_above_w_0.65": 0.027886334497603128,
+  "peaks_above_0.003_when_the_floor_is_0.003": 865,
+  "of_these_at_prime_powers": 4,
+  "chance_share_quarter_resolution": 0.0030099849500752496,
+  "rms_shift": 0.638080258516188
+ },
+ "2": {
+  "peaks": 33,
+  "floor": 0.03338028862158143,
+  "median_amplitude": 0.005563381436930239,
+  "at_prime_powers": 0,
+  "freq_min": 0.051330364148424144,
+  "freq_median": 0.16044171256914086,
+  "freq_max": 0.4485015476642776,
+  "largest_amplitude_above_w_0.65": 0.02820897756416681,
+  "peaks_above_0.003_when_the_floor_is_0.003": 859,
+  "of_these_at_prime_powers": 1,
+  "chance_share_quarter_resolution": 0.0030099849500752496,
+  "rms_shift": 0.709830130504388
+ },
+ "3": {
+  "peaks": 36,
+  "floor": 0.03243462843668532,
+  "median_amplitude": 0.00540577140611422,
+  "at_prime_powers": 0,
+  "freq_min": 0.05036888122102433,
+  "freq_median": 0.16359275285366837,
+  "freq_max": 0.6224203227461406,
+  "largest_amplitude_above_w_0.65": 0.0282809290965841,
+  "peaks_above_0.003_when_the_floor_is_0.003": 837,
+  "of_these_at_prime_powers": 2,
+  "chance_share_quarter_resolution": 0.0030099849500752496,
+  "rms_shift": 0.696939243378354
+ },
+ "agrees_with_experiment8_file": true
+}

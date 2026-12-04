@@ -1,0 +1,207 @@
+\begin{thebibliography}{10}
+
+\bibitem{Selberg1946}
+Atle Selberg.
+\newblock Contributions to the theory of the {R}iemann zeta-function.
+\newblock {\em Arch. Math. Naturvid.}, 48(5):89--155, 1946.
+\newblock CHECK: not on Crossref; volume and pages taken from secondary sources
+  (MR 0020594).
+
+\bibitem{Goldston1987}
+D.~A. Goldston.
+\newblock On the function {$S(T)$} in the theory of the {R}iemann
+  zeta-function.
+\newblock {\em J. Number Theory}, 27:149--177, 1987.
+
+\bibitem{Montgomery1973}
+H.~L. Montgomery.
+\newblock The pair correlation of zeros of the zeta function.
+\newblock In {\em Analytic Number Theory}, volume~24 of {\em Proc. Sympos. Pure
+  Math.}, pages 181--193. Amer. Math. Soc., Providence, RI, 1973.
+
+\bibitem{Chan2006}
+Tsz~Ho Chan.
+\newblock Lower order terms of the second moment of {$S(t)$}.
+\newblock {\em Acta Arith.}, 123(4):313--333, 2006.
+
+\bibitem{Heap2026}
+Winston Heap.
+\newblock Conditional mean values of long {D}irichlet polynomials.
+\newblock {\em Forum Math.}, 2026.
+\newblock arXiv:2201.02108. CHECK volume and pages.
+
+\bibitem{Berry1985}
+M.~V. Berry.
+\newblock Semiclassical theory of spectral rigidity.
+\newblock {\em Proc. R. Soc. Lond. A}, 400:229--251, 1985.
+
+\bibitem{Berry1988}
+M.~V. Berry.
+\newblock Semiclassical formula for the number variance of the {R}iemann zeros.
+\newblock {\em Nonlinearity}, 1:399--407, 1988.
+
+\bibitem{Odlyzko1987}
+A.~M. Odlyzko.
+\newblock On the distribution of spacings between zeros of the zeta function.
+\newblock {\em Math. Comp.}, 48:273--308, 1987.
+
+\bibitem{BogomolnyKeating1996}
+E.~B. Bogomolny and J.~P. Keating.
+\newblock Gutzwiller's trace formula and spectral statistics: beyond the
+  diagonal approximation.
+\newblock {\em Phys. Rev. Lett.}, 77:1472--1475, 1996.
+
+\bibitem{AurichSteiner1992}
+R.~Aurich and F.~Steiner.
+\newblock Staircase functions, spectral rigidity, and a rule for quantizing
+  chaos.
+\newblock {\em Phys. Rev. A}, 45:583--592, 1992.
+
+\bibitem{BerryKeating1990}
+M.~V. Berry and J.~P. Keating.
+\newblock A rule for quantizing chaos?
+\newblock {\em J. Phys. A: Math. Gen.}, 23:4839--4849, 1990.
+
+\bibitem{Keppeler2001}
+Stefan Keppeler.
+\newblock Level spacings and periodic orbits.
+\newblock {\em Phys. Rev. E}, 64:027201, 2001.
+
+\bibitem{Doron1995}
+Eyal Doron.
+\newblock Do spectral trace formulae converge?, 1995.
+\newblock arXiv:chao-dyn/9502025.
+
+\bibitem{Sakhr2003}
+Jamal Sakhr, Rajat~K. Bhaduri, and Brandon~P. van Zyl.
+\newblock Zeta function zeros, powers of primes, and quantum chaos.
+\newblock {\em Phys. Rev. E}, 68:026206, 2003.
+
+\bibitem{BerryKeating1999}
+M.~V. Berry and J.~P. Keating.
+\newblock The {R}iemann zeros and eigenvalue asymptotics.
+\newblock {\em SIAM Rev.}, 41:236--266, 1999.
+
+\bibitem{MainMandelshtamWunnerTaylor1998}
+J{\"o}rg Main, Vladimir~A. Mandelshtam, G{\"u}nter Wunner, and Howard~S.
+  Taylor.
+\newblock Harmonic inversion as a general method for periodic orbit
+  quantization.
+\newblock {\em Nonlinearity}, 11(4):1015--1035, 1998.
+
+\bibitem{GonekHughesKeating2007}
+S.~M. Gonek, C.~P. Hughes, and J.~P. Keating.
+\newblock A hybrid {E}uler-{H}adamard product for the {R}iemann zeta function.
+\newblock {\em Duke Math. J.}, 136(3):507--549, 2007.
+
+\bibitem{Gonek2012}
+S.~M. Gonek.
+\newblock Finite {E}uler products and the {R}iemann hypothesis.
+\newblock {\em Trans. Amer. Math. Soc.}, 364(4):2157--2191, 2012.
+
+\bibitem{FrancaLeClair2014}
+Guilherme Fran{\c c}a and Andr{\'e} LeClair.
+\newblock On the validity of the {E}uler product inside the critical strip,
+  2014.
+\newblock arXiv:1410.3520.
+
+\bibitem{LeClair2021}
+Andr{\'e} LeClair.
+\newblock {R}iemann hypothesis and random walks: the zeta case.
+\newblock {\em Symmetry}, 13:2014, 2021.
+
+\bibitem{Ghosh2022}
+Aditya Ghosh.
+\newblock Report: Statistics of approximations to zeroes of $\zeta$-function
+  via truncated symmetrized {E}uler products, 2022.
+\newblock arXiv:2211.11042.
+
+\bibitem{Johansson2017}
+Fredrik Johansson.
+\newblock Arb: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock {\em IEEE Trans. Comput.}, 66:1281--1292, 2017.
+
+\bibitem{DumitriuEdelman2002}
+Ioana Dumitriu and Alan Edelman.
+\newblock Matrix models for beta ensembles.
+\newblock {\em J. Math. Phys.}, 43:5830--5847, 2002.
+
+\bibitem{HughesRudnick2002}
+Chris Hughes and Ze{\'e}v Rudnick.
+\newblock Linear statistics for zeros of {R}iemann's zeta function.
+\newblock {\em C. R. Math. Acad. Sci. Paris}, 335(8):667--670, 2002.
+
+\bibitem{ShiraiTakahashi2003}
+Tomoyuki Shirai and Yoichiro Takahashi.
+\newblock Random point fields associated with certain {F}redholm determinants
+  {I}: fermion, {P}oisson and boson point processes.
+\newblock {\em Journal of Functional Analysis}, 205(2):414--463, 2003.
+\newblock Bibliographic data verified on Crossref (3 Dec 2026). CHECK: cited
+  for the Palm measure of a determinantal process; the statement was not
+  re-read in the full text.
+
+\bibitem{Cordella2026}
+Francesco Cordella.
+\newblock Prime-power expansions and boundary corrections for the secular
+  coefficients of {R}iemann-zero windows, 2026.
+\newblock arXiv:2611.26149. UNREFEREED.
+
+\bibitem{BogomolnyBohigasLeboeufMonastra2006}
+E.~Bogomolny, O.~Bohigas, P.~Leboeuf, and A.~G. Monastra.
+\newblock On the spacing distribution of the {R}iemann zeros: corrections to
+  the asymptotic result.
+\newblock {\em J. Phys. A: Math. Gen.}, 39(34):10743--10754, 2006.
+
+\bibitem{ForresterMays2015}
+Peter~J. Forrester and Anthony Mays.
+\newblock Finite-size corrections in random matrix theory and {O}dlyzko's
+  dataset for the {R}iemann zeros.
+\newblock {\em Proc. R. Soc. A}, 471(2182):20150436, 2015.
+
+\bibitem{Rodgers2013}
+Brad Rodgers.
+\newblock Macroscopic pair correlation of the {R}iemann zeroes for smooth test
+  functions.
+\newblock {\em Q. J. Math.}, 64(4):1197--1219, 2013.
+
+\bibitem{CarneiroChandeeMilinovich2013}
+Emanuel Carneiro, Vorrapan Chandee, and Micah~B. Milinovich.
+\newblock Bounding {$S(t)$} and {$S_1(t)$} on the {R}iemann hypothesis.
+\newblock {\em Math. Ann.}, 356(3):939--968, 2013.
+
+\bibitem{Fujii1982}
+Akio Fujii.
+\newblock On the uniformity of the distribution of the zeros of the {R}iemann
+  zeta function. {II}.
+\newblock {\em Comment. Math. Univ. St. Paul.}, 31(1):99--113, 1982.
+\newblock CHECK: not read; quoted from Suzuki 2025.
+
+\bibitem{Suzuki2025}
+Masatoshi Suzuki.
+\newblock Detecting zeros of {D}irichlet {$L$}-functions via the {R}iemann
+  zeta-function, 2025.
+\newblock arXiv:2508.17701. UNREFEREED.
+
+\bibitem{DurkanHughesPearceCrump2026}
+Benjamin Durkan, Christopher Hughes, and Andrew Pearce-Crump.
+\newblock Generalisations of the {L}andau--{G}onek theorem and applications to
+  mean values of zeta, 2026.
+\newblock arXiv:2601.18025. UNREFEREED.
+
+\bibitem{Fujii1992III}
+Akio Fujii.
+\newblock Some observations concerning the distribution of the zeros of the
+  zeta functions. {III}.
+\newblock {\em Proc. Japan Acad. Ser. A Math. Sci.}, 68(5):105--110, 1992.
+\newblock CHECK: not read; known from a review.
+
+\bibitem{CCM2025}
+Alain Connes, Caterina Consani, and Henri Moscovici.
+\newblock Zeta spectral triples.
+\newblock In {\em Applications of Noncommutative Geometry to Gauge Theories,
+  Field Theories, and Quantum Space-Time}, EMS Series of Lectures in
+  Mathematics, pages 39--76. EMS Press, 2026.
+\newblock arXiv:2511.22755 (2025). CHECK editors of the volume.
+
+\end{thebibliography}

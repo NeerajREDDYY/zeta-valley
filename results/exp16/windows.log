@@ -1,0 +1,14 @@
+1e6_a: 10000 zeros from number 1000000, 320355 grid points, 78734 prime powers, 14 groups, sums took 16 s
+  X = 10000: sharp rms 0.05370, Gonek-type a=0.5 rms 0.05021, no crossing 0
+  X = 1e+06: sharp rms 0.02727, Gonek-type a=0.5 rms 0.02694, no crossing 0
+saved, 17 s
+1e10: 2000 zeros from number 10000000000, 64214 grid points, 5762859 prime powers, 22 groups, sums took 233 s
+  X = 10000: sharp rms 0.09930, Gonek-type a=0.5 rms 0.12420, no crossing 0
+  X = 1e+06: sharp rms 0.06236, Gonek-type a=0.5 rms 0.06300, no crossing 0
+  X = 1e+07: sharp rms 0.05178, Gonek-type a=0.5 rms 0.04930, no crossing 0
+  X = 1e+08: sharp rms 0.04543, Gonek-type a=0.5 rms 0.04064, no crossing 0
+saved, 234 s
+1e6_b: 10000 zeros from number 1000000, 320355 grid points, 5762859 prime powers, 8 groups, sums took 1163 s
+  X = 1e+08: sharp rms 0.01563, Gonek-type a=0.5 rms 0.01506, no crossing 0
+saved, 1164 s
+all done

@@ -1,0 +1,20 @@
+{
+ "first_index": 1,
+ "t_start": 0.0,
+ "t_end": 300.0,
+ "expected_total": 388,
+ "found_total": 388,
+ "blocks": 13,
+ "blocks_refined": 0,
+ "mismatched_blocks": [],
+ "max_edge_fraction": 1.1368683772161603e-13,
+ "evaluations": 6201,
+ "name": "e11",
+ "seconds": 621.6679708957672,
+ "mean_offset": 0.0015954273695324166,
+ "max_abs_offset": 0.7612561265848612,
+ "min_gap_in_mean_gaps": 0.20263733683684368,
+ "weight": 2,
+ "level": 11,
+ "eps": 1
+}

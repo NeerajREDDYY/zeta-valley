@@ -1,0 +1,22 @@
+{
+ "first_index": 1,
+ "t_start": 0.0,
+ "t_end": 10000.0,
+ "expected_total": 13239,
+ "found_total": 13239,
+ "blocks": 164,
+ "blocks_refined": 3,
+ "mismatched_blocks": [],
+ "max_edge_fraction": 5.4569682106375694e-12,
+ "evaluations": 201711,
+ "name": "chi7c_a",
+ "q": 7,
+ "l": 2,
+ "order": 3,
+ "parity": 0,
+ "arg_root_number": -0.46022357448281004,
+ "seconds": 1266.7572212219238,
+ "mean_offset": 1.007102333926288e-05,
+ "max_abs_offset": 0.990933219031831,
+ "min_gap_in_mean_gaps": 0.013571908294497165
+}

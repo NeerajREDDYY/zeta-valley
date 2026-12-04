@@ -1,0 +1,16 @@
+   zeros 0-1340 of 25988 (t to 1508) done, 64 s
+   zeros 1340-3003 of 25988 (t to 3009) done, 126 s
+   zeros 3003-4791 of 25988 (t to 4509) done, 189 s
+   zeros 4791-6660 of 25988 (t to 6010) done, 253 s
+   zeros 6660-8589 of 25988 (t to 7511) done, 318 s
+   zeros 8589-10567 of 25988 (t to 9011) done, 381 s
+   zeros 10567-12584 of 25988 (t to 10513) done, 454 s
+   zeros 12584-14635 of 25988 (t to 12013) done, 533 s
+   zeros 14635-16715 of 25988 (t to 13512) done, 608 s
+   zeros 16715-18823 of 25988 (t to 15013) done, 685 s
+   zeros 18823-20954 of 25988 (t to 16514) done, 762 s
+   zeros 20954-23107 of 25988 (t to 18013) done, 836 s
+   zeros 23107-25279 of 25988 (t to 19513) done, 912 s
+   zeros 25279-25988 of 25988 (t to 20000) done, 936 s
+chi3: q = 3, 25988 zeros, heights 8.04 to 19999.72, 665120 prime powers up to 10000000, 64 cut-offs; mean offset of the smooth count -0.00001; error without primes 0.278 gaps; 936 s
+chi5c_a: q = 5, 12704 zeros, heights 6.18 to 9999.71, 665124 prime powers up to 10000000, 65 cut-offs; mean offset of the smooth count -0.00003; error without primes 0.290 gaps; 502 s

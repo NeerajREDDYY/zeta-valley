@@ -1,0 +1,22 @@
+{
+ "first_index": 1,
+ "t_start": 0.0,
+ "t_end": 20000.0,
+ "expected_total": 25988,
+ "found_total": 25988,
+ "blocks": 323,
+ "blocks_refined": 8,
+ "mismatched_blocks": [],
+ "max_edge_fraction": 1.0913936421275139e-11,
+ "evaluations": 394545,
+ "name": "chi3",
+ "q": 3,
+ "l": 2,
+ "order": 2,
+ "parity": 1,
+ "arg_root_number": 0.0,
+ "seconds": 528.640506029129,
+ "mean_offset": -1.1514380019496941e-05,
+ "max_abs_offset": 0.9137608813398401,
+ "min_gap_in_mean_gaps": 0.042096528915947194
+}

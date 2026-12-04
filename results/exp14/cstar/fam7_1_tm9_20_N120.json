@@ -1,0 +1,128 @@
+{
+ "key": "fam7_1_tm9_20_N120",
+ "spec": "fam7_1_tm9_20",
+ "q": 7,
+ "k": 1,
+ "t": "-9/20",
+ "N": 120,
+ "cmax": 160.0,
+ "done": true,
+ "note": "",
+ "c_pos": "6341/2048",
+ "c_neg": "3171/1024",
+ "c_pos_float": 3.09619140625,
+ "c_neg_float": 3.0966796875,
+ "first_negative_block": "even",
+ "positive_above_a_negative": [],
+ "evaluations": [
+  {
+   "c": "5/2",
+   "c_float": 2.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.5
+  },
+  {
+   "c": "11/4",
+   "c_float": 2.75,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.4
+  },
+  {
+   "c": "3",
+   "c_float": 3.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.4
+  },
+  {
+   "c": "49/16",
+   "c_float": 3.0625,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.5
+  },
+  {
+   "c": "99/32",
+   "c_float": 3.09375,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.6
+  },
+  {
+   "c": "1585/512",
+   "c_float": 3.095703125,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.7
+  },
+  {
+   "c": "6341/2048",
+   "c_float": 3.09619140625,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.5
+  },
+  {
+   "c": "3171/1024",
+   "c_float": 3.0966796875,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.5
+  },
+  {
+   "c": "793/256",
+   "c_float": 3.09765625,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.4
+  },
+  {
+   "c": "397/128",
+   "c_float": 3.1015625,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.6
+  },
+  {
+   "c": "199/64",
+   "c_float": 3.109375,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.7
+  },
+  {
+   "c": "25/8",
+   "c_float": 3.125,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.5
+  },
+  {
+   "c": "13/4",
+   "c_float": 3.25,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 256,
+   "seconds": 0.5
+  }
+ ],
+ "seconds": 6.9,
+ "neg_counts_at_c_neg": [
+  1,
+  0
+ ]
+}

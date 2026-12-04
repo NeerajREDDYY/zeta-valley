@@ -1,0 +1,120 @@
+formula checks ...
+  arch closed form vs quadrature: max diff 5.25e-70
+  explicit formula (zero side):   max diff 1.97e-07
+  structure: {'max_asymmetry': 1.1497018213601788e-86, 'max_parity_violation': 1.1497018213601788e-86, 'max_divided_difference_violation': 4.2628471160520415e-87, 'max_b_oddness_violation': 2.1314235580260208e-87, 'full_spectrum_equals_union_of_parity_blocks': True}
+runs ...
+  105 runs to compute, 0 cached
+  done c30_N400_fast          prec= 4096 eps0=  2.25114019.. err1=2.198515..e-146   217.2s
+  done c30_N480_fast          prec= 4096 eps0=  2.09539452.. err1=2.046465..e-146   361.3s
+  done c13_N640_fast          prec= 1024 eps0=  2.52340810.. err1=1.765993..e-55   434.1s
+  done c13_N480_fast          prec= 1024 eps0=  2.54293788.. err1=1.779614..e-55   213.8s
+  done c50_N400_fast          prec= 4096 eps0=  3.31265987.. err1=3.579086..e-254   607.7s
+  done c36_N320_fast          prec= 4096 eps0=  1.30433562.. err1=1.328680..e-178   177.6s
+  done c67_N280_fast          prec= 4096 eps0=  2.02715651.. err1=2.371351..e-292   433.1s
+  done c30_N320_fast          prec= 2048 eps0=  2.47829207.. err1=2.420302..e-146    88.9s
+  done c32_N280_fast          prec= 2048 eps0=  5.50700613.. err1=5.464194..e-157    63.0s
+  done c28_N240_fast          prec= 2048 eps0=  1.72685674.. err1=1.656240..e-135    42.1s
+  done c40_N320_fast          prec= 4096 eps0=  3.84065232.. err1=3.995613..e-200   184.9s
+  done c26_N240_fast          prec= 2048 eps0=  9.59949241.. err1=9.016834..e-125    78.2s
+  done c30_N240_fast          prec= 2048 eps0=  3.27353749.. err1=3.197021..e-146    40.3s
+  done c67_N160_fast          prec= 4096 eps0=  2.36483445.. err1=3.221913..e-222    46.1s
+  done c30_N200_fast          prec= 2048 eps0=  5.12657666.. err1=5.007958..e-146    25.9s
+  done c67_N200_fast          prec= 4096 eps0=  2.70503512.. err1=3.400074..e-250   214.2s
+  done c13_N320_fast          prec= 1024 eps0=  2.64497362.. err1=1.850787..e-55    73.9s
+  done c12_N240_fast          prec= 1024 eps0=  4.36326787.. err1=2.904253..e-50    33.7s
+  done c13_N240_fast          prec= 1024 eps0=  2.81878633.. err1=1.972022..e-55    33.4s
+  done c14_N240_fast          prec= 1024 eps0=  1.20552517.. err1=8.799451..e-61    34.6s
+  done c16_N240_fast          prec= 1024 eps0=  2.84631122.. err1=2.224842..e-71    35.0s
+  done c18_N240_fast          prec= 1024 eps0=  5.71139190.. err1=4.708171..e-82    36.0s
+  done c20_N240_fast          prec= 1024 eps0=  1.34248053.. err1=1.154865..e-92    35.5s
+  done c22_N240_fast          prec= 1024 eps0=  2.51071135.. err1=2.235881..e-103    35.1s
+  done c30_N160_fast          prec= 2048 eps0=  1.80163318.. err1=1.773116..e-142    14.1s
+  done c24_N240_fast          prec= 2048 eps0=  4.97327103.. err1=4.558600..e-114    47.4s
+  done c25_N120_full          prec= 2048 eps0=  5.25912158.. err1=4.948716..e-115    53.6s
+  done c26_N120_full          prec= 2048 eps0=  1.26643928.. err1=1.212431..e-118    52.5s
+  done c27_N120_full          prec= 2048 eps0=  4.59358709.. err1=4.471751..e-122    54.8s
+  done c28_N120_full          prec= 2048 eps0=  1.40291914.. err1=1.387043..e-125    53.7s
+  done c29_N120_full          prec= 2048 eps0=  1.87769636.. err1=1.887663..e-128    54.9s
+  done c30_N120_full          prec= 2048 eps0=  2.19403972.. err1=2.241493..e-131    60.2s
+  done c31_N120_full          prec= 2048 eps0=  4.15881584.. err1=4.315332..e-134    57.1s
+  done c32_N120_full          prec= 2048 eps0=  8.53581413.. err1=8.994061..e-137    61.6s
+  done c67_N360_fast          prec= 8192 eps0=  2.23307876.. err1=2.542923..e-320  1036.7s
+  done c33_N120_full          prec= 2048 eps0=  2.87350689.. err1=3.074125..e-139    60.1s
+  done c34_N120_full          prec= 2048 eps0=  1.08153212.. err1=1.174350..e-141    58.7s
+  done c35_N120_full          prec= 2048 eps0=  5.27132864.. err1=5.807136..e-144    58.6s
+  done c36_N120_full          prec= 2048 eps0=  3.07820688.. err1=3.439533..e-146    58.2s
+  done c37_N120_full          prec= 2048 eps0=  2.46380372.. err1=2.791911..e-148    56.6s
+  done c38_N120_full          prec= 2048 eps0=  2.18401687.. err1=2.509771..e-150    53.8s
+  done c39_N120_full          prec= 2048 eps0=  2.59142178.. err1=3.019157..e-152    53.5s
+  done c40_N120_full          prec= 2048 eps0=  3.62226644.. err1=4.278030..e-154    53.1s
+  done c41_N120_full          prec= 2048 eps0=  6.84343994.. err1=8.191545..e-156    55.1s
+  done c43_N120_full          prec= 2048 eps0=  2.49937928.. err1=3.070638..e-159    54.3s
+  done c47_N120_full          prec= 2048 eps0=  1.33222933.. err1=1.719965..e-165    60.8s
+  done c53_N120_full          prec= 2048 eps0=  1.03983178.. err1=1.439132..e-173    61.9s
+  done c59_N120_full          prec= 2048 eps0=  7.78009458.. err1=1.147311..e-180    62.0s
+  done c30_N120_fast          prec= 2048 eps0=  2.19403972.. err1=2.241493..e-131    14.0s
+  done c61_N120_full          prec= 2048 eps0=  7.54384948.. err1=1.136047..e-182    57.1s
+  done c67_N120_fast          prec= 2048 eps0=  2.00403402.. err1=3.203426..e-188    14.4s
+  done c13_N160_fast          prec= 1024 eps0=  3.12345883.. err1=2.184598..e-55    10.3s
+  done c67_N100_fast          prec= 2048 eps0=  1.13776410.. err1=2.101439..e-168     7.6s
+  done c67_N120_full          prec= 2048 eps0=  2.00403402.. err1=3.203426..e-188    62.4s
+  done c29_N100_fast          prec= 2048 eps0=  6.25093026.. err1=6.562360..e-120     6.9s
+  done c31_N100_fast          prec= 2048 eps0=  1.46768100.. err1=1.601179..e-124     6.5s
+  done c37_N100_fast          prec= 2048 eps0=  6.72844561.. err1=8.185622..e-136     4.6s
+  done c41_N100_fast          prec= 2048 eps0=  3.09308474.. err1=4.018339..e-142     7.0s
+  done c43_N100_fast          prec= 2048 eps0=  3.70696441.. err1=4.966985..e-145     6.8s
+  done c47_N100_fast          prec= 2048 eps0=  4.22469454.. err1=6.018676..e-150     7.4s
+  done c53_N100_fast          prec= 2048 eps0=  1.36918674.. err1=2.124173..e-156     7.4s
+  done c59_N100_fast          prec= 2048 eps0=  3.29615191.. err1=5.532220..e-162     7.5s
+  done c100_N120_full         prec= 2048 eps0=  3.48655997.. err1=7.297348..e-211    52.1s
+  done c61_N100_fast          prec= 2048 eps0=  7.24279077.. err1=1.246470..e-163     7.6s
+  done c13_N120_fast          prec= 1024 eps0=  3.48398819.. err1=2.436292..e-55     4.3s
+  done c12_N120_full          prec= 1024 eps0=  5.12201973.. err1=3.407632..e-50    19.0s
+  done c13_N120_full          prec= 1024 eps0=  3.48398819.. err1=2.436292..e-55    18.8s
+  done c14_N120_full          prec= 1024 eps0=  1.45981295.. err1=1.065152..e-60    19.9s
+  done c2_N120_full           prec= 1024 eps0=  0.00132982.. err1=0.212961..e0.212961324194    19.2s
+  done c3_N120_full           prec= 1024 eps0=  5.55203878.. err1=4.635435..e-5    18.9s
+  done c5_N120_full           prec= 1024 eps0=  9.75495893.. err1=2.560969..e-14    19.6s
+  done c4_N120_full           prec= 1024 eps0=  7.64662576.. err1=1.321047..e-9    20.9s
+  done c6_N120_full           prec= 1024 eps0=  7.96848145.. err1=2.743868..e-19    20.8s
+  done c7_N120_full           prec= 1024 eps0=  7.67117548.. err1=3.198650..e-24    21.0s
+  done c8_N120_full           prec= 1024 eps0=  4.46887285.. err1=2.147428..e-29    22.3s
+  done c9_N120_full           prec= 1024 eps0=  2.95405809.. err1=1.582329..e-34    20.9s
+  done c10_N120_full          prec= 1024 eps0=  1.74445875.. err1=1.019593..e-39    21.8s
+  done c11_N120_full          prec= 1024 eps0=  1.12071245.. err1=7.032228..e-45    22.1s
+  done c25_2_N120_full        prec= 1024 eps0=  1.21225478.. err1=8.277342..e-53    26.9s
+  done c27_2_N120_full        prec= 1024 eps0=  6.31246092.. err1=4.511666..e-58    23.3s
+  done c15_N120_full          prec= 1024 eps0=  7.64169260.. err1=5.783072..e-66    21.9s
+  done c16_N120_full          prec= 1024 eps0=  3.74299185.. err1=2.925041..e-71    23.2s
+  done c17_N120_full          prec= 1024 eps0=  2.09544390.. err1=1.684451..e-76    22.1s
+  done c18_N120_full          prec= 1024 eps0=  8.97752283.. err1=7.400424..e-82    22.3s
+  done c19_N120_full          prec= 1024 eps0=  5.77488757.. err1=4.869127..e-87    21.9s
+  done c21_N120_full          prec= 1024 eps0=  1.61485615.. err1=1.415687..e-97    22.0s
+  done c20_N120_full          prec= 1024 eps0=  2.50471414.. err1=2.155157..e-92    26.7s
+  done c22_N120_full          prec= 1024 eps0=  2.69718271.. err1=2.408453..e-102    22.6s
+  done c30_N80_fast           prec= 2048 eps0=  1.24672438.. err1=1.459343..e-110     5.0s
+  done c13_N100_fast          prec= 1024 eps0=  3.72089974.. err1=2.601792..e-55     3.0s
+  done c23_N120_full          prec= 1024 eps0=  7.83592323.. err1=7.121232..e-107    22.4s
+  done c14_N100_fast          prec= 1024 eps0=  1.64209986.. err1=1.198081..e-60     5.5s
+  done c17_N100_fast          prec= 1024 eps0=  2.84623472.. err1=2.288849..e-76     2.8s
+  done c24_N120_full          prec= 1024 eps0=  3.31298430.. err1=3.063002..e-111    22.1s
+  done c13_N80_fast           prec= 1024 eps0=  4.48286538.. err1=3.134696..e-55     1.8s
+  done c13_N60_fast           prec= 1024 eps0=  1.01356290.. err1=7.107536..e-55     1.5s
+  FAILED c13_N40_fast: IndexError('list index out of range')
+  FAILED c13_N30_fast: IndexError('list index out of range')
+  FAILED c13_N20_fast: IndexError('list index out of range')
+  done c19_N100_fast          prec= 1024 eps0=  1.91753481.. err1=1.620381..e-86     3.1s
+  done c13_N100_full          prec= 1024 eps0=  3.72089974.. err1=2.601792..e-55    13.1s
+  done c23_N100_fast          prec= 1024 eps0=  8.49423237.. err1=7.861337..e-103     5.3s
+  done c67_N440_fast          prec= 8192 eps0=  2.27717617.. err1=2.566010..e-337  2345.5s
+  done c67_N540_fast          prec= 8192 eps0=  5.08747132.. err1=5.711622..e-346  2779.3s
+  done c67_N560_fast          prec= 8192 eps0=  2.97854026.. err1=3.343709..e-346  3018.6s
+
+acceptance: PASSED
+  cutoff 12, N=120: first zero ours 3.4076e-50, published 3.41e-50; ratio ours/published over 50 zeros in [0.9963, 1.0042]
+  cutoff 13, N=120: first zero ours 2.4363e-55, published 2.44e-55; ratio ours/published over 50 zeros in [0.9967, 1.0048]
+  cutoff 14, N=120: first zero ours 1.0652e-60, published 1.07e-60; ratio ours/published over 50 zeros in [0.9955, 1.0041]
+  cutoff 13, N=100: first zero ours 2.60179e-55, Connes letter 2.60179e-55; ratio in [0.1000, 1.0000]
+FAILED RUNS: {'c13_N40_fast': "IndexError('list index out of range')", 'c13_N30_fast': "IndexError('list index out of range')", 'c13_N20_fast': "IndexError('list index out of range')"}
+wrote <repo>/results/exp3/summary.json
+wall time 3035 s

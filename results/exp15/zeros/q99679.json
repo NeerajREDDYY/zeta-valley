@@ -1,0 +1,23 @@
+{
+ "first_index": 1,
+ "t_start": 0.0,
+ "t_end": 20.0,
+ "expected_total": 37,
+ "found_total": 37,
+ "blocks": 2,
+ "blocks_refined": 0,
+ "mismatched_blocks": [],
+ "max_edge_fraction": 0.0,
+ "evaluations": 586,
+ "name": "q99679",
+ "seconds": 70.24885296821594,
+ "mean_offset": 0.00040755271720960273,
+ "max_abs_offset": 0.6563921366124532,
+ "min_gap_in_mean_gaps": 0.3359733677898521,
+ "q": 99679,
+ "l": 99678,
+ "order": 2,
+ "parity": 1,
+ "arg_root_number": 0.0,
+ "family": "q100000"
+}

@@ -1,0 +1,26 @@
+{
+ "mode": "sweep",
+ "spec": "dh",
+ "cutoff": "7643/250",
+ "cutoff_float": 30.572,
+ "N": 2880,
+ "matrix_size": 5761,
+ "prec_bits": 320,
+ "attempts": [
+  [
+   320,
+   "ok"
+  ]
+ ],
+ "even": {
+  "eigenvalue": "-1.83280461007352e-32",
+  "residual": "5.24e-93",
+  "sign": -1,
+  "proved_lowest": null,
+  "eigenvalues_below_sigma": null,
+  "solves": 8
+ },
+ "odd": null,
+ "certified": false,
+ "seconds": 660.8
+}

@@ -1,0 +1,6 @@
+fam7_1_t31_100         N= 480  c* in (126.359375, 126.375]  first block even  evals 18    739 s
+fam7_1_t3_10           N= 480  c* in (127.125, 127.140625]  first block even  evals 18    755 s
+fam7_1_t1_4            N= 480  c* in (135.890625, 135.90625]  first block even  evals 20    858 s
+fam7_1_tm3_200         N= 480  c* in (210.46875, 210.5]  first block even  evals 26    1918 s
+fam7_1_tm1_80          N= 480  c* in (213.28125, 213.3125]  first block even  evals 27    2060 s
+total 2060 s

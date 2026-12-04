@@ -1,0 +1,12 @@
+--- fourier
+staircase N=   100: floor 0.0927, 6 peaks, 5 at prime powers, 1 elsewhere; above 2% of variance (0.0435): 5 + 1; stored in Exp. 8: None
+staircase_minus_smooth N=   100: floor 0.0844, 5 peaks, 5 at prime powers, 0 elsewhere; above 2% of variance (0.0435): 5 + 0; stored in Exp. 8: None
+samples   N=   100: floor 0.1977, 1 peaks, 1 at prime powers, 0 elsewhere; above 2% of variance (0.0435): 1 + 0; stored in Exp. 8: None
+staircase N=  1000: floor 0.0030, 42 peaks, 41 at prime powers, 1 elsewhere; above 2% of variance (0.0518): 14 + 0; stored in Exp. 8: [42, 41, 1]
+staircase_minus_smooth N=  1000: floor 0.0030, 41 peaks, 41 at prime powers, 0 elsewhere; above 2% of variance (0.0518): 14 + 0; stored in Exp. 8: None
+samples   N=  1000: floor 0.0384, 42 peaks, 8 at prime powers, 34 elsewhere; above 2% of variance (0.0518): 7 + 9; stored in Exp. 8: [42, 8, 34]
+staircase N= 10000: floor 0.0030, 47 peaks, 47 at prime powers, 0 elsewhere; above 2% of variance (0.0578): 11 + 0; stored in Exp. 8: [47, 47, 0]
+staircase_minus_smooth N= 10000: floor 0.0030, 47 peaks, 47 at prime powers, 0 elsewhere; above 2% of variance (0.0578): 11 + 0; stored in Exp. 8: None
+samples   N= 10000: floor 0.0060, 317 peaks, 42 at prime powers, 275 elsewhere; above 2% of variance (0.0578): 9 + 0; stored in Exp. 8: [317, 42, 275]
+staircase N=100000: 47 peaks, 47 at prime powers, 0 elsewhere (stored peaks, recounted)
+samples   N=100000: 655 peaks, 44 at prime powers, 611 elsewhere (stored peaks, recounted)

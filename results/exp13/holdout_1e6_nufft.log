@@ -1,0 +1,14 @@
+X_max = 1000000: 1000 zeros, heights 600269.7 to 600816.9, shapes: ['a=1', 'a=0.5', 'a=0.375', 'a=0.25', 'a=0.125', 'monotone_zero', 'monotone_jump', 'free', 'jump_K20', 'power']
+  78734 prime powers, 60583 grid points, 4.77e+09 sines
+  non-uniform FFT against the direct sum at 120 random grid points: largest difference 2.32e-10 (sums are of size 1.02)
+  a=1            rms error 0.02764  zeros used 1000
+  a=0.5          rms error 0.02715  zeros used 1000
+  a=0.375        rms error 0.02527  zeros used 1000
+  a=0.25         rms error 0.02421  zeros used 1000
+  a=0.125        rms error 0.02862  zeros used 1000
+  monotone_zero  rms error 0.01838  zeros used 1000
+  monotone_jump  rms error 0.01735  zeros used 1000
+  free           rms error 0.01735  zeros used 1000
+  jump_K20       rms error 0.01735  zeros used 1000
+  power          rms error 0.01736  zeros used 1000
+  3 s

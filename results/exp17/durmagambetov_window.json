@@ -1,0 +1,160 @@
+{
+ "cutoff": 13.46373803500169,
+ "cutoff_definition": "exp(2.6), rounded to 45 digits",
+ "rows": [
+  {
+   "N": 120,
+   "lambda_min": "9.73096345065e-62",
+   "proved_lowest_even": true,
+   "lowest_odd": "8.8772659e-58",
+   "primes": {
+    "2": {
+     "s_p": "0.061233136",
+     "threshold_relative": "1.58917e-60",
+     "threshold_in_units_of_the_weight_of_n=p": "7.78897e-61",
+     "signs": {
+      "0.98 x predicted": [
+       0,
+       0
+      ],
+      "1.02 x predicted": [
+       1,
+       0
+      ],
+      "0.5 x predicted": [
+       0,
+       0
+      ],
+      "2 x predicted": [
+       1,
+       0
+      ]
+     }
+    },
+    "3": {
+     "s_p": "0.00057338621",
+     "threshold_relative": "1.69710e-58",
+     "threshold_in_units_of_the_weight_of_n=p": "1.07645e-58",
+     "signs": {
+      "0.98 x predicted": [
+       0,
+       0
+      ],
+      "1.02 x predicted": [
+       1,
+       0
+      ],
+      "0.5 x predicted": [
+       0,
+       0
+      ],
+      "2 x predicted": [
+       1,
+       0
+      ]
+     }
+    },
+    "13": {
+     "s_p": "4.6048813e-51",
+     "threshold_relative": "2.11318e-11",
+     "threshold_in_units_of_the_weight_of_n=p": "1.50330e-11",
+     "signs": {
+      "0.98 x predicted": [
+       1,
+       0
+      ],
+      "1.02 x predicted": [
+       1,
+       0
+      ],
+      "0.5 x predicted": [
+       0,
+       0
+      ],
+      "2 x predicted": [
+       1,
+       0
+      ]
+     }
+    }
+   }
+  },
+  {
+   "N": 240,
+   "lambda_min": "8.01613856952e-62",
+   "proved_lowest_even": true,
+   "lowest_odd": "7.4445167e-58",
+   "primes": {
+    "2": {
+     "s_p": "0.061243397",
+     "threshold_relative": "1.30890e-60",
+     "threshold_in_units_of_the_weight_of_n=p": "6.41529e-61",
+     "signs": {
+      "0.98 x predicted": [
+       0,
+       0
+      ],
+      "1.02 x predicted": [
+       1,
+       0
+      ],
+      "0.5 x predicted": [
+       0,
+       0
+      ],
+      "2 x predicted": [
+       1,
+       0
+      ]
+     }
+    },
+    "3": {
+     "s_p": "0.00057374487",
+     "threshold_relative": "1.39716e-58",
+     "threshold_in_units_of_the_weight_of_n=p": "8.86197e-59",
+     "signs": {
+      "0.98 x predicted": [
+       0,
+       0
+      ],
+      "1.02 x predicted": [
+       1,
+       0
+      ],
+      "0.5 x predicted": [
+       0,
+       0
+      ],
+      "2 x predicted": [
+       1,
+       0
+      ]
+     }
+    },
+    "13": {
+     "s_p": "4.8683780e-51",
+     "threshold_relative": "1.64657e-11",
+     "threshold_in_units_of_the_weight_of_n=p": "1.17135e-11",
+     "signs": {
+      "0.98 x predicted": [
+       1,
+       0
+      ],
+      "1.02 x predicted": [
+       1,
+       0
+      ],
+      "0.5 x predicted": [
+       0,
+       0
+      ],
+      "2 x predicted": [
+       1,
+       0
+      ]
+     }
+    }
+   }
+  }
+ ]
+}

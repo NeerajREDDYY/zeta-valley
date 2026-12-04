@@ -1,0 +1,15 @@
+staircase_first_1000: resolution 4.47e-03, 42 peaks, 41 at prime powers, 1 elsewhere; expected above floor 47, of which found 41; max freq error 1.44e-04; amplitude/theory median 1.000
+   strongest: 2:0.2250/0.2251  3:0.1838/0.1838  5:0.1423/0.1424  7:0.1203/0.1203  11:0.0959/0.0960  13:0.0883/0.0883  4:0.0796/0.0796  17:0.0772/0.0772  19:0.0730/0.0730  23:0.0664/0.0664  29:0.0591/0.0591  31:0.0572/0.0572
+staircase_first_10000: resolution 6.37e-04, 47 peaks, 47 at prime powers, 0 elsewhere; expected above floor 47, of which found 47; max freq error 6.82e-07; amplitude/theory median 1.000
+   strongest: 2:0.2250/0.2251  3:0.1837/0.1838  5:0.1423/0.1424  7:0.1203/0.1203  11:0.0960/0.0960  13:0.0883/0.0883  4:0.0796/0.0796  17:0.0772/0.0772  19:0.0730/0.0730  23:0.0664/0.0664  29:0.0591/0.0591  31:0.0572/0.0572
+staircase_first_100000: resolution 8.39e-05, 47 peaks, 47 at prime powers, 0 elsewhere; expected above floor 47, of which found 47; max freq error 6.94e-08; amplitude/theory median 1.000
+   strongest: 2:0.2251/0.2251  3:0.1838/0.1838  5:0.1424/0.1424  7:0.1203/0.1203  11:0.0960/0.0960  13:0.0883/0.0883  4:0.0796/0.0796  17:0.0772/0.0772  19:0.0730/0.0730  23:0.0664/0.0664  29:0.0591/0.0591  31:0.0572/0.0572
+at_zeros_first_1000: resolution 4.47e-03, 42 peaks, 8 at prime powers, 34 elsewhere; expected above floor 21, of which found 8; max freq error 1.93e-04; amplitude/theory median 0.981
+   strongest: 2:0.2451/0.2251  3:0.2040/0.1838  5:0.1474/0.1424  7:0.1114/0.1203  4:0.0893/0.0796  11:0.0698/0.0960  [3.5554:0.0574]  13:0.0566/0.0883  [3.0910:0.0563]  [3.0445:0.0558]  [3.4966:0.0555]  [3.6637:0.0550]
+at_zeros_first_10000: resolution 6.37e-04, 317 peaks, 42 at prime powers, 275 elsewhere; expected above floor 46, of which found 41; max freq error 8.56e-05; amplitude/theory median 0.596
+   strongest: 2:0.2374/0.2251  3:0.2004/0.1838  5:0.1566/0.1424  7:0.1295/0.1203  11:0.0961/0.0960  4:0.0915/0.0796  13:0.0850/0.0883  17:0.0686/0.0772  19:0.0626/0.0730  9:0.0540/0.0531  23:0.0529/0.0664  29:0.0425/0.0591
+at_zeros_first_100000: resolution 8.39e-05, 655 peaks, 44 at prime powers, 611 elsewhere; expected above floor 47, of which found 44; max freq error 1.09e-06; amplitude/theory median 0.809
+   strongest: 2:0.2327/0.2251  3:0.1955/0.1838  5:0.1554/0.1424  7:0.1319/0.1203  11:0.1038/0.0960  13:0.0943/0.0883  4:0.0885/0.0796  17:0.0804/0.0772  19:0.0750/0.0730  23:0.0661/0.0664  9:0.0590/0.0531  29:0.0565/0.0591
+gue seed 1: 29 peaks above the floor; largest amplitude 0.0663; median 0.00559
+gue seed 2: 33 peaks above the floor; largest amplitude 0.0866; median 0.00556
+gue seed 3: 36 peaks above the floor; largest amplitude 0.0718; median 0.00541

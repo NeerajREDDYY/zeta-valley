@@ -1,0 +1,370 @@
+zeros_500: 24355 grid points, rms shift raw 0.387, slow 0.000, fast 0.387
+  plain law in 0 s
+  uniform law and second order in 0 s
+  x    2.0-  10.0 blur 0.00: rms W  11.994 R  1.973 ( 16.4%) mean R +0.207 (formula +0.201) | first order share plain 0.973 uniform 0.971 with 2nd 0.978 | R explained: corr 0.459 share 0.196 rms after 1.768
+  x    2.0-  10.0 blur 0.05: rms W   5.040 R  1.027 ( 20.4%) mean R +0.212 (formula +0.198) | first order share plain 0.958 uniform 0.958 with 2nd 0.978 | R explained: corr 0.675 share 0.476 rms after 0.743
+  x    2.0-  10.0 blur 0.20: rms W   0.569 R  0.351 ( 61.7%) mean R +0.189 (formula +0.173) | first order share plain 0.619 uniform 0.632 with 2nd 0.904 | R explained: corr 0.806 share 0.749 rms after 0.176
+  x   10.0-  30.0 blur 0.00: rms W  10.621 R  3.155 ( 29.7%) mean R +0.012 (formula +0.016) | first order share plain 0.912 uniform 0.908 with 2nd 0.941 | R explained: corr 0.585 share 0.330 rms after 2.583
+  x   10.0-  30.0 blur 0.05: rms W   4.952 R  1.745 ( 35.2%) mean R +0.011 (formula +0.016) | first order share plain 0.876 uniform 0.872 with 2nd 0.938 | R explained: corr 0.710 share 0.498 rms after 1.237
+  x   10.0-  30.0 blur 0.20: rms W   0.424 R  0.372 ( 87.8%) mean R +0.020 (formula +0.022) | first order share plain 0.230 uniform 0.236 with 2nd 0.699 | R explained: corr 0.780 share 0.609 rms after 0.233
+  x    3.9-  19.3 blur 0.00: rms W  11.886 R  2.598 ( 21.9%) mean R +0.093 (formula +0.091) | first order share plain 0.952 uniform 0.949 with 2nd 0.965 | R explained: corr 0.541 share 0.276 rms after 2.211
+  x    3.9-  19.3 blur 0.05: rms W   5.012 R  1.334 ( 26.6%) mean R +0.097 (formula +0.092) | first order share plain 0.929 uniform 0.927 with 2nd 0.964 | R explained: corr 0.705 share 0.494 rms after 0.949
+  x    3.9-  19.3 blur 0.20: rms W   0.472 R  0.353 ( 74.8%) mean R +0.108 (formula +0.099) | first order share plain 0.441 uniform 0.449 with 2nd 0.815 | R explained: corr 0.797 share 0.669 rms after 0.203
+  profile (blur 0): 0.02:0.12  0.10:0.15  0.19:0.20  0.27:0.23  0.35:0.26  0.43:0.24  0.52:0.35  0.60:0.34  0.68:0.37  0.77:0.48
+zeros_500: done in 1 s
+zeros_1000: 44365 grid points, rms shift raw 0.359, slow 0.000, fast 0.359
+  plain law in 0 s
+  uniform law and second order in 0 s
+  x    2.0-  10.0 blur 0.00: rms W  15.536 R  2.031 ( 13.1%) mean R +0.235 (formula +0.230) | first order share plain 0.983 uniform 0.982 with 2nd 0.988 | R explained: corr 0.521 share 0.272 rms after 1.733
+  x    2.0-  10.0 blur 0.05: rms W   5.028 R  1.021 ( 20.3%) mean R +0.238 (formula +0.226) | first order share plain 0.959 uniform 0.958 with 2nd 0.979 | R explained: corr 0.686 share 0.497 rms after 0.724
+  x    2.0-  10.0 blur 0.20: rms W   0.566 R  0.364 ( 64.3%) mean R +0.216 (formula +0.201) | first order share plain 0.587 uniform 0.601 with 2nd 0.905 | R explained: corr 0.805 share 0.771 rms after 0.174
+  x   10.0-  30.0 blur 0.00: rms W  14.739 R  3.865 ( 26.2%) mean R +0.065 (formula +0.069) | first order share plain 0.931 uniform 0.928 with 2nd 0.956 | R explained: corr 0.606 share 0.361 rms after 3.090
+  x   10.0-  30.0 blur 0.05: rms W   5.002 R  1.722 ( 34.4%) mean R +0.064 (formula +0.068) | first order share plain 0.881 uniform 0.878 with 2nd 0.942 | R explained: corr 0.721 share 0.514 rms after 1.200
+  x   10.0-  30.0 blur 0.20: rms W   0.416 R  0.370 ( 88.9%) mean R +0.074 (formula +0.074) | first order share plain 0.209 uniform 0.215 with 2nd 0.702 | R explained: corr 0.779 share 0.623 rms after 0.227
+  x   20.0-  40.0 blur 0.00: rms W  13.748 R  4.495 ( 32.7%) mean R +0.032 (formula +0.029) | first order share plain 0.893 uniform 0.888 with 2nd 0.930 | R explained: corr 0.598 share 0.345 rms after 3.640
+  x   20.0-  40.0 blur 0.05: rms W   4.894 R  1.943 ( 39.7%) mean R +0.031 (formula +0.029) | first order share plain 0.842 uniform 0.839 with 2nd 0.926 | R explained: corr 0.736 share 0.532 rms after 1.329
+  x   20.0-  40.0 blur 0.20: rms W   0.442 R  0.417 ( 94.3%) mean R +0.025 (formula +0.024) | first order share plain 0.110 uniform 0.117 with 2nd 0.606 | R explained: corr 0.753 share 0.558 rms after 0.278
+  x    5.8-  28.8 blur 0.00: rms W  14.895 R  3.618 ( 24.3%) mean R +0.121 (formula +0.102) | first order share plain 0.941 uniform 0.938 with 2nd 0.963 | R explained: corr 0.616 share 0.374 rms after 2.861
+  x    5.8-  28.8 blur 0.05: rms W   5.006 R  1.644 ( 32.8%) mean R +0.116 (formula +0.100) | first order share plain 0.892 uniform 0.889 with 2nd 0.950 | R explained: corr 0.736 share 0.539 rms after 1.116
+  x    5.8-  28.8 blur 0.20: rms W   0.432 R  0.370 ( 85.6%) mean R +0.111 (formula +0.099) | first order share plain 0.268 uniform 0.276 with 2nd 0.737 | R explained: corr 0.779 share 0.641 rms after 0.222
+  profile (blur 0): 0.02:0.09  0.10:0.16  0.19:0.22  0.27:0.23  0.35:0.29  0.43:0.32  0.52:0.33  0.60:0.37  0.68:0.38  0.77:0.48
+zeros_1000: done in 2 s
+zeros_2000: 91777 grid points, rms shift raw 0.333, slow 0.000, fast 0.333
+  plain law in 0 s
+  uniform law and second order in 2 s
+  x    2.0-  10.0 blur 0.00: rms W  19.487 R  2.124 ( 10.9%) mean R +0.253 (formula +0.257) | first order share plain 0.988 uniform 0.987 with 2nd 0.991 | R explained: corr 0.524 share 0.274 rms after 1.810
+  x    2.0-  10.0 blur 0.05: rms W   5.023 R  1.019 ( 20.3%) mean R +0.258 (formula +0.252) | first order share plain 0.959 uniform 0.958 with 2nd 0.980 | R explained: corr 0.693 share 0.511 rms after 0.713
+  x    2.0-  10.0 blur 0.20: rms W   0.563 R  0.374 ( 66.3%) mean R +0.236 (formula +0.227) | first order share plain 0.560 uniform 0.575 with 2nd 0.906 | R explained: corr 0.804 share 0.787 rms after 0.172
+  x   10.0-  30.0 blur 0.00: rms W  19.448 R  4.270 ( 22.0%) mean R +0.097 (formula +0.106) | first order share plain 0.952 uniform 0.949 with 2nd 0.970 | R explained: corr 0.611 share 0.368 rms after 3.394
+  x   10.0-  30.0 blur 0.05: rms W   5.004 R  1.721 ( 34.4%) mean R +0.094 (formula +0.103) | first order share plain 0.882 uniform 0.878 with 2nd 0.943 | R explained: corr 0.724 share 0.520 rms after 1.193
+  x   10.0-  30.0 blur 0.20: rms W   0.416 R  0.377 ( 90.7%) mean R +0.104 (formula +0.109) | first order share plain 0.178 uniform 0.184 with 2nd 0.698 | R explained: corr 0.776 share 0.632 rms after 0.229
+  x   30.0-  60.0 blur 0.00: rms W  18.091 R  6.397 ( 35.4%) mean R +0.010 (formula +0.011) | first order share plain 0.875 uniform 0.870 with 2nd 0.925 | R explained: corr 0.635 share 0.398 rms after 4.965
+  x   30.0-  60.0 blur 0.05: rms W   4.748 R  2.324 ( 49.0%) mean R +0.020 (formula +0.019) | first order share plain 0.760 uniform 0.757 with 2nd 0.883 | R explained: corr 0.719 share 0.513 rms after 1.622
+  x   30.0-  60.0 blur 0.20: rms W   0.547 R  0.536 ( 98.1%) mean R +0.028 (formula +0.024) | first order share plain 0.037 uniform 0.041 with 2nd 0.383 | R explained: corr 0.631 share 0.359 rms after 0.429
+  x   20.0-  40.0 blur 0.00: rms W  19.095 R  5.381 ( 28.2%) mean R +0.070 (formula +0.074) | first order share plain 0.921 uniform 0.917 with 2nd 0.953 | R explained: corr 0.646 share 0.414 rms after 4.119
+  x   20.0-  40.0 blur 0.05: rms W   4.900 R  1.929 ( 39.4%) mean R +0.075 (formula +0.076) | first order share plain 0.845 uniform 0.841 with 2nd 0.929 | R explained: corr 0.742 share 0.541 rms after 1.308
+  x   20.0-  40.0 blur 0.20: rms W   0.441 R  0.421 ( 95.4%) mean R +0.069 (formula +0.071) | first order share plain 0.090 uniform 0.096 with 2nd 0.606 | R explained: corr 0.753 share 0.567 rms after 0.277
+  x    8.6-  42.9 blur 0.00: rms W  19.248 R  4.906 ( 25.5%) mean R +0.111 (formula +0.100) | first order share plain 0.935 uniform 0.932 with 2nd 0.961 | R explained: corr 0.637 share 0.402 rms after 3.795
+  x    8.6-  42.9 blur 0.05: rms W   4.902 R  1.808 ( 36.9%) mean R +0.112 (formula +0.099) | first order share plain 0.864 uniform 0.860 with 2nd 0.937 | R explained: corr 0.737 share 0.534 rms after 1.234
+  x    8.6-  42.9 blur 0.20: rms W   0.428 R  0.402 ( 93.9%) mean R +0.107 (formula +0.096) | first order share plain 0.118 uniform 0.124 with 2nd 0.620 | R explained: corr 0.734 share 0.569 rms after 0.264
+  profile (blur 0): 0.02:0.10  0.10:0.17  0.19:0.21  0.27:0.26  0.35:0.30  0.43:0.33  0.52:0.36  0.60:0.43  0.68:0.43  0.77:0.46
+zeros_2000: done in 7 s
+zeros_5000: 236329 grid points, rms shift raw 0.303, slow 0.000, fast 0.303
+  plain law in 3 s
+  uniform law and second order in 10 s
+  x    2.0-  10.0 blur 0.00: rms W  27.181 R  2.210 (  8.1%) mean R +0.278 (formula +0.288) | first order share plain 0.993 uniform 0.993 with 2nd 0.995 | R explained: corr 0.517 share 0.261 rms after 1.900
+  x    2.0-  10.0 blur 0.05: rms W   5.021 R  1.025 ( 20.4%) mean R +0.282 (formula +0.285) | first order share plain 0.958 uniform 0.958 with 2nd 0.980 | R explained: corr 0.695 share 0.520 rms after 0.710
+  x    2.0-  10.0 blur 0.20: rms W   0.563 R  0.390 ( 69.3%) mean R +0.261 (formula +0.260) | first order share plain 0.519 uniform 0.534 with 2nd 0.905 | R explained: corr 0.801 share 0.802 rms after 0.174
+  x   10.0-  30.0 blur 0.00: rms W  27.714 R  4.831 ( 17.4%) mean R +0.129 (formula +0.146) | first order share plain 0.970 uniform 0.968 with 2nd 0.980 | R explained: corr 0.602 share 0.358 rms after 3.872
+  x   10.0-  30.0 blur 0.05: rms W   5.005 R  1.721 ( 34.4%) mean R +0.124 (formula +0.141) | first order share plain 0.882 uniform 0.878 with 2nd 0.944 | R explained: corr 0.726 share 0.524 rms after 1.188
+  x   10.0-  30.0 blur 0.20: rms W   0.416 R  0.387 ( 92.9%) mean R +0.134 (formula +0.146) | first order share plain 0.137 uniform 0.142 with 2nd 0.697 | R explained: corr 0.776 share 0.649 rms after 0.229
+  x   30.0-  60.0 blur 0.00: rms W  27.511 R  7.835 ( 28.5%) mean R +0.058 (formula +0.064) | first order share plain 0.919 uniform 0.916 with 2nd 0.953 | R explained: corr 0.651 share 0.421 rms after 5.964
+  x   30.0-  60.0 blur 0.05: rms W   4.749 R  2.312 ( 48.7%) mean R +0.072 (formula +0.076) | first order share plain 0.763 uniform 0.759 with 2nd 0.886 | R explained: corr 0.723 share 0.519 rms after 1.604
+  x   30.0-  60.0 blur 0.20: rms W   0.547 R  0.541 ( 99.1%) mean R +0.079 (formula +0.081) | first order share plain 0.019 uniform 0.022 with 2nd 0.383 | R explained: corr 0.632 share 0.371 rms after 0.429
+  x   20.0-  40.0 blur 0.00: rms W  28.018 R  6.292 ( 22.5%) mean R +0.107 (formula +0.118) | first order share plain 0.950 uniform 0.947 with 2nd 0.971 | R explained: corr 0.650 share 0.420 rms after 4.790
+  x   20.0-  40.0 blur 0.05: rms W   4.902 R  1.927 ( 39.3%) mean R +0.113 (formula +0.119) | first order share plain 0.846 uniform 0.842 with 2nd 0.930 | R explained: corr 0.744 share 0.544 rms after 1.300
+  x   20.0-  40.0 blur 0.20: rms W   0.442 R  0.429 ( 97.2%) mean R +0.107 (formula +0.114) | first order share plain 0.056 uniform 0.062 with 2nd 0.606 | R explained: corr 0.753 share 0.582 rms after 0.277
+  x   14.5-  72.3 blur 0.00: rms W  27.432 R  7.604 ( 27.7%) mean R +0.100 (formula +0.100) | first order share plain 0.923 uniform 0.920 with 2nd 0.954 | R explained: corr 0.639 share 0.404 rms after 5.868
+  x   14.5-  72.3 blur 0.05: rms W   4.729 R  2.218 ( 46.9%) mean R +0.096 (formula +0.096) | first order share plain 0.780 uniform 0.777 with 2nd 0.897 | R explained: corr 0.731 share 0.531 rms after 1.519
+  x   14.5-  72.3 blur 0.20: rms W   0.495 R  0.489 ( 98.7%) mean R +0.094 (formula +0.091) | first order share plain 0.026 uniform 0.030 with 2nd 0.434 | R explained: corr 0.648 share 0.419 rms after 0.372
+  profile (blur 0): 0.02:0.10  0.10:0.18  0.19:0.23  0.27:0.28  0.35:0.33  0.43:0.36  0.52:0.39  0.60:0.41  0.68:0.44  0.77:0.49
+zeros_5000: done in 35 s
+zeros_10000: 440147 grid points, rms shift raw 0.284, slow 0.000, fast 0.284
+  plain law in 11 s
+  uniform law and second order in 40 s
+  x    2.0-  10.0 blur 0.00: rms W  34.674 R  2.307 (  6.7%) mean R +0.295 (formula +0.311) | first order share plain 0.996 uniform 0.995 with 2nd 0.997 | R explained: corr 0.507 share 0.248 rms after 2.000
+  x    2.0-  10.0 blur 0.05: rms W   5.019 R  1.028 ( 20.5%) mean R +0.298 (formula +0.309) | first order share plain 0.958 uniform 0.957 with 2nd 0.980 | R explained: corr 0.695 share 0.524 rms after 0.709
+  x    2.0-  10.0 blur 0.20: rms W   0.563 R  0.401 ( 71.3%) mean R +0.277 (formula +0.283) | first order share plain 0.492 uniform 0.507 with 2nd 0.903 | R explained: corr 0.797 share 0.809 rms after 0.176
+  x   10.0-  30.0 blur 0.00: rms W  36.109 R  5.156 ( 14.3%) mean R +0.150 (formula +0.172) | first order share plain 0.980 uniform 0.978 with 2nd 0.987 | R explained: corr 0.596 share 0.351 rms after 4.155
+  x   10.0-  30.0 blur 0.05: rms W   5.004 R  1.720 ( 34.4%) mean R +0.144 (formula +0.166) | first order share plain 0.882 uniform 0.879 with 2nd 0.944 | R explained: corr 0.727 share 0.526 rms after 1.184
+  x   10.0-  30.0 blur 0.20: rms W   0.416 R  0.394 ( 94.7%) mean R +0.154 (formula +0.171) | first order share plain 0.104 uniform 0.111 with 2nd 0.697 | R explained: corr 0.777 share 0.661 rms after 0.229
+  x   30.0-  60.0 blur 0.00: rms W  35.974 R  8.618 ( 24.0%) mean R +0.081 (formula +0.093) | first order share plain 0.943 uniform 0.940 with 2nd 0.967 | R explained: corr 0.648 share 0.417 rms after 6.580
+  x   30.0-  60.0 blur 0.05: rms W   4.749 R  2.312 ( 48.7%) mean R +0.096 (formula +0.106) | first order share plain 0.763 uniform 0.759 with 2nd 0.886 | R explained: corr 0.724 share 0.521 rms after 1.601
+  x   30.0-  60.0 blur 0.20: rms W   0.548 R  0.547 ( 99.8%) mean R +0.103 (formula +0.111) | first order share plain 0.004 uniform 0.008 with 2nd 0.382 | R explained: corr 0.631 share 0.379 rms after 0.431
+  x   20.0-  40.0 blur 0.00: rms W  36.155 R  6.709 ( 18.6%) mean R +0.129 (formula +0.146) | first order share plain 0.966 uniform 0.964 with 2nd 0.980 | R explained: corr 0.640 share 0.407 rms after 5.168
+  x   20.0-  40.0 blur 0.05: rms W   4.901 R  1.925 ( 39.3%) mean R +0.133 (formula +0.145) | first order share plain 0.846 uniform 0.842 with 2nd 0.930 | R explained: corr 0.745 share 0.547 rms after 1.296
+  x   20.0-  40.0 blur 0.20: rms W   0.441 R  0.434 ( 98.4%) mean R +0.127 (formula +0.141) | first order share plain 0.031 uniform 0.038 with 2nd 0.603 | R explained: corr 0.751 share 0.591 rms after 0.278
+  x   21.3- 106.7 blur 0.00: rms W  35.714 R 10.241 ( 28.7%) mean R +0.077 (formula +0.081) | first order share plain 0.918 uniform 0.915 with 2nd 0.953 | R explained: corr 0.660 share 0.432 rms after 7.718
+  x   21.3- 106.7 blur 0.05: rms W   4.353 R  2.266 ( 52.0%) mean R +0.080 (formula +0.084) | first order share plain 0.729 uniform 0.726 with 2nd 0.879 | R explained: corr 0.748 share 0.553 rms after 1.515
+  x   21.3- 106.7 blur 0.20: rms W   0.513 R  0.510 ( 99.5%) mean R +0.083 (formula +0.085) | first order share plain 0.011 uniform 0.015 with 2nd 0.439 | R explained: corr 0.695 share 0.432 rms after 0.385
+  profile (blur 0): 0.02:0.11  0.10:0.19  0.19:0.25  0.27:0.30  0.35:0.34  0.43:0.37  0.52:0.41  0.60:0.44  0.68:0.47  0.77:0.49
+zeros_10000: done in 100 s
+zeros_20000: 853806 grid points, rms shift raw 0.266, slow 0.000, fast 0.266
+  plain law in 43 s
+  uniform law and second order in 178 s
+  x    2.0-  10.0 blur 0.00: rms W  45.115 R  2.381 (  5.3%) mean R +0.313 (formula +0.334) | first order share plain 0.997 uniform 0.997 with 2nd 0.998 | R explained: corr 0.463 share 0.174 rms after 2.164
+  x    2.0-  10.0 blur 0.05: rms W   5.017 R  1.031 ( 20.6%) mean R +0.314 (formula +0.332) | first order share plain 0.958 uniform 0.957 with 2nd 0.980 | R explained: corr 0.695 share 0.529 rms after 0.708
+  x    2.0-  10.0 blur 0.20: rms W   0.563 R  0.413 ( 73.4%) mean R +0.294 (formula +0.306) | first order share plain 0.462 uniform 0.478 with 2nd 0.901 | R explained: corr 0.794 share 0.815 rms after 0.178
+  x   10.0-  30.0 blur 0.00: rms W  46.610 R  5.426 ( 11.6%) mean R +0.166 (formula +0.196) | first order share plain 0.986 uniform 0.986 with 2nd 0.991 | R explained: corr 0.588 share 0.340 rms after 4.408
+  x   10.0-  30.0 blur 0.05: rms W   5.004 R  1.719 ( 34.4%) mean R +0.161 (formula +0.190) | first order share plain 0.882 uniform 0.879 with 2nd 0.944 | R explained: corr 0.727 share 0.527 rms after 1.183
+  x   10.0-  30.0 blur 0.20: rms W   0.417 R  0.401 ( 96.3%) mean R +0.170 (formula +0.195) | first order share plain 0.073 uniform 0.080 with 2nd 0.696 | R explained: corr 0.778 share 0.672 rms after 0.230
+  x   30.0-  60.0 blur 0.00: rms W  47.019 R  9.361 ( 19.9%) mean R +0.101 (formula +0.119) | first order share plain 0.960 uniform 0.959 with 2nd 0.977 | R explained: corr 0.645 share 0.414 rms after 7.168
+  x   30.0-  60.0 blur 0.05: rms W   4.748 R  2.313 ( 48.7%) mean R +0.115 (formula +0.132) | first order share plain 0.763 uniform 0.759 with 2nd 0.886 | R explained: corr 0.724 share 0.521 rms after 1.600
+  x   30.0-  60.0 blur 0.20: rms W   0.548 R  0.551 (100.5%) mean R +0.123 (formula +0.138) | first order share plain -0.011 uniform -0.007 with 2nd 0.381 | R explained: corr 0.631 share 0.388 rms after 0.431
+  x   20.0-  40.0 blur 0.00: rms W  46.819 R  7.172 ( 15.3%) mean R +0.147 (formula +0.170) | first order share plain 0.977 uniform 0.975 with 2nd 0.986 | R explained: corr 0.634 share 0.399 rms after 5.559
+  x   20.0-  40.0 blur 0.05: rms W   4.901 R  1.925 ( 39.3%) mean R +0.151 (formula +0.170) | first order share plain 0.846 uniform 0.842 with 2nd 0.930 | R explained: corr 0.745 share 0.547 rms after 1.295
+  x   20.0-  40.0 blur 0.20: rms W   0.441 R  0.440 ( 99.7%) mean R +0.145 (formula +0.165) | first order share plain 0.006 uniform 0.013 with 2nd 0.603 | R explained: corr 0.752 share 0.601 rms after 0.278
+  x   31.4- 157.1 blur 0.00: rms W  46.840 R 14.126 ( 30.2%) mean R +0.076 (formula +0.083) | first order share plain 0.909 uniform 0.906 with 2nd 0.948 | R explained: corr 0.660 share 0.432 rms after 10.642
+  x   31.4- 157.1 blur 0.05: rms W   4.015 R  2.574 ( 64.1%) mean R +0.080 (formula +0.084) | first order share plain 0.589 uniform 0.586 with 2nd 0.802 | R explained: corr 0.722 share 0.519 rms after 1.785
+  x   31.4- 157.1 blur 0.20: rms W   0.615 R  0.614 ( 99.9%) mean R +0.078 (formula +0.082) | first order share plain 0.002 uniform 0.004 with 2nd 0.330 | R explained: corr 0.640 share 0.329 rms after 0.503
+  profile (blur 0): 0.02:0.11  0.10:0.20  0.19:0.26  0.27:0.30  0.35:0.35  0.43:0.39  0.52:0.41  0.60:0.44  0.68:0.48  0.77:0.49
+zeros_20000: done in 382 s
+transplant_500: 24384 grid points, rms shift raw 0.504, slow 0.000, fast 0.504
+  plain law in 0 s
+  uniform law and second order in 0 s
+  x    2.0-  10.0 blur 0.00: rms W  14.017 R  4.272 ( 30.5%) mean R -0.047 (formula +0.303) | first order share plain 0.907 uniform 0.902 with 2nd 0.920 | R explained: corr 0.405 share 0.137 rms after 3.968
+  x    2.0-  10.0 blur 0.05: rms W   6.502 R  3.038 ( 46.7%) mean R -0.068 (formula +0.284) | first order share plain 0.782 uniform 0.771 with 2nd 0.800 | R explained: corr 0.350 share 0.083 rms after 2.910
+  x    2.0-  10.0 blur 0.20: rms W   2.788 R  1.689 ( 60.6%) mean R -0.111 (formula +0.243) | first order share plain 0.633 uniform 0.576 with 2nd 0.619 | R explained: corr 0.155 share -0.037 rms after 1.720
+  x   10.0-  30.0 blur 0.00: rms W  12.473 R  5.800 ( 46.5%) mean R -0.001 (formula +0.002) | first order share plain 0.784 uniform 0.780 with 2nd 0.873 | R explained: corr 0.646 share 0.415 rms after 4.438
+  x   10.0-  30.0 blur 0.05: rms W   6.725 R  3.433 ( 51.0%) mean R -0.001 (formula +0.007) | first order share plain 0.739 uniform 0.742 with 2nd 0.860 | R explained: corr 0.683 share 0.463 rms after 2.516
+  x   10.0-  30.0 blur 0.20: rms W   1.702 R  1.231 ( 72.4%) mean R -0.001 (formula +0.018) | first order share plain 0.477 uniform 0.485 with 2nd 0.792 | R explained: corr 0.786 share 0.602 rms after 0.777
+  x    3.9-  19.3 blur 0.00: rms W  13.247 R  5.076 ( 38.3%) mean R -0.181 (formula +0.101) | first order share plain 0.853 uniform 0.847 with 2nd 0.904 | R explained: corr 0.591 share 0.349 rms after 4.094
+  x    3.9-  19.3 blur 0.05: rms W   6.475 R  3.230 ( 49.9%) mean R -0.189 (formula +0.095) | first order share plain 0.751 uniform 0.744 with 2nd 0.840 | R explained: corr 0.596 share 0.357 rms after 2.590
+  x    3.9-  19.3 blur 0.20: rms W   2.122 R  1.331 ( 62.7%) mean R -0.192 (formula +0.089) | first order share plain 0.606 uniform 0.578 with 2nd 0.700 | R explained: corr 0.479 share 0.239 rms after 1.161
+  profile (blur 0): 0.02:0.20  0.10:0.32  0.19:0.32  0.27:0.38  0.35:0.47  0.43:0.43  0.52:0.45  0.60:0.49  0.68:0.62  0.77:0.78
+transplant_500: done in 1 s
+transplant_2000: 91793 grid points, rms shift raw 0.400, slow 0.000, fast 0.400
+  plain law in 0 s
+  uniform law and second order in 2 s
+  x    2.0-  10.0 blur 0.00: rms W  21.588 R  4.658 ( 21.6%) mean R -0.107 (formula +0.367) | first order share plain 0.953 uniform 0.951 with 2nd 0.956 | R explained: corr 0.329 share 0.044 rms after 4.553
+  x    2.0-  10.0 blur 0.05: rms W   6.502 R  3.032 ( 46.6%) mean R -0.131 (formula +0.347) | first order share plain 0.782 uniform 0.772 with 2nd 0.781 | R explained: corr 0.279 share -0.008 rms after 3.044
+  x    2.0-  10.0 blur 0.20: rms W   2.787 R  1.694 ( 60.8%) mean R -0.174 (formula +0.312) | first order share plain 0.631 uniform 0.575 with 2nd 0.590 | R explained: corr 0.092 share -0.110 rms after 1.785
+  x   10.0-  30.0 blur 0.00: rms W  21.032 R  7.150 ( 34.0%) mean R -0.177 (formula +0.117) | first order share plain 0.884 uniform 0.882 with 2nd 0.921 | R explained: corr 0.562 share 0.312 rms after 5.930
+  x   10.0-  30.0 blur 0.05: rms W   6.755 R  3.391 ( 50.2%) mean R -0.179 (formula +0.121) | first order share plain 0.748 uniform 0.751 with 2nd 0.835 | R explained: corr 0.589 share 0.347 rms after 2.741
+  x   10.0-  30.0 blur 0.20: rms W   1.694 R  1.237 ( 73.0%) mean R -0.179 (formula +0.131) | first order share plain 0.467 uniform 0.483 with 2nd 0.765 | R explained: corr 0.746 share 0.559 rms after 0.822
+  x   30.0-  60.0 blur 0.00: rms W  19.477 R  8.809 ( 45.2%) mean R -0.033 (formula -0.008) | first order share plain 0.795 uniform 0.790 with 2nd 0.890 | R explained: corr 0.680 share 0.462 rms after 6.459
+  x   30.0-  60.0 blur 0.05: rms W   6.371 R  3.445 ( 54.1%) mean R -0.023 (formula +0.001) | first order share plain 0.708 uniform 0.705 with 2nd 0.856 | R explained: corr 0.715 share 0.508 rms after 2.416
+  x   30.0-  60.0 blur 0.20: rms W   1.013 R  0.931 ( 91.9%) mean R -0.008 (formula +0.010) | first order share plain 0.155 uniform 0.156 with 2nd 0.550 | R explained: corr 0.684 share 0.467 rms after 0.680
+  x   20.0-  40.0 blur 0.00: rms W  20.733 R  8.500 ( 41.0%) mean R -0.177 (formula +0.036) | first order share plain 0.832 uniform 0.829 with 2nd 0.895 | R explained: corr 0.612 share 0.374 rms after 6.725
+  x   20.0-  40.0 blur 0.05: rms W   6.812 R  3.756 ( 55.1%) mean R -0.168 (formula +0.038) | first order share plain 0.696 uniform 0.703 with 2nd 0.805 | R explained: corr 0.603 share 0.358 rms after 3.009
+  x   20.0-  40.0 blur 0.20: rms W   1.401 R  1.188 ( 84.8%) mean R -0.145 (formula +0.050) | first order share plain 0.280 uniform 0.311 with 2nd 0.634 | R explained: corr 0.696 share 0.492 rms after 0.847
+  x    8.6-  42.9 blur 0.00: rms W  20.834 R  7.867 ( 37.8%) mean R -0.157 (formula +0.083) | first order share plain 0.857 uniform 0.854 with 2nd 0.911 | R explained: corr 0.612 share 0.374 rms after 6.225
+  x    8.6-  42.9 blur 0.05: rms W   6.656 R  3.556 ( 53.4%) mean R -0.154 (formula +0.083) | first order share plain 0.715 uniform 0.717 with 2nd 0.827 | R explained: corr 0.630 share 0.394 rms after 2.767
+  x    8.6-  42.9 blur 0.20: rms W   1.472 R  1.094 ( 74.3%) mean R -0.147 (formula +0.087) | first order share plain 0.448 uniform 0.468 with 2nd 0.749 | R explained: corr 0.733 share 0.545 rms after 0.737
+  profile (blur 0): 0.02:0.20  0.10:0.28  0.19:0.33  0.27:0.39  0.35:0.45  0.43:0.44  0.52:0.44  0.60:0.48  0.68:0.52  0.77:0.55
+transplant_2000: done in 7 s
+transplant_10000: 440131 grid points, rms shift raw 0.316, slow 0.000, fast 0.316
+  plain law in 12 s
+  uniform law and second order in 37 s
+  x    2.0-  10.0 blur 0.00: rms W  36.051 R  5.035 ( 14.0%) mean R -0.151 (formula +0.429) | first order share plain 0.980 uniform 0.979 with 2nd 0.979 | R explained: corr 0.239 share -0.080 rms after 5.232
+  x    2.0-  10.0 blur 0.05: rms W   6.500 R  3.036 ( 46.7%) mean R -0.180 (formula +0.410) | first order share plain 0.782 uniform 0.771 with 2nd 0.763 | R explained: corr 0.223 share -0.087 rms after 3.166
+  x    2.0-  10.0 blur 0.20: rms W   2.791 R  1.707 ( 61.2%) mean R -0.222 (formula +0.380) | first order share plain 0.626 uniform 0.572 with 2nd 0.563 | R explained: corr 0.052 share -0.168 rms after 1.845
+  x   10.0-  30.0 blur 0.00: rms W  37.449 R  8.357 ( 22.3%) mean R -0.339 (formula +0.190) | first order share plain 0.950 uniform 0.949 with 2nd 0.960 | R explained: corr 0.460 share 0.193 rms after 7.509
+  x   10.0-  30.0 blur 0.05: rms W   6.759 R  3.395 ( 50.2%) mean R -0.340 (formula +0.195) | first order share plain 0.748 uniform 0.752 with 2nd 0.805 | R explained: corr 0.497 share 0.228 rms after 2.983
+  x   10.0-  30.0 blur 0.20: rms W   1.694 R  1.271 ( 75.1%) mean R -0.340 (formula +0.204) | first order share plain 0.437 uniform 0.478 with 2nd 0.737 | R explained: corr 0.707 share 0.534 rms after 0.868
+  x   30.0-  60.0 blur 0.00: rms W  37.723 R 11.806 ( 31.3%) mean R -0.321 (formula +0.091) | first order share plain 0.902 uniform 0.899 with 2nd 0.935 | R explained: corr 0.582 share 0.333 rms after 9.645
+  x   30.0-  60.0 blur 0.05: rms W   6.370 R  3.435 ( 53.9%) mean R -0.309 (formula +0.101) | first order share plain 0.709 uniform 0.709 with 2nd 0.826 | R explained: corr 0.645 share 0.400 rms after 2.661
+  x   30.0-  60.0 blur 0.20: rms W   1.008 R  0.973 ( 96.5%) mean R -0.294 (formula +0.111) | first order share plain 0.068 uniform 0.148 with 2nd 0.546 | R explained: corr 0.681 share 0.513 rms after 0.679
+  x   20.0-  40.0 blur 0.00: rms W  37.065 R 10.237 ( 27.6%) mean R -0.403 (formula +0.117) | first order share plain 0.924 uniform 0.922 with 2nd 0.944 | R explained: corr 0.520 share 0.260 rms after 8.807
+  x   20.0-  40.0 blur 0.05: rms W   6.816 R  3.760 ( 55.2%) mean R -0.391 (formula +0.119) | first order share plain 0.696 uniform 0.705 with 2nd 0.773 | R explained: corr 0.528 share 0.256 rms after 3.244
+  x   20.0-  40.0 blur 0.20: rms W   1.401 R  1.234 ( 88.1%) mean R -0.369 (formula +0.130) | first order share plain 0.224 uniform 0.308 with 2nd 0.617 | R explained: corr 0.677 share 0.506 rms after 0.867
+  x   21.3- 106.7 blur 0.00: rms W  36.926 R 13.058 ( 35.4%) mean R -0.187 (formula +0.082) | first order share plain 0.875 uniform 0.871 with 2nd 0.921 | R explained: corr 0.611 share 0.368 rms after 10.384
+  x   21.3- 106.7 blur 0.05: rms W   6.301 R  3.443 ( 54.6%) mean R -0.183 (formula +0.086) | first order share plain 0.701 uniform 0.701 with 2nd 0.812 | R explained: corr 0.624 share 0.369 rms after 2.734
+  x   21.3- 106.7 blur 0.20: rms W   1.050 R  0.999 ( 95.2%) mean R -0.184 (formula +0.088) | first order share plain 0.094 uniform 0.139 with 2nd 0.482 | R explained: corr 0.642 share 0.428 rms after 0.755
+  profile (blur 0): 0.02:0.18  0.10:0.28  0.19:0.31  0.27:0.37  0.35:0.39  0.43:0.42  0.52:0.45  0.60:0.47  0.68:0.49  0.77:0.52
+transplant_10000: done in 99 s
+picket_500: 24364 grid points, rms shift raw 0.000, slow 0.000, fast 0.000
+  plain law in 0 s
+  uniform law and second order in 0 s
+  x    2.0-  10.0 blur 0.00: rms W   0.461 R  0.461 (100.1%) mean R -0.017 (formula -0.000) | first order share plain -0.001 uniform -0.001 with 2nd -0.001 | R explained: corr -0.016 share -0.000 rms after 0.461
+  x    2.0-  10.0 blur 0.05: rms W   0.015 R  0.021 (141.2%) mean R -0.015 (formula -0.000) | first order share plain -0.993 uniform -1.093 with 2nd -1.093 | R explained: corr -0.465 share -0.050 rms after 0.021
+  x    2.0-  10.0 blur 0.20: rms W   0.007 R  0.016 (220.4%) mean R -0.015 (formula -0.000) | first order share plain -3.857 uniform -4.246 with 2nd -4.246 | R explained: corr -0.955 share -0.080 rms after 0.017
+  x   10.0-  30.0 blur 0.00: rms W   0.522 R  0.522 (100.0%) mean R -0.005 (formula +0.000) | first order share plain 0.000 uniform 0.000 with 2nd 0.000 | R explained: corr -0.005 share -0.000 rms after 0.522
+  x   10.0-  30.0 blur 0.05: rms W   0.081 R  0.082 (100.2%) mean R -0.006 (formula +0.000) | first order share plain -0.005 uniform -0.005 with 2nd -0.005 | R explained: corr -0.017 share 0.000 rms after 0.082
+  x   10.0-  30.0 blur 0.20: rms W   0.001 R  0.006 (664.0%) mean R -0.006 (formula +0.000) | first order share plain -43.091 uniform -42.468 with 2nd -42.468 | R explained: corr -0.993 share 0.014 rms after 0.006
+  x    3.9-  19.3 blur 0.00: rms W   0.474 R  0.474 (100.0%) mean R -0.009 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr -0.001 share -0.000 rms after 0.474
+  x    3.9-  19.3 blur 0.05: rms W   0.024 R  0.026 (106.3%) mean R -0.009 (formula +0.000) | first order share plain -0.129 uniform -0.138 with 2nd -0.138 | R explained: corr -0.104 share -0.008 rms after 0.026
+  x    3.9-  19.3 blur 0.20: rms W   0.003 R  0.009 (308.0%) mean R -0.009 (formula +0.000) | first order share plain -8.484 uniform -9.080 with 2nd -9.080 | R explained: corr -0.977 share -0.063 rms after 0.009
+  profile (blur 0): 0.02:1.01  0.10:1.00  0.19:1.00  0.27:1.00  0.35:1.00  0.43:1.00  0.52:1.00  0.60:1.00  0.68:1.00  0.77:1.00
+picket_500: done in 1 s
+picket_2000: 91783 grid points, rms shift raw 0.000, slow 0.000, fast 0.000
+  plain law in 0 s
+  uniform law and second order in 2 s
+  x    2.0-  10.0 blur 0.00: rms W   0.371 R  0.372 (100.1%) mean R -0.016 (formula -0.000) | first order share plain -0.002 uniform -0.002 with 2nd -0.002 | R explained: corr -0.016 share -0.000 rms after 0.372
+  x    2.0-  10.0 blur 0.05: rms W   0.007 R  0.016 (222.5%) mean R -0.015 (formula -0.000) | first order share plain -3.950 uniform -4.393 with 2nd -4.393 | R explained: corr -0.962 share -0.089 rms after 0.017
+  x    2.0-  10.0 blur 0.20: rms W   0.007 R  0.016 (220.4%) mean R -0.015 (formula -0.000) | first order share plain -3.859 uniform -4.291 with 2nd -4.291 | R explained: corr -0.960 share -0.089 rms after 0.017
+  x   10.0-  30.0 blur 0.00: rms W   0.378 R  0.378 (100.0%) mean R -0.006 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr 0.000 share -0.000 rms after 0.378
+  x   10.0-  30.0 blur 0.05: rms W   0.001 R  0.006 (680.3%) mean R -0.006 (formula +0.000) | first order share plain -45.275 uniform -47.678 with 2nd -47.678 | R explained: corr -0.997 share -0.052 rms after 0.006
+  x   10.0-  30.0 blur 0.20: rms W   0.001 R  0.006 (680.0%) mean R -0.006 (formula +0.000) | first order share plain -45.235 uniform -47.636 with 2nd -47.636 | R explained: corr -0.997 share -0.052 rms after 0.006
+  x   30.0-  60.0 blur 0.00: rms W   0.418 R  0.419 (100.0%) mean R -0.004 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr -0.003 share 0.000 rms after 0.419
+  x   30.0-  60.0 blur 0.05: rms W   0.001 R  0.005 (517.5%) mean R -0.005 (formula +0.000) | first order share plain -25.779 uniform -25.065 with 2nd -25.065 | R explained: corr -0.222 share 0.027 rms after 0.005
+  x   30.0-  60.0 blur 0.20: rms W   0.000 R  0.005 (1946.5%) mean R -0.005 (formula +0.000) | first order share plain -377.881 uniform -367.410 with 2nd -367.410 | R explained: corr -0.990 share 0.028 rms after 0.005
+  x   20.0-  40.0 blur 0.00: rms W   0.388 R  0.388 (100.0%) mean R -0.005 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr -0.001 share -0.000 rms after 0.388
+  x   20.0-  40.0 blur 0.05: rms W   0.000 R  0.005 (1415.3%) mean R -0.005 (formula +0.000) | first order share plain -199.295 uniform -201.523 with 2nd -201.524 | R explained: corr -0.993 share -0.011 rms after 0.005
+  x   20.0-  40.0 blur 0.20: rms W   0.000 R  0.005 (1421.9%) mean R -0.005 (formula +0.000) | first order share plain -201.171 uniform -203.421 with 2nd -203.421 | R explained: corr -0.999 share -0.011 rms after 0.005
+  x    8.6-  42.9 blur 0.00: rms W   0.385 R  0.385 (100.0%) mean R -0.006 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr -0.001 share -0.000 rms after 0.385
+  x    8.6-  42.9 blur 0.05: rms W   0.001 R  0.006 (498.6%) mean R -0.006 (formula +0.000) | first order share plain -23.858 uniform -24.845 with 2nd -24.845 | R explained: corr -0.992 share -0.040 rms after 0.006
+  x    8.6-  42.9 blur 0.20: rms W   0.001 R  0.006 (498.7%) mean R -0.006 (formula +0.000) | first order share plain -23.871 uniform -24.859 with 2nd -24.859 | R explained: corr -0.993 share -0.040 rms after 0.006
+  profile (blur 0): 0.02:1.00  0.10:1.00  0.19:1.00  0.27:1.00  0.35:1.00  0.43:1.00  0.52:1.00  0.60:1.00  0.68:1.00  0.77:1.00
+picket_2000: done in 7 s
+picket_10000: 440139 grid points, rms shift raw 0.000, slow 0.000, fast 0.000
+  plain law in 10 s
+  uniform law and second order in 35 s
+  x    2.0-  10.0 blur 0.00: rms W   0.302 R  0.302 (100.1%) mean R -0.015 (formula -0.000) | first order share plain -0.002 uniform -0.003 with 2nd -0.003 | R explained: corr -0.009 share -0.000 rms after 0.302
+  x    2.0-  10.0 blur 0.05: rms W   0.007 R  0.016 (222.3%) mean R -0.015 (formula -0.000) | first order share plain -3.943 uniform -4.400 with 2nd -4.400 | R explained: corr -0.963 share -0.093 rms after 0.017
+  x    2.0-  10.0 blur 0.20: rms W   0.007 R  0.016 (220.3%) mean R -0.015 (formula -0.000) | first order share plain -3.852 uniform -4.298 with 2nd -4.298 | R explained: corr -0.962 share -0.092 rms after 0.017
+  x   10.0-  30.0 blur 0.00: rms W   0.303 R  0.303 (100.0%) mean R -0.006 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr -0.002 share -0.000 rms after 0.303
+  x   10.0-  30.0 blur 0.05: rms W   0.001 R  0.006 (675.1%) mean R -0.006 (formula +0.000) | first order share plain -44.572 uniform -48.040 with 2nd -48.040 | R explained: corr -0.999 share -0.076 rms after 0.006
+  x   10.0-  30.0 blur 0.20: rms W   0.001 R  0.006 (674.8%) mean R -0.006 (formula +0.000) | first order share plain -44.535 uniform -47.999 with 2nd -47.999 | R explained: corr -0.999 share -0.076 rms after 0.006
+  x   30.0-  60.0 blur 0.00: rms W   0.307 R  0.307 (100.0%) mean R -0.005 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr -0.001 share -0.000 rms after 0.307
+  x   30.0-  60.0 blur 0.05: rms W   0.000 R  0.005 (1703.5%) mean R -0.005 (formula +0.000) | first order share plain -289.200 uniform -296.908 with 2nd -296.908 | R explained: corr -1.000 share -0.027 rms after 0.005
+  x   30.0-  60.0 blur 0.20: rms W   0.000 R  0.005 (1703.7%) mean R -0.005 (formula +0.000) | first order share plain -289.253 uniform -296.963 with 2nd -296.963 | R explained: corr -1.000 share -0.027 rms after 0.005
+  x   20.0-  40.0 blur 0.00: rms W   0.304 R  0.304 (100.0%) mean R -0.005 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr -0.000 share -0.000 rms after 0.304
+  x   20.0-  40.0 blur 0.05: rms W   0.000 R  0.005 (1399.5%) mean R -0.005 (formula +0.000) | first order share plain -194.861 uniform -204.474 with 2nd -204.474 | R explained: corr -1.000 share -0.049 rms after 0.005
+  x   20.0-  40.0 blur 0.20: rms W   0.000 R  0.005 (1399.4%) mean R -0.005 (formula +0.000) | first order share plain -194.839 uniform -204.450 with 2nd -204.450 | R explained: corr -1.000 share -0.049 rms after 0.005
+  x   21.3- 106.7 blur 0.00: rms W   0.314 R  0.314 (100.0%) mean R -0.004 (formula +0.000) | first order share plain -0.000 uniform -0.000 with 2nd -0.000 | R explained: corr -0.001 share -0.000 rms after 0.314
+  x   21.3- 106.7 blur 0.05: rms W   0.001 R  0.004 (796.6%) mean R -0.004 (formula +0.000) | first order share plain -62.462 uniform -63.503 with 2nd -63.503 | R explained: corr -1.000 share -0.016 rms after 0.004
+  x   21.3- 106.7 blur 0.20: rms W   0.001 R  0.004 (796.6%) mean R -0.004 (formula +0.000) | first order share plain -62.461 uniform -63.502 with 2nd -63.502 | R explained: corr -1.000 share -0.016 rms after 0.004
+  profile (blur 0): 0.02:1.00  0.10:1.00  0.19:1.00  0.27:1.00  0.35:1.00  0.43:1.00  0.52:1.00  0.60:1.00  0.68:1.00  0.77:1.00
+picket_10000: done in 94 s
+gue_500: 24371 grid points, rms shift raw 0.892, slow 0.000, fast 0.892
+  plain law in 0 s
+  uniform law and second order in 0 s
+  x    2.0-  10.0 blur 0.00: rms W  14.944 R  8.371 ( 56.0%) mean R -1.053 (formula +0.729) | first order share plain 0.686 uniform 0.708 with 2nd 0.664 | R explained: corr 0.494 share -0.070 rms after 8.659
+  x    2.0-  10.0 blur 0.05: rms W   7.804 R  5.671 ( 72.7%) mean R -1.055 (formula +0.728) | first order share plain 0.472 uniform 0.570 with 2nd 0.372 | R explained: corr 0.601 share -0.188 rms after 6.182
+  x    2.0-  10.0 blur 0.20: rms W   4.138 R  3.045 ( 73.6%) mean R -1.094 (formula +0.700) | first order share plain 0.459 uniform 0.766 with 2nd 0.496 | R explained: corr 0.799 share 0.069 rms after 2.937
+  x   10.0-  30.0 blur 0.00: rms W  13.429 R 11.031 ( 82.1%) mean R +0.617 (formula +0.079) | first order share plain 0.325 uniform 0.342 with 2nd 0.462 | R explained: corr 0.585 share 0.203 rms after 9.851
+  x   10.0-  30.0 blur 0.05: rms W   7.964 R  7.370 ( 92.5%) mean R +0.614 (formula +0.087) | first order share plain 0.144 uniform 0.205 with 2nd 0.265 | R explained: corr 0.576 share 0.142 rms after 6.828
+  x   10.0-  30.0 blur 0.20: rms W   3.737 R  3.286 ( 87.9%) mean R +0.601 (formula +0.094) | first order share plain 0.227 uniform 0.525 with 2nd 0.364 | R explained: corr 0.665 share 0.177 rms after 2.981
+  x    3.9-  19.3 blur 0.00: rms W  14.589 R 10.455 ( 71.7%) mean R -1.233 (formula +0.431) | first order share plain 0.486 uniform 0.502 with 2nd 0.530 | R explained: corr 0.488 share 0.084 rms after 10.004
+  x    3.9-  19.3 blur 0.05: rms W   8.081 R  6.822 ( 84.4%) mean R -1.209 (formula +0.417) | first order share plain 0.287 uniform 0.359 with 2nd 0.238 | R explained: corr 0.496 share -0.069 rms after 7.051
+  x    3.9-  19.3 blur 0.20: rms W   3.855 R  3.046 ( 79.0%) mean R -1.207 (formula +0.350) | first order share plain 0.375 uniform 0.676 with 2nd 0.406 | R explained: corr 0.736 share 0.049 rms after 2.971
+  profile (blur 0): 0.02:0.23  0.10:0.68  0.19:0.64  0.27:0.65  0.35:0.88  0.43:0.78  0.52:0.68  0.60:1.18  0.68:1.01  0.77:0.76
+gue_500: done in 1 s
+gue_2000: 91822 grid points, rms shift raw 0.930, slow 0.000, fast 0.930
+  plain law in 0 s
+  uniform law and second order in 1 s
+  x    2.0-  10.0 blur 0.00: rms W  23.279 R 10.715 ( 46.0%) mean R +3.528 (formula +1.824) | first order share plain 0.788 uniform 0.812 with 2nd 0.827 | R explained: corr 0.529 share 0.183 rms after 9.683
+  x    2.0-  10.0 blur 0.05: rms W   7.006 R  5.847 ( 83.5%) mean R +3.554 (formula +1.811) | first order share plain 0.303 uniform 0.589 with 2nd -0.023 | R explained: corr 0.384 share -0.469 rms after 7.087
+  x    2.0-  10.0 blur 0.20: rms W   2.227 R  3.816 (171.3%) mean R +3.519 (formula +1.781) | first order share plain -1.936 uniform 0.743 with 2nd -2.464 | R explained: corr 0.044 share -0.180 rms after 4.146
+  x   10.0-  30.0 blur 0.00: rms W  21.589 R 16.051 ( 74.4%) mean R -3.096 (formula +0.836) | first order share plain 0.447 uniform 0.486 with 2nd 0.260 | R explained: corr 0.455 share -0.339 rms after 18.573
+  x   10.0-  30.0 blur 0.05: rms W   8.181 R  8.296 (101.4%) mean R -3.110 (formula +0.829) | first order share plain -0.028 uniform 0.272 with 2nd -1.305 | R explained: corr 0.401 share -1.241 rms after 12.420
+  x   10.0-  30.0 blur 0.20: rms W   3.562 R  4.927 (138.3%) mean R -3.106 (formula +0.847) | first order share plain -0.913 uniform 0.709 with 2nd -2.465 | R explained: corr 0.492 share -0.811 rms after 6.630
+  x   30.0-  60.0 blur 0.00: rms W  21.941 R 27.607 (125.8%) mean R -4.878 (formula -0.202) | first order share plain -0.583 uniform -0.523 with 2nd -0.926 | R explained: corr 0.281 share -0.217 rms after 30.454
+  x   30.0-  60.0 blur 0.05: rms W   8.539 R 10.399 (121.8%) mean R -4.887 (formula -0.174) | first order share plain -0.483 uniform -0.000 with 2nd -1.662 | R explained: corr 0.344 share -0.795 rms after 13.932
+  x   30.0-  60.0 blur 0.20: rms W   4.154 R  6.185 (148.9%) mean R -4.875 (formula -0.170) | first order share plain -1.217 uniform 0.793 with 2nd -1.950 | R explained: corr 0.671 share -0.331 rms after 7.135
+  x   20.0-  40.0 blur 0.00: rms W  22.182 R 22.712 (102.4%) mean R -6.349 (formula +0.108) | first order share plain -0.048 uniform 0.035 with 2nd -0.491 | R explained: corr 0.299 share -0.422 rms after 27.082
+  x   20.0-  40.0 blur 0.05: rms W   8.800 R 10.381 (118.0%) mean R -6.380 (formula +0.076) | first order share plain -0.392 uniform 0.205 with 2nd -2.347 | R explained: corr 0.327 share -1.406 rms after 16.101
+  x   20.0-  40.0 blur 0.20: rms W   4.237 R  7.071 (166.9%) mean R -6.342 (formula +0.040) | first order share plain -1.785 uniform 0.735 with 2nd -3.473 | R explained: corr 0.463 share -0.606 rms after 8.961
+  x    8.6-  43.0 blur 0.00: rms W  22.088 R 21.071 ( 95.4%) mean R -4.433 (formula +0.250) | first order share plain 0.090 uniform 0.155 with 2nd -0.233 | R explained: corr 0.332 share -0.355 rms after 24.527
+  x    8.6-  43.0 blur 0.05: rms W   8.434 R  9.763 (115.7%) mean R -4.456 (formula +0.239) | first order share plain -0.340 uniform 0.163 with 2nd -1.989 | R explained: corr 0.373 share -1.231 rms after 14.581
+  x    8.6-  43.0 blur 0.20: rms W   4.000 R  6.282 (157.0%) mean R -4.437 (formula +0.257) | first order share plain -1.466 uniform 0.746 with 2nd -2.951 | R explained: corr 0.587 share -0.602 rms after 7.951
+  profile (blur 0): 0.02:0.40  0.10:0.67  0.19:0.65  0.27:0.89  0.35:1.16  0.43:1.25  0.52:1.37  0.60:1.24  0.68:1.34  0.77:1.27
+gue_2000: done in 6 s
+gue_10000: 440168 grid points, rms shift raw 0.646, slow 0.000, fast 0.646
+  plain law in 10 s
+  uniform law and second order in 34 s
+  x    2.0-  10.0 blur 0.00: rms W  37.815 R  6.765 ( 17.9%) mean R +1.151 (formula +1.792) | first order share plain 0.968 uniform 0.970 with 2nd 0.982 | R explained: corr 0.722 share 0.434 rms after 5.090
+  x    2.0-  10.0 blur 0.05: rms W   6.629 R  4.007 ( 60.4%) mean R +1.133 (formula +1.774) | first order share plain 0.635 uniform 0.715 with 2nd 0.672 | R explained: corr 0.567 share 0.102 rms after 3.798
+  x    2.0-  10.0 blur 0.20: rms W   3.136 R  2.298 ( 73.3%) mean R +1.131 (formula +1.806) | first order share plain 0.463 uniform 0.782 with 2nd 0.159 | R explained: corr 0.204 share -0.566 rms after 2.876
+  x   10.0-  30.0 blur 0.00: rms W  38.034 R 25.217 ( 66.3%) mean R -5.163 (formula +0.632) | first order share plain 0.560 uniform 0.576 with 2nd 0.384 | R explained: corr 0.168 share -0.401 rms after 29.848
+  x   10.0-  30.0 blur 0.05: rms W   8.615 R  9.759 (113.3%) mean R -5.138 (formula +0.646) | first order share plain -0.283 uniform 0.110 with 2nd -2.216 | R explained: corr 0.144 share -1.506 rms after 15.448
+  x   10.0-  30.0 blur 0.20: rms W   3.319 R  5.745 (173.1%) mean R -5.159 (formula +0.613) | first order share plain -1.996 uniform 0.656 with 2nd -2.147 | R explained: corr 0.557 share -0.050 rms after 5.888
+  x   30.0-  60.0 blur 0.00: rms W  40.633 R 23.258 ( 57.2%) mean R +1.975 (formula +0.680) | first order share plain 0.672 uniform 0.675 with 2nd 0.766 | R explained: corr 0.636 share 0.287 rms after 19.641
+  x   30.0-  60.0 blur 0.05: rms W   9.614 R  9.448 ( 98.3%) mean R +1.945 (formula +0.661) | first order share plain 0.034 uniform 0.152 with 2nd -0.365 | R explained: corr 0.425 share -0.413 rms after 11.231
+  x   30.0-  60.0 blur 0.20: rms W   5.282 R  4.250 ( 80.5%) mean R +1.981 (formula +0.648) | first order share plain 0.353 uniform 0.736 with 2nd 0.154 | R explained: corr 0.372 share -0.306 rms after 4.857
+  x   20.0-  40.0 blur 0.00: rms W  39.480 R 27.632 ( 70.0%) mean R -1.694 (formula -0.470) | first order share plain 0.510 uniform 0.525 with 2nd 0.390 | R explained: corr 0.285 share -0.245 rms after 30.829
+  x   20.0-  40.0 blur 0.05: rms W   9.492 R 11.693 (123.2%) mean R -1.677 (formula -0.444) | first order share plain -0.517 uniform -0.172 with 2nd -2.057 | R explained: corr 0.280 share -1.015 rms after 16.597
+  x   20.0-  40.0 blur 0.20: rms W   5.085 R  6.433 (126.5%) mean R -1.625 (formula -0.453) | first order share plain -0.601 uniform 0.611 with 2nd -0.679 | R explained: corr 0.621 share -0.049 rms after 6.588
+  x   21.3- 106.7 blur 0.00: rms W  40.340 R 28.306 ( 70.2%) mean R +1.264 (formula +0.250) | first order share plain 0.508 uniform 0.514 with 2nd 0.623 | R explained: corr 0.627 share 0.233 rms after 24.782
+  x   21.3- 106.7 blur 0.05: rms W  10.503 R 10.319 ( 98.2%) mean R +1.278 (formula +0.267) | first order share plain 0.035 uniform 0.176 with 2nd -0.371 | R explained: corr 0.468 share -0.420 rms after 12.298
+  x   21.3- 106.7 blur 0.20: rms W   5.011 R  4.686 ( 93.5%) mean R +1.287 (formula +0.300) | first order share plain 0.126 uniform 0.739 with 2nd -0.004 | R explained: corr 0.605 share -0.149 rms after 5.022
+  profile (blur 0): 0.02:0.41  0.10:0.71  0.19:0.56  0.27:0.69  0.35:0.74  0.43:0.84  0.52:1.12  0.60:1.00  0.68:1.02  0.77:1.01
+gue_10000: done in 91 s
+gue_500_split: 24371 grid points, rms shift raw 0.892, slow 0.669, fast 0.480
+  plain law in 0 s
+  uniform law and second order in 0 s
+  x    2.0-  10.0 blur 0.00: rms W  14.944 R  8.423 ( 56.4%) mean R +0.437 (formula +0.241) | first order share plain 0.682 uniform -1.227 with 2nd -2.002 | R explained: corr 0.329 share -8.448 rms after 25.892
+  x    2.0-  10.0 blur 0.05: rms W   7.804 R  5.598 ( 71.7%) mean R +0.441 (formula +0.248) | first order share plain 0.485 uniform -0.063 with 2nd -0.061 | R explained: corr 0.478 share -1.062 rms after 8.039
+  x    2.0-  10.0 blur 0.20: rms W   4.138 R  2.257 ( 54.6%) mean R +0.386 (formula +0.237) | first order share plain 0.702 uniform 0.724 with 2nd 0.766 | R explained: corr 0.499 share 0.212 rms after 2.004
+  x   10.0-  30.0 blur 0.00: rms W  13.429 R 16.803 (125.1%) mean R +0.150 (formula +0.027) | first order share plain -0.566 uniform -2.621 with 2nd -2.531 | R explained: corr 0.474 share -1.255 rms after 25.233
+  x   10.0-  30.0 blur 0.05: rms W   7.964 R 10.425 (130.9%) mean R +0.150 (formula +0.027) | first order share plain -0.714 uniform -0.082 with 2nd -0.010 | R explained: corr 0.703 share 0.411 rms after 8.002
+  x   10.0-  30.0 blur 0.20: rms W   3.737 R  3.002 ( 80.3%) mean R +0.131 (formula +0.027) | first order share plain 0.355 uniform 0.608 with 2nd 0.727 | R explained: corr 0.762 share 0.577 rms after 1.952
+  x    3.9-  19.3 blur 0.00: rms W  14.589 R 14.407 ( 98.7%) mean R +0.357 (formula +0.152) | first order share plain 0.025 uniform -1.649 with 2nd -2.192 | R explained: corr 0.484 share -2.274 rms after 26.067
+  x    3.9-  19.3 blur 0.05: rms W   8.081 R  8.958 (110.9%) mean R +0.311 (formula +0.152) | first order share plain -0.229 uniform -0.049 with 2nd 0.019 | R explained: corr 0.685 share 0.202 rms after 8.001
+  x    3.9-  19.3 blur 0.20: rms W   3.855 R  2.513 ( 65.2%) mean R +0.221 (formula +0.135) | first order share plain 0.575 uniform 0.657 with 2nd 0.763 | R explained: corr 0.667 share 0.443 rms after 1.877
+  profile (blur 0): 0.02:0.13  0.10:0.27  0.19:0.91  0.27:0.98  0.35:1.21  0.43:1.27  0.52:1.38  0.60:1.50  0.68:1.40  0.77:1.52
+gue_500_split: done in 1 s
+gue_2000_split: 91822 grid points, rms shift raw 0.930, slow 0.813, fast 0.395
+  plain law in 0 s
+  uniform law and second order in 1 s
+  x    2.0-  10.0 blur 0.00: rms W  23.279 R 25.639 (110.1%) mean R +0.501 (formula +0.401) | first order share plain -0.213 uniform -2.170 with 2nd -2.503 | R explained: corr 0.300 share -1.888 rms after 43.568
+  x    2.0-  10.0 blur 0.05: rms W   7.006 R 10.331 (147.5%) mean R +0.534 (formula +0.419) | first order share plain -1.175 uniform -0.695 with 2nd -0.650 | R explained: corr 0.541 share 0.241 rms after 8.999
+  x    2.0-  10.0 blur 0.20: rms W   2.227 R  1.280 ( 57.5%) mean R +0.482 (formula +0.437) | first order share plain 0.670 uniform 0.502 with 2nd 0.734 | R explained: corr 0.492 share 0.195 rms after 1.148
+  x   10.0-  30.0 blur 0.00: rms W  21.589 R 29.728 (137.7%) mean R -0.032 (formula +0.098) | first order share plain -0.896 uniform -3.158 with 2nd -3.175 | R explained: corr 0.300 share -1.202 rms after 44.110
+  x   10.0-  30.0 blur 0.05: rms W   8.181 R  9.154 (111.9%) mean R -0.017 (formula +0.091) | first order share plain -0.252 uniform -0.349 with 2nd -0.328 | R explained: corr 0.401 share -0.061 rms after 9.429
+  x   10.0-  30.0 blur 0.20: rms W   3.562 R  1.988 ( 55.8%) mean R -0.000 (formula +0.076) | first order share plain 0.689 uniform 0.475 with 2nd 0.390 | R explained: corr -0.011 share -0.958 rms after 2.781
+  x   30.0-  60.0 blur 0.00: rms W  21.941 R 28.218 (128.6%) mean R +0.110 (formula +0.071) | first order share plain -0.654 uniform -2.762 with 2nd -3.230 | R explained: corr 0.208 share -1.557 rms after 45.126
+  x   30.0-  60.0 blur 0.05: rms W   8.539 R  9.226 (108.0%) mean R +0.094 (formula +0.064) | first order share plain -0.167 uniform -0.423 with 2nd -0.416 | R explained: corr 0.339 share -0.213 rms after 10.161
+  x   30.0-  60.0 blur 0.20: rms W   4.154 R  1.770 ( 42.6%) mean R +0.107 (formula +0.061) | first order share plain 0.818 uniform 0.695 with 2nd 0.717 | R explained: corr 0.122 share -0.558 rms after 2.210
+  x   20.0-  40.0 blur 0.00: rms W  22.182 R 27.805 (125.3%) mean R +0.080 (formula +0.120) | first order share plain -0.571 uniform -2.213 with 2nd -2.673 | R explained: corr 0.245 share -1.338 rms after 42.511
+  x   20.0-  40.0 blur 0.05: rms W   8.800 R  9.056 (102.9%) mean R +0.049 (formula +0.124) | first order share plain -0.059 uniform -0.234 with 2nd -0.340 | R explained: corr 0.294 share -0.266 rms after 10.188
+  x   20.0-  40.0 blur 0.20: rms W   4.237 R  2.190 ( 51.7%) mean R +0.045 (formula +0.118) | first order share plain 0.733 uniform 0.530 with 2nd 0.485 | R explained: corr -0.068 share -0.927 rms after 3.040
+  x    8.6-  43.0 blur 0.00: rms W  22.088 R 30.035 (136.0%) mean R +0.035 (formula +0.084) | first order share plain -0.849 uniform -2.925 with 2nd -3.040 | R explained: corr 0.280 share -1.185 rms after 44.397
+  x    8.6-  43.0 blur 0.05: rms W   8.434 R  9.081 (107.7%) mean R +0.023 (formula +0.079) | first order share plain -0.159 uniform -0.342 with 2nd -0.372 | R explained: corr 0.336 share -0.184 rms after 9.879
+  x    8.6-  43.0 blur 0.20: rms W   4.000 R  2.016 ( 50.4%) mean R +0.035 (formula +0.086) | first order share plain 0.746 uniform 0.554 with 2nd 0.528 | R explained: corr 0.004 share -0.861 rms after 2.749
+  profile (blur 0): 0.02:1.03  0.10:1.52  0.19:1.46  0.27:1.13  0.35:1.29  0.43:1.35  0.52:1.29  0.60:1.25  0.68:1.24  0.77:1.34
+gue_2000_split: done in 8 s
+gue_10000_split: 440168 grid points, rms shift raw 0.646, slow 0.523, fast 0.330
+  plain law in 9 s
+  uniform law and second order in 32 s
+  x    2.0-  10.0 blur 0.00: rms W  37.815 R 60.488 (160.0%) mean R +0.499 (formula +0.193) | first order share plain -1.559 uniform 0.057 with 2nd -0.038 | R explained: corr 0.800 share 0.594 rms after 38.519
+  x    2.0-  10.0 blur 0.05: rms W   6.629 R  7.443 (112.3%) mean R +0.422 (formula +0.183) | first order share plain -0.261 uniform -0.462 with 2nd -0.574 | R explained: corr 0.381 share -0.249 rms after 8.318
+  x    2.0-  10.0 blur 0.20: rms W   3.136 R  1.702 ( 54.3%) mean R +0.471 (formula +0.110) | first order share plain 0.705 uniform 0.479 with 2nd 0.537 | R explained: corr 0.360 share -0.571 rms after 2.134
+  x   10.0-  30.0 blur 0.00: rms W  38.034 R 53.747 (141.3%) mean R +0.367 (formula +0.162) | first order share plain -0.997 uniform -1.320 with 2nd -3.020 | R explained: corr 0.404 share -1.013 rms after 76.255
+  x   10.0-  30.0 blur 0.05: rms W   8.615 R  9.974 (115.8%) mean R +0.339 (formula +0.181) | first order share plain -0.340 uniform -0.503 with 2nd -0.698 | R explained: corr 0.372 share -0.267 rms after 11.226
+  x   10.0-  30.0 blur 0.20: rms W   3.319 R  2.236 ( 67.4%) mean R +0.291 (formula +0.227) | first order share plain 0.546 uniform 0.343 with 2nd 0.160 | R explained: corr 0.226 share -0.850 rms after 3.041
+  x   30.0-  60.0 blur 0.00: rms W  40.633 R 58.521 (144.0%) mean R -0.027 (formula +0.139) | first order share plain -1.074 uniform -1.734 with 2nd -2.184 | R explained: corr 0.340 share -0.535 rms after 72.509
+  x   30.0-  60.0 blur 0.05: rms W   9.614 R  9.327 ( 97.0%) mean R +0.023 (formula +0.138) | first order share plain 0.059 uniform -0.209 with 2nd -0.183 | R explained: corr 0.305 share -0.257 rms after 10.457
+  x   30.0-  60.0 blur 0.20: rms W   5.282 R  2.647 ( 50.1%) mean R +0.063 (formula +0.136) | first order share plain 0.749 uniform 0.678 with 2nd 0.701 | R explained: corr 0.207 share -0.190 rms after 2.888
+  x   20.0-  40.0 blur 0.00: rms W  39.480 R 50.030 (126.7%) mean R -0.098 (formula +0.103) | first order share plain -0.606 uniform -0.667 with 2nd -1.587 | R explained: corr 0.462 share -0.611 rms after 63.498
+  x   20.0-  40.0 blur 0.05: rms W   9.492 R 10.245 (107.9%) mean R -0.078 (formula +0.118) | first order share plain -0.165 uniform -0.241 with 2nd -0.308 | R explained: corr 0.390 share -0.123 rms after 10.855
+  x   20.0-  40.0 blur 0.20: rms W   5.085 R  3.041 ( 59.8%) mean R -0.075 (formula +0.159) | first order share plain 0.642 uniform 0.534 with 2nd 0.553 | R explained: corr 0.207 share -0.250 rms after 3.399
+  x   21.3- 106.7 blur 0.00: rms W  40.340 R 54.010 (133.9%) mean R -0.049 (formula +0.103) | first order share plain -0.793 uniform -1.577 with 2nd -2.019 | R explained: corr 0.343 share -0.684 rms after 70.097
+  x   21.3- 106.7 blur 0.05: rms W  10.503 R  9.724 ( 92.6%) mean R -0.051 (formula +0.103) | first order share plain 0.143 uniform -0.154 with 2nd -0.179 | R explained: corr 0.249 share -0.375 rms after 11.404
+  x   21.3- 106.7 blur 0.20: rms W   5.011 R  2.614 ( 52.2%) mean R -0.056 (formula +0.106) | first order share plain 0.728 uniform 0.698 with 2nd 0.733 | R explained: corr 0.354 share 0.019 rms after 2.590
+  profile (blur 0): 0.02:1.62  0.10:1.25  0.19:1.49  0.27:1.41  0.35:1.28  0.43:1.22  0.52:1.34  0.60:1.35  0.68:1.17  0.77:1.27
+gue_10000_split: done in 119 s
+STAGE1 DONE
+zeros_50000: 2070115 grid points, rms shift raw 0.246, slow 0.000, fast 0.246
+  plain law in 181 s
+  uniform law and second order in 658 s
+  x    2.0-  10.0 blur 0.00: rms W  64.452 R  2.465 (  3.8%) mean R +0.332 (formula +0.363) | first order share plain 0.999 uniform 0.998 with 2nd 0.999 | R explained: corr 0.460 share 0.166 rms after 2.251
+  x    2.0-  10.0 blur 0.05: rms W   5.018 R  1.038 ( 20.7%) mean R +0.333 (formula +0.361) | first order share plain 0.957 uniform 0.957 with 2nd 0.980 | R explained: corr 0.695 share 0.533 rms after 0.709
+  x    2.0-  10.0 blur 0.20: rms W   0.564 R  0.429 ( 76.0%) mean R +0.314 (formula +0.336) | first order share plain 0.423 uniform 0.439 with 2nd 0.897 | R explained: corr 0.791 share 0.822 rms after 0.181
+  x   10.0-  30.0 blur 0.00: rms W  66.287 R  5.772 (  8.7%) mean R +0.187 (formula +0.226) | first order share plain 0.992 uniform 0.992 with 2nd 0.995 | R explained: corr 0.573 share 0.322 rms after 4.754
+  x   10.0-  30.0 blur 0.05: rms W   5.004 R  1.721 ( 34.4%) mean R +0.181 (formula +0.219) | first order share plain 0.882 uniform 0.878 with 2nd 0.944 | R explained: corr 0.728 share 0.528 rms after 1.183
+  x   10.0-  30.0 blur 0.20: rms W   0.417 R  0.411 ( 98.5%) mean R +0.191 (formula +0.225) | first order share plain 0.031 uniform 0.038 with 2nd 0.696 | R explained: corr 0.780 share 0.686 rms after 0.230
+  x   30.0-  60.0 blur 0.00: rms W  66.782 R 10.124 ( 15.2%) mean R +0.123 (formula +0.151) | first order share plain 0.977 uniform 0.976 with 2nd 0.986 | R explained: corr 0.635 share 0.401 rms after 7.835
+  x   30.0-  60.0 blur 0.05: rms W   4.749 R  2.314 ( 48.7%) mean R +0.138 (formula +0.163) | first order share plain 0.763 uniform 0.759 with 2nd 0.887 | R explained: corr 0.725 share 0.522 rms after 1.600
+  x   30.0-  60.0 blur 0.20: rms W   0.548 R  0.556 (101.5%) mean R +0.145 (formula +0.169) | first order share plain -0.031 uniform -0.026 with 2nd 0.379 | R explained: corr 0.630 share 0.397 rms after 0.432
+  x   20.0-  40.0 blur 0.00: rms W  65.894 R  7.673 ( 11.6%) mean R +0.167 (formula +0.201) | first order share plain 0.986 uniform 0.986 with 2nd 0.992 | R explained: corr 0.619 share 0.380 rms after 6.040
+  x   20.0-  40.0 blur 0.05: rms W   4.901 R  1.928 ( 39.3%) mean R +0.172 (formula +0.200) | first order share plain 0.845 uniform 0.842 with 2nd 0.930 | R explained: corr 0.745 share 0.549 rms after 1.295
+  x   20.0-  40.0 blur 0.20: rms W   0.441 R  0.447 (101.3%) mean R +0.166 (formula +0.195) | first order share plain -0.027 uniform -0.020 with 2nd 0.601 | R explained: corr 0.753 share 0.611 rms after 0.279
+  x   52.2- 261.0 blur 0.00: rms W  67.578 R 21.205 ( 31.4%) mean R +0.075 (formula +0.078) | first order share plain 0.902 uniform 0.898 with 2nd 0.946 | R explained: corr 0.676 share 0.454 rms after 15.666
+  x   52.2- 261.0 blur 0.05: rms W   3.359 R  2.606 ( 77.6%) mean R +0.076 (formula +0.079) | first order share plain 0.398 uniform 0.396 with 2nd 0.703 | R explained: corr 0.712 share 0.507 rms after 1.830
+  x   52.2- 261.0 blur 0.20: rms W   0.614 R  0.616 (100.2%) mean R +0.075 (formula +0.078) | first order share plain -0.004 uniform -0.003 with 2nd 0.326 | R explained: corr 0.673 share 0.329 rms after 0.504
+  profile (blur 0): 0.02:0.12  0.10:0.21  0.19:0.27  0.27:0.32  0.35:0.36  0.43:0.40  0.52:0.44  0.60:0.46  0.68:0.49  0.77:0.52
+zeros_50000: done in 1223 s
+transplant_50000: constant offset of the level count +0.1509 put into the reference (bottom 11.5439)
+transplant_50000: 2070114 grid points, rms shift raw 0.259, slow 0.020, fast 0.259
+  plain law in 178 s
+  uniform law and second order in 556 s
+  x    2.0-  10.0 blur 0.00: rms W  68.130 R  4.474 (  6.6%) mean R +0.450 (formula +0.521) | first order share plain 0.996 uniform 0.995 with 2nd 0.996 | R explained: corr 0.466 share 0.176 rms after 4.061
+  x    2.0-  10.0 blur 0.05: rms W   6.499 R  2.893 ( 44.5%) mean R +0.422 (formula +0.499) | first order share plain 0.802 uniform 0.795 with 2nd 0.868 | R explained: corr 0.564 share 0.332 rms after 2.365
+  x    2.0-  10.0 blur 0.20: rms W   2.790 R  1.695 ( 60.7%) mean R +0.388 (formula +0.452) | first order share plain 0.631 uniform 0.589 with 2nd 0.731 | R explained: corr 0.498 share 0.271 rms after 1.447
+  x   10.0-  30.0 blur 0.00: rms W  65.448 R  7.959 ( 12.2%) mean R +0.234 (formula +0.242) | first order share plain 0.985 uniform 0.985 with 2nd 0.990 | R explained: corr 0.599 share 0.357 rms after 6.383
+  x   10.0-  30.0 blur 0.05: rms W   6.757 R  3.289 ( 48.7%) mean R +0.233 (formula +0.247) | first order share plain 0.763 uniform 0.766 with 2nd 0.878 | R explained: corr 0.696 share 0.486 rms after 2.359
+  x   10.0-  30.0 blur 0.20: rms W   1.693 R  1.240 ( 73.2%) mean R +0.231 (formula +0.261) | first order share plain 0.464 uniform 0.479 with 2nd 0.797 | R explained: corr 0.788 share 0.621 rms after 0.763
+  x   30.0-  60.0 blur 0.00: rms W  68.236 R 12.319 ( 18.1%) mean R +0.115 (formula +0.154) | first order share plain 0.967 uniform 0.966 with 2nd 0.981 | R explained: corr 0.648 share 0.419 rms after 9.394
+  x   30.0-  60.0 blur 0.05: rms W   6.370 R  3.373 ( 52.9%) mean R +0.127 (formula +0.163) | first order share plain 0.720 uniform 0.718 with 2nd 0.867 | R explained: corr 0.727 share 0.526 rms after 2.322
+  x   30.0-  60.0 blur 0.20: rms W   1.007 R  0.939 ( 93.3%) mean R +0.142 (formula +0.173) | first order share plain 0.130 uniform 0.138 with 2nd 0.553 | R explained: corr 0.689 share 0.486 rms after 0.673
+  x   20.0-  40.0 blur 0.00: rms W  65.493 R 10.168 ( 15.5%) mean R +0.112 (formula +0.176) | first order share plain 0.976 uniform 0.975 with 2nd 0.985 | R explained: corr 0.615 share 0.376 rms after 8.030
+  x   20.0-  40.0 blur 0.05: rms W   6.815 R  3.678 ( 54.0%) mean R +0.125 (formula +0.178) | first order share plain 0.709 uniform 0.715 with 2nd 0.831 | R explained: corr 0.649 share 0.420 rms after 2.800
+  x   20.0-  40.0 blur 0.20: rms W   1.400 R  1.183 ( 84.5%) mean R +0.148 (formula +0.189) | first order share plain 0.286 uniform 0.306 with 2nd 0.647 | R explained: corr 0.707 share 0.505 rms after 0.832
+  x   52.2- 261.0 blur 0.00: rms W  68.576 R 22.824 ( 33.3%) mean R +0.075 (formula +0.077) | first order share plain 0.889 uniform 0.886 with 2nd 0.940 | R explained: corr 0.682 share 0.462 rms after 16.735
+  x   52.2- 261.0 blur 0.05: rms W   4.641 R  3.080 ( 66.4%) mean R +0.075 (formula +0.076) | first order share plain 0.559 uniform 0.557 with 2nd 0.790 | R explained: corr 0.729 share 0.524 rms after 2.124
+  x   52.2- 261.0 blur 0.20: rms W   0.702 R  0.699 ( 99.6%) mean R +0.077 (formula +0.077) | first order share plain 0.009 uniform 0.011 with 2nd 0.376 | R explained: corr 0.621 share 0.371 rms after 0.554
+  profile (blur 0): 0.02:0.15  0.10:0.23  0.19:0.29  0.27:0.34  0.35:0.39  0.43:0.42  0.52:0.45  0.60:0.48  0.68:0.51  0.77:0.54
+transplant_50000: done in 1053 s
+QUEUE2 DONE

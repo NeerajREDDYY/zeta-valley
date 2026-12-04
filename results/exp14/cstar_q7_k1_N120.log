@@ -1,0 +1,43 @@
+fam7_1_t1_100          N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  43 s
+fam7_1_t1_50           N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  43 s
+fam7_1_t1_10           N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  43 s
+fam7_1_t17_1000        N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  43 s
+fam7_1_t1_20           N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  44 s
+fam7_1_t3_100          N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  44 s
+fam7_1_t3_25           N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  45 s
+fam7_1_t8_25           N= 120  c* in (66.6796875, 66.6875]  first block even  evals 66    32 s
+fam7_1_t17_100         N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  46 s
+fam7_1_t1_4            N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  46 s
+fam7_1_t1              N= 120  c* in (53.8828125, 53.890625]  first block even  evals 62    0 s
+fam7_1_t1_5            N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  46 s
+fam7_1_t3_20           N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  46 s
+fam7_1_t3_10           N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  46 s
+fam7_1_t31_100         N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  47 s
+fam7_1_t7_20           N= 120  c* in (63.4375, 63.4453125]  first block even  evals 65    30 s
+fam7_1_tinf            N= 120  c* in (13.01953125, 13.021484375]  first block odd  evals 38    0 s
+fam7_1_t3              N= 120  c* in (16.091796875, 16.09375]  first block even  evals 42    17 s
+fam7_1_t2              N= 120  c* in (18.31640625, 18.318359375]  first block even  evals 44    18 s
+fam7_1_t10             N= 120  c* in (14.513671875, 14.515625]  first block even  evals 40    17 s
+fam7_1_tm3_5           N= 120  c* in (2.68310546875, 2.68359375]  first block even  evals 11    5 s
+fam7_1_t17_10          N= 120  c* in (34.6640625, 34.66796875]  first block even  evals 55    24 s
+fam7_1_tm3             N= 120  c* in (4.10107421875, 4.1015625]  first block even  evals 17    8 s
+fam7_1_tm9_20          N= 120  c* in (3.09619140625, 3.0966796875]  first block even  evals 13    7 s
+fam7_1_t13_10          N= 120  c* in (52.5390625, 52.546875]  first block even  evals 61    28 s
+fam7_1_t1_2            N= 120  c* in (60.234375, 60.2421875]  first block even  evals 64    29 s
+fam7_1_tm43_100        N= 120  c* in (3.3984375, 3.39892578125]  first block even  evals 14    7 s
+fam7_1_tm10            N= 120  c* in (11.484375, 11.486328125]  first block even  evals 35    16 s
+fam7_1_tm3_10          N= 120  c* in (5.1572265625, 5.158203125]  first block even  evals 20    9 s
+fam7_1_tm21_100        N= 120  c* in (7.1201171875, 7.12109375]  first block even  evals 28    12 s
+fam7_1_tm19_100        N= 120  c* in (18.849609375, 18.8515625]  first block even  evals 44    18 s
+fam7_1_tm1_10          N= 120  c* in (25.01171875, 25.015625]  first block even  evals 49    19 s
+fam7_1_tm1_20          N= 120  c* in (26.546875, 26.55078125]  first block even  evals 50    20 s
+fam7_1_tm3_100         N= 120  c* in (27.5859375, 27.58984375]  first block even  evals 50    19 s
+fam7_1_tm1_50          N= 120  c* in (29.234375, 29.23828125]  first block even  evals 52    21 s
+fam7_1_tm2_125         N= 120  c* in (31.64453125, 31.6484375]  first block even  evals 53    20 s
+fam7_1_tm3_200         N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  42 s
+fam7_1_tm1_80          N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  45 s
+fam7_1_tm1_100         N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  44 s
+fam7_1_tm1_200         N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  44 s
+fam7_1_tm1_1000        N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  44 s
+fam7_1_t0              N= 120  c* in (None, None]  first block None  evals 71  no negative eigenvalue up to c = 156  43 s
+total 186 s

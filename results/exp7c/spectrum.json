@@ -1,0 +1,155 @@
+{
+ "interval": [
+  2.0,
+  10.0
+ ],
+ "by_N": [
+  {
+   "N": 500,
+   "cutoff_2_sqrt_E_N": 56.96259681041609,
+   "nyquist_of_stored_grid": 1841.817237012666,
+   "mean_power_0.5_to_0.95_cutoff": 4.1931040219176055,
+   "mean_power_1.05_to_1.5_cutoff": 0.00036484495598375724,
+   "drop_in_orders_of_magnitude": 4.060427289984209,
+   "mean_power_1.1_to_1.9_cutoff": 0.00016044507069002607,
+   "mean_power_2.1_to_3_cutoff": 1.3548468270978605e-09,
+   "orders_below_plateau_second_band": 4.417209257525819,
+   "orders_below_plateau_beyond_second_band": 9.490645437851303
+  },
+  {
+   "N": 1000,
+   "cutoff_2_sqrt_E_N": 75.35044740267958,
+   "nyquist_of_stored_grid": 2297.1253034310516,
+   "mean_power_0.5_to_0.95_cutoff": 4.386828762444483,
+   "mean_power_1.05_to_1.5_cutoff": 0.00015243121137947712,
+   "drop_in_orders_of_magnitude": 4.45907678127238,
+   "mean_power_1.1_to_1.9_cutoff": 8.674524576664439e-05,
+   "mean_power_2.1_to_3_cutoff": 4.843347965213215e-10,
+   "orders_below_plateau_second_band": 4.703905000474702,
+   "orders_below_plateau_beyond_second_band": 9.957005010683677
+  },
+  {
+   "N": 2000,
+   "cutoff_2_sqrt_E_N": 100.30526372877374,
+   "nyquist_of_stored_grid": 3243.941903680971,
+   "mean_power_0.5_to_0.95_cutoff": 4.893038891322694,
+   "mean_power_1.05_to_1.5_cutoff": 0.00014496308608803152,
+   "drop_in_orders_of_magnitude": 4.528321241641679,
+   "mean_power_1.1_to_1.9_cutoff": 8.233265752063096e-05,
+   "mean_power_2.1_to_3_cutoff": 3.144461030518858e-10,
+   "orders_below_plateau_second_band": 4.774006533947797,
+   "orders_below_plateau_beyond_second_band": 10.19203245081271
+  },
+  {
+   "N": 5000,
+   "cutoff_2_sqrt_E_N": 147.6192670121526,
+   "nyquist_of_stored_grid": 5031.960723342267,
+   "mean_power_0.5_to_0.95_cutoff": 7.004759033072964,
+   "mean_power_1.05_to_1.5_cutoff": 9.466731034436785e-05,
+   "drop_in_orders_of_magnitude": 4.869193161684576,
+   "mean_power_1.1_to_1.9_cutoff": 6.2000429259925e-05,
+   "mean_power_2.1_to_3_cutoff": 2.3365793273413517e-10,
+   "orders_below_plateau_second_band": 5.052998503602991,
+   "orders_below_plateau_beyond_second_band": 10.476812669952933
+  },
+  {
+   "N": 10000,
+   "cutoff_2_sqrt_E_N": 198.7740692746969,
+   "nyquist_of_stored_grid": 6388.686190583074,
+   "mean_power_0.5_to_0.95_cutoff": 7.849973745002437,
+   "mean_power_1.05_to_1.5_cutoff": 0.00010130478582195981,
+   "drop_in_orders_of_magnitude": 4.889238241503187,
+   "mean_power_1.1_to_1.9_cutoff": 5.3671348704699266e-05,
+   "mean_power_2.1_to_3_cutoff": 1.2514378422986156e-10,
+   "orders_below_plateau_second_band": 5.1651256954187446,
+   "orders_below_plateau_beyond_second_band": 10.797458920712627
+  },
+  {
+   "N": 20000,
+   "cutoff_2_sqrt_E_N": 268.6742585082479,
+   "nyquist_of_stored_grid": 8454.187365297834,
+   "mean_power_0.5_to_0.95_cutoff": 10.877827147452553,
+   "mean_power_1.05_to_1.5_cutoff": 8.270290511270157e-05,
+   "drop_in_orders_of_magnitude": 5.119021388116518,
+   "mean_power_1.1_to_1.9_cutoff": 5.089922967539108e-05,
+   "mean_power_2.1_to_3_cutoff": 7.720929252231784e-11,
+   "orders_below_plateau_second_band": 5.329830943799865,
+   "orders_below_plateau_beyond_second_band": 11.148872580457908
+  },
+  {
+   "N": 50000,
+   "cutoff_2_sqrt_E_N": 402.162590927909,
+   "nyquist_of_stored_grid": 12386.481152825032,
+   "mean_power_0.5_to_0.95_cutoff": 14.578122329741658,
+   "mean_power_1.05_to_1.5_cutoff": 7.879382317215863e-05,
+   "drop_in_orders_of_magnitude": 5.267209416726248,
+   "mean_power_1.1_to_1.9_cutoff": 4.790818555789821e-05,
+   "mean_power_2.1_to_3_cutoff": 4.7070433651416355e-11,
+   "orders_below_plateau_second_band": 5.4832918672182025,
+   "orders_below_plateau_beyond_second_band": 11.490953390811617
+  },
+  {
+   "N": 100000,
+   "cutoff_2_sqrt_E_N": 547.4333840715021,
+   "nyquist_of_stored_grid": 16691.452973427196,
+   "mean_power_0.5_to_0.95_cutoff": 18.655422211481987,
+   "mean_power_1.05_to_1.5_cutoff": 8.159368294190006e-05,
+   "drop_in_orders_of_magnitude": 5.359148545910069,
+   "mean_power_1.1_to_1.9_cutoff": 4.8044755681521654e-05,
+   "mean_power_2.1_to_3_cutoff": 3.169505586037104e-11,
+   "orders_below_plateau_second_band": 5.589159093247382,
+   "orders_below_plateau_beyond_second_band": 11.76981356096354
+  }
+ ],
+ "agreement_below_smallest_cutoff": [
+  {
+   "N": 500,
+   "reference_N": 100000,
+   "bands": 12,
+   "median_abs_relative_difference": 0.02540351560135884,
+   "max_abs_relative_difference": 0.09030439137778767
+  },
+  {
+   "N": 1000,
+   "reference_N": 100000,
+   "bands": 12,
+   "median_abs_relative_difference": 0.026230252724718683,
+   "max_abs_relative_difference": 0.09616465971364563
+  },
+  {
+   "N": 2000,
+   "reference_N": 100000,
+   "bands": 12,
+   "median_abs_relative_difference": 0.02533827114025672,
+   "max_abs_relative_difference": 0.10526118258684503
+  },
+  {
+   "N": 5000,
+   "reference_N": 100000,
+   "bands": 12,
+   "median_abs_relative_difference": 0.018255439890990488,
+   "max_abs_relative_difference": 0.08131278050815793
+  },
+  {
+   "N": 10000,
+   "reference_N": 100000,
+   "bands": 12,
+   "median_abs_relative_difference": 0.011772491826491593,
+   "max_abs_relative_difference": 0.06102385443643077
+  },
+  {
+   "N": 20000,
+   "reference_N": 100000,
+   "bands": 12,
+   "median_abs_relative_difference": 0.007342899941410519,
+   "max_abs_relative_difference": 0.04306403321510177
+  },
+  {
+   "N": 50000,
+   "reference_N": 100000,
+   "bands": 12,
+   "median_abs_relative_difference": 0.0027478982956840037,
+   "max_abs_relative_difference": 0.01562430167536677
+  }
+ ]
+}

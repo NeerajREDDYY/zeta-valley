@@ -1,0 +1,20 @@
+{
+ "first_index": 1,
+ "t_start": 0.0,
+ "t_end": 450.0,
+ "expected_total": 472,
+ "found_total": 472,
+ "blocks": 18,
+ "blocks_refined": 0,
+ "mismatched_blocks": [],
+ "max_edge_fraction": 1.1368683772161603e-13,
+ "evaluations": 7469,
+ "name": "delta",
+ "seconds": 804.8446118831635,
+ "mean_offset": -0.0006813655145378918,
+ "max_abs_offset": 0.7533673090032948,
+ "min_gap_in_mean_gaps": 0.20177562027386087,
+ "weight": 12,
+ "level": 1,
+ "eps": 1
+}

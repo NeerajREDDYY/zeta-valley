@@ -1,0 +1,537 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../results/}}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Si}{\operatorname{Si}}
+\newcommand{\rms}{\mathrm{rms}}
+\renewcommand{\labelitemi}{$\bullet$}% a math bullet: no bitmap text-symbol font is needed
+
+\title{How well do the primes up to $X$ locate the zeros of the Riemann zeta function?\\ An error law for truncated prime sums and its random-matrix prediction}
+\author{[AUTHOR NAME]\thanks{[Affiliation and contact to be added.]}}
+\date{Draft of 4 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A prime sum for $S(t)$, cut off at $X$, turns the counting formula for the zeros of the Riemann zeta function into an estimate of each zero that uses primes only. We measure the error of this estimate on windows of zeros from the first zero to zero number $10^{10}$, with up to $10^4$ zeros per window and $X$ up to $10^8$. In units of the mean gap, the root-mean-square error depends, within a few per cent, only on $u=\ln X/\ln(t/2\pi)$. Assuming the Riemann hypothesis, the explicit formula turns the cut-off into a band limit on the staircase of the zeros. The same band limit applied to eigenvalues of random Hermitian matrices, with no primes and no fitted parameter, predicts the curve: from zero $10^4$ upward and for $0.3\le u\le2.2$ the ratio of measured to predicted error lies between $0.94$ and $1.05$, with statistical errors of $1$ to $3\%$. We derive a formula for the predicted curve in linear response; for large $u$ it tends to $1/(4\sqrt3\,\pi u^2)$. The prediction also selects the best taper and gives a weight that lowers the error by about $40\%$. The same curve is found for Dirichlet $L$-functions with moduli up to $10^5$ and for two $L$-functions of degree $2$, the modulus and the height entering only through the density of zeros; at the level of a few per cent the curve has a fine structure that depends on the function. The pole of zeta limits the method to $X\lesssim(t\ln(t/2\pi))^2/6$; its closed-form term removes the limit.
+\end{abstract}
+
+\section{Introduction}
+
+The number of zeros $\tfrac12+i\gamma$ of the zeta function with $0<\gamma\le t$ is
+\begin{equation}
+  N(t)=\frac{\theta(t)}{\pi}+1+S(t), \label{eq:N}
+\end{equation}
+where $\theta$ is the Riemann--Siegel theta function, which is smooth and contains no primes, and $S(t)=\pi^{-1}\arg\zeta(\tfrac12+it)$. Formally,
+\begin{equation}
+  S(t)\;\text{``}=\text{''}\;-\frac1\pi\sum_{n=p^m}\frac{\Lambda(n)}{\sqrt n\,\ln n}\,\sin(t\ln n), \label{eq:S}
+\end{equation}
+the sum running over prime powers. The sum does not converge and has to be cut off. If $S_X$ denotes a cut-off version that uses the prime powers up to $X$, the equation
+\begin{equation}
+  \frac{\theta(t)}{\pi}+1+S_X(t)=k-\frac12 \label{eq:quant}
+\end{equation}
+has, near the $k$th zero $\gamma_k$, a solution $t_k(X)$ that uses the primes up to $X$ and no value of zeta. This paper asks how large the error $t_k(X)-\gamma_k$ is, as a function of the cut-off $X$ and of the height.
+
+\paragraph{Earlier work.}
+That short prime sums approximate $S(t)$ in mean square goes back to Selberg~\cite{Selberg1946}; under the Riemann hypothesis Goldston~\cite{Goldston1987} expressed the mean square of $S(t)$, and of $S(t)$ minus a weighted prime sum, through Montgomery's pair-correlation function~\cite{Montgomery1973}; this was extended by Chan~\cite{Chan2006} and Heap~\cite{Heap2026}.
+%%CHECK: the full texts of Goldston 1987, Chan 2006 and Heap 2026 were not read; the sentence above follows secondary sources and automatic summaries (writeup/novelty_exp13.md, section 2, column Read). The same holds for Main et al. 1998, Hughes-Rudnick 2002, Bogomolny et al. 2006, Forrester-Mays 2015, Rodgers 2013, Carneiro-Chandee-Milinovich 2013 and Shirai-Takahashi 2003 (abstracts or summaries only). Read directly: Gonek 2012 Eq. (54), Ghosh 2022 Eq. (7) and the fitted slope, LeClair Eq. (35)-(36), Cordella 2026, Berry-Keating 1999 p. 240.
+Montgomery's function is defined in the variable $\alpha$ that measures $\ln X$ in units of $\ln T$; this is our variable $u$. In the semiclassical theory of spectral statistics the same variable appears as the period of an orbit in units of the Heisenberg time, and Berry~\cite{Berry1985,Berry1988} used it to explain the number variance of the zeros from the primes: prime powers with $\ln n<\ln(t/2\pi)$ determine the long-range statistics, and the statistics follow those of the Gaussian unitary ensemble (GUE) at shorter range, in agreement with the computations of Odlyzko~\cite{Odlyzko1987} and with the analysis of Bogomolny and Keating~\cite{BogomolnyKeating1996}.
+
+Rule~\eqref{eq:quant}, with a truncated sum over periodic orbits in place of $S_X$, was proposed as a quantisation condition for chaotic systems by Aurich and Steiner~\cite{AurichSteiner1992}; see also Berry and Keating~\cite{BerryKeating1990}. For the zeta zeros it was tested on $649$ zeros by Keppeler~\cite{Keppeler2001}, and Doron~\cite{Doron1995} noted that a sharp cut-off acts on the staircase as a sinc kernel; see also~\cite{Sakhr2003}. Berry and Keating~\cite{BerryKeating1999} remark that the prime sum must reach $p<t/2\pi$, which is $u=1$, before it can resolve individual zeros. Main, Mandelshtam, Wunner and Taylor~\cite{MainMandelshtamWunnerTaylor1998} obtained zeros to high accuracy from the primes by harmonic inversion of the prime sum; this is a different and stronger method, to which the error law of this paper does not apply.
+
+In number theory, Gonek, Hughes and Keating~\cite{GonekHughesKeating2007} and Gonek~\cite{Gonek2012} wrote zeta near the critical line as a truncated Euler product times a product over zeros. Gonek's model function has its zeros exactly at the solutions of \eqref{eq:quant} with a tapered sum, and he proved, under the Riemann hypothesis, that the left side of \eqref{eq:quant} is then the staircase of the zeros with every step replaced by a smooth step~\cite[Eq.~(54)]{Gonek2012}. This smoothed staircase is the mechanism on which our explanation rests; it is not ours. Fran\c{c}a and LeClair~\cite{FrancaLeClair2014} and LeClair~\cite{LeClair2021} solved \eqref{eq:quant} with a truncated Euler product, noted that the pole of zeta limits the cut-off to about $t^2$, and gave an estimate of the error which we discuss in Section~\ref{sec:pole}. An unrefereed report by Ghosh~\cite{Ghosh2022} studied Gonek's rule statistically up to zero $20{,}000$. It contains the first-order formula for the displacement of a zero (the slope of the smoothed staircase times the displacement equals the sum of the smoothed steps of the other zeros), fits the slope and separate powers of $\ln X$ and $\ln t$ for the size of the error to the data, and asks for a theory.
+
+\paragraph{What is done here.}
+The rule, the smoothed staircase and the first-order formula are thus known. What we add is the following; we did not find it in the literature.
+\begin{enumerate}
+\item A measurement of the error of \eqref{eq:quant} with one definition of error, on eight windows of zeros between heights $14$ and $3.3\times10^9$, with statistical error bars (Section~\ref{sec:law}). The error in units of the mean gap is, within a few per cent, a function of $u=\ln X/\ln(t/2\pi)$ alone.
+\item A prediction of this function with no fitted parameter: the smoothed staircase (for the sharp cut, a band limit) is applied to GUE eigenvalues in place of the zeros (Section~\ref{sec:explain}). For $0.3\le u\le2.2$ the prediction agrees with the data to within $6\%$ from zero $10^4$ upward, and the differences that remain are statistically significant and largest at low heights. We derive the variance of the first-order displacement at a zero in closed form (Section~\ref{sec:formula}, Appendix~\ref{app:var}); the resulting formula reproduces the simulated curve within $3\%$ for $u\ge1$, and within $0.3\%$ with a heuristic correction for close pairs. For large $u$ the prediction is $1/(4\sqrt3\,\pi u^2)$.
+\item Tests of the prediction: on the shape of the cut-off, where it selects the best taper and leads to a weight that lowers the error by about $40\%$ (Section~\ref{sec:shapes}), and on other $L$-functions: Dirichlet characters, real and complex, with moduli up to $10^5$, and two $L$-functions of degree $2$ (Sections~\ref{sec:lfun} and~\ref{sec:morel}). There the law holds within about $6\%$ where the density of zeros is high, and the remaining deviations are traced to spectral lines of the zeros that random-matrix levels do not have.
+\item The size of the pole term zero by zero, the cut-off $X_b(t)=(t\ln(t/2\pi))^2/6$ at which it takes over, its removal, and the relation of LeClair's error estimate to it (Section~\ref{sec:pole}).
+\end{enumerate}
+The estimates are not a practical way to compute zeros: the error falls only like $(\ln X)^{-2}$ at fixed height, whereas the Riemann--Siegel formula locates a zero at height $t$ with about $\sqrt{t/2\pi}$ terms. The interest is in what the primes up to $X$ know about the zeros.
+
+\section{Estimator, data and error bars}\label{sec:methods}
+
+\paragraph{Cut-offs.} With a weight $w$ we write
+\begin{equation}
+ S_w(t)=-\frac1\pi\sum_{n=p^m}w(n)\,\frac{\Lambda(n)}{\sqrt n\,\ln n}\,\sin(t\ln n). \label{eq:Sw}
+\end{equation}
+We use three cut-offs from the literature. \emph{Sharp}: $w=1$ for $n\le X$ and $0$ otherwise. \emph{Euler product}: all powers of every prime $p\le X$, that is $S=-\pi^{-1}\,\mathrm{Im}\sum_{p\le X}\ln(1-p^{-1/2-it})$~\cite{FrancaLeClair2014,LeClair2021}. \emph{Gonek's taper} with parameter $Y$: $w=1$ for $n\le Y$ and $w=2-\ln n/\ln Y$ for $Y<n\le Y^2$~\cite{Gonek2012}; it uses prime powers up to $Y^2$. For the shape test we use the one-parameter family
+\begin{equation}
+ w_a(n)=\begin{cases}1,& \ln n\le a\ln X,\\[2pt] \dfrac{\ln X-\ln n}{(1-a)\ln X},& a\ln X<\ln n\le\ln X,\end{cases}\qquad 0\le a\le1, \label{eq:family}
+\end{equation}
+and $w_a(n)=0$ for $n>X$. Here $a=1$ is the sharp cut, $a=\tfrac12$ is Gonek's taper with $Y=\sqrt X$, and $a=0$ is a triangle in $\ln n$.
+
+\paragraph{The variable $u$.} The mean gap between zeros near height $t$ is $2\pi/\ln(t/2\pi)$, and the term $n$ of \eqref{eq:Sw} oscillates with frequency $\ln n/2\pi$ in $t$, that is, with
+\[
+  \frac{\ln n}{\ln(t/2\pi)}
+\]
+cycles per mean gap. For a taper that ends at $X$ we call $u_{\max}=\ln X/\ln(t/2\pi)$ its highest frequency. A sharp sum is the same for every cut-off between the largest prime power $n_1\le X$ and the next prime power $n_2$, so its cut-off is defined only up to this interval. We use the geometric mean and set
+\begin{equation}
+ u=\frac{\ln X^{*}}{\ln(t/2\pi)},\qquad X^{*}=\sqrt{n_1n_2}. \label{eq:u}
+\end{equation}
+The choice matters only for $X$ below about $100$; at $X=13$ the two ends of the interval differ by $8\%$ in $u$.
+
+\paragraph{Zeros and windows.} Table~\ref{tab:windows} lists the windows. The zeros were computed with Arb~\cite{Johansson2017} through python-flint, with certified error radii far below double precision. Three windows cover zeros $1$ to $2000$, where $\ln(t/2\pi)$ changes by a factor $7$; there $u$ is assigned to each zero separately and results are given in bins of $u$. In the five windows from zero $10^4$ upward $u$ changes by at most $1\%$ inside a window, and each pair (window, cut-off) is one value of $u$.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrrrl}
+\toprule
+window & zeros & heights $t$ & $\ln(t/2\pi)$ & cut-offs $X$\\
+\midrule
+$1$--$100$       & $100$    & $14.1$ -- $236.5$ & $0.81$ -- $3.63$ & $22$ values, $2$ to $10^7$\\
+$101$--$1000$    & $900$    & $237.8$ -- $1419$ & $3.63$ -- $5.42$ & same\\
+$1001$--$2000$   & $1000$   & $1420$ -- $2515$  & $5.42$ -- $5.99$ & same\\
+zero $10^4$      & $1000$   & $9878$ -- $10726$ & $7.36$ -- $7.44$ & same\\
+zero $10^5$      & $1000$   & $74921$ -- $75589$& $9.39$           & same\\
+zero $10^6$      & $10000$  & $600270$ -- $605746$ & $11.47$ -- $11.48$ & $10^{4k/8}$, $10^{6k/8}$, $10^{8k/8}$, $k=1,\dots,8$\\
+zero $10^8$      & $1000$   & $4.265\times10^7$ & $15.73$          & $22$ values, $2$ to $10^7$\\
+zero $10^{10}$   & $2000$   & $3.294\times10^9$ & $20.08$          & as for zero $10^6$, and $10^{7k/8}$\\
+\bottomrule
+\end{tabular}
+\caption{Windows of zeros. ``Zero $10^m$'' means consecutive zeros starting at zero number $10^m$. The $22$ values of $X$ are $2,3,5,7,11,13,20,30,50,100,200,500$, and $1,2,5\times10^3$, $1,3\times10^4,\dots,10^7$; for these windows Gonek's taper was run with $14$ values of $Y$ from $2$ to $3162$.}\label{tab:windows}
+\end{table}
+
+\paragraph{Solving \eqref{eq:quant}.} The left side of \eqref{eq:quant} is tabulated on a uniform grid in $t$ ($32$ points per mean gap in the two large windows, $40$ or more in the others) and interpolated by a cubic. The estimate $t_k(X)$ is the upward crossing of $k-\tfrac12$; if there are several crossings within $1.5$ mean gaps of the zero, the middle one is taken. Among the $8.7\times10^5$ estimates in the windows from zero $10^4$ upward (all cut-offs and shapes) one had several crossings and three had no crossing; the latter were left out. Several crossings are frequent only in the breakdown region of Section~\ref{sec:pole}. The sums were computed in double precision; at $t=3.3\times10^9$ the phases $t\ln n$ are accurate to $10^{-5}$. Two independent codes agree on $1000$ zeros at zero $10^6$ to $7\times10^{-6}$ of a gap. The Euler product and Gonek's taper were run in an earlier pass on the first $1000$ zeros of the window at zero $10^6$ and the first $500$ zeros at zero $10^{10}$, with the $22$ cut-offs of the other windows.
+
+\paragraph{Error and error bars.} The error of a zero is
+\[
+  e_k(X)=\frac{t_k(X)-\gamma_k}{2\pi/\ln(\gamma_k/2\pi)},
+\]
+and the error of a window is the root mean square (rms) of $e_k$ over its zeros. We also report the median of $|e_k|$. Standard errors come from a block bootstrap over consecutive zeros (blocks of $25$ zeros, $400$ resamplings); blocks of $5$ to $400$ zeros give the same values. For $u\ge0.3$ they are $2$ to $3.5\%$ for $1000$ zeros and $0.7$ to $1.1\%$ for $10^4$ zeros, and they agree with the scatter between independent random-matrix samples of the same size ($2.2\%$ for $1400$ levels at $u=1$). Numbers in parentheses are standard errors in units of the last digit.
+
+\section{The one-variable law}\label{sec:law}
+
+Table~\ref{tab:law} and Figure~\ref{fig:collapse} show the error of the sharp sum in the five windows from zero $10^4$ upward. From height $10^4$ to height $3\times10^9$ the error at a given $u$ is the same within a few per cent: for instance $0.0446(10)$, $0.0427(10)$, $0.0388(3)$ and $0.0372(9)$ for $u=0.93$, $0.98$, $1.00$ and $1.03$ at zeros $10^4$, $10^5$, $10^6$ and $10^8$. The column ``RM'' is the random-matrix prediction of Section~\ref{sec:explain}, computed at the same $u$; it contains no primes and no fitted parameter.
+
+\begin{table}[p]
+\centering\footnotesize
+\begin{tabular}{lrrlll}
+\toprule
+window & largest $n$ & $u$ & rms error & RM & ratio\\
+\midrule
+zero $10^4$ & $13$ & $0.361$ & $0.1269(30)$ & $0.1344$ & $0.944(22)$\\
+ & $97$ & $0.621$ & $0.0693(15)$ & $0.0713$ & $0.972(22)$\\
+ & $997$ & $0.934$ & $0.0446(10)$ & $0.0439$ & $1.017(23)$\\
+ & $9973$ & $1.244$ & $0.0244(8)$ & $0.0259$ & $0.942(30)$\\
+ & $99991$ & $1.555$ & $0.0160(3)$ & $0.0170$ & $0.942(17)$\\
+ & $999983$ & $1.866$ & $0.0120(3)$ & $0.0120$ & $0.994(24)$\\
+ & $9999991$ & $2.178$ & $0.0087(2)$ & $0.0089$ & $0.973(27)$\\
+\midrule
+zero $10^5$ & $13$ & $0.284$ & $0.1640(43)$ & $0.1714$ & $0.957(25)$\\
+ & $97$ & $0.489$ & $0.0929(32)$ & $0.0932$ & $0.998(34)$\\
+ & $997$ & $0.736$ & $0.0578(14)$ & $0.0595$ & $0.973(24)$\\
+ & $9973$ & $0.981$ & $0.0427(10)$ & $0.0405$ & $1.054(24)$\\
+ & $99991$ & $1.226$ & $0.0255(7)$ & $0.0266$ & $0.957(26)$\\
+ & $999983$ & $1.471$ & $0.0183(5)$ & $0.0189$ & $0.967(26)$\\
+ & $9999991$ & $1.716$ & $0.0137(3)$ & $0.0141$ & $0.972(21)$\\
+\midrule
+zero $10^6$ & $97$ & $0.401$ & $0.1190(13)$ & $0.1189$ & $1.001(11)$\\
+($10^4$ zeros) & $997$ & $0.602$ & $0.0730(7)$ & $0.0738$ & $0.990(10)$\\
+ & $9973$ & $0.803$ & $0.0537(4)$ & $0.0538$ & $0.997(7)$\\
+ & $99991$ & $1.004$ & $0.0388(3)$ & $0.0389$ & $0.998(7)$\\
+ & $999983$ & $1.204$ & $0.0273(3)$ & $0.0276$ & $0.988(9)$\\
+ & $9999991$ & $1.405$ & $0.0203(2)$ & $0.0206$ & $0.985(8)$\\
+ & $99999989$ & $1.606$ & $0.0156(1)$ & $0.0160$ & $0.976(8)$\\
+\midrule
+zero $10^8$ & $13$ & $0.170$ & $0.2328(54)$ & $0.2395$ & $0.972(22)$\\
+ & $97$ & $0.292$ & $0.1679(49)$ & $0.1672$ & $1.004(29)$\\
+ & $997$ & $0.439$ & $0.1088(37)$ & $0.1063$ & $1.024(35)$\\
+ & $9973$ & $0.585$ & $0.0788(23)$ & $0.0760$ & $1.037(30)$\\
+ & $99991$ & $0.732$ & $0.0614(15)$ & $0.0599$ & $1.026(24)$\\
+ & $999983$ & $0.878$ & $0.0484(12)$ & $0.0479$ & $1.011(25)$\\
+ & $9999991$ & $1.025$ & $0.0372(9)$ & $0.0374$ & $0.996(24)$\\
+\midrule
+zero $10^{10}$ & $97$ & $0.229$ & $0.2045(36)$ & $0.2031$ & $1.007(18)$\\
+($2000$ zeros) & $997$ & $0.344$ & $0.1459(35)$ & $0.1415$ & $1.031(25)$\\
+ & $9973$ & $0.459$ & $0.0993(25)$ & $0.1008$ & $0.986(25)$\\
+ & $99991$ & $0.573$ & $0.0753(18)$ & $0.0777$ & $0.969(24)$\\
+ & $999983$ & $0.688$ & $0.0624(12)$ & $0.0640$ & $0.974(19)$\\
+ & $9999991$ & $0.803$ & $0.0518(8)$ & $0.0538$ & $0.962(15)$\\
+ & $99999989$ & $0.917$ & $0.0454(9)$ & $0.0450$ & $1.009(19)$\\
+\bottomrule
+\end{tabular}
+\caption{Error of the sharp sum in units of the mean gap. ``Largest $n$'' is the largest prime power in the sum, $u$ is defined in \eqref{eq:u}, ``RM'' is the random-matrix prediction at the same $u$ (statistical error $0.15\%$), and the last column is the ratio of the two. A selection of the cut-offs; all of them are in Figure~\ref{fig:collapse}.}\label{tab:law}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{exp16/fig_collapse.png}
+\caption{Top: rms error of the sharp sum against $u$ for five windows of zeros, with the random-matrix prediction (gray line). Bottom: measured error divided by the prediction. Bars are one standard error. The thin lines mark $\pm5\%$.}\label{fig:collapse}
+\end{figure}
+
+\paragraph{How well the law holds.} For $0.3\le u\le2.2$ all $73$ ratios in the five windows lie between $0.940$ and $1.054$. Single points have standard errors of $2$ to $3.5\%$ in the windows of $1000$ zeros, so most of this spread is statistical. The two larger samples show what is left:
+\begin{itemize}
+\item At zero $10^6$ ($10^4$ zeros) the ratio is between $0.968$ and $1.036$ for $0.3\le u\le1.6$, with weighted means $0.987(4)$ for $0.3\le u<0.7$ and $1.004(3)$ for $0.7\le u<1.5$. Two points differ from $1$ by more than three standard errors: $1.036(8)$ at $u=1.05$ and $0.976(8)$ at $u=1.61$.
+\item A small excess just around $u=1$ is seen in every window ($1.017(23)$, $1.054(24)$, $1.036(8)$ at zeros $10^4$, $10^5$, $10^6$) and grows towards low heights (Table~\ref{tab:low} and Section~\ref{sec:lfun}).
+\item The window at zero $10^4$ lies $3$ to $4\%$ below the prediction on average (weighted mean $0.967(5)$ over $0.3\le u\le2.2$); the windows at zero $10^5$, $10^6$, $10^8$, $10^{10}$ average $0.977(7)$, $0.997(2)$, $1.011(8)$, $0.984(6)$.
+\item At zero $10^{10}$ a first sample of $500$ zeros gave ratios of $0.90$ to $0.96$ for $u$ between $0.38$ and $0.80$. The sample of $2000$ zeros in Table~\ref{tab:law}, which contains these $500$, gives $0.96$ to $1.03$; the low values were a fluctuation of the small sample.
+\item For $u<0.3$, where the sum contains very few primes, the measured error is up to $9\%$ below the prediction (weighted mean $0.948(4)$ for $0.1\le u<0.3$ in the windows of $1000$ zeros). Here the ambiguity of \eqref{eq:u} is of the same size: with the cut-off at $n_1$ or at $n_2$ instead of $X^*$ the ratio at $X=13$ moves by $\mp4\%$.
+\end{itemize}
+The range of $u$ that can be reached depends on the height: $u=1$ needs $X=t/2\pi$. With $X\le10^8$ we reach $u=1$ up to zero $10^8$ and $u=1.5$ up to zero $10^6$; at zero $10^{10}$ the largest value is $u=0.92$.
+
+\paragraph{Low zeros.} For zeros $1$ to $2000$ the estimate is disturbed at large $X$ by the pole term of Section~\ref{sec:pole}. Table~\ref{tab:low} therefore uses the estimate with the pole term removed (the first line of \eqref{eq:explicit} below, evaluated with $10^5$ zeros), with $u$ assigned to every pair (zero, cut-off) and the prediction averaged over the same pairs. Up to $u=2.3$ the prime sum itself gives the same numbers within $1\%$. The low zeros are located better than predicted: by about $10\%$ for $u<0.6$ and by $2$ to $10\%$ for $1.5<u<3$, with an excess of $2$ to $5\%$ around $u=1$. For zeros $1$ to $100$ the bins contain $70$ to $140$ pairs each and the ratios scatter between $0.86$ and $1.15$.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lll@{\qquad}lll}
+\toprule
+$u$ & zeros $101$--$1000$ & zeros $1001$--$2000$ & $u$ & zeros $101$--$1000$ & zeros $1001$--$2000$\\
+\midrule
+$0.2$--$0.3$ & $0.886(9)$  & $0.893(12)$ & $1.0$--$1.15$ & $1.045(25)$ & $1.032(28)$\\
+$0.3$--$0.4$ & $0.886(20)$ & $0.892(17)$ & $1.15$--$1.3$ & $0.978(27)$ & $0.994(26)$\\
+$0.4$--$0.5$ & $0.896(22)$ & $0.928(26)$ & $1.3$--$1.5$  & $1.016(20)$ & $0.969(24)$\\
+$0.5$--$0.6$ & $0.924(25)$ & $0.927(25)$ & $1.5$--$1.75$ & $0.917(18)$ & $0.976(22)$\\
+$0.6$--$0.7$ & $0.951(29)$ & $0.947(22)$ & $1.75$--$2.0$ & $0.935(20)$ & $0.905(18)$\\
+$0.7$--$0.8$ & $0.967(24)$ & $0.995(28)$ & $2.0$--$2.3$  & $0.937(24)$ & $0.930(23)$\\
+$0.8$--$0.9$ & $1.010(23)$ & $0.998(26)$ & $2.3$--$2.6$  & $0.953(22)$ & $0.972(26)$\\
+$0.9$--$1.0$ & $1.050(24)$ & $1.025(25)$ & $2.6$--$3.0$  & $0.939(20)$ & $0.940(21)$\\
+\bottomrule
+\end{tabular}
+\caption{Zeros $101$ to $2000$: rms error with the pole term removed, divided by the random-matrix prediction, in bins of $u$ (each zero enters a bin with all cut-offs that fall into it; $570$ to $2000$ pairs per bin).}\label{tab:low}
+\end{table}
+
+\paragraph{Sharp sum and Euler product.} The Euler product differs from the sharp sum by the powers $p^m>X$ of the primes $p\le X$. On the same zeros, from zero $10^4$ upward, its rms error is smaller by $2$ to $7\%$ for $X\le7$, and from zero $10^5$ upward by about $2\%$ (two to three standard errors) for $X=11$ to $20$. For $X\ge30$ and from zero $10^4$ upward the two agree within $\pm1.3\%$, which is within two standard errors, and for $X\ge10^5$ within $0.4\%$. In zeros $1$ to $100$ the Euler product is worse by up to $10\%$ at $X=200$ and $500$.
+
+\section{Explanation: a band limit on the staircase}\label{sec:explain}
+
+\subsection{The explicit formula}
+
+Let $L=\ln X$ with $X>1$ not a prime power, and write the zeros as $\tfrac12+i\gamma$. Integrating the classical explicit formula for $\sum_{n\le X}\Lambda(n)n^{-s}$ over $\mathrm{Re}\,s$ (compare~\cite{GonekHughesKeating2007,Gonek2012} for the tapered analogue) and taking imaginary parts at $s=\tfrac12+it$ gives, for the sharp sum and under the Riemann hypothesis,
+\begin{align}
+ \frac{\theta(t)}{\pi}+1+S_X(t)={}&\frac1\pi\sum_{\gamma>0}\Bigl[\Si\bigl((t-\gamma)L\bigr)+\Si\bigl((t+\gamma)L\bigr)\Bigr] \notag\\
+ &-P(t,X)+\frac1\pi\sum_{j\ge1}\mathrm{Im}\,E_1\bigl((\tfrac12+2j+it)L\bigr), \label{eq:explicit}\\
+ P(t,X)={}&\frac1\pi\,\mathrm{Im}\,E_1\bigl((-\tfrac12+it)L\bigr). \label{eq:pole}
+\end{align}
+Here $\Si$ is the sine integral and $E_1$ the exponential integral. The sum over zeros is taken in the symmetric sense, and its terms with $t+\gamma$ come from the zeros below the real axis. The term $P$ comes from the pole of zeta at $s=1$; it has size $\sqrt X/(\pi t\ln X)$ and is the subject of Section~\ref{sec:pole}. The last sum comes from the trivial zeros and is below $X^{-5/2}/(t\ln X)$. For Gonek's taper the corresponding identity, with a smooth step $F_2$ in place of the sine integral and with the pole term absorbed in the product, is proved under the Riemann hypothesis in~\cite[Eq.~(54)]{Gonek2012}. Equation \eqref{eq:explicit} is its analogue for the sharp cut. We do not prove it here; we checked it numerically: with the first $10^5$ zeros, the right side reproduces each of the stored prime-sum estimates of zeros $101$ to $2000$ and $10^4$ to $11000$, at all $22$ cut-offs, to $2.6\times10^{-4}$ of a gap or better (rms difference at most $9\times10^{-5}$).
+
+The true staircase is $N(t)=\sum_{\gamma>0}\bigl[\tfrac12+\tfrac12\mathrm{sgn}(t-\gamma)\bigr]$. In the first line of \eqref{eq:explicit} every step $\tfrac12\,\mathrm{sgn}(x)$ is replaced by $\Si(xL)/\pi$, which is the same step with all Fourier components of frequency above $L$ removed. So, apart from the pole term, \emph{the prime sum cut at $X$ produces the staircase of the zeros with all waves faster than $\ln X$ removed}. This is Gonek's smoothed staircase~\cite{Gonek2012} for the sharp cut, and the observation of Doron~\cite{Doron1995} for periodic-orbit sums. In units of the mean gap the band limit is $u$ cycles per gap, and nothing else in the first line of \eqref{eq:explicit} refers to $X$ or to the height. If the zeros near height $t$, measured in mean gaps, have statistics that do not depend on the height, the error of \eqref{eq:quant} can depend on $X$ and $t$ only through $u$. This is the law of Section~\ref{sec:law}.
+
+\subsection{The random-matrix prediction}\label{sec:rm}
+
+The local statistics of the zeros are conjectured to be those of the eigenvalues of large random Hermitian matrices (GUE)~\cite{Montgomery1973,Odlyzko1987}. The prediction is obtained by applying the band limit to such eigenvalues, with no reference to primes.
+
+\emph{Recipe.} Take points $x_1<\dots<x_M$ with mean gap $1$ on a circle of length $M$. Their staircase is the linear function $x$ plus a Fourier series with coefficients fixed by the points. Multiply the coefficient of frequency $f$ by the weight of the cut ($1$ for $f\le u$ and $0$ above for the sharp cut; $w_a$ of \eqref{eq:family} with $\ln n/\ln X$ replaced by $f/u_{\max}$ for a taper). The estimate of $x_k$ is the upward crossing of $k-\tfrac12$ by the filtered staircase, found as in Section~\ref{sec:methods}, and its error is the distance to $x_k$.
+
+\emph{Simulation.} Each sample consists of the $2000$ central eigenvalues of a $6000\times6000$ GUE matrix, generated in the tridiagonal form of Dumitriu and Edelman~\cite{DumitriuEdelman2002} and unfolded with the semicircle law. The sample is closed to a circle, and the $300$ points nearest to each end are not used. The filtered staircase is evaluated by a fast Fourier transform on a grid with at least $64$ points per gap and at least $24$ points per cycle of the fastest wave, and crossings are interpolated by a cubic. We used $240$ independent samples ($336{,}000$ levels) for each of $335$ cuts: every value of $u$ and every pair $(a,u_{\max})$ that occurs in the tables of this paper, so that no interpolation in $u$ is needed, and a grid $u=0.10,0.15,\dots,3.20$ for the curve in the figures. The statistical error of the predicted rms is $0.15\%$ for $u\le3$.
+
+\emph{Robustness.} The curve does not depend on the details of the simulation at the level of $0.7\%$. In a separate set of runs (samples of $500$, $2000$ and $8000$ GUE levels, and eigenphases of Haar-distributed unitary matrices of size $300$ and $1000$, which are exactly periodic) the rms errors agree within $0.3$ to $0.7\%$ at each of $24$ values of $u$ between $0.1$ and $10$, after the known finite-size factor of the circular ensemble is divided out; grids of $32$ to $256$ points per gap give the same values within $0.1\%$ for $u\le5$. Those runs refine each crossing by a Hermite step and treat the last Fourier mode slightly differently from ours. The two sets of simulations are compared in Table~\ref{tab:formula}; they differ by at most $0.7\%$.
+
+The predicted curve is the gray line of Figure~\ref{fig:collapse}; some values are $0.2903$, $0.0908$, $0.0391$, $0.0182$, $0.0105$ and $0.0048$ at $u=0.1$, $0.5$, $1$, $1.5$, $2$ and $3$.
+
+\subsection{A formula for the curve}\label{sec:formula}
+
+Let $h(d)=\tfrac12\mathrm{sgn}(d)-\Si(2\pi ud)/\pi$ be the part of a unit step that the band limit removes. At the true position $x_k$ the filtered staircase equals $k-\tfrac12-R_k$ with $R_k=\sum_{j\ne k}h(x_k-x_j)$, and it has a slope $T_k$ there. One Newton step gives $e_k\approx R_k/T_k$. For Gonek's taper this first-order relation is in Ghosh's report~\cite{Ghosh2022}, where the slope and the variance are fitted to data. Replacing $T_k$ by its mean $m(u)$ gives the linear-response estimate
+\begin{equation}
+  E_{\rm lin}(u)=\frac{\sqrt{\mathrm{Var}\,R}}{m(u)}. \label{eq:elin}
+\end{equation}
+For the sine-kernel process, which is the large-matrix limit of the GUE, both quantities can be computed exactly (Appendix~\ref{app:var}). With $s(x)=\sin\pi x/\pi x$, the result is $\mathrm{Var}\,R=Q(u)/2\pi^2$ with
+\begin{equation}
+ Q(u)=\begin{cases}
+ \ln\dfrac1u+1-\dfrac{\pi^2}{6}+2(1-u)\ln(1-u)+2(1+u)\ln(1+u)-\mathrm{Li}_2(u^2), & u\le\tfrac12,\\[6pt]
+ 3-\dfrac{\pi^2}{3}+\ln u-4u-2u\ln u+\ln^2u+2(1+u)\ln(1+u)-2\,\mathrm{Li}_2(-u), & \tfrac12\le u\le1,\\[6pt]
+ \dfrac1u-2+2(1+u)\ell-\ell^2-2\,\mathrm{Li}_2\Bigl(\dfrac{1}{1+u}\Bigr),\quad \ell=\ln\Bigl(1+\dfrac1u\Bigr), & u\ge1,
+ \end{cases} \label{eq:Q}
+\end{equation}
+and the mean slope is $m(u)=1+u^2$ for $u\le1$ and $m(u)=2u$ for $u\ge1$. Here $\mathrm{Li}_2$ is the dilogarithm. For $u\ge1$ only the pair correlation of the process enters $Q$. The two statements have different standing. The formula for $\mathrm{Var}\,R$ is exact for the sine-kernel process. The estimate \eqref{eq:elin} is a first-order approximation of the error: it neglects the fluctuation of the slope and the curvature of the staircase between $x_k$ and the crossing.
+
+The closed form was checked in several ways. We typed it in again from \eqref{eq:Q} and compared it with a numerical quadrature of the general formula \eqref{eq:varR} of the appendix (agreement to $30$ digits at $16$ values of $u$) and, for $u\ge1$, with the real-space integral $\int(1-s^2)h^2$. It agrees with an independent finite-$N$ calculation for the circular ensemble, and with the simulated values of $R_k$ and $T_k$: the simulated rms of $R$ divided by $\sqrt{Q/2\pi^2}$ is between $0.9967$ and $1.0009$ for $0.1\le u\le10$, and the simulated mean slope agrees with $m(u)$ to $0.06\%$. The mean slope \eqref{eq:slope} can be compared with Ghosh's fit: for Gonek's taper at $X=t/2\pi$ it gives exactly $3$ times the density of zeros, and he fitted $3.1$~\cite{Ghosh2022}.
+
+\emph{Relation to earlier work.} The first term of the general formula \eqref{eq:varR} is the classical variance of a linear statistic of the sine process; for the zeta zeros and test functions of small Fourier support it was proved by Hughes and Rudnick~\cite{HughesRudnick2002}. In number theory the same quantity is the mean square of $S(t)$ minus a weighted prime sum at a typical $t$~\cite{Goldston1987,Chan2006,Heap2026}. What we add is the variance \emph{at a zero}: the two further terms of \eqref{eq:varR}, which come from the process seen from one of its points~\cite{ShiraiTakahashi2003}, the closed form \eqref{eq:Q}, and the division by the slope. The difference is large: for $u\ge1$ the variance of the remainder at a typical point is $1/(2\pi^2u)$, while at a zero it is $Q/2\pi^2\approx1/(12\pi^2u^2)$. We did not find \eqref{eq:Q} or its consequence \eqref{eq:limit} in the literature, and a recent preprint lists a related mean square as open~\cite{Cordella2026}. Our search used the open web only; a specialist in determinantal processes might know the closed form from another context.
+
+Table~\ref{tab:formula} compares \eqref{eq:elin} with two sets of simulations: simulation A of Section~\ref{sec:rm}, and simulation B, which uses $200$ samples of $8000$ GUE levels ($1.12\times10^6$ levels) with jackknife errors over samples. The formula is within $1.8\%$ of the simulated error for $u\le0.3$ and for $u\ge1.5$, within $3\%$ for $u\ge1$, and up to $8.4\%$ too high around $u=0.5$. Since the variance is confirmed to $0.1\%$, the whole difference is the non-linearity of the crossing. For $0.3<u<1$ no formula given here is better than $8\%$, and the simulation is the reference.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{rlllll}
+\toprule
+$u$ & simulation A & simulation B & $E_{\rm lin}$ & with close pairs & $1/(4\sqrt3\,\pi u^2)$\\
+\midrule
+$0.1$  & $0.2903(4)$    & $0.2907(2)$    & $0.2878$   & --         & --\\
+$0.25$ & $0.1908(3)$    & $0.1911(2)$    & $0.1900$   & --         & --\\
+$0.5$  & $0.0908(2)$    & $0.0909(1)$    & $0.0992$   & --         & --\\
+$1$    & $0.03914(6)$   & $0.03905(3)$   & $0.04021$  & $0.03913$  & $0.04594$\\
+$1.5$  & $0.01821(3)$   & $0.01822(1)$   & $0.01857$  & $0.01824$  & $0.02042$\\
+$2$    & $0.01053(2)$   & $0.01054(1)$   & $0.01067$  & $0.01053$  & $0.01149$\\
+$3$    & $0.004794(8)$  & $0.004797(5)$  & $0.004851$ & $0.004808$ & $0.005105$\\
+$4$    & $0.002729(5)$  & $0.002742(3)$  & $0.002762$ & $0.002743$ & $0.002872$\\
+$8$    & $0.000700(2)$  & $0.000702(1)$  & $0.000704$ & $0.000701$ & $0.000718$\\
+$16$   & $0.000177(1)$  & --             & $0.000178$ & $0.000177$ & $0.000179$\\
+\bottomrule
+\end{tabular}
+\caption{The random-matrix error of the sharp cut. Simulation A: the simulation of Section~\ref{sec:rm} ($240$ samples of $2000$ GUE levels), used for all predictions in this paper. Simulation B: $200$ samples of $8000$ GUE levels with Hermite-refined crossings. $E_{\rm lin}$: formula \eqref{eq:elin} with \eqref{eq:Q}. ``With close pairs'': $E_{\rm lin}\sqrt{1-0.0532/u}$, see text. Last column: the limit \eqref{eq:limit}.}\label{tab:formula}
+\end{table}
+
+\paragraph{Large $u$.} Expanding \eqref{eq:Q} gives $Q=1/(6u^2)-1/(18u^3)+\dots$, hence
+\begin{equation}
+  E_{\rm lin}(u)=\frac{1}{4\sqrt3\,\pi\,u^2}\Bigl(1-\frac{1}{6u}+O(u^{-2})\Bigr),\qquad \frac{1}{4\sqrt3\,\pi}=0.04594. \label{eq:limit}
+\end{equation}
+The leading term can be seen directly. At $x_k$ the step of $x_k$ itself has slope $2u$, and every other step differs from its sharp value by $-h(d_j)\approx-\cos(2\pi ud_j)/(2\pi^2ud_j)$, where $d_j$ is the distance to $x_j$. So $e_k\approx(4\pi^2u^2)^{-1}\sum_{j\ne k}\cos(2\pi ud_j)/d_j$. For large $u$ the phases of different terms are independent and $\cos^2$ averages to $\tfrac12$, so the mean square of the sum is $\tfrac12\int R_2(d)\,d^{-2}\,\dd d$ with $R_2(d)=1-s(d)^2$, and the integral equals $2\pi^2/3$.
+
+\paragraph{A heuristic correction for close pairs.} The largest errors come from zeros with one close neighbour, at a distance of order $1/u$, where linear response is poor. Treating such a pair exactly and all other zeros as before (Appendix~\ref{app:var}) changes the mean square to
+\begin{equation}
+  E^2\approx E_{\rm lin}^2\Bigl(1+\frac cu\Bigr),\qquad c=-0.0532,\qquad\text{so that}\quad E(u)\approx\frac{0.045944}{u^2}\Bigl(1-\frac{0.193}{u}\Bigr)\ \text{for large } u. \label{eq:pairs}
+\end{equation}
+This is an argument, not a derivation: that all other corrections are of order $u^{-2}$ is assumed. With the factor $\sqrt{1+c/u}$ the formula agrees with simulation B within $0.25\%$ for $1\le u\le10$ and with simulation A within $0.9\%$ up to $u=16$ (Table~\ref{tab:formula}). The coefficient itself is confirmed less sharply: fits to the simulations give $c=-0.043(3)$ (two-parameter fit) and $-0.047(2)$ (one-parameter fit, $u\ge2$), about $20\%$ smaller in size than the argument gives.
+
+The simulated error times $u^2$ rises towards the limit \eqref{eq:limit}: it is $0.916(2)$, $0.951(2)$, $0.976(2)$ and $0.986(3)$ of $1/(4\sqrt3\,\pi)$ at $u=2$, $4$, $8$ and $16$, where $E_{\rm lin}\sqrt{1+c/u}$ gives $0.917$, $0.955$, $0.977$ and $0.988$. In the limit only the pair correlation at short distance matters.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{exp16/fig_limit.png}
+\caption{Rms error times $u^2$. Gray line and points: random matrices (simulation A); dashed: the limit \eqref{eq:limit}. Coloured points: zeros $1$ to $2000$ with the pole term removed, in bins of $u$.}\label{fig:limit}
+\end{figure}
+
+The true zeros can be followed to large $u$ only at low heights. With the pole term removed, zeros $1$ to $1000$ follow the $1/u^2$ law up to $u\approx6$, but below the random-matrix curve: the ratio is $0.86(2)$ for $3<u<4$ (zeros $101$ to $1000$) and $0.80(3)$ for $4<u<6$ (zeros $1$ to $100$; Figure~\ref{fig:limit}). At fixed height the error therefore falls like $(\ln X)^{-2}$, not like a power of $X$.
+
+\subsection{What is assumed}
+
+The argument assumes the Riemann hypothesis (so that the $\gamma$ are real) and the GUE conjecture for the local statistics of the zeros. For $u\ge1$ the prediction uses the pair correlation of the zeros at frequencies above $1$, that is, Montgomery's conjecture for $\alpha\ge1$, which is not known even under the Riemann hypothesis. If these assumptions hold, the measured error should approach the prediction as the height grows. At finite height the statistics of the zeros differ from the GUE: correlations over distances of more than about one mean gap times $\ln(t/2\pi)$ are governed by the small primes~\cite{Berry1988,BogomolnyKeating1996}, and the approach to the limit is slow, in powers of $1/\ln(t/2\pi)$. The deviations of a few per cent in Section~\ref{sec:law}, larger at low heights, are of this kind, and they can be explained in part. For the sharp cut with $u\ge1.5$, where \eqref{eq:Q} involves only the pair correlation, we replaced the GUE pair correlation by the finite-height formula of Bogomolny and Keating~\cite{BogomolnyKeating1996}. This correction is known: it was used for spacing distributions in~\cite{BogomolnyBohigasLeboeufMonastra2006,ForresterMays2015} and proved for smooth test functions under the Riemann hypothesis by Rodgers~\cite{Rodgers2013}. We only apply it to a new statistic. For seven windows of zeros between zero $101$ and zero $10^6$ this predicts an error of $0.951$ times the GUE value on average, and $0.959(5)$ is measured. For $u\le1$ the same substitution predicts $0.947$ where $0.972$ is measured, and it does not give the excess at $u=1$; there the variance also involves three-point statistics of the zeros, which we did not compute.
+
+The same band-limited staircase can be computed from the true zeros instead of the primes. In the windows from zero $10^4$ upward we applied the recipe of Section~\ref{sec:rm} to the true zeros of each window (unfolded with $\theta/\pi$) and compared, on the same zeros, with the prime-sum estimate. For $u\ge0.3$ the two rms errors agree within $0.3\%$ in the two large windows and within $1.1\%$ in the others, and the errors agree zero by zero, with correlation at least $0.998$ in the large windows and at least $0.977$ in the others. This is a check of the computations and of \eqref{eq:explicit}, not an independent test: by \eqref{eq:explicit} the two are the same function up to the pole term.
+
+\section{Tests of the prediction}\label{sec:tests}
+
+\subsection{The shape of the cut-off}\label{sec:shapes}
+
+The recipe applies to any weight. For the family \eqref{eq:family} it predicts how the error depends on the shape $a$, and in particular which shape is best at a given $u_{\max}$. We computed the prime-sum estimates for the nine shapes $a=0,\tfrac18,\dots,1$ in the two large windows and compared them with direct predictions at the same $a$ and $u_{\max}$ (Table~\ref{tab:shapes}, Figure~\ref{fig:shapes}).
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{l@{\quad}ll@{\quad}ll@{\quad}ll}
+\toprule
+ & \multicolumn{2}{c}{$X=10^4$, $u_{\max}=0.80$} & \multicolumn{2}{c}{$X=10^6$, $u_{\max}=1.20$} & \multicolumn{2}{c}{$X=10^8$, $u_{\max}=1.61$}\\
+$a$ & measured & RM & measured & RM & measured & RM\\
+\midrule
+$1$     & $0.0537(4)$ & $0.0538$ & $0.0273(3)$ & $0.0276$ & $0.0156(1)$ & $0.0160$\\
+$0.875$ & $0.0538(4)$ & $0.0535$ & $0.0280(2)$ & $0.0279$ & $0.0154(1)$ & $0.0158$\\
+$0.75$  & $0.0525(5)$ & $0.0527$ & $0.0284(2)$ & $0.0282$ & $0.0153(2)$ & $0.0157$\\
+$0.625$ & $0.0511(5)$ & $0.0516$ & $0.0282(2)$ & $0.0281$ & $0.0152(2)$ & $0.0156$\\
+$0.5$   & $\mathbf{0.0502(6)}$ & $\mathbf{0.0509}$ & $0.0269(3)$ & $0.0270$ & $0.0151(2)$ & $0.0153$\\
+$0.375$ & $0.0514(7)$ & $0.0524$ & $0.0247(3)$ & $0.0252$ & $0.0142(2)$ & $0.0145$\\
+$0.25$  & $0.0569(8)$ & $0.0580$ & $\mathbf{0.0235(5)}$ & $\mathbf{0.0244}$ & $\mathbf{0.0127(3)}$ & $\mathbf{0.0132}$\\
+$0.125$ & $0.0679(8)$ & $0.0693$ & $0.0281(6)$ & $0.0292$ & $0.0145(4)$ & $0.0152$\\
+$0$     & $0.0850(7)$ & $0.0877$ & $0.0421(5)$ & $0.0440$ & $0.0256(4)$ & $0.0268$\\
+\bottomrule
+\end{tabular}
+\caption{Shape test on $10^4$ zeros at zero $10^6$: rms error of the prime sum with weight $w_a$ and the random-matrix prediction (RM; statistical error at most $0.5\%$). The smallest value of each column is in bold.}\label{tab:shapes}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{exp16/fig_shapes.png}
+\caption{Shape test: error against the shape $a$ for six pairs (window, $X$). Filled circles: rms error of the prime sum; open squares: median of $|e_k|$; gray lines: random-matrix predictions for the rms (solid, with a band of two standard errors) and for the median (dashed).}\label{fig:shapes}
+\end{figure}
+
+\begin{itemize}
+\item In all seven cases (three values of $X$ at zero $10^6$ and $X=10^4,10^6,10^7,10^8$ at zero $10^{10}$, $u_{\max}$ from $0.46$ to $1.61$) the shape with the smallest measured error is the shape with the smallest predicted error: $a=1$ at $u_{\max}=0.46$, $a=0.75$ at $0.69$, $a=0.5$ at $0.80$ (both windows), $a=0.375$ at $0.92$, and $a=0.25$ at $1.20$ and $1.61$. The neighbouring shapes differ from the best one by one to two standard errors only, so the best $a$ is determined to about $\pm0.125$.
+\item The gain of the best taper over the sharp cut grows with $u_{\max}$. At zero $10^6$ the ratio of the two rms errors is $0.935(11)$, $0.863(17)$ and $0.811(22)$ at $u_{\max}=0.80$, $1.20$ and $1.61$; the predictions are $0.946$, $0.883$ and $0.826$.
+\item Over all $63$ pairs (case, shape) the ratio of measured to predicted rms error is between $0.955$ and $1.009$. In the window at zero $10^6$ the triangle ($a=0$) is $3$ to $4.5\%$ better than predicted, three to four standard errors.
+\item The triangle is $51$ to $76\%$ worse than the sharp cut (predicted: $56$ to $74\%$).
+\item Tapers have heavy-tailed errors: the ratio of the rms error to the median of $|e_k|$ is $1.4$ for the sharp cut and reaches $4.6$ for $a=0.125$ at $u_{\max}=1.20$. The medians agree with the predicted medians within $0.935$ to $1.02$, so the agreement does not rest on a few large errors. The shape with the smallest median is not the shape with the smallest rms.
+\item Tapers feel the finite height more strongly than the sharp cut. For Gonek's taper in the earlier windows of $1000$ zeros (largest term $Y^2$, $u_{\max}\ge0.3$, single points with standard errors of $2$ to $4.5\%$) the ratio of measured to predicted rms error is $0.97$ to $1.05$ at zeros $10^6$ and $10^8$, $0.93$ to $1.00$ at zero $10^5$, and $0.88$ to $0.97$ at zero $10^4$, where it falls steadily with $u_{\max}$, to $0.88(3)$ at $u_{\max}=2.2$. The first sample of $500$ zeros at zero $10^{10}$ gives $0.89$ to $0.98$; this is the sample that was also low for the sharp cut.
+\end{itemize}
+
+\paragraph{Beyond the family: an optimised weight.} The shape $a=0.25$ is only the best of the piecewise-linear shapes \eqref{eq:family}; the family does not contain the best weight. In the literature the weight of the prime sum is chosen for convenience of proof~\cite{Selberg1946,Goldston1987,Gonek2012,GonekHughesKeating2007}, or optimised for another goal, such as the best bound for $S(t)$~\cite{CarneiroChandeeMilinovich2013}. We did not find a weight optimised for the rms error of the zeros. Linear response is not enough to rank tapers: for them \eqref{eq:elin}, with the variance \eqref{eq:varR} of a general weight, is up to $50\%$ too high, because the slope fluctuates strongly. We therefore minimised a heuristic extension of the formula, which treats one close neighbour exactly and agrees with simulations within $2.5\%$, over piecewise-linear weights with $10$ knots. The optimum is a smooth dome that does not go to zero at the cut-off; forcing it to end at zero costs $3$ to $4$ points of the gain, and $20$ knots give no further gain. It is well described by
+\begin{equation}
+  w(n)=1-(1-j)\Bigl(\frac{\ln n}{\ln X}\Bigr)^{p},\qquad n\le X, \label{eq:power}
+\end{equation}
+with the values of $j$ and $p$ in Table~\ref{tab:weight}; roughly $p\approx1.85$ and $j\approx0.37/u_{\max}$. In simulations the optimised weight lowers the rms error of the sharp cut by $38$ to $56\%$ for $u_{\max}$ between $1.2$ and $3$, where the best piecewise-linear shape $a=0.25$ gains $12$ to $25\%$.
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lllllll}
+\toprule
+\multicolumn{7}{l}{Random matrices ($240$ samples of $2000$ GUE levels)}\\
+$u_{\max}$ & $j$ & $p$ & sharp & $a=0.25$ & \eqref{eq:power} & optimum, $10$ knots (gain)\\
+\midrule
+$1.2$ & $0.298$ & $1.791$ & $0.02777$ & $0.02454$ & $0.01715$ & $0.01711$\quad($38.4(2)\%$)\\
+$1.6$ & $0.228$ & $1.852$ & $0.01613$ & $0.01331$ & $0.00909$ & $0.00905$\quad($43.9(3)\%$)\\
+$2.0$ & $0.187$ & $1.875$ & $0.01052$ & $0.00845$ & $0.00549$ & $0.00547$\quad($48.0\%$)\\
+$3.0$ & $0.130$ & $1.897$ & $0.00479$ & $0.00361$ & $0.00213$ & $0.00212$\quad($55.8(5)\%$)\\
+\midrule
+\multicolumn{7}{l}{Prime sums, first $1000$ zeros of the window at zero $10^6$}\\
+$X$ & $u_{\max}$ & & sharp & $a=0.25$ & \eqref{eq:power} & optimum, $10$ knots (gain; predicted)\\
+\midrule
+$10^6$ & $1.205$ & & $0.02764$ & $0.02421$ & $0.01736$ & $0.0174(14)$\quad($37.2(4.2)\%$; $38.4\%$)\\
+$10^8$ & $1.606$ & & $0.01596$ & $0.01339$ & $0.00932$ & $0.0093(11)$\quad($41.8(6.5)\%$; $43.9\%$)\\
+\bottomrule
+\end{tabular}
+\caption{The optimised weight: rms errors in mean gaps. Top: random-matrix simulation for the sharp cut, the shape $a=0.25$ of \eqref{eq:family}, the power law \eqref{eq:power} with the values of $j$ and $p$ shown, and the $10$-knot optimum; the gain is relative to the sharp cut. Bottom: the same weights in the prime sum; the weights were fixed before this test.}\label{tab:weight}
+\end{table}
+
+The weights were fixed from random-matrix calculations alone and then tested on the first $1000$ zeros of the window at zero $10^6$ (Table~\ref{tab:weight}, bottom). At $X=10^6$ the rms error falls from $0.02764$ (sharp cut) to $0.01735$, a gain of $37.2\pm4.2\%$ where $38.4\%$ was predicted; at $X=10^8$ it falls from $0.01596$ to $0.00928$, a gain of $41.8\pm6.5\%$ where $43.9\%$ was predicted. On the same zeros the shape $a=0.25$ gains $12.4\pm5.7\%$ and $16.1\pm7.5\%$. With the optimised weight the primes up to $10^6$ locate these zeros nearly as well as the sharp sum over the primes up to $10^8$ ($0.0174$ against $0.0160$).
+
+The price is a heavier tail. At $X=10^8$ the median of $|e_k|$ is $0.0041$ against $0.0109$ for the sharp cut and the $95\%$ point is $0.013$ against $0.031$, but the largest error among the $1000$ zeros is $0.086$ against $0.054$, and the kurtosis of the errors is $34$ against $3$. The rare large errors sit at close pairs of zeros. ``Optimised'' refers to the rms error, to the weights that were searched, and to a heuristic objective; a criterion that punishes large errors would give a different weight. The test on primes covers one height, $1000$ zeros and two values of $X$.
+
+\subsection{Dirichlet $L$-functions}\label{sec:lfun}
+
+For a primitive real character $\chi$ of modulus $q$ the rule reads
+\[
+  \frac{\theta_\chi(t)}{\pi}-\frac1\pi\sum_{n\le X}\frac{\chi(n)\Lambda(n)}{\sqrt n\,\ln n}\sin(t\ln n)=k-\frac12,\qquad
+  \theta_\chi(t)=\frac t2\ln\frac q\pi+\mathrm{Im}\ln\Gamma\Bigl(\frac{\tfrac12+\mathfrak a+it}{2}\Bigr),
+\]
+with $\mathfrak a=0$ or $1$ for even or odd $\chi$. The mean gap is $2\pi/\ln(qt/2\pi)$, so the band limit is $u=\ln X^*/\ln(qt/2\pi)$, and the prediction is the same curve as for zeta. We tested this on the real characters of modulus $3$, $4$ and $5$, with $591$, $627$ and $655$ zeros at heights between $65$ and $790$ (the lowest $30$ zeros of each function are left out), and on zeta at heights between $104$ and $790$ ($453$ zeros). The cut-offs are $19$ values of $X$ from $2$ to $10^6$, $u$ is assigned to each pair (zero, cut-off), and the bootstrap resamples zeros.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\textwidth]{exp16/fig_lfunctions.png}
+\caption{Dirichlet $L$-functions at heights $65$ to $790$: rms error of the sharp sum divided by the random-matrix prediction, in bins of $u=\ln X^*/\ln(qt/2\pi)$. Bars are one standard error. For zeta the last bin is affected by the pole term.}\label{fig:lfun}
+\end{figure}
+
+Figure~\ref{fig:lfun} shows the result. The standard error of a bin is $2$ to $4\%$. For $0.6\le u\le2.6$ the ratio to the prediction lies between $0.85$ and $1.14$ for the three characters and between $0.91$ and $1.07$ for zeta, with weighted means $0.953$, $0.958$, $0.953$ and $0.974$. The four functions deviate from the prediction in the same way: $7$ to $22\%$ below it for $u<0.6$, above it by $7(4)\%$, $9(3)\%$, $14(4)\%$ and $12(3)\%$ in the bin $0.9\le u<1$, and $5$ to $13\%$ below it for $1.5<u<2.3$. This is the pattern of Table~\ref{tab:low} for zeta zeros at these heights, somewhat stronger. So at heights below $800$ the characters follow the same curve as zeta at the same heights, and both differ from the random-matrix limit by up to $15\%$. One bin stands out: modulus $3$ at $u=1.22$, with $0.850(21)$.
+
+\subsection{More $L$-functions and greater heights}\label{sec:morel}
+
+The test of Section~\ref{sec:lfun} was repeated with many more zeros and with other kinds of $L$-functions. All zeros except those of zeta were computed for this purpose from sign changes of the Hardy function, and in every block of $20$ to $80$ zeros the number found was compared with the difference of the exact counts $N(T)=\theta_\chi(T)/\pi+S(T)$ at the block ends, $S(T)$ being obtained by following $\arg L(\sigma+iT)$ from $\sigma=12$ to $\sigma=\tfrac12$; no block has a wrong count. For a complex primitive character the zeros are no longer symmetric under $t\to-t$, and the rule of Section~\ref{sec:lfun} changes in two places: the smooth part contains the root number $\varepsilon_\chi=\tau(\chi)/(i^{\mathfrak a}\sqrt q)$, and the prime sum contains the real and the imaginary part of $\chi$:
+\[
+  \frac{\theta_\chi(t)}{\pi}+\frac1\pi\sum_{n\le X}\frac{\Lambda(n)}{\sqrt n\,\ln n}\,\mathrm{Im}\bigl(\chi(n)\,n^{-it}\bigr)=k-\frac12,\qquad
+  \theta_\chi(t)=\frac t2\ln\frac q\pi+\mathrm{Im}\ln\Gamma\Bigl(\frac{\tfrac12+\mathfrak a+it}{2}\Bigr)-\frac{\arg\varepsilon_\chi}{2}.
+\]
+With this $\theta_\chi$ the mean of $\theta_\chi(\gamma_k)/\pi-(k-\tfrac12)$ over the zeros is $-3\times10^{-5}$, $1\times10^{-5}$ and $1\times10^{-5}$ for the three complex characters of Table~\ref{tab:morel} (about $13{,}000$ zeros each); without the last term it would be $0.088$ for modulus $5$ and $-0.073$ for modulus $7$. For a newform $f$ of weight $k$ and level $N$ with real coefficients, $\theta_f(t)=t\ln(\sqrt N/2\pi)+\mathrm{Im}\ln\Gamma(k/2+it)$, the coefficient of the prime power $p^m$ in the sum is $\alpha_p^m+\beta_p^m$ in place of $\chi(p^m)$, and the band limit is $u=\ln X^*/L$ with $L=2\theta_f'(t)$, which is $2\pi$ times the density of zeros; for a character $L=2\theta_\chi'(t)=\ln(qt/2\pi)$ up to $O(t^{-2})$. The zeros of the two degree-$2$ functions were found from the representation of the completed $L$-function by incomplete gamma functions, evaluated with Arb~\cite{Johansson2017}. The prediction is simulation~B of Table~\ref{tab:formula}, interpolated in $u$; errors are from a jackknife over $20$ blocks of consecutive zeros, or over the characters of a family.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrcccccccc@{}}
+\toprule
+ & & & & \multicolumn{6}{c}{rms error / random-matrix prediction, for $u$ in}\\
+\cmidrule(lr){5-10}
+function(s) & zeros & heights & $L$ & $[0.2,0.6)$ & $[0.6,0.9)$ & $[0.9,1)$ & $[1,1.3)$ & $[1.3,2)$ & $[0.6,2)$\\
+\midrule
+$\zeta$ & $1853$ & $345$--$2534$ & $4.0$--$6.0$ & $0.919(12)$ & $0.972(14)$ & $1.026(13)$ & $1.009(11)$ & $0.968(9)$ & $0.981(10)$ \\
+$\zeta$ & $79132$ & $18731$--$74921$ & $8.0$--$9.4$ & $0.963(1)$ & $0.992(2)$ & $1.025(2)$ & $1.005(2)$ & $0.979(2)$ & $0.997(1)$ \\
+$\chi_3$ (real) & $618$ & $116$--$844$ & $4.0$--$6.0$ & $0.891(12)$ & $0.971(14)$ & $1.117(26)$ & $0.986(19)$ & $0.936(11)$ & $0.983(11)$ \\
+$\chi_3$ (real) & $19032$ & $6244$--$20000$ & $8.0$--$9.2$ & $0.958(3)$ & $0.994(3)$ & $1.054(4)$ & $0.985(3)$ & $0.960(2)$ & $0.996(2)$ \\
+$\chi_4$ (real) & $7133$ & $4683$--$10000$ & $8.0$--$8.8$ & $0.960(5)$ & $1.003(7)$ & $1.080(8)$ & $0.977(5)$ & $0.962(7)$ & $1.003(5)$ \\
+$\chi_5$ (real) & $8529$ & $3747$--$9999$ & $8.0$--$9.0$ & $0.960(5)$ & $1.006(6)$ & $1.055(5)$ & $1.001(4)$ & $0.963(5)$ & $1.006(4)$ \\
+$\chi_5(2,\cdot)$ & $8531$ & $3746$--$10000$ & $8.0$--$9.0$ & $0.962(5)$ & $1.000(5)$ & $1.056(7)$ & $0.991(4)$ & $0.961(4)$ & $1.000(4)$ \\
+$\chi_5(3,\cdot)$ & $8529$ & $3747$--$9999$ & $8.0$--$9.0$ & $0.960(4)$ & $0.995(5)$ & $1.056(7)$ & $0.998(5)$ & $0.965(4)$ & $0.999(4)$ \\
+$\chi_7(2,\cdot)$ & $10258$ & $2676$--$10000$ & $8.0$--$9.3$ & $0.958(4)$ & $0.992(6)$ & $1.035(7)$ & $0.994(5)$ & $0.961(5)$ & $0.994(4)$ \\
+8 real $\chi$, $q\approx10^2$ & $2828$ & $5.5$--$300$ & $4.5$--$8.6$ & $0.946(10)$ & $0.987(8)$ & $1.031(9)$ & $0.993(6)$ & $0.964(4)$ & $0.990(5)$ \\
+40 real $\chi$, $q\approx10^3$ & $4978$ & $3.2$--$93$ & $6.3$--$9.7$ & $0.975(8)$ & $0.996(10)$ & $1.026(10)$ & $1.006(5)$ & $0.979(6)$ & $0.999(7)$ \\
+40 real $\chi$, $q\approx10^4$ & $1751$ & $2.4$--$30$ & $8.2$--$10.8$ & $0.959(15)$ & $1.012(14)$ & $1.028(14)$ & $1.018(11)$ & $0.960(11)$ & $1.010(10)$ \\
+38 real $\chi$, $q\approx10^5$ & $1293$ & $1.9$--$20$ & $10.3$--$12.7$ & $1.006(23)$ & $1.010(14)$ & $0.995(18)$ & $1.000(18)$ & $1.004(18)$ & $1.006(11)$ \\
+Ramanujan $\Delta$ & $462$ & $35$--$450$ & $3.5$--$8.5$ & $0.882(28)$ & $0.995(14)$ & $1.121(37)$ & $0.945(20)$ & $0.888(20)$ & $0.992(9)$ \\
+elliptic curve 11a & $378$ & $22$--$299$ & $4.9$--$10.1$ & $0.902(38)$ & $1.010(31)$ & $1.056(31)$ & $0.999(22)$ & $0.908(26)$ & $1.007(21)$ \\
+\bottomrule
+\end{tabular}
+\caption{Rms error of the sharp sum divided by the random-matrix prediction, in ranges of $u=\ln X^*/L$, where $L$ is $2\pi$ times the density of zeros ($L=\ln(qt/2\pi)$ for a character of modulus $q$). The characters $\chi_3$, $\chi_4$, $\chi_5$ are the real primitive characters of these moduli; $\chi_5(2,\cdot)$ and its conjugate $\chi_5(3,\cdot)$ (order $4$) and $\chi_7(2,\cdot)$ (order $3$) are complex characters in Conrey's labelling; the families are Legendre symbols of prime moduli $83$--$113$, $877$--$1151$, $9829$--$10181$ and $99623$--$100049$. The cut-offs run up to $X=10^7$ ($3\times10^6$ for zeta, $10^8$ for the two largest families, $10^6$ for degree $2$). The lowest $30$ zeros of each single function are left out, the lowest $3$ of each member of a family and the lowest $10$ for degree $2$.}\label{tab:morel}
+\end{table}
+
+Table~\ref{tab:morel} gives the result in five ranges of $u$. Where the density of zeros is high, $L\ge8$, zeta and the six characters of small modulus lie within $6\%$ of the prediction in every range, apart from $1.080(8)$ for $\chi_4$ just below $u=1$, and within $1\%$ of it on average over $0.6\le u<2$. Real and complex characters behave alike, and the two conjugate characters of modulus $5$, whose zeros together form the unsymmetric zero set of one function, agree in every bin of $u$. The families answer the question whether $q$ and $t$ enter only through the density of zeros. They do, at the accuracy reached: in the window $8\le L<9$ the $40$ characters of modulus near $1000$, at heights $16$ to $58$, differ from zeta at heights $18{,}731$ to $50{,}912$ by $1.3\%$ rms over $13$ bins of $u$ between $0.2$ and $2$, with $\chi^2=5.6$; the other five comparisons of a family with zeta at equal $L$ give $\chi^2$ between $8$ and $21$ for $12$ or $13$ bins. For moduli near $10^5$, where $L$ exceeds $10$ already for the first zeros, every bin from $u=0.1$ to $1.75$ lies between $0.96$ and $1.03$, with errors of $1.6$ to $3.3\%$. The deficit below $u=0.6$ shrinks as $L$ grows, at the same rate for zeta and for $\chi_3$: in the bin $0.3\le u<0.4$ the ratio is $0.909$, $0.938$, $0.964$, $0.968$, $0.976$ for zeta in the windows $L\in[4,6)$, $[6,7)$, $[7,8)$, $[8,9)$, $[9,10)$, and $0.886$, $0.931$, $0.961$, $0.968$, $0.975$ for $\chi_3$. The two functions of degree $2$ follow the same curve, with the same pattern as the characters at low height but larger deviations, up to $12\%$; with $462$ and $378$ zeros we cannot say whether these shrink with height.
+
+At this accuracy the curve is visibly not exact, and the deviation is not the same for all functions. Plotted against $X/(qt/2\pi)$ rather than $u$, the ratio rises slowly and steps down where $X$ passes $qt/2\pi$ and $2qt/2\pi$: for zeta in the window $8\le L<9$ by $5.2(7)\%$ and $8.6(6)\%$, for $\chi_3$ by $9.8(1.5)\%$ and $17.4(1.5)\%$, for $\chi_4$ by $18.1(1.9)\%$ and $1.5(1.9)\%$. In bins of $u$ the steps appear as the excess just below $u=1$ and the deficit above it (Fig.~\ref{fig:fine}). Their origin is a property of the zeros that random-matrix levels do not share. The error of the prime-sum estimate equals, within $1\%$ for $u\ge0.5$, the error obtained from the staircase of the true zeros cut at the same frequency (ratio $0.991$ to $1.015$ at more than $60$ cut-offs for zeta, $\chi_3$ and $\chi_5(2,\cdot)$), as it should by the representation of Gonek~\cite{Gonek2012} and Ghosh~\cite{Ghosh2022}; and the zeros have sharp spectral lines. For coprime integers $a,b\ge1$ the mean over the zeros up to height $T$ satisfies, numerically,
+\begin{equation}
+  L\,\bigl\langle e^{2i\theta_\chi(\gamma)}\,(a/b)^{i\gamma}\bigr\rangle\;\approx\;-\frac{q}{\varphi(q)}\,\frac{\mu(a)\,\chi(a)\,\overline{\chi(b)}}{\varphi(a)}\sqrt{\frac ab}, \label{eq:lines}
+\end{equation}
+and the mean vanishes for irrational ratios. %%CHECK: Fujii 1982 and Fujii 1992 were not read; their statements are taken from Suzuki 2025 and from a review. Check hypotheses and normalisation against the originals.
+For zeta ($q=1$) this is, after the change of notation $e^{2i\theta(\gamma)}=e^{-i\pi/4}\exp\bigl(i\gamma\ln(\gamma/2\pi e)\bigr)(1+O(1/\gamma))$, a theorem of Fujii under the Riemann hypothesis~\cite{Fujii1982}, which we quote from~\cite{Suzuki2025}; for $a=b=1$ it holds unconditionally~\cite{DurkanHughesPearceCrump2026}. For primitive characters an asymptotic for the same sums is given under the generalised Riemann hypothesis in~\cite{Fujii1992III}, and a weighted form in~\cite{Suzuki2025}; we did not see the constant written as in \eqref{eq:lines}. We obtained \eqref{eq:lines} independently from a contour integral of $L'/L$ against the factor of the functional equation by a stationary-phase argument of Landau--Gonek type, at the level of main terms only, and checked it for zeta and five characters at $18$ ratios each: all $108$ values agree within $1.3$ standard errors; for $a=b=1$, for example, the left side is $-0.995(19)$ for zeta, $-1.488(41)$ for $\chi_3$ and $-2.013(56)$ for $\chi_4$ at $8\le L<9$. Since $e^{2i\theta_\chi(t)}(a/b)^{it}$ oscillates with frequency $\ln\bigl((a/b)\,qt/2\pi\bigr)$, a non-zero mean is a line in the spectrum of the zero staircase at that frequency. The sharp sum contains the line once $X$ exceeds $(a/b)\,qt/2\pi$, and the error drops there. The line at $a/b=2$ is absent for $\chi_4$, because $\chi_4(2)=0$, and so is the step. The lines are of relative size $1/L$ and carry the arithmetic factors $q/\varphi(q)$ and $\chi(2)$, $\chi(3)$; this accounts for the slow approach to the random-matrix curve and for the fact that zeta and the characters of small modulus, compared at equal $L$, differ from one another by up to $5\%$ near $u=1$, far outside the errors ($\chi^2$ between $48$ and $122$ for $13$ bins).
+
+Several limits apply. The completeness of the zero lists rests on a numerical argument principle, not on interval arithmetic. Bands $u>2.3$ were reached only for $L<8$, where the ratio is $0.84$ to $0.97$ for the characters; nothing is known from these data about large $u$ at high density. The families contain only real characters of prime modulus, with at most $365$ zeros each. The degree-$2$ data are small. We have not computed the size of the steps from \eqref{eq:lines}, so the link between lines and steps is qualitative. The formula \eqref{eq:lines} is not new for zeta (see above); what we add is its role in the error of truncated prime sums. Below $u\approx0.2$, where the sum has one or two terms, the ratio depends on the function ($0.931(1)$ for zeta and $0.851(1)$ for $\chi_3$ in $0.10\le u<0.15$ at $8\le L<9$) and there is no single curve.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{exp15/fig2_fine_structure.png}
+\caption{Left: measured error divided by the random-matrix prediction against $u$, for zeta (lines) and the real character of modulus $3$ (points) in four windows of $L=\ln(qt/2\pi)$. Right: the same ratio against $X/(qt/2\pi)$ for zeros with $8\le L<9$; the steps at $1$ and $2$ are the spectral lines \eqref{eq:lines}.}\label{fig:fine}
+\end{figure}
+
+\section{The pole term and LeClair's estimate}\label{sec:pole}
+
+\paragraph{Size of the pole term.} For $t\gg1$ the term \eqref{eq:pole} is
+\[
+  P(t,X)\approx-\frac{\sqrt X\,\cos(t\ln X)}{\pi\,t\ln X}.
+\]
+By \eqref{eq:explicit} the prime sum is the band-limited staircase minus $P$. Near a zero that staircase has mean slope $m(u)$ per gap, with $m=2u$ for $u\ge1$ and $m=1+u^2$ for $u<1$ in the random-matrix model (the step of the zero itself contributes $2u$; the other zeros contribute $1-2u+u^2$ on average for $u<1$ and nothing for $u\ge1$), so the pole term moves the estimate by $P/m$ gaps to first order. We tested this zero by zero, using the two versions of \eqref{eq:explicit} with and without $P$: for zeros $1$ to $2000$ and $10^4$ to $11000$ and every $X$ below the breakdown for which the predicted rms shift exceeds $2\times10^{-4}$ of a gap, the rms of the measured shift divided by the rms of $P(\gamma_k,X)/m(u)$ is between $0.98$ and $1.17$ (between $0.98$ and $1.06$ for $X\ge500$), and the correlation between the two is $0.92$ to $0.99$.
+
+\paragraph{The breakdown point.} The rms of $P/m$ is $\sqrt X/(2\sqrt2\,\pi\,t\,u\ln X)$. It equals the band-limit error \eqref{eq:limit} at
+\begin{equation}
+  X_b(t)=\frac{\bigl(t\ln(t/2\pi)\bigr)^2}{6}. \label{eq:xb}
+\end{equation}
+Below $X_b$ the error is the band-limit error and falls with $X$; above it the pole term dominates and the error grows like $\sqrt X/\ln^2X$. That the cut-off must stay below about $t^2$ is stated in~\cite{FrancaLeClair2014,LeClair2021}; \eqref{eq:xb} makes this quantitative. Figure~\ref{fig:pole} (right) shows all pairs (zero, $X$) with $u\ge1$ from zeros $1$ to $2000$ and $10^4$ to $11000$, binned by $X/X_b(\gamma_k)$: the ratio of the error of the prime sum to the error with the pole term removed is within $0.3\%$ of $1$ for $X/X_b<0.01$ and is $1.05$, $1.14$, $1.32$, $1.83$, $3.1$ at $X/X_b\approx0.06$, $0.18$, $0.56$, $1.8$, $5.6$. Adding the two errors in quadrature would give $\sqrt{1+X/X_b}$, that is $1.03$, $1.09$, $1.25$, $1.67$, $2.6$; the measured ratios are somewhat larger because the low zeros are located better than \eqref{eq:limit} says. The cut-off with the smallest error of the prime sum is $X=10^4$ for zeros $1$ to $100$ and $X=10^6$ for zeros $101$ to $1000$; at the geometric mean height of these windows $X_b$ is $2.2\times10^4$ and $2.4\times10^6$. For zeros $1001$ to $2000$ it is $2.1\times10^7$, above our largest cut-off.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{exp16/fig_pole.png}
+\caption{Left: rms error of the sharp sum for the lowest zeros (filled symbols) and the same with the pole term removed (open symbols). The ticks on the axis mark $X_b$ of \eqref{eq:xb} at the geometric mean height of each window. Right: ratio of the two errors for all pairs (zero, $X$) with $u\ge1$, binned by $X/X_b$.}\label{fig:pole}
+\end{figure}
+
+\paragraph{Removing the pole term.} Since $P$ is known in closed form, it can be added back to the sum. The estimate then equals the first line of \eqref{eq:explicit}, and the breakdown disappears (Figure~\ref{fig:pole}, left). For zeros $1$ to $100$ the error at $X=10^7$ is $0.23$ of a gap for the prime sum, with several crossings for half of the zeros, and $0.0013$ with the pole term added. For zeros $101$ to $1000$ at $X=10^7$ it falls from $0.0103$ to $0.0034$, and for zeros $1001$ to $2000$ from $0.0066$ to $0.0051$. At zero $10^4$ the term changes the error at $X=10^7$ by less than $1\%$ ($X/X_b=0.01$).
+
+Gonek's taper has its own pole term: the average of $P(t,e^y)$ over $\ln Y\le y\le2\ln Y$, which is $-\pi^{-1}\,\mathrm{Im}\,F_2\bigl((-\tfrac12+it)\ln Y\bigr)$ with $F_2(z)=2E_2(2z)-E_2(z)$ and $E_2(z)=\int_z^\infty e^{-w}w^{-2}\,\dd w$, in the notation of Gonek~\cite{Gonek2012}. Gonek's modified product $P_X^*$ contains exactly this factor, so his smoothed-staircase identity has no pole term; he bounds the factor by $Y/(t^2\ln^2Y)$ on the critical line. It is smaller than $P$ by a factor of order $t\ln Y$ and matters only for the very lowest zeros at the largest $Y$: at $Y=3162$ the error of the first zero is $-1.26\times10^{-3}$ of a gap without the term and $-2\times10^{-6}$ with it; the rms error of zeros $1$ to $100$ falls from $3.0\times10^{-4}$ to $2.5\times10^{-4}$; above zero $100$ nothing changes.
+
+\paragraph{LeClair's estimate.} LeClair~\cite[Eq.~(36)]{LeClair2021} estimates the error of the Euler product with the first $N$ primes as
+\begin{equation}
+  \frac{\gamma_k-t_k}{2\pi/\ln k}\approx\frac{1}{\pi\sqrt{\ln N}}\cos(\gamma_k\ln p_N). \label{eq:leclair}
+\end{equation}
+His derivation starts from the error of the sum, $\sqrt{p_N}\cos(t\ln p_N)/(\pi t\ln p_N)$, which is the leading term of our $P$, divides by the slope of the smooth count, and sets $N$ to its largest admissible value $t^2$. So \eqref{eq:leclair} is an estimate of the pole term at the upper limit of the cut-off. It does not contain the band-limit error, which is the whole error for $X\ll X_b$, and it uses the slope $1$ per gap where the band-limited staircase has slope $2u$. The data agree with this reading. At fixed $N=10$ the measured error is $0.034$ of a gap for zeros $1$ to $100$ and $0.23$ at zero $10^{10}$, while \eqref{eq:leclair} gives $0.15$ for both. The correlation, zero by zero, between the measured error and the right side of \eqref{eq:leclair} is within $\pm0.1$ of zero for all windows from zero $10^4$ upward; it rises only where $X$ approaches $X_b$: $0.60$ and $0.85$ for zeros $101$ to $1000$ at $X=10^6$ and $10^7$, $0.62$ for zeros $1001$ to $2000$ at $X=10^7$, and $0.53$ for zeros $1$ to $100$ at $X=10^4$.
+
+\section{Limits}
+
+All results are numerical, and the explanation assumes the Riemann hypothesis and the GUE conjecture. The explicit formula \eqref{eq:explicit} is stated with a numerical check, not with a proof. The variance \eqref{eq:Q} is derived for the sine-kernel process (Appendix~\ref{app:var}), but the error formula \eqref{eq:elin} built on it is a first-order approximation, the close-pair correction \eqref{eq:pairs} is a heuristic argument, and the objective used to optimise the weight has no error estimate of its own. The law in $u$ is an observation for heights from $14$ to $3.3\times10^9$ and cut-offs up to $10^8$; $u=1$ is reached only up to zero $10^8$ and $u=1.5$ only up to zero $10^6$. Three of the five high windows contain $1000$ zeros, and the rms error of such a window scatters by $2$ to $3\%$ from window to window; the experience with the first sample at zero $10^{10}$ shows that deviations of this size in a single window should not be interpreted. The deviations from the random-matrix prediction that are significant (a few per cent from zero $10^4$ upward, up to $15\%$ below height $800$) are explained only in part: the excess near $u=1$ is linked qualitatively to the spectral lines of Section~\ref{sec:morel}, and the low zeros for $u\ge1.5$ to the finite-height pair correlation (Section~\ref{sec:formula}). The statements that something was not found in the literature rest on a search of the open web, without citation databases; several of the older papers were known to us only through later papers that quote them. For cut-offs below about $100$ the value of $u$ of a sharp sum is uncertain by a few per cent. The tests on $L$-functions are described, with their own limits, in Section~\ref{sec:morel}; the mean value \eqref{eq:lines} is of a classical type and may be in the literature, which we have not searched for it. The pole term was removed for the sharp sum and for Gonek's taper only. Sums at height $3.3\times10^9$ are in double precision.
+
+\paragraph{A remark on a different method.} The slow, universal convergence described here is a property of the truncated sum for $S(t)$. Connes, Consani and Moscovici~\cite{CCM2025} obtain approximations to the lowest zeros from the primes up to a cut-off in a different way, from a finite matrix built on the Weil quadratic form, with errors that fall exponentially for the first zeros. That method is the subject of a companion paper on the Weil-form matrix.
+
+\paragraph{Code and data.} All code and all numbers are in the project repository ([LINK TO BE ADDED]). Every number in this paper is produced by a script in the folder \texttt{experiments} with its output stored under \texttt{results}: \texttt{exp16\_*.py} and \texttt{results/exp16} for the measurements, the predictions at the measured $u$ and the checks; \texttt{exp15\_*.py} and \texttt{results/exp15} for Section~\ref{sec:morel}; \texttt{exp13\_*.py} and \texttt{results/exp13} for the formula of Section~\ref{sec:formula}, simulation B, the optimised weight and the finite-height pair correlation.
+
+\paragraph{Use of AI tools.} The code, the experiments and the first draft of this text were produced with the assistance of an AI system (Claude, Anthropic) working under the direction of the author, who is responsible for the content. [Adapt to the journal's policy.]
+
+\appendix
+\section{The variance of the remainder}\label{app:var}
+
+This appendix derives \eqref{eq:Q}. Let the points $x_j$ form the sine-kernel process, with correlation kernel $s(x-y)$, $s(x)=\sin\pi x/\pi x$ and mean gap $1$. A cut with weight $w(f)$ on the frequency $f$ (in cycles per mean gap; $w(0)=1$) replaces the unit step by
+\[
+  s_w(d)=\frac12+\int_0^\infty w(f)\,\frac{\sin 2\pi fd}{\pi f}\,\dd f ,
+\]
+which is $\tfrac12+\Si(2\pi ud)/\pi$ for the sharp cut. Put $h(d)=\tfrac12\mathrm{sgn}(d)-\bigl(s_w(d)-\tfrac12\bigr)$; it is odd, and its Fourier transform is $\hat h(f)=(1-w(|f|))/(2\pi if)$. At a point $x_k$ of the process the filtered staircase equals $k-\tfrac12-R_k$, and its slope is $T_k$, with
+\[
+  R_k=\sum_{j\ne k}h(x_k-x_j),\qquad T_k=2\int_0^\infty w\,\dd f+\sum_{j\ne k}s_w'(x_k-x_j).
+\]
+
+\paragraph{The process seen from one of its points.} Conditioned to have a point at $0$, the other points of a determinantal process with kernel $K$ form a determinantal process with kernel $K(x,y)-K(x,0)K(0,y)/K(0,0)$ (see e.g.~\cite{ShiraiTakahashi2003}). Here this is
+\[
+  K_0(x,y)=s(x-y)-s(x)s(y).
+\]
+Let $P$ be the projection on functions with frequencies $|f|<\tfrac12$; its kernel is $s(x-y)$. The function $s=P\delta_0$ has norm $1$, so $K_0=P-|s\rangle\langle s|$ is again a projection. For a determinantal process with a Hermitian kernel the variance of a linear statistic is
+\[
+  \mathrm{Var}\sum_jh(y_j)=\mathrm{tr}(h^2K_0)-\mathrm{tr}(hK_0hK_0),
+\]
+where $h$ acts by multiplication. The mean of $R$ is $\int h(1-s^2)=0$ because $h$ is odd. Inserting $K_0=P-|s\rangle\langle s|$ and using $Ps=s$ and $\langle s|h|s\rangle=0$ gives
+\[
+  \mathrm{Var}\,R=\int h^2-\mathrm{tr}(hPhP)+\|P(hs)\|^2-\|(1-P)(hs)\|^2 .
+\]
+
+\paragraph{Fourier space.} By Parseval, $\int h^2=\int|\hat h|^2$ and $\mathrm{tr}(hPhP)=\int|\hat h(f)|^2\max(0,1-|f|)\,\dd f$. The transform of $hs$ at frequency $k$ is $\int_{k-1/2}^{k+1/2}\hat h$. With $J(x)=\int_0^x(1-w(f))f^{-1}\dd f$ and $\Delta J(k)=J(k+\tfrac12)-J(|k-\tfrac12|)$ this gives, for any weight,
+\begin{equation}
+  \mathrm{Var}\,R=\frac{1}{2\pi^2}\biggl[\int_0^\infty\min(f,1)\,\frac{(1-w(f))^2}{f^2}\,\dd f+\int_0^{1/2}\Delta J(k)^2\,\dd k-\int_{1/2}^\infty\Delta J(k)^2\,\dd k\biggr]. \label{eq:varR}
+\end{equation}
+The mean slope is $2\int w+\int s_w'(1-s^2)$. Since $s_w'$ has Fourier transform $w(|f|)$ and $s^2$ has transform $\max(0,1-|f|)$,
+\begin{equation}
+  m_w=1+2\int_0^\infty\min(f,1)\,w(f)\,\dd f . \label{eq:slope}
+\end{equation}
+
+\paragraph{Sharp cut.} For $w=1$ on $f\le u$ and $0$ above, $J(x)=\ln^+(x/u)$, the first integral in \eqref{eq:varR} is $\ln(1/u)+1$ for $u\le1$ and $1/u$ for $u\ge1$, and the other two are elementary integrals of squared logarithms; carrying them out gives the three cases of \eqref{eq:Q}, and \eqref{eq:slope} gives $m=1+u^2$ for $u\le1$ and $m=2u$ for $u\ge1$. For $u\ge1$ the function $h$ has no frequencies below $1$, so $PhP=0$ and
+\[
+  \mathrm{Var}\,R=\int\bigl(1-s(d)^2\bigr)\,h(d)^2\,\dd d\qquad(u\ge1):
+\]
+only the pair density $1-s^2$ enters. For large $u$, $Q=1/(6u^2)-1/(18u^3)+1/(40u^4)-\dots$, and for small $u$, $Q=\ln(1/u)+1-\pi^2/6+u^2+\dots$: with very few primes the error is governed by the logarithmic number variance of the points.
+
+\paragraph{Close pairs (heuristic).} Take $x_k=0$ with one neighbour at distance $d$, and write $z=2\pi ud$. If the two points were alone, the crossing $\zeta=2\pi u\,e$ would solve $\Si(\zeta)+\Si(\zeta-z)=-\pi/2$, whereas linear response gives $\zeta_{\rm lin}=-\pi H(z)$ with $H(z)=\tfrac12-\Si(z)/\pi$. Neighbours at small distance $d$ on either side have density $2\cdot\pi^2d^2/3$. Replacing the linear response of such a neighbour by the exact two-point response changes the mean square error by
+\[
+  \frac{2\pi^2}{3}\int_0^\infty d^2\,\frac{\zeta(z)^2-\pi^2H(z)^2}{(2\pi u)^2}\,\dd d=\frac{I}{48\pi^3u^5},\qquad I=\int_0^\infty z^2\bigl[\zeta(z)^2-\pi^2H(z)^2\bigr]\dd z=-0.16704(3),
+\]
+which is $E_{\rm lin}^2\cdot I/(\pi u)$ to leading order. This is the factor $1+c/u$ of \eqref{eq:pairs} with $c=I/\pi=-0.0532$. The argument does not control the other corrections.
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}

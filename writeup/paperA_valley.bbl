@@ -1,0 +1,103 @@
+\begin{thebibliography}{10}
+
+\bibitem{WuSprung1993}
+Hua Wu and D.~W.~L. Sprung.
+\newblock Riemann zeros and a fractal potential.
+\newblock {\em Phys. Rev. E}, 48:2595--2598, 1993.
+
+\bibitem{Ramani1995}
+A.~Ramani, B.~Grammaticos, and E.~Caurier.
+\newblock Fractal potentials from energy levels.
+\newblock {\em Phys. Rev. E}, 51:6323--6326, 1995.
+
+\bibitem{WuSprung1995}
+Hua Wu and D.~W.~L. Sprung.
+\newblock Reply to ``fractal potentials from energy levels''.
+\newblock {\em Phys. Rev. E}, 51:6327, 1995.
+
+\bibitem{vanZyl2003}
+Brandon~P. van Zyl and David A.~W. Hutchinson.
+\newblock Riemann zeros, prime numbers, and fractal potentials.
+\newblock {\em Phys. Rev. E}, 67:066211, 2003.
+
+\bibitem{Schumayer2008}
+D{\'a}niel Schumayer, Brandon~P. van Zyl, and David A.~W. Hutchinson.
+\newblock Quantum mechanical potentials related to the prime numbers and
+  {R}iemann zeros.
+\newblock {\em Phys. Rev. E}, 78:056215, 2008.
+
+\bibitem{Schumayer2011}
+D{\'a}niel Schumayer and David A.~W. Hutchinson.
+\newblock Colloquium: {P}hysics of the {R}iemann hypothesis.
+\newblock {\em Rev. Mod. Phys.}, 83:307--330, 2011.
+
+\bibitem{Ujfalusi2011}
+L{\'a}szl{\'o} {\'U}jfalusi, Imre Varga, and D{\'a}niel Schumayer.
+\newblock Quantum chaos in one dimension?
+\newblock {\em Phys. Rev. E}, 84:016230, 2011.
+
+\bibitem{HayashiSakai2026}
+Momo Hayashi and Kazumitsu Sakai.
+\newblock Hidden {D}yson universality in inverse-spectral geometry, 2026.
+\newblock arXiv:2608.13475.
+
+\bibitem{Jaksch2025}
+Peter Jaksch.
+\newblock Successive generation of nontrivial {R}iemann zeros from a
+  {W}u-{S}prung type potential, 2025.
+\newblock arXiv:2510.16759.
+
+\bibitem{Borg1946}
+G{\"o}ran Borg.
+\newblock Eine {U}mkehrung der {S}turm--{L}iouvilleschen {E}igenwertaufgabe.
+  {B}estimmung der {D}ifferentialgleichung durch die {E}igenwerte.
+\newblock {\em Acta Math.}, 78:1--96, 1946.
+
+\bibitem{Hochstadt1973}
+Harry Hochstadt.
+\newblock The inverse {S}turm--{L}iouville problem.
+\newblock {\em Comm. Pure Appl. Math.}, 26:715--729, 1973.
+
+\bibitem{Hald1978}
+Ole~H. Hald.
+\newblock The inverse {S}turm--{L}iouville problem with symmetric potentials.
+\newblock {\em Acta Math.}, 141:263--291, 1978.
+
+\bibitem{BerryKeating1999}
+M.~V. Berry and J.~P. Keating.
+\newblock The {R}iemann zeros and eigenvalue asymptotics.
+\newblock {\em SIAM Rev.}, 41:236--266, 1999.
+
+\bibitem{Sakhr2003}
+Jamal Sakhr, Rajat~K. Bhaduri, and Brandon~P. van Zyl.
+\newblock Zeta function zeros, powers of primes, and quantum chaos.
+\newblock {\em Phys. Rev. E}, 68:026206, 2003.
+
+\bibitem{Johansson2017}
+Fredrik Johansson.
+\newblock Arb: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock {\em IEEE Trans. Comput.}, 66:1281--1292, 2017.
+
+\bibitem{DumitriuEdelman2002}
+Ioana Dumitriu and Alan Edelman.
+\newblock Matrix models for beta ensembles.
+\newblock {\em J. Math. Phys.}, 43:5830--5847, 2002.
+
+\bibitem{Gneiting2012}
+Tilmann Gneiting, Hana {\v S}ev{\v c}{\'i}kov{\'a}, and Donald~B. Percival.
+\newblock Estimators of fractal dimension: assessing the roughness of time
+  series and spatial data.
+\newblock {\em Statist. Sci.}, 27:247--277, 2012.
+
+\bibitem{Gonek2012}
+S.~M. Gonek.
+\newblock Finite {E}uler products and the {R}iemann hypothesis.
+\newblock {\em Trans. Amer. Math. Soc.}, 364(4):2157--2191, 2012.
+
+\bibitem{Novicenko2019}
+Viktor Novi{\v c}enko, Julius Ruseckas, and Egidijus Anisimovas.
+\newblock Quantum dynamics in potentials with fast spatial oscillations.
+\newblock {\em Phys. Rev. A}, 99:043608, 2019.
+
+\end{thebibliography}

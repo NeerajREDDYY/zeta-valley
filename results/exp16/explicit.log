@@ -1,0 +1,96 @@
+window 1-100: 3215 grid points
+  X =        2: prime sum 0.14597  formula 0.14597  zeros only 0.14617  rms(formula - prime sum) 1.30e-05  max 2.57e-05  none 0/0
+  X =        3: prime sum 0.09501  formula 0.09501  zeros only 0.09519  rms(formula - prime sum) 3.51e-06  max 9.28e-06  none 0/0
+  X =        5: prime sum 0.07031  formula 0.07031  zeros only 0.07062  rms(formula - prime sum) 1.56e-06  max 4.18e-06  none 0/0
+  X =        7: prime sum 0.06097  formula 0.06097  zeros only 0.06095  rms(formula - prime sum) 3.03e-06  max 8.29e-06  none 0/0
+  X =       11: prime sum 0.05113  formula 0.05113  zeros only 0.05100  rms(formula - prime sum) 1.81e-06  max 4.58e-06  none 0/0
+  X =       13: prime sum 0.04523  formula 0.04523  zeros only 0.04518  rms(formula - prime sum) 4.32e-06  max 1.30e-05  none 0/0
+  X =       20: prime sum 0.04014  formula 0.04014  zeros only 0.04031  rms(formula - prime sum) 2.60e-06  max 6.44e-06  none 0/0
+  X =       30: prime sum 0.03311  formula 0.03311  zeros only 0.03302  rms(formula - prime sum) 3.33e-06  max 8.28e-06  none 0/0
+  X =       50: prime sum 0.02576  formula 0.02576  zeros only 0.02572  rms(formula - prime sum) 4.46e-06  max 1.62e-05  none 0/0
+  X =      100: prime sum 0.01883  formula 0.01882  zeros only 0.01871  rms(formula - prime sum) 2.44e-06  max 6.80e-06  none 0/0
+  X =      200: prime sum 0.01256  formula 0.01256  zeros only 0.01246  rms(formula - prime sum) 7.71e-06  max 2.18e-05  none 0/0
+  X =      500: prime sum 0.00847  formula 0.00847  zeros only 0.00816  rms(formula - prime sum) 1.14e-05  max 2.90e-05  none 0/0
+  X =     1000: prime sum 0.00831  formula 0.00830  zeros only 0.00790  rms(formula - prime sum) 1.68e-05  max 3.85e-05  none 0/0
+  X =     2000: prime sum 0.00801  formula 0.00800  zeros only 0.00734  rms(formula - prime sum) 2.25e-05  max 6.97e-05  none 0/0
+  X =     5000: prime sum 0.00623  formula 0.00622  zeros only 0.00516  rms(formula - prime sum) 1.83e-05  max 4.60e-05  none 0/0
+  X =    10000: prime sum 0.00558  formula 0.00557  zeros only 0.00427  rms(formula - prime sum) 2.74e-05  max 6.09e-05  none 0/0
+  X =    30000: prime sum 0.05635  formula 0.04937  zeros only 0.00340  rms(formula - prime sum) 7.02e-03  max 7.02e-02  none 0/0
+  X =   100000: prime sum 0.10062  formula 0.10178  zeros only 0.00247  rms(formula - prime sum) 1.18e-03  max 1.18e-02  none 0/0
+  X =   300000: prime sum 0.09415  formula 0.09449  zeros only 0.00226  rms(formula - prime sum) 1.70e-02  max 1.53e-01  none 0/0
+  X =  1000000: prime sum 0.21974  formula 0.06623  zeros only 0.00176  rms(formula - prime sum) 2.04e-01  max 1.28e+00  none 0/0
+  X =  3000000: prime sum 0.17568  formula 0.12511  zeros only 0.00168  rms(formula - prime sum) 7.88e-02  max 4.64e-01  none 0/0
+  X = 10000000: prime sum 0.23491  formula 0.17391  zeros only 0.00130  rms(formula - prime sum) 1.41e-01  max 5.82e-01  none 0/0
+  saved, 29 s
+window 101-1000: 24615 grid points
+  X =        2: prime sum 0.21057  formula 0.21057  zeros only 0.21057  rms(formula - prime sum) 1.33e-05  max 2.48e-05  none 0/0
+  X =        3: prime sum 0.16245  formula 0.16245  zeros only 0.16245  rms(formula - prime sum) 3.75e-06  max 9.27e-06  none 0/0
+  X =        5: prime sum 0.11874  formula 0.11874  zeros only 0.11874  rms(formula - prime sum) 1.90e-06  max 6.29e-06  none 0/0
+  X =        7: prime sum 0.09724  formula 0.09724  zeros only 0.09725  rms(formula - prime sum) 4.11e-06  max 1.73e-05  none 0/0
+  X =       11: prime sum 0.08357  formula 0.08357  zeros only 0.08359  rms(formula - prime sum) 2.27e-06  max 9.86e-06  none 0/0
+  X =       13: prime sum 0.07622  formula 0.07622  zeros only 0.07624  rms(formula - prime sum) 5.86e-06  max 2.00e-05  none 0/0
+  X =       20: prime sum 0.06749  formula 0.06749  zeros only 0.06747  rms(formula - prime sum) 3.74e-06  max 1.33e-05  none 0/0
+  X =       30: prime sum 0.06127  formula 0.06127  zeros only 0.06127  rms(formula - prime sum) 6.10e-06  max 2.79e-05  none 0/0
+  X =       50: prime sum 0.05241  formula 0.05241  zeros only 0.05242  rms(formula - prime sum) 5.74e-06  max 2.15e-05  none 0/0
+  X =      100: prime sum 0.04441  formula 0.04441  zeros only 0.04440  rms(formula - prime sum) 1.54e-06  max 7.34e-06  none 0/0
+  X =      200: prime sum 0.03356  formula 0.03356  zeros only 0.03354  rms(formula - prime sum) 9.93e-06  max 3.56e-05  none 0/0
+  X =      500: prime sum 0.02495  formula 0.02495  zeros only 0.02494  rms(formula - prime sum) 1.62e-05  max 4.70e-05  none 0/0
+  X =     1000: prime sum 0.02050  formula 0.02050  zeros only 0.02052  rms(formula - prime sum) 2.26e-05  max 5.72e-05  none 0/0
+  X =     2000: prime sum 0.01613  formula 0.01612  zeros only 0.01609  rms(formula - prime sum) 3.24e-05  max 8.89e-05  none 0/0
+  X =     5000: prime sum 0.01281  formula 0.01281  zeros only 0.01273  rms(formula - prime sum) 2.11e-05  max 5.72e-05  none 0/0
+  X =    10000: prime sum 0.01080  formula 0.01079  zeros only 0.01079  rms(formula - prime sum) 4.32e-05  max 1.03e-04  none 0/0
+  X =    30000: prime sum 0.00880  formula 0.00879  zeros only 0.00871  rms(formula - prime sum) 4.48e-05  max 1.25e-04  none 0/0
+  X =   100000: prime sum 0.00743  formula 0.00742  zeros only 0.00722  rms(formula - prime sum) 5.89e-05  max 1.29e-04  none 0/0
+  X =   300000: prime sum 0.00683  formula 0.00682  zeros only 0.00614  rms(formula - prime sum) 2.64e-05  max 7.91e-05  none 0/0
+  X =  1000000: prime sum 0.00664  formula 0.00663  zeros only 0.00505  rms(formula - prime sum) 4.22e-05  max 1.05e-04  none 0/0
+  X =  3000000: prime sum 0.00752  formula 0.00750  zeros only 0.00426  rms(formula - prime sum) 2.93e-05  max 1.32e-04  none 0/0
+  X = 10000000: prime sum 0.01035  formula 0.01031  zeros only 0.00338  rms(formula - prime sum) 5.96e-05  max 2.58e-04  none 0/0
+  saved, 197 s
+window 1001-2000: 25188 grid points
+  X =        2: prime sum 0.22941  formula 0.22941  zeros only 0.22941  rms(formula - prime sum) 1.33e-05  max 2.25e-05  none 0/0
+  X =        3: prime sum 0.18708  formula 0.18708  zeros only 0.18708  rms(formula - prime sum) 3.76e-06  max 8.02e-06  none 0/0
+  X =        5: prime sum 0.14481  formula 0.14481  zeros only 0.14482  rms(formula - prime sum) 1.92e-06  max 5.25e-06  none 0/0
+  X =        7: prime sum 0.11995  formula 0.11995  zeros only 0.11995  rms(formula - prime sum) 4.16e-06  max 2.17e-05  none 0/0
+  X =       11: prime sum 0.10164  formula 0.10164  zeros only 0.10164  rms(formula - prime sum) 2.47e-06  max 1.04e-05  none 0/0
+  X =       13: prime sum 0.09119  formula 0.09119  zeros only 0.09119  rms(formula - prime sum) 6.43e-06  max 2.21e-05  none 0/0
+  X =       20: prime sum 0.07784  formula 0.07784  zeros only 0.07784  rms(formula - prime sum) 4.18e-06  max 2.20e-05  none 0/0
+  X =       30: prime sum 0.07127  formula 0.07127  zeros only 0.07127  rms(formula - prime sum) 6.90e-06  max 2.28e-05  none 0/0
+  X =       50: prime sum 0.06157  formula 0.06157  zeros only 0.06157  rms(formula - prime sum) 6.78e-06  max 3.82e-05  none 0/0
+  X =      100: prime sum 0.05442  formula 0.05442  zeros only 0.05442  rms(formula - prime sum) 1.52e-06  max 1.19e-05  none 0/0
+  X =      200: prime sum 0.04484  formula 0.04484  zeros only 0.04486  rms(formula - prime sum) 1.23e-05  max 6.81e-05  none 0/0
+  X =      500: prime sum 0.03480  formula 0.03480  zeros only 0.03480  rms(formula - prime sum) 1.93e-05  max 6.06e-05  none 0/0
+  X =     1000: prime sum 0.02693  formula 0.02693  zeros only 0.02692  rms(formula - prime sum) 2.70e-05  max 7.13e-05  none 0/0
+  X =     2000: prime sum 0.02341  formula 0.02341  zeros only 0.02340  rms(formula - prime sum) 3.83e-05  max 8.92e-05  none 0/0
+  X =     5000: prime sum 0.01809  formula 0.01809  zeros only 0.01810  rms(formula - prime sum) 2.47e-05  max 6.23e-05  none 0/0
+  X =    10000: prime sum 0.01568  formula 0.01568  zeros only 0.01567  rms(formula - prime sum) 4.98e-05  max 1.30e-04  none 0/0
+  X =    30000: prime sum 0.01165  formula 0.01165  zeros only 0.01160  rms(formula - prime sum) 5.07e-05  max 1.12e-04  none 0/0
+  X =   100000: prime sum 0.00971  formula 0.00971  zeros only 0.00967  rms(formula - prime sum) 6.74e-05  max 1.45e-04  none 0/0
+  X =   300000: prime sum 0.00834  formula 0.00834  zeros only 0.00828  rms(formula - prime sum) 3.01e-05  max 8.62e-05  none 0/0
+  X =  1000000: prime sum 0.00748  formula 0.00747  zeros only 0.00724  rms(formula - prime sum) 4.88e-05  max 1.14e-04  none 0/0
+  X =  3000000: prime sum 0.00688  formula 0.00687  zeros only 0.00613  rms(formula - prime sum) 2.09e-05  max 6.93e-05  none 0/0
+  X = 10000000: prime sum 0.00663  formula 0.00661  zeros only 0.00512  rms(formula - prime sum) 3.94e-05  max 1.28e-04  none 0/0
+  saved, 163 s
+window 1e4: 24234 grid points
+  X =        2: prime sum 0.25591  formula 0.25591  zeros only 0.25591  rms(formula - prime sum) 1.35e-05  max 2.19e-05  none 0/0
+  X =        3: prime sum 0.21985  formula 0.21985  zeros only 0.21985  rms(formula - prime sum) 3.80e-06  max 7.56e-06  none 0/0
+  X =        5: prime sum 0.18367  formula 0.18367  zeros only 0.18367  rms(formula - prime sum) 1.99e-06  max 5.26e-06  none 0/0
+  X =        7: prime sum 0.16177  formula 0.16177  zeros only 0.16177  rms(formula - prime sum) 4.42e-06  max 1.38e-05  none 0/0
+  X =       11: prime sum 0.13977  formula 0.13977  zeros only 0.13977  rms(formula - prime sum) 2.61e-06  max 7.79e-06  none 0/0
+  X =       13: prime sum 0.12692  formula 0.12692  zeros only 0.12692  rms(formula - prime sum) 6.94e-06  max 2.88e-05  none 0/0
+  X =       20: prime sum 0.10978  formula 0.10978  zeros only 0.10979  rms(formula - prime sum) 4.80e-06  max 2.13e-05  none 0/0
+  X =       30: prime sum 0.09744  formula 0.09744  zeros only 0.09744  rms(formula - prime sum) 7.87e-06  max 3.05e-05  none 0/0
+  X =       50: prime sum 0.08204  formula 0.08204  zeros only 0.08204  rms(formula - prime sum) 7.97e-06  max 2.79e-05  none 0/0
+  X =      100: prime sum 0.06932  formula 0.06932  zeros only 0.06932  rms(formula - prime sum) 2.26e-06  max 7.33e-06  none 0/0
+  X =      200: prime sum 0.05866  formula 0.05866  zeros only 0.05866  rms(formula - prime sum) 1.52e-05  max 5.20e-05  none 0/0
+  X =      500: prime sum 0.04883  formula 0.04883  zeros only 0.04883  rms(formula - prime sum) 2.54e-05  max 1.14e-04  none 0/0
+  X =     1000: prime sum 0.04463  formula 0.04462  zeros only 0.04463  rms(formula - prime sum) 3.65e-05  max 9.89e-05  none 0/0
+  X =     2000: prime sum 0.03724  formula 0.03724  zeros only 0.03723  rms(formula - prime sum) 5.28e-05  max 2.16e-04  none 0/0
+  X =     5000: prime sum 0.02880  formula 0.02880  zeros only 0.02880  rms(formula - prime sum) 3.34e-05  max 1.38e-04  none 0/0
+  X =    10000: prime sum 0.02445  formula 0.02445  zeros only 0.02445  rms(formula - prime sum) 6.73e-05  max 1.80e-04  none 0/0
+  X =    30000: prime sum 0.01990  formula 0.01990  zeros only 0.01989  rms(formula - prime sum) 6.96e-05  max 1.69e-04  none 0/0
+  X =   100000: prime sum 0.01599  formula 0.01599  zeros only 0.01601  rms(formula - prime sum) 8.76e-05  max 1.86e-04  none 0/0
+  X =   300000: prime sum 0.01384  formula 0.01384  zeros only 0.01385  rms(formula - prime sum) 3.66e-05  max 8.30e-05  none 0/0
+  X =  1000000: prime sum 0.01195  formula 0.01195  zeros only 0.01191  rms(formula - prime sum) 5.97e-05  max 1.35e-04  none 0/0
+  X =  3000000: prime sum 0.01045  formula 0.01045  zeros only 0.01046  rms(formula - prime sum) 2.06e-05  max 6.02e-05  none 0/0
+  X = 10000000: prime sum 0.00870  formula 0.00869  zeros only 0.00864  rms(formula - prime sum) 4.56e-05  max 1.20e-04  none 0/0
+  saved, 167 s

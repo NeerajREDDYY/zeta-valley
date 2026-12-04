@@ -1,0 +1,87 @@
+Tapered weights on low zeros: measured E / E_GUE (+-) and the prediction from the Bogomolny-Keating pair correlation
+
+Zeros 101-1000
+  u_max=1.6 a=1            E 0.01517 +- 0.00051   E/E_GUE 0.941 +- 0.032   predicted 0.944
+  u_max=1.6 a=0.5          E 0.01413 +- 0.00051   E/E_GUE 0.914 +- 0.033   predicted 0.894
+  u_max=1.6 a=0.25         E 0.01020 +- 0.00077   E/E_GUE 0.766 +- 0.058   predicted 0.795
+  u_max=1.6 monotone_jump  E 0.00683 +- 0.00055   E/E_GUE 0.755 +- 0.060   predicted 0.770
+  u_max=2.0 a=1            E 0.01020 +- 0.00022   E/E_GUE 0.970 +- 0.021   predicted 0.932
+  u_max=2.0 a=0.5          E 0.00795 +- 0.00030   E/E_GUE 0.844 +- 0.032   predicted 0.834
+  u_max=2.0 a=0.25         E 0.00646 +- 0.00045   E/E_GUE 0.764 +- 0.053   predicted 0.796
+  u_max=2.0 monotone_jump  E 0.00394 +- 0.00037   E/E_GUE 0.720 +- 0.068   predicted 0.744
+  u_max=3.0 a=1            E 0.00447 +- 0.00016   E/E_GUE 0.932 +- 0.033   predicted 0.918
+  u_max=3.0 a=0.5          E 0.00282 +- 0.00020   E/E_GUE 0.766 +- 0.055   predicted 0.732
+  u_max=3.0 a=0.25         E 0.00281 +- 0.00009   E/E_GUE 0.779 +- 0.026   predicted 0.770
+  u_max=3.0 monotone_jump  E 0.00132 +- 0.00008   E/E_GUE 0.624 +- 0.039   predicted 0.693
+
+Zeros 1001-2000
+  u_max=1.6 a=1            E 0.01584 +- 0.00038   E/E_GUE 0.982 +- 0.023   predicted 0.954
+  u_max=1.6 a=0.5          E 0.01450 +- 0.00055   E/E_GUE 0.938 +- 0.035   predicted 0.910
+  u_max=1.6 a=0.25         E 0.01054 +- 0.00103   E/E_GUE 0.792 +- 0.077   predicted 0.836
+  u_max=1.6 monotone_jump  E 0.00763 +- 0.00080   E/E_GUE 0.843 +- 0.088   predicted 0.820
+  u_max=2.0 a=1            E 0.00943 +- 0.00019   E/E_GUE 0.896 +- 0.018   predicted 0.945
+  u_max=2.0 a=0.5          E 0.00850 +- 0.00026   E/E_GUE 0.903 +- 0.028   predicted 0.866
+  u_max=2.0 a=0.25         E 0.00706 +- 0.00062   E/E_GUE 0.836 +- 0.073   predicted 0.836
+  u_max=2.0 monotone_jump  E 0.00410 +- 0.00070   E/E_GUE 0.749 +- 0.128   predicted 0.799
+  u_max=3.0 a=1            E 0.00452 +- 0.00017   E/E_GUE 0.944 +- 0.036   predicted 0.934
+  u_max=3.0 a=0.5          E 0.00285 +- 0.00023   E/E_GUE 0.775 +- 0.062   predicted 0.796
+  u_max=3.0 a=0.25         E 0.00292 +- 0.00032   E/E_GUE 0.810 +- 0.088   predicted 0.817
+  u_max=3.0 monotone_jump  E 0.00167 +- 0.00037   E/E_GUE 0.790 +- 0.174   predicted 0.759
+
+Zeros 2001-5000
+  u_max=1.6 a=1            E 0.01560 +- 0.00021   E/E_GUE 0.967 +- 0.013   predicted 0.960
+  u_max=1.6 a=0.5          E 0.01502 +- 0.00027   E/E_GUE 0.972 +- 0.017   predicted 0.921
+  u_max=1.6 a=0.25         E 0.01161 +- 0.00065   E/E_GUE 0.872 +- 0.049   predicted 0.861
+  u_max=1.6 monotone_jump  E 0.00814 +- 0.00056   E/E_GUE 0.900 +- 0.062   predicted 0.850
+  u_max=2.0 a=1            E 0.01010 +- 0.00013   E/E_GUE 0.960 +- 0.012   predicted 0.953
+  u_max=2.0 a=0.5          E 0.00857 +- 0.00025   E/E_GUE 0.910 +- 0.027   predicted 0.886
+  u_max=2.0 a=0.25         E 0.00764 +- 0.00046   E/E_GUE 0.904 +- 0.054   predicted 0.861
+  u_max=2.0 monotone_jump  E 0.00494 +- 0.00044   E/E_GUE 0.904 +- 0.081   predicted 0.833
+  u_max=3.0 a=1            E 0.00453 +- 0.00006   E/E_GUE 0.946 +- 0.014   predicted 0.944
+  u_max=3.0 a=0.5          E 0.00294 +- 0.00023   E/E_GUE 0.800 +- 0.061   predicted 0.831
+  u_max=3.0 a=0.25         E 0.00330 +- 0.00027   E/E_GUE 0.914 +- 0.074   predicted 0.847
+  u_max=3.0 monotone_jump  E 0.00187 +- 0.00035   E/E_GUE 0.885 +- 0.166   predicted 0.801
+
+Zeros 9001-11000
+  u_max=1.6 a=1            E 0.01498 +- 0.00026   E/E_GUE 0.929 +- 0.016   predicted 0.966
+  u_max=1.6 a=0.5          E 0.01433 +- 0.00032   E/E_GUE 0.927 +- 0.021   predicted 0.933
+  u_max=1.6 a=0.25         E 0.01090 +- 0.00047   E/E_GUE 0.818 +- 0.035   predicted 0.888
+  u_max=1.6 monotone_jump  E 0.00696 +- 0.00031   E/E_GUE 0.769 +- 0.034   predicted 0.880
+  u_max=2.0 a=1            E 0.01020 +- 0.00021   E/E_GUE 0.969 +- 0.020   predicted 0.961
+  u_max=2.0 a=0.5          E 0.00816 +- 0.00022   E/E_GUE 0.867 +- 0.023   predicted 0.906
+  u_max=2.0 a=0.25         E 0.00675 +- 0.00026   E/E_GUE 0.799 +- 0.031   predicted 0.888
+  u_max=2.0 monotone_jump  E 0.00393 +- 0.00024   E/E_GUE 0.718 +- 0.044   predicted 0.868
+  u_max=3.0 a=1            E 0.00447 +- 0.00009   E/E_GUE 0.933 +- 0.019   predicted 0.954
+  u_max=3.0 a=0.5          E 0.00339 +- 0.00018   E/E_GUE 0.923 +- 0.048   predicted 0.865
+  u_max=3.0 a=0.25         E 0.00295 +- 0.00009   E/E_GUE 0.819 +- 0.025   predicted 0.877
+  u_max=3.0 monotone_jump  E 0.00141 +- 0.00009   E/E_GUE 0.666 +- 0.044   predicted 0.844
+
+Zeros 20001-30000
+  u_max=1.6 a=1            E 0.01546 +- 0.00012   E/E_GUE 0.958 +- 0.008   predicted 0.971
+  u_max=1.6 a=0.5          E 0.01494 +- 0.00016   E/E_GUE 0.967 +- 0.011   predicted 0.942
+  u_max=1.6 a=0.25         E 0.01250 +- 0.00034   E/E_GUE 0.939 +- 0.026   predicted 0.906
+  u_max=1.6 monotone_jump  E 0.00856 +- 0.00028   E/E_GUE 0.945 +- 0.031   predicted 0.900
+  u_max=2.0 a=1            E 0.01005 +- 0.00009   E/E_GUE 0.955 +- 0.009   predicted 0.966
+  u_max=2.0 a=0.5          E 0.00876 +- 0.00014   E/E_GUE 0.930 +- 0.015   predicted 0.920
+  u_max=2.0 a=0.25         E 0.00802 +- 0.00024   E/E_GUE 0.949 +- 0.028   predicted 0.905
+  u_max=2.0 monotone_jump  E 0.00522 +- 0.00023   E/E_GUE 0.955 +- 0.042   predicted 0.890
+  u_max=3.0 a=1            E 0.00471 +- 0.00005   E/E_GUE 0.983 +- 0.009   predicted 0.960
+  u_max=3.0 a=0.5          E 0.00323 +- 0.00009   E/E_GUE 0.879 +- 0.024   predicted 0.887
+  u_max=3.0 a=0.25         E 0.00341 +- 0.00012   E/E_GUE 0.945 +- 0.034   predicted 0.897
+  u_max=3.0 monotone_jump  E 0.00196 +- 0.00014   E/E_GUE 0.927 +- 0.067   predicted 0.871
+
+Zeros 80001-99000
+  u_max=1.6 a=1            E 0.01567 +- 0.00010   E/E_GUE 0.972 +- 0.006   predicted 0.976
+  u_max=1.6 a=0.5          E 0.01509 +- 0.00014   E/E_GUE 0.977 +- 0.009   predicted 0.951
+  u_max=1.6 a=0.25         E 0.01268 +- 0.00025   E/E_GUE 0.952 +- 0.019   predicted 0.924
+  u_max=1.6 monotone_jump  E 0.00875 +- 0.00022   E/E_GUE 0.966 +- 0.024   predicted 0.922
+  u_max=2.0 a=1            E 0.01035 +- 0.00007   E/E_GUE 0.983 +- 0.006   predicted 0.972
+  u_max=2.0 a=0.5          E 0.00893 +- 0.00011   E/E_GUE 0.949 +- 0.011   predicted 0.935
+  u_max=2.0 a=0.25         E 0.00817 +- 0.00019   E/E_GUE 0.967 +- 0.022   predicted 0.924
+  u_max=2.0 monotone_jump  E 0.00535 +- 0.00018   E/E_GUE 0.978 +- 0.034   predicted 0.914
+  u_max=3.0 a=1            E 0.00468 +- 0.00003   E/E_GUE 0.976 +- 0.007   predicted 0.968
+  u_max=3.0 a=0.5          E 0.00345 +- 0.00008   E/E_GUE 0.938 +- 0.022   predicted 0.911
+  u_max=3.0 a=0.25         E 0.00356 +- 0.00011   E/E_GUE 0.987 +- 0.032   predicted 0.918
+  u_max=3.0 monotone_jump  E 0.00215 +- 0.00014   E/E_GUE 1.013 +- 0.066   predicted 0.900
+
+All 72 cases: mean measured ratio 0.890, mean predicted 0.885, chi^2 = 165.9, correlation 0.83

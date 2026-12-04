@@ -1,0 +1,19 @@
+sweep zeta c=12 N=60: even 9.1907269e-54 (+, lowest=None) odd nanenan (lowest=None) 448 bits 0.1s
+sweep zeta c=14 N=60: even 2.8385851e-63 (+, lowest=None) odd nanenan (lowest=None) 512 bits 0.1s
+sweep zeta c=12 N=80: even 6.2705315e-54 (+, lowest=None) odd nanenan (lowest=None) 448 bits 0.1s
+sweep zeta c=14 N=80: even 2.1673724e-64 (+, lowest=None) odd nanenan (lowest=None) 512 bits 0.1s
+sweep zeta c=12 N=100: even 5.5305458e-54 (+, lowest=None) odd nanenan (lowest=None) 448 bits 0.4s
+sweep zeta c=14 N=100: even 1.6420998e-64 (+, lowest=None) odd nanenan (lowest=None) 512 bits 0.3s
+sweep zeta c=12 N=120: even 5.1220197e-54 (+, lowest=None) odd nanenan (lowest=None) 448 bits 0.4s
+sweep zeta c=14 N=120: even 1.4598129e-64 (+, lowest=None) odd nanenan (lowest=None) 512 bits 0.6s
+sweep zeta c=12 N=160: even 4.6461931e-54 (+, lowest=None) odd nanenan (lowest=None) 448 bits 0.9s
+sweep zeta c=14 N=160: even 1.3241686e-64 (+, lowest=None) odd nanenan (lowest=None) 512 bits 0.9s
+sweep zeta c=12 N=240: even 4.3632678e-54 (+, lowest=None) odd nanenan (lowest=None) 448 bits 2.6s
+sweep zeta c=14 N=240: even 1.2055251e-64 (+, lowest=None) odd nanenan (lowest=None) 512 bits 2.7s
+sweep zeta c=12 N=480: even 4.1145893e-54 (+, lowest=None) odd nanenan (lowest=None) 448 bits 13.3s
+sweep zeta c=14 N=480: even 1.1131286e-64 (+, lowest=None) odd nanenan (lowest=None) 512 bits 11.6s
+sweep zeta c=12 N=640: even 4.0456663e-54 (+, lowest=None) odd nanenan (lowest=None) 448 bits 20.0s
+sweep zeta c=14 N=640: even 1.1076202e-64 (+, lowest=None) odd nanenan (lowest=None) 512 bits 23.4s
+sweep dh c=3057/100 N=2880: even 7.8185490e-32 (+, lowest=None) odd nanenan (lowest=None) 320 bits 658.3s
+sweep dh c=61/2 N=2880: even 4.0876027e-30 (+, lowest=None) odd nanenan (lowest=None) 320 bits 672.1s
+QUEUE4 DONE

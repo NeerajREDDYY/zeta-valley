@@ -1,0 +1,41 @@
+\begin{thebibliography}{1}
+
+\bibitem{Johansson2017}
+Fredrik Johansson.
+\newblock Arb: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock {\em IEEE Trans. Comput.}, 66:1281--1292, 2017.
+
+\bibitem{Titchmarsh1986}
+E.~C. Titchmarsh.
+\newblock {\em The Theory of the {R}iemann Zeta-Function}.
+\newblock Oxford University Press, 2nd edition, 1986.
+\newblock Revised by D. R. Heath-Brown.
+
+\bibitem{BerryKeating1999}
+M.~V. Berry and J.~P. Keating.
+\newblock The {R}iemann zeros and eigenvalue asymptotics.
+\newblock {\em SIAM Rev.}, 41:236--266, 1999.
+
+\bibitem{Cranmer2023}
+Miles Cranmer.
+\newblock Interpretable machine learning for science with {PySR} and
+  {SymbolicRegression.jl}, 2023.
+\newblock arXiv:2305.01582.
+
+\bibitem{DumitriuEdelman2002}
+Ioana Dumitriu and Alan Edelman.
+\newblock Matrix models for beta ensembles.
+\newblock {\em J. Math. Phys.}, 43:5830--5847, 2002.
+
+\bibitem{Gonek2012}
+S.~M. Gonek.
+\newblock Finite {E}uler products and the {R}iemann hypothesis.
+\newblock {\em Trans. Amer. Math. Soc.}, 364(4):2157--2191, 2012.
+
+\bibitem{GonekHughesKeating2007}
+S.~M. Gonek, C.~P. Hughes, and J.~P. Keating.
+\newblock A hybrid {E}uler-{H}adamard product for the {R}iemann zeta function.
+\newblock {\em Duke Math. J.}, 136(3):507--549, 2007.
+
+\end{thebibliography}

@@ -1,0 +1,61 @@
+% Subsection for paper I (writeup/paperB1_primesums.tex), to replace the line %%EXP15-PENDING%%.
+% Source of every number: results/exp15/NOTES.md, paper_table.log, tables.md, gram.log, mechanism.log
+% (scripts experiments/exp15_*.py; all analysis steps are run by results/exp15/run_analysis.sh).
+% The rows of Table \ref{tab:morel} are copied from results/exp15/paper_table_rows.tex.
+% Needs: booktabs (already loaded). Optional figure: exp15/fig2_fine_structure.png (commented out below).
+% Open point for the author: a reference for the mean value \eqref{eq:lines} (Landau--Gonek type) was not searched.
+
+\subsection{More $L$-functions and greater heights}\label{sec:morel}
+
+The test of Section~\ref{sec:lfun} was repeated with many more zeros and with other kinds of $L$-functions. All zeros except those of zeta were computed for this purpose from sign changes of the Hardy function, and in every block of $20$ to $80$ zeros the number found was compared with the difference of the exact counts $N(T)=\theta_\chi(T)/\pi+S(T)$ at the block ends, $S(T)$ being obtained by following $\arg L(\sigma+iT)$ from $\sigma=12$ to $\sigma=\tfrac12$; no block has a wrong count. For a complex primitive character the zeros are no longer symmetric under $t\to-t$, and the rule of Section~\ref{sec:lfun} changes in two places: the smooth part contains the root number $\varepsilon_\chi=\tau(\chi)/(i^{\mathfrak a}\sqrt q)$, and the prime sum contains the real and the imaginary part of $\chi$:
+\[
+  \frac{\theta_\chi(t)}{\pi}+\frac1\pi\sum_{n\le X}\frac{\Lambda(n)}{\sqrt n\,\ln n}\,\mathrm{Im}\bigl(\chi(n)\,n^{-it}\bigr)=k-\frac12,\qquad
+  \theta_\chi(t)=\frac t2\ln\frac q\pi+\mathrm{Im}\ln\Gamma\Bigl(\frac{\tfrac12+\mathfrak a+it}{2}\Bigr)-\frac{\arg\varepsilon_\chi}{2}.
+\]
+With this $\theta_\chi$ the mean of $\theta_\chi(\gamma_k)/\pi-(k-\tfrac12)$ over the zeros is $-3\times10^{-5}$, $1\times10^{-5}$ and $1\times10^{-5}$ for the three complex characters of Table~\ref{tab:morel} (about $13{,}000$ zeros each); without the last term it would be $0.088$ for modulus $5$ and $-0.073$ for modulus $7$. For a newform $f$ of weight $k$ and level $N$ with real coefficients, $\theta_f(t)=t\ln(\sqrt N/2\pi)+\mathrm{Im}\ln\Gamma(k/2+it)$, the coefficient of the prime power $p^m$ in the sum is $\alpha_p^m+\beta_p^m$ in place of $\chi(p^m)$, and the band limit is $u=\ln X^*/L$ with $L=2\theta_f'(t)$, which is $2\pi$ times the density of zeros; for a character $L=2\theta_\chi'(t)=\ln(qt/2\pi)$ up to $O(t^{-2})$. The zeros of the two degree-$2$ functions were found from the representation of the completed $L$-function by incomplete gamma functions, evaluated with Arb~\cite{Johansson2017}. The prediction is simulation~B of Table~\ref{tab:formula}, interpolated in $u$; errors are from a jackknife over $20$ blocks of consecutive zeros, or over the characters of a family.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lrcccccccc@{}}
+\toprule
+ & & & & \multicolumn{6}{c}{rms error / random-matrix prediction, for $u$ in}\\
+\cmidrule(lr){5-10}
+function(s) & zeros & heights & $L$ & $[0.2,0.6)$ & $[0.6,0.9)$ & $[0.9,1)$ & $[1,1.3)$ & $[1.3,2)$ & $[0.6,2)$\\
+\midrule
+$\zeta$ & $1853$ & $345$--$2534$ & $4.0$--$6.0$ & $0.919(12)$ & $0.972(14)$ & $1.026(13)$ & $1.009(11)$ & $0.968(9)$ & $0.981(10)$ \\
+$\zeta$ & $79132$ & $18731$--$74921$ & $8.0$--$9.4$ & $0.963(1)$ & $0.992(2)$ & $1.025(2)$ & $1.005(2)$ & $0.979(2)$ & $0.997(1)$ \\
+$\chi_3$ (real) & $618$ & $116$--$844$ & $4.0$--$6.0$ & $0.891(12)$ & $0.971(14)$ & $1.117(26)$ & $0.986(19)$ & $0.936(11)$ & $0.983(11)$ \\
+$\chi_3$ (real) & $19032$ & $6244$--$20000$ & $8.0$--$9.2$ & $0.958(3)$ & $0.994(3)$ & $1.054(4)$ & $0.985(3)$ & $0.960(2)$ & $0.996(2)$ \\
+$\chi_4$ (real) & $7133$ & $4683$--$10000$ & $8.0$--$8.8$ & $0.960(5)$ & $1.003(7)$ & $1.080(8)$ & $0.977(5)$ & $0.962(7)$ & $1.003(5)$ \\
+$\chi_5$ (real) & $8529$ & $3747$--$9999$ & $8.0$--$9.0$ & $0.960(5)$ & $1.006(6)$ & $1.055(5)$ & $1.001(4)$ & $0.963(5)$ & $1.006(4)$ \\
+$\chi_5(2,\cdot)$ & $8531$ & $3746$--$10000$ & $8.0$--$9.0$ & $0.962(5)$ & $1.000(5)$ & $1.056(7)$ & $0.991(4)$ & $0.961(4)$ & $1.000(4)$ \\
+$\chi_5(3,\cdot)$ & $8529$ & $3747$--$9999$ & $8.0$--$9.0$ & $0.960(4)$ & $0.995(5)$ & $1.056(7)$ & $0.998(5)$ & $0.965(4)$ & $0.999(4)$ \\
+$\chi_7(2,\cdot)$ & $10258$ & $2676$--$10000$ & $8.0$--$9.3$ & $0.958(4)$ & $0.992(6)$ & $1.035(7)$ & $0.994(5)$ & $0.961(5)$ & $0.994(4)$ \\
+8 real $\chi$, $q\approx10^2$ & $2828$ & $5.5$--$300$ & $4.5$--$8.6$ & $0.946(10)$ & $0.987(8)$ & $1.031(9)$ & $0.993(6)$ & $0.964(4)$ & $0.990(5)$ \\
+40 real $\chi$, $q\approx10^3$ & $4978$ & $3.2$--$93$ & $6.3$--$9.7$ & $0.975(8)$ & $0.996(10)$ & $1.026(10)$ & $1.006(5)$ & $0.979(6)$ & $0.999(7)$ \\
+40 real $\chi$, $q\approx10^4$ & $1751$ & $2.4$--$30$ & $8.2$--$10.8$ & $0.959(15)$ & $1.012(14)$ & $1.028(14)$ & $1.018(11)$ & $0.960(11)$ & $1.010(10)$ \\
+38 real $\chi$, $q\approx10^5$ & $1293$ & $1.9$--$20$ & $10.3$--$12.7$ & $1.006(23)$ & $1.010(14)$ & $0.995(18)$ & $1.000(18)$ & $1.004(18)$ & $1.006(11)$ \\
+Ramanujan $\Delta$ & $462$ & $35$--$450$ & $3.5$--$8.5$ & $0.882(28)$ & $0.995(14)$ & $1.121(37)$ & $0.945(20)$ & $0.888(20)$ & $0.992(9)$ \\
+elliptic curve 11a & $378$ & $22$--$299$ & $4.9$--$10.1$ & $0.902(38)$ & $1.010(31)$ & $1.056(31)$ & $0.999(22)$ & $0.908(26)$ & $1.007(21)$ \\
+\bottomrule
+\end{tabular}
+\caption{Rms error of the sharp sum divided by the random-matrix prediction, in ranges of $u=\ln X^*/L$, where $L$ is $2\pi$ times the density of zeros ($L=\ln(qt/2\pi)$ for a character of modulus $q$). The characters $\chi_3$, $\chi_4$, $\chi_5$ are the real primitive characters of these moduli; $\chi_5(2,\cdot)$ and its conjugate $\chi_5(3,\cdot)$ (order $4$) and $\chi_7(2,\cdot)$ (order $3$) are complex characters in Conrey's labelling; the families are Legendre symbols of prime moduli $83$--$113$, $877$--$1151$, $9829$--$10181$ and $99623$--$100049$. The cut-offs run up to $X=10^7$ ($3\times10^6$ for zeta, $10^8$ for the two largest families, $10^6$ for degree $2$). The lowest $30$ zeros of each single function are left out, the lowest $3$ of each member of a family and the lowest $10$ for degree $2$.}\label{tab:morel}
+\end{table}
+
+Table~\ref{tab:morel} gives the result in five ranges of $u$. Where the density of zeros is high, $L\ge8$, zeta and the six characters of small modulus lie within $6\%$ of the prediction in every range, apart from $1.080(8)$ for $\chi_4$ just below $u=1$, and within $1\%$ of it on average over $0.6\le u<2$. Real and complex characters behave alike, and the two conjugate characters of modulus $5$, whose zeros together form the unsymmetric zero set of one function, agree in every bin of $u$. The families answer the question whether $q$ and $t$ enter only through the density of zeros. They do, at the accuracy reached: in the window $8\le L<9$ the $40$ characters of modulus near $1000$, at heights $16$ to $58$, differ from zeta at heights $18{,}731$ to $50{,}912$ by $1.3\%$ rms over $13$ bins of $u$ between $0.2$ and $2$, with $\chi^2=5.6$; the other five comparisons of a family with zeta at equal $L$ give $\chi^2$ between $8$ and $21$ for $12$ or $13$ bins. For moduli near $10^5$, where $L$ exceeds $10$ already for the first zeros, every bin from $u=0.1$ to $1.75$ lies between $0.96$ and $1.03$, with errors of $1.6$ to $3.3\%$. The deficit below $u=0.6$ shrinks as $L$ grows, at the same rate for zeta and for $\chi_3$: in the bin $0.3\le u<0.4$ the ratio is $0.909$, $0.938$, $0.964$, $0.968$, $0.976$ for zeta in the windows $L\in[4,6)$, $[6,7)$, $[7,8)$, $[8,9)$, $[9,10)$, and $0.886$, $0.931$, $0.961$, $0.968$, $0.975$ for $\chi_3$. The two functions of degree $2$ follow the same curve, with the same pattern as the characters at low height but larger deviations, up to $12\%$; with $462$ and $378$ zeros we cannot say whether these shrink with height.
+
+At this accuracy the curve is visibly not exact, and the deviation is not the same for all functions. Plotted against $X/(qt/2\pi)$ rather than $u$, the ratio rises slowly and steps down where $X$ passes $qt/2\pi$ and $2qt/2\pi$: for zeta in the window $8\le L<9$ by $5.2(7)\%$ and $8.6(6)\%$, for $\chi_3$ by $9.8(1.5)\%$ and $17.4(1.5)\%$, for $\chi_4$ by $18.1(1.9)\%$ and $1.5(1.9)\%$. In bins of $u$ the steps appear as the excess just below $u=1$ and the deficit above it. Their origin is a property of the zeros that random-matrix levels do not share. The error of the prime-sum estimate equals, within $1\%$ for $u\ge0.5$, the error obtained from the staircase of the true zeros cut at the same frequency (ratio $0.991$ to $1.015$ at more than $60$ cut-offs for zeta, $\chi_3$ and $\chi_5(2,\cdot)$), as it should by the representation of Gonek~\cite{Gonek2012} and Ghosh~\cite{Ghosh2022}; and the zeros have sharp spectral lines. For coprime integers $a,b\ge1$ the mean over the zeros up to height $T$ satisfies, numerically,
+\begin{equation}
+  L\,\bigl\langle e^{2i\theta_\chi(\gamma)}\,(a/b)^{i\gamma}\bigr\rangle\;\approx\;-\frac{q}{\varphi(q)}\,\frac{\mu(a)\,\chi(a)\,\overline{\chi(b)}}{\varphi(a)}\sqrt{\frac ab}, \label{eq:lines}
+\end{equation}
+and the mean vanishes for irrational ratios. We obtained \eqref{eq:lines} from a contour integral of $L'/L$ against the factor of the functional equation by a stationary-phase argument of Landau--Gonek type, at the level of main terms only, and checked it for zeta and five characters at $18$ ratios each: all $108$ values agree within $1.3$ standard errors; for $a=b=1$, for example, the left side is $-0.995(19)$ for zeta, $-1.488(41)$ for $\chi_3$ and $-2.013(56)$ for $\chi_4$ at $8\le L<9$. Since $e^{2i\theta_\chi(t)}(a/b)^{it}$ oscillates with frequency $\ln\bigl((a/b)\,qt/2\pi\bigr)$, a non-zero mean is a line in the spectrum of the zero staircase at that frequency. The sharp sum contains the line once $X$ exceeds $(a/b)\,qt/2\pi$, and the error drops there. The line at $a/b=2$ is absent for $\chi_4$, because $\chi_4(2)=0$, and so is the step. The lines are of relative size $1/L$ and carry the arithmetic factors $q/\varphi(q)$ and $\chi(2)$, $\chi(3)$; this accounts for the slow approach to the random-matrix curve and for the fact that zeta and the characters of small modulus, compared at equal $L$, differ from one another by up to $5\%$ near $u=1$, far outside the errors ($\chi^2$ between $48$ and $122$ for $13$ bins).
+
+Several limits apply. The completeness of the zero lists rests on a numerical argument principle, not on interval arithmetic. Bands $u>2.3$ were reached only for $L<8$, where the ratio is $0.84$ to $0.97$ for the characters; nothing is known from these data about large $u$ at high density. The families contain only real characters of prime modulus, with at most $365$ zeros each. The degree-$2$ data are small. We have not computed the size of the steps from \eqref{eq:lines}, so the link between lines and steps is qualitative, and we have not searched the literature for \eqref{eq:lines}. Below $u\approx0.2$, where the sum has one or two terms, the ratio depends on the function ($0.931(1)$ for zeta and $0.851(1)$ for $\chi_3$ in $0.10\le u<0.15$ at $8\le L<9$) and there is no single curve.
+
+%\begin{figure}[t]
+%\centering
+%\includegraphics[width=\textwidth]{exp15/fig2_fine_structure.png}
+%\caption{Left: measured error divided by the random-matrix prediction against $u$, for zeta (lines) and the real character of modulus $3$ (points) in four windows of $L=\ln(qt/2\pi)$. Right: the same ratio against $X/(qt/2\pi)$ for zeros with $8\le L<9$; the steps at $1$ and $2$ are the spectral lines \eqref{eq:lines}.}\label{fig:fine}
+%\end{figure}

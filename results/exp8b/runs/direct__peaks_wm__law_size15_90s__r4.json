@@ -1,0 +1,95 @@
+{
+ "key": "direct__peaks_wm__law_size15_90s__r4",
+ "kind": "direct",
+ "data": "peaks_wm",
+ "maxsize": 15,
+ "seconds": 90,
+ "ops": "law",
+ "rounds": 1,
+ "repeat": 4,
+ "points": 47,
+ "search_points": 36,
+ "held_out_points": 11,
+ "frequency_resolution": 1.4814198106993703,
+ "variance_search": 0.0022723968864733855,
+ "variance_held_out": 0.0004746037383688289,
+ "note": "",
+ "threads": 3,
+ "load_average_start": 17.82275390625,
+ "front": [
+  {
+   "complexity": 1,
+   "loss_pysr": 0.0022723963,
+   "loss_train": 0.002272396886509894,
+   "loss_test": 0.00047459980602716166,
+   "equation": "0.052328166"
+  },
+  {
+   "complexity": 3,
+   "loss_pysr": 0.00042593715,
+   "loss_train": 0.00042593723556982334,
+   "loss_test": 0.0003324475736253862,
+   "equation": "0.16460644 / x0"
+  },
+  {
+   "complexity": 5,
+   "loss_pysr": 0.00014589948,
+   "loss_train": 0.00014589956836713185,
+   "loss_test": 5.473851578118957e-05,
+   "equation": "(0.18246874 / x1) / x0"
+  },
+  {
+   "complexity": 7,
+   "loss_pysr": 3.9886407e-11,
+   "loss_train": 3.989446438418663e-11,
+   "loss_test": 1.9786030725174143e-11,
+   "equation": "sqrt(0.101297565 / exp(x0)) / x1"
+  },
+  {
+   "complexity": 8,
+   "loss_pysr": 3.434647e-11,
+   "loss_train": 3.437614497112794e-11,
+   "loss_test": 2.5052824817261795e-11,
+   "equation": "0.31828856 / (x1 / exp(x0 / -1.9998915))"
+  },
+  {
+   "complexity": 9,
+   "loss_pysr": 3.2636633e-11,
+   "loss_train": 3.2661277026373795e-11,
+   "loss_test": 2.3382338612029733e-11,
+   "equation": "(0.31825578 / sqrt(exp(x0) + -0.0004204082)) / x1"
+  },
+  {
+   "complexity": 10,
+   "loss_pysr": 3.2219154e-11,
+   "loss_train": 3.223743449741077e-11,
+   "loss_test": 2.1503744804726656e-11,
+   "equation": "0.31829333 / (x1 / (exp(x0 / -1.9996502) + 3.1421616e-5))"
+  },
+  {
+   "complexity": 11,
+   "loss_pysr": 3.1998935e-11,
+   "loss_train": 3.202250308301485e-11,
+   "loss_test": 1.852666917711357e-11,
+   "equation": "(0.31825498 / sqrt((x1 * -0.00043428) + exp(x0))) / x1"
+  },
+  {
+   "complexity": 12,
+   "loss_pysr": 3.1176013e-11,
+   "loss_train": 3.120827343974583e-11,
+   "loss_test": 1.895165122900204e-11,
+   "equation": "0.31834322 / ((x1 + 0.00015572945) / (exp(x0 / -1.9996313) + 3.3043147e-5))"
+  },
+  {
+   "complexity": 14,
+   "loss_pysr": 3.0990144e-11,
+   "loss_train": 3.1025890757190025e-11,
+   "loss_test": 1.7620495042222033e-11,
+   "equation": "(0.31836233 / ((x1 + 0.00021582285) / (exp(x0 / -1.9996053) + 4.2851974e-5))) + -1.970858e-6"
+  }
+ ],
+ "selected": 9,
+ "seconds_used": 90.062735080719,
+ "cpu_seconds_used": 182.90668999999616,
+ "load_average_end": 17.67041015625
+}

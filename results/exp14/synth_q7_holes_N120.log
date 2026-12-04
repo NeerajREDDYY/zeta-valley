@@ -1,0 +1,22 @@
+q7 gamma= 107.571 gap=1.615 delta=3/10     N=120  c* in (42.09375, 42.1015625]  even  17s
+q7 gamma= 107.571 gap=1.615 delta=1/10     N=120  c* in (57.5078125, 57.515625]  even  20s
+q7 gamma= 110.290 gap=1.374 delta=3/10     N=120  c* in (39.2265625, 39.234375]  even  18s
+q7 gamma= 107.571 gap=1.615 delta=1/100    N=120  c* in (64.890625, 64.8984375]  even  21s
+q7 gamma= 110.290 gap=1.374 delta=1/10     N=120  c* in (58.765625, 58.7734375]  even  19s
+q7 gamma= 110.290 gap=1.374 delta=1/100    N=120  c* in (66.2734375, 66.28125]  even  19s
+q7 gamma= 111.891 gap=1.827 delta=3/10     N=120  c* in (51.8671875, 51.875]  even  17s
+q7 gamma= 111.891 gap=1.827 delta=1/10     N=120  c* in (61.6796875, 61.6875]  even  18s
+q7 gamma= 111.891 gap=1.827 delta=1/100    N=120  c* in (68.265625, 68.2734375]  even  19s
+q7 gamma= 113.993 gap=1.194 delta=3/10     N=120  c* in (59.328125, 59.3359375]  even  18s
+q7 gamma= 113.993 gap=1.194 delta=1/10     N=120  c* in (64.1484375, 64.15625]  even  18s
+q7 gamma= 113.993 gap=1.194 delta=1/100    N=120  c* in (70.0390625, 70.046875]  even  19s
+q7 gamma= 116.424 gap=1.496 delta=3/10     N=120  c* in (36.9609375, 36.96484375]  even  15s
+q7 gamma= 116.424 gap=1.496 delta=1/10     N=120  c* in (61.875, 61.8828125]  even  18s
+q7 gamma= 116.424 gap=1.496 delta=1/100    N=120  c* in (69.5703125, 69.578125]  even  19s
+q7 gamma= 118.213 gap=2.082 delta=3/10     N=120  c* in (39.1953125, 39.203125]  odd  15s
+q7 gamma= 118.213 gap=2.082 delta=1/10     N=120  c* in (63.171875, 63.1796875]  even  19s
+q7 gamma= 118.213 gap=2.082 delta=1/100    N=120  c* in (70.53125, 70.5390625]  even  20s
+q7 gamma= 120.743 gap=1.086 delta=3/10     N=120  c* in (57.359375, 57.3671875]  even  19s
+q7 gamma= 120.743 gap=1.086 delta=1/10     N=120  c* in (67.1484375, 67.15625]  even  20s
+q7 gamma= 120.743 gap=1.086 delta=1/100    N=120  c* in (73.875, 73.8828125]  even  20s
+total 202 s

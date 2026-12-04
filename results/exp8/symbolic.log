@@ -1,0 +1,98 @@
+<repo>/.venv/lib/python3.11/site-packages/pysr/julia_import.py:53: UserWarning: PYTHON_JULIACALL_THREADS environment variable is set to something other than 'auto', so PySR was not able to set it. You may wish to set it to `'auto'` for full use of your CPU.
+  warnings.warn(
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_1_wave_N100/seed0: explained 1.000, complexity 23, prime hits [2, 4], freqs [0.693147, 1.413189]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_1_wave_N100/seed1: explained 1.000, complexity 22, prime hits [2], freqs [0.23462, 0.693147, 2.891077]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_3_waves_N100/seed0: explained 1.000, complexity 22, prime hits [2, 3, 5], freqs [0.693147, 1.098612, 1.609438]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_3_waves_N100/seed1: explained 1.000, complexity 22, prime hits [2, 3, 5], freqs [0.693147, 1.098612, 1.609438]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_3_waves_plus_noise_N100/seed0: explained 0.553, complexity 25, prime hits [], freqs [0.087397, 1.0, 1.671582, 1.701615]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_3_waves_plus_noise_N100/seed1: explained 0.374, complexity 11, prime hits [], freqs [1.0, 1.70746]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/zeta_zeros_N100/seed0: explained 0.880, complexity 23, prime hits [2, 3, 5, 7], freqs [0.693107, 1.098506, 1.609462, 1.945977]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/zeta_zeros_N100/seed1: explained 0.880, complexity 25, prime hits [5, 7], freqs [0.202801, 0.895802, 1.609466, 1.945918]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/random_matrix_N100/seed0: explained 0.377, complexity 13, prime hits [], freqs [0.009206, 0.086128]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/random_matrix_N100/seed1: explained 0.377, complexity 13, prime hits [], freqs [0.009287, 0.086263]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_1_wave_N1000/seed0: explained 1.000, complexity 8, prime hits [2], freqs [0.693147]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_1_wave_N1000/seed1: explained 1.000, complexity 8, prime hits [2], freqs [0.693147]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_3_waves_N1000/seed0: explained 1.000, complexity 26, prime hits [2, 3, 5], freqs [0.693147, 1.098612, 1.609439]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_3_waves_N1000/seed1: explained 1.000, complexity 20, prime hits [2, 3, 5], freqs [0.693147, 1.098612, 1.609438]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_3_waves_plus_noise_N1000/seed0: explained 0.149, complexity 11, prime hits [2, 3], freqs [0.693133, 1.098427]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/control_3_waves_plus_noise_N1000/seed1: explained 0.149, complexity 11, prime hits [2, 3], freqs [0.693138, 1.098427]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/zeta_zeros_N1000/seed0: explained 0.664, complexity 16, prime hits [2, 3, 5], freqs [0.693147, 1.098605, 1.609425]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/zeta_zeros_N1000/seed1: explained 0.664, complexity 16, prime hits [2, 3, 5], freqs [0.693148, 1.098609, 1.609426]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/random_matrix_N1000/seed0: explained 0.283, complexity 6, prime hits [], freqs [0.001645]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+A/random_matrix_N1000/seed1: explained 0.283, complexity 6, prime hits [], freqs [0.001652]
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+B all_peaks {'complexity': 3, 'loss': 0.00039958852, 'equation': '0.15924263 / x0'} true-law loss 0.0005642387888167445
+B peaks_at_primes_only {'complexity': 5, 'loss': 4.3283904e-11, 'equation': 'sqrt(0.101297244 / exp(x0))'} true-law loss 1.2042732425810847e-10
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+C {
+ "rms_residual_in_gaps": 0.004095070741222136,
+ "residual": {
+  "share_of_variance_explained_by_most_accurate_formula": 0.04063759408687195,
+  "complexity": 29,
+  "equation": "(((sin(x0 * -0.17806882) + sin(x0 * 0.12850861)) + (sin(x0 * 0.79573715) + -0.28477544)) * ((sin(x0 * 6.218203) * x0) + 6.218203)) * (x0 * 3.1258987e-10)",
+  "frequencies": [
+   0.128509,
+   0.178069,
+   0.795737,
+   6.218203
+  ]
+ },
+ "residual_shuffled": {
+  "share_of_variance_explained_by_most_accurate_formula": 0.024194391622239464,
+  "complexity": 28,
+  "equation": "((((sin(x0 * 0.29915676) + sin(x0 * 1.3072956)) + sin(x0 * (x0 * 0.37731022))) + 0.9654841) * 0.00053946004) * (sin(x0 * 0.3773101) + sin(-0.11363865))",
+  "frequencies": [
+   0.0,
+   0.299157,
+   0.37731,
+   1.307296
+  ]
+ }
+}
+done

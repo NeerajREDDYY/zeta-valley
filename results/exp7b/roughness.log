@@ -1,0 +1,37 @@
+gue        N=   500 seed=1  madogram 1.015 1.585 2.026 1.716 | box old 0.695 1.191 1.712 1.361 | box corrected 1.007 1.233 1.713 1.408
+gue        N=  1000 seed=1  madogram 1.015 1.588 1.982 1.764 | box old 0.689 1.188 1.749 1.423 | box corrected 1.008 1.232 1.750 1.464
+gue        N=  2000 seed=1  madogram 1.013 1.533 2.001 1.787 | box old 0.688 1.169 1.780 1.465 | box corrected 1.007 1.212 1.781 1.500
+gue        N=  5000 seed=1  madogram 1.015 1.611 1.999 1.799 | box old 0.711 1.206 1.799 1.493 | box corrected 1.008 1.244 1.799 1.525
+gue        N= 10000 seed=1  madogram 1.015 1.580 2.000 1.800 | box old 0.696 1.187 1.807 1.492 | box corrected 1.008 1.229 1.808 1.526
+gue        N= 20000 seed=1  madogram 1.016 1.557 2.000 1.799 | box old 0.696 1.177 1.795 1.487 | box corrected 1.008 1.221 1.796 1.522
+gue        N= 50000 seed=1  madogram 1.017 1.571 2.000 1.803 | box old 0.696 1.181 1.799 1.492 | box corrected 1.008 1.226 1.800 1.527
+gue        N=   500 seed=2  madogram 1.015 1.535 1.989 1.715 | box old 0.696 1.177 1.751 1.365 | box corrected 1.008 1.219 1.752 1.412
+gue        N=  2000 seed=2  madogram 1.013 1.560 1.999 1.795 | box old 0.688 1.178 1.791 1.480 | box corrected 1.006 1.221 1.791 1.515
+gue        N= 10000 seed=2  madogram 1.015 1.583 1.999 1.800 | box old 0.696 1.188 1.804 1.492 | box corrected 1.008 1.231 1.805 1.527
+picket     N=   500 seed=0  madogram 1.022 2.141 1.923 1.848 | box old 0.698 1.322 1.999 1.581 | box corrected 1.011 1.367 1.999 1.628
+picket     N=  2000 seed=0  madogram 1.021 2.112 1.969 1.887 | box old 0.691 1.330 1.999 1.695 | box corrected 1.010 1.376 1.999 1.729
+picket     N= 10000 seed=0  madogram 1.024 2.116 1.965 1.885 | box old 0.699 1.342 2.000 1.704 | box corrected 1.012 1.387 2.000 1.738
+transplant N=   500 seed=0  madogram 1.014 1.543 2.011 1.719 | box old 0.695 1.173 1.751 1.365 | box corrected 1.007 1.215 1.752 1.412
+transplant N=  2000 seed=0  madogram 1.013 1.552 2.010 1.799 | box old 0.688 1.178 1.800 1.480 | box corrected 1.007 1.221 1.801 1.515
+transplant N= 10000 seed=0  madogram 1.015 1.576 2.004 1.804 | box old 0.695 1.186 1.806 1.492 | box corrected 1.007 1.229 1.806 1.527
+transplant N= 50000 seed=0  madogram 1.017 1.578 2.005 1.810 | box old 0.696 1.183 1.806 1.497 | box corrected 1.008 1.228 1.806 1.532
+zeros      N=   500 seed=0  madogram 1.014 1.565 2.019 1.736 | box old 0.694 1.180 1.801 1.381 | box corrected 1.006 1.223 1.802 1.429
+zeros      N=  1000 seed=0  madogram 1.015 1.576 2.005 1.779 | box old 0.689 1.183 1.780 1.429 | box corrected 1.007 1.227 1.781 1.470
+zeros      N=  2000 seed=0  madogram 1.013 1.563 2.009 1.805 | box old 0.688 1.179 1.810 1.487 | box corrected 1.007 1.222 1.811 1.521
+zeros      N=  5000 seed=0  madogram 1.015 1.614 2.003 1.809 | box old 0.711 1.206 1.818 1.501 | box corrected 1.008 1.244 1.819 1.534
+zeros      N= 10000 seed=0  madogram 1.015 1.581 2.005 1.808 | box old 0.695 1.187 1.821 1.499 | box corrected 1.008 1.230 1.822 1.533
+zeros      N= 20000 seed=0  madogram 1.016 1.567 2.007 1.809 | box old 0.696 1.179 1.811 1.497 | box corrected 1.008 1.224 1.811 1.532
+zeros      N= 50000 seed=0  madogram 1.017 1.581 2.005 1.812 | box old 0.696 1.184 1.813 1.500 | box corrected 1.008 1.229 1.813 1.535
+largest difference between recomputed old numbers and results/exp7/summary.json: 0.0
+smooth curve: {'curve': 'sum of two sines, wavelengths 1 and 1.618, 60 points per unit, scales 0.02 to 0.2', 'madogram': 1.0333550752602165, 'box_corrected': 1.016442578181928, 'box_old': 0.7083760867817785}
+test curve D=1.8: madogram_lags_1_to_100 1.740+-0.002  box_corrected_lags_1_to_100 1.520+-0.001  box_old_lags_1_to_100 1.465+-0.001  madogram_lags_2_to_1000 1.770+-0.003  box_corrected_lags_2_to_1000 1.617+-0.001  box_old_lags_2_to_1000 1.581+-0.001  madogram_lags_10_to_10000 1.791+-0.011  box_corrected_lags_10_to_10000 1.694+-0.003  box_old_lags_10_to_10000 1.690+-0.003
+test curve D=1.5: madogram_lags_1_to_100 1.483+-0.003  box_corrected_lags_1_to_100 1.360+-0.001  box_old_lags_1_to_100 1.285+-0.001  madogram_lags_2_to_1000 1.498+-0.006  box_corrected_lags_2_to_1000 1.423+-0.002  box_old_lags_2_to_1000 1.381+-0.002  madogram_lags_10_to_10000 1.505+-0.014  box_corrected_lags_10_to_10000 1.469+-0.008  box_old_lags_10_to_10000 1.463+-0.007
+test curve D=1.2: madogram_lags_1_to_100 1.201+-0.003  box_corrected_lags_1_to_100 1.159+-0.002  box_old_lags_1_to_100 1.058+-0.002  madogram_lags_2_to_1000 1.209+-0.008  box_corrected_lags_2_to_1000 1.185+-0.005  box_old_lags_2_to_1000 1.134+-0.005  madogram_lags_10_to_10000 1.214+-0.014  box_corrected_lags_10_to_10000 1.204+-0.010  box_old_lags_10_to_10000 1.196+-0.010
+fit-range dependence N=500: madogram 1.68-2.08  box_corrected 1.36-1.65  box_old 1.30-1.64
+fit-range dependence N=10000: madogram 1.64-2.06  box_corrected 1.34-1.76  box_old 1.27-1.75
+fit-range dependence N=50000: madogram 1.64-2.05  box_corrected 1.34-1.75  box_old 1.28-1.75
+N=10000 fluctuating part with scrambled Fourier phases: madogram 1.015+-0.000 1.581+-0.002 2.004+-0.000 1.808+-0.000  box corrected whole 1.530+-0.002
+N=10000 random walk on the same grid: madogram 1.477+-0.002 1.494+-0.006 1.513+-0.030 1.502+-0.013  box corrected whole 1.447+-0.006
+N=50000 fluctuating part with scrambled Fourier phases: madogram 1.017+-0.000 1.582+-0.001 2.005+-0.000 1.812+-0.000  box corrected whole 1.534+-0.001
+N=50000 random walk on the same grid: madogram 1.477+-0.001 1.496+-0.003 1.505+-0.010 1.499+-0.005  box corrected whole 1.445+-0.002
+figure: controls at N = 50000 ; largest N = 50000

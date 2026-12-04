@@ -1,0 +1,6 @@
+sweep dh c=121/4 N=1920: even 3.012218e-29 (+, lowest=True) odd 3.9112e-25 (lowest=True) 320 bits 1713.7s
+sweep dh c=30 N=1920: even 7.712712e-29 (+, lowest=True) odd 5.8485e-25 (lowest=True) 320 bits 1713.9s
+sweep dh c=123/4 N=1920: even -5.554977e-30 (-, lowest=True) odd 1.1842e-25 (lowest=True) 320 bits 1548.7s
+sweep dh c=61/2 N=1920: even 4.120606e-30 (+, lowest=True) odd 2.4469e-25 (lowest=True) 320 bits 1559.9s
+/Library/Frameworks/Python.framework/Versions/3.11/lib/python3.11/multiprocessing/resource_tracker.py:254: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

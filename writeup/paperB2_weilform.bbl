@@ -1,0 +1,139 @@
+\begin{thebibliography}{10}
+
+\bibitem{Weil1952}
+Andr{\'e} Weil.
+\newblock Sur les ``formules explicites'' de la th{\'e}orie des nombres
+  premiers.
+\newblock {\em Comm. S{\'e}m. Math. Univ. Lund [Medd. Lunds Univ. Mat. Sem.]},
+  Tome Suppl{\'e}mentaire:252--265, 1952.
+\newblock CHECK: details taken from secondary sources, original not seen.
+
+\bibitem{Yoshida1992}
+Hiroyuki Yoshida.
+\newblock On {H}ermitian forms attached to zeta functions.
+\newblock In N.~Kurokawa and T.~Sunada, editors, {\em Zeta Functions in
+  Geometry (Tokyo, 1990)}, volume~21 of {\em Adv. Stud. Pure Math.}, pages
+  281--325. Kinokuniya, Tokyo, 1992.
+
+\bibitem{Bombieri2000}
+Enrico Bombieri.
+\newblock Remarks on {W}eil's quadratic functional in the theory of prime
+  numbers, {I}.
+\newblock {\em Atti Accad. Naz. Lincei Cl. Sci. Fis. Mat. Natur. Rend. Lincei
+  (9) Mat. Appl.}, 11(3):183--233, 2000.
+
+\bibitem{ConnesConsani2021}
+Alain Connes and Caterina Consani.
+\newblock Weil positivity and trace formula, the archimedean place.
+\newblock {\em Selecta Math. (N.S.)}, 27(4):Paper No. 77, 2021.
+
+\bibitem{ConnesConsani2023}
+Alain Connes and Caterina Consani.
+\newblock Spectral triples and $\zeta$-cycles.
+\newblock {\em Enseign. Math.}, 69:93--148, 2023.
+
+\bibitem{CCM2025}
+Alain Connes, Caterina Consani, and Henri Moscovici.
+\newblock Zeta spectral triples.
+\newblock In {\em Applications of Noncommutative Geometry to Gauge Theories,
+  Field Theories, and Quantum Space-Time}, EMS Series of Lectures in
+  Mathematics, pages 39--76. EMS Press, 2026.
+\newblock arXiv:2511.22755 (2025). CHECK editors of the volume.
+
+\bibitem{ConnesVanSuijlekom2025}
+Alain Connes and Walter~D. van Suijlekom.
+\newblock Quadratic forms, real zeros and echoes of the spectral action, 2025.
+\newblock arXiv:2511.23257.
+
+\bibitem{Connes2026}
+Alain Connes.
+\newblock The {R}iemann hypothesis: Past, present and a letter through time,
+  2026.
+\newblock arXiv:2602.04022.
+
+\bibitem{Groskin2026}
+Akiva Groskin.
+\newblock High-precision approximation of {R}iemann zeros via the truncated
+  {W}eil form, 2026.
+\newblock arXiv:2605.20224.
+
+\bibitem{Groskin2026b}
+Akiva Groskin.
+\newblock A finite {G}uinand-{W}eil dictionary and archimedean tail order for
+  the truncated {W}eil quadratic form, 2026.
+\newblock arXiv:2607.02828. CHECK full text.
+
+\bibitem{Zhu2026}
+X.~Zhu.
+\newblock Weil positivity in compact windows: a finite reduction, certified
+  two-sided bounds, and a {L}andau-{W}idom decay law, 2026.
+\newblock arXiv:2608.24827. CHECK given name and full text.
+
+\bibitem{AndrewsConnesLaGatta2026}
+R.~Andrews, Alain Connes, and A.~La~Gatta.
+\newblock The uncertainty operator, the {W}eil ground state and the zeros of
+  zeta: a numerical study and conditional positivity of the {W}eil quadratic
+  form, 2026.
+\newblock arXiv:2611.13129. CHECK given names and full text.
+
+\bibitem{Durmagambetov2026b}
+A.~Durmagambetov.
+\newblock How rigidly {W}eil positivity on a finite window fixes the weights of
+  the primes, 2026.
+\newblock Preprints.org 202611.2692. UNREFEREED; CHECK given name and full
+  text.
+
+\bibitem{Caceres2026}
+P.~Caceres.
+\newblock Cross-energy of {D}irichlet partial sums, part {VII}: {W}eil
+  positivity as a prime cross-energy, 2026.
+\newblock Zenodo record 23070557. UNREFEREED; CHECK author's given name and
+  full text.
+
+\bibitem{Durmagambetov2026a}
+A.~Durmagambetov.
+\newblock The {W}eil ground state on a finite window: Certified interlacing
+  with the zeros of $\zeta$, 2026.
+\newblock Preprints.org 202611.2691. UNREFEREED; CHECK given name and full
+  text.
+
+\bibitem{Voros2020}
+Andr{\'e} Voros.
+\newblock Discretized {K}eiper/{L}i approach to the {R}iemann hypothesis.
+\newblock {\em Exp. Math.}, 29:452--469, 2020.
+
+\bibitem{Bucur2016}
+Alina Bucur, Anne-Maria Ernvall-Hyt{\"o}nen, Almasa Od{\v z}ak, and Lejla
+  Smajlovi{\'c}.
+\newblock On a {L}i-type criterion for zero-free regions of certain {D}irichlet
+  series with real coefficients.
+\newblock {\em LMS J. Comput. Math.}, 19:259--280, 2016.
+
+\bibitem{Johansson2017}
+Fredrik Johansson.
+\newblock Arb: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock {\em IEEE Trans. Comput.}, 66:1281--1292, 2017.
+
+\bibitem{DavenportHeilbronn1936}
+H.~Davenport and H.~Heilbronn.
+\newblock On the zeros of certain {D}irichlet series.
+\newblock {\em J. London Math. Soc.}, 11:181--185, 307--312, 1936.
+
+\bibitem{Titchmarsh1986}
+E.~C. Titchmarsh.
+\newblock {\em The Theory of the {R}iemann Zeta-Function}.
+\newblock Oxford University Press, 2nd edition, 1986.
+\newblock Revised by D. R. Heath-Brown.
+
+\bibitem{Spira1994}
+Robert Spira.
+\newblock Some zeros of the {T}itchmarsh counterexample.
+\newblock {\em Math. Comp.}, 63(208):747--748, 1994.
+
+\bibitem{BalanzarioSanchezOrtiz2007}
+Eugenio~P. Balanzario and Jorge S{\'a}nchez-Ortiz.
+\newblock Zeros of the {D}avenport--{H}eilbronn counterexample.
+\newblock {\em Math. Comp.}, 76(260):2045--2049, 2007.
+
+\end{thebibliography}

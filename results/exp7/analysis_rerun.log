@@ -1,0 +1,59 @@
+valleys
+  gue        N=   500 seed=1 points=6.39e+04 max level err=1.1e-03 rms wiggle=  14.589 predicted=  29.810 rms shift=0.943
+  gue        N=  1000 seed=1 points=1.64e+05 max level err=1.1e-03 rms wiggle=  16.772 predicted=  53.839 rms shift=1.204
+  gue        N=  2000 seed=1 points=4.33e+05 max level err=1.1e-03 rms wiggle=  22.088 predicted=  75.149 rms shift=1.188
+  gue        N=  5000 seed=1 points=1.59e+06 max level err=9.9e-04 rms wiggle=  30.488 predicted=  71.678 rms shift=0.717
+  gue        N= 10000 seed=1 points=4.25e+06 max level err=7.9e-04 rms wiggle=  40.340 predicted=  94.200 rms shift=0.666
+  gue        N= 20000 seed=1 points=1.16e+07 max level err=7.6e-04 rms wiggle=  51.663 predicted= 152.055 rms shift=0.760
+  gue        N= 50000 seed=1 points=4.45e+07 max level err=7.7e-04 rms wiggle=  73.181 predicted= 380.271 rms shift=1.203
+  gue        N=   500 seed=2 points=6.55e+04 max level err=9.6e-04 rms wiggle=  14.646 predicted=  25.543 rms shift=0.808
+  gue        N=  2000 seed=2 points=4.42e+05 max level err=9.2e-04 rms wiggle=  22.867 predicted= 113.843 rms shift=1.800
+  gue        N= 10000 seed=2 points=4.27e+06 max level err=7.2e-04 rms wiggle=  39.680 predicted= 108.549 rms shift=0.768
+  picket     N=   500 seed=0 points=6.55e+04 max level err=6.3e-04 rms wiggle=   0.474 predicted=   0.006 rms shift=0.000
+  picket     N=  2000 seed=0 points=4.32e+05 max level err=5.2e-04 rms wiggle=   0.385 predicted=   0.006 rms shift=0.000
+  picket     N= 10000 seed=0 points=4.28e+06 max level err=4.3e-04 rms wiggle=   0.314 predicted=   0.006 rms shift=0.000
+  transplant N=   500 seed=0 points=6.31e+04 max level err=1.1e-03 rms wiggle=  13.247 predicted=  17.623 rms shift=0.557
+  transplant N=  2000 seed=0 points=4.32e+05 max level err=9.9e-04 rms wiggle=  20.834 predicted=  27.958 rms shift=0.442
+  transplant N= 10000 seed=0 points=4.46e+06 max level err=6.6e-04 rms wiggle=  36.926 predicted=  49.337 rms shift=0.349
+  zeros      N=   500 seed=0 points=6.67e+04 max level err=9.8e-04 rms wiggle=  11.886 predicted=  12.234 rms shift=0.387
+  zeros      N=  1000 seed=0 points=1.74e+05 max level err=1.1e-03 rms wiggle=  14.895 predicted=  16.043 rms shift=0.359
+  zeros      N=  2000 seed=0 points=4.32e+05 max level err=8.1e-04 rms wiggle=  19.248 predicted=  21.069 rms shift=0.333
+  zeros      N=  5000 seed=0 points=1.57e+06 max level err=8.5e-04 rms wiggle=  27.432 predicted=  30.341 rms shift=0.303
+  zeros      N= 10000 seed=0 points=4.22e+06 max level err=6.9e-04 rms wiggle=  35.714 predicted=  40.131 rms shift=0.284
+  zeros      N= 20000 seed=0 points=1.16e+07 max level err=7.8e-04 rms wiggle=  46.840 predicted=  53.279 rms shift=0.266
+  zeros      N= 50000 seed=0 points=4.47e+07 max level err=9.7e-04 rms wiggle=  67.578 predicted=  77.850 rms shift=0.246
+wiggle growth exponent (zeros): 0.37954757344882784
+dimension by scale range (madogram | oscillation)
+  gue        N= 10000 fine 1.015|0.696  crossover 1.580|1.187  coarse 2.000|1.807  everything 1.800|1.492
+  gue        N= 10000 fine 1.015|0.696  crossover 1.583|1.188  coarse 1.999|1.804  everything 1.800|1.492
+  gue        N=  1000 fine 1.015|0.689  crossover 1.588|1.188  coarse 1.982|1.749  everything 1.764|1.423
+  gue        N= 20000 fine 1.016|0.696  crossover 1.557|1.177  coarse 2.000|1.795  everything 1.799|1.487
+  gue        N=  2000 fine 1.013|0.688  crossover 1.533|1.169  coarse 2.001|1.780  everything 1.787|1.465
+  gue        N=  2000 fine 1.013|0.688  crossover 1.560|1.178  coarse 1.999|1.791  everything 1.795|1.480
+  gue        N= 50000 fine 1.017|0.696  crossover 1.571|1.181  coarse 2.000|1.799  everything 1.803|1.492
+  gue        N=  5000 fine 1.015|0.711  crossover 1.611|1.206  coarse 1.999|1.799  everything 1.799|1.493
+  gue        N=   500 fine 1.015|0.695  crossover 1.585|1.191  coarse 2.026|1.712  everything 1.716|1.361
+  gue        N=   500 fine 1.015|0.696  crossover 1.535|1.177  coarse 1.989|1.751  everything 1.715|1.365
+  picket     N= 10000 fine 1.024|0.699  crossover 2.116|1.342  coarse 1.965|2.000  everything 1.885|1.704
+  picket     N=  2000 fine 1.021|0.691  crossover 2.112|1.330  coarse 1.969|1.999  everything 1.887|1.695
+  picket     N=   500 fine 1.022|0.698  crossover 2.141|1.322  coarse 1.923|1.999  everything 1.848|1.581
+  transplant N= 10000 fine 1.015|0.695  crossover 1.576|1.186  coarse 2.004|1.806  everything 1.804|1.492
+  transplant N=  2000 fine 1.013|0.688  crossover 1.552|1.178  coarse 2.010|1.800  everything 1.799|1.480
+  transplant N=   500 fine 1.014|0.695  crossover 1.543|1.173  coarse 2.011|1.751  everything 1.719|1.365
+  zeros      N= 10000 fine 1.015|0.695  crossover 1.581|1.187  coarse 2.005|1.821  everything 1.808|1.499
+  zeros      N=  1000 fine 1.015|0.689  crossover 1.576|1.183  coarse 2.005|1.780  everything 1.779|1.429
+  zeros      N= 20000 fine 1.016|0.696  crossover 1.567|1.179  coarse 2.007|1.811  everything 1.809|1.497
+  zeros      N=  2000 fine 1.013|0.688  crossover 1.563|1.179  coarse 2.009|1.810  everything 1.805|1.487
+  zeros      N= 50000 fine 1.017|0.696  crossover 1.581|1.184  coarse 2.005|1.813  everything 1.812|1.500
+  zeros      N=  5000 fine 1.015|0.711  crossover 1.614|1.206  coarse 2.003|1.818  everything 1.809|1.501
+  zeros      N=   500 fine 1.014|0.694  crossover 1.565|1.180  coarse 2.019|1.801  everything 1.736|1.381
+  test: {'curve': 'Random walk (dimension 1.5 at all scales)', 'dimension_madogram_fine_0.02_to_0.2': 1.4775653909567859, 'dimension_madogram_crossover_0.15_to_1.5': 1.4979061880896332, 'dimension_madogram_coarse_2_to_100': 1.509627940351785}
+  test: {'curve': "Random walk with waves finer than the valley's removed", 'dimension_madogram_fine_0.02_to_0.2': 1.0406187530935043, 'dimension_madogram_crossover_0.15_to_1.5': 1.404168253899261, 'dimension_madogram_coarse_2_to_100': 1.5071897815838127}
+  test: {'curve': 'Valley wiggle with scrambled phases', 'dimension_madogram_fine_0.02_to_0.2': 1.016877770374728, 'dimension_madogram_crossover_0.15_to_1.5': 1.5825670056924728, 'dimension_madogram_coarse_2_to_100': 2.004902693436067}
+settling
+  N 500 -> 1000: blur 0.0: diff 9.943 of 15.531 (corr 0.768)  blur 0.05: diff 0.109 of 5.031 (corr 1.000)  blur 0.2: diff 0.029 of 0.604 (corr 1.000)  blur 0.5: diff 0.027 of 0.220 (corr 0.994)
+  N 1000 -> 2000: blur 0.0: diff 11.726 of 19.482 (corr 0.799)  blur 0.05: diff 0.041 of 5.027 (corr 1.000)  blur 0.2: diff 0.023 of 0.608 (corr 1.000)  blur 0.5: diff 0.020 of 0.237 (corr 0.998)
+  N 2000 -> 5000: blur 0.0: diff 19.008 of 27.174 (corr 0.715)  blur 0.05: diff 0.050 of 5.026 (corr 1.000)  blur 0.2: diff 0.028 of 0.618 (corr 1.000)  blur 0.5: diff 0.025 of 0.261 (corr 0.998)
+  N 5000 -> 10000: blur 0.0: diff 21.750 of 34.661 (corr 0.779)  blur 0.05: diff 0.031 of 5.024 (corr 1.000)  blur 0.2: diff 0.018 of 0.625 (corr 1.000)  blur 0.5: diff 0.017 of 0.277 (corr 0.999)
+  N 10000 -> 20000: blur 0.0: diff 28.753 of 45.101 (corr 0.770)  blur 0.05: diff 0.030 of 5.024 (corr 1.000)  blur 0.2: diff 0.018 of 0.632 (corr 1.000)  blur 0.5: diff 0.016 of 0.292 (corr 0.999)
+  N 20000 -> 50000: blur 0.0: diff 46.013 of 64.441 (corr 0.700)  blur 0.05: diff 0.037 of 5.026 (corr 1.000)  blur 0.2: diff 0.022 of 0.642 (corr 1.000)  blur 0.5: diff 0.021 of 0.312 (corr 0.999)

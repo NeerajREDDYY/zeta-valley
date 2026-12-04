@@ -1,0 +1,7 @@
+<repo>/.venv/lib/python3.11/site-packages/pysr/julia_import.py:53: UserWarning: PYTHON_JULIACALL_THREADS environment variable is set to something other than 'auto', so PySR was not able to set it. You may wish to set it to `'auto'` for full use of your CPU.
+  warnings.warn(
+<repo>/.venv/lib/python3.11/site-packages/pysr/sr.py:2425: UserWarning: Note: Setting `random_state` without also setting `deterministic=True` and `parallelism='serial'` will result in non-deterministic searches.
+  warnings.warn(
+{'complexity': 29, 'loss': 1.8557138e-13, 'share_of_variance_explained': 0.9999999999934475, 'equation': '((x0 * -1.2261276e-11) * ((((sin(x0) * -0.34814662) + sin(x0 * (x0 * -0.540097))) + sin(x0 * 0.35856354)) * x0)) + (sin(x0 * 0.6931472) * 0.22507909)', 'frequencies': [0.358564, 0.693147, 1.0], 'prime_power_hits': [{'frequency': 0.693147, 'integer': 2, 'error': -1.8055994532861774e-07}]}
+{'complexity': 22, 'loss': 2.0317449e-13, 'equation': '(sin(x0 * 0.6931472) * 0.22507909) + ((x0 * -2.1608475e-9) * (sin(x0 * (x0 * -0.540097)) + sin(x0 * 0.35856354)))'}
+51.027507305145264

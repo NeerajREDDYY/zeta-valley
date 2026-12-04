@@ -1,0 +1,196 @@
+{
+ "rms_residual_in_gaps": 0.004095070741222136,
+ "frequency_range": [
+  0.02,
+  6.5
+ ],
+ "largest_amplitude_real": 0.0005680387053394347,
+ "at_frequency": 6.466719693986965,
+ "shuffles": 200,
+ "largest_amplitude_shuffles_median": 0.0005550402404323158,
+ "largest_amplitude_shuffles_95_percent": 0.0006280387295090932,
+ "largest_amplitude_shuffles_max": 0.00074225331457528,
+ "share_of_shuffles_with_a_larger_peak": 0.37,
+ "planted_wave_in_a_shuffled_residual": {
+  "0.0005": {
+   "largest_amplitude": 0.0006642546531817514,
+   "at_frequency": 0.9004969323886727,
+   "found": true,
+   "above_all_200_shuffles": false
+  },
+  "0.0008": {
+   "largest_amplitude": 0.0009515737244636952,
+   "at_frequency": 0.8998689031929604,
+   "found": true,
+   "above_all_200_shuffles": true
+  },
+  "0.0013": {
+   "largest_amplitude": 0.001443014453206795,
+   "at_frequency": 0.8998689031929604,
+   "found": true,
+   "above_all_200_shuffles": true
+  },
+  "0.0026": {
+   "largest_amplitude": 0.0027318293740082257,
+   "at_frequency": 0.8998689031929604,
+   "found": true,
+   "above_all_200_shuffles": true
+  }
+ },
+ "neighbour_correlation_real": -0.48518913099871885,
+ "correlation_at_distance_1_to_4_real": [
+  -0.48518913099871885,
+  -0.009360399219581959,
+  -0.03070131627888585,
+  0.06477548212262377
+ ],
+ "neighbour_correlation_in_blocks_of_500": [
+  -0.46405775277247413,
+  -0.47360991918568973,
+  -0.5215070038668704,
+  -0.45561444129560985
+ ],
+ "neighbour_correlation_shuffles_95_percent_range": [
+  -0.044919900937296066,
+  0.040985716027652434
+ ],
+ "rms_first_half_and_second_half": [
+  0.003194885683923837,
+  0.004830312002109855
+ ],
+ "neighbour_correlation_for_other_cutoffs": {
+  "gonek_13": {
+   "rms": 0.03614024588944178,
+   "neighbour_correlation": -0.519984714568455,
+   "correlation_at_distance_2": 0.040050241723250585
+  },
+  "gonek_100": {
+   "rms": 0.012062823517020115,
+   "neighbour_correlation": -0.48855668243295286,
+   "correlation_at_distance_2": -0.01950495645151323
+  },
+  "gonek_500": {
+   "rms": 0.005609713480209984,
+   "neighbour_correlation": -0.4858859151981967,
+   "correlation_at_distance_2": -0.006013603718250863
+  },
+  "gonek_1000": {
+   "rms": 0.004095070741222136,
+   "neighbour_correlation": -0.48518913099871885,
+   "correlation_at_distance_2": -0.009360399219581957
+  },
+  "gonek_3162": {
+   "rms": 0.0027187684100266705,
+   "neighbour_correlation": -0.4850429831909508,
+   "correlation_at_distance_2": -0.026264552931138937
+  }
+ },
+ "greedy_odd_even": {
+  "resid_real": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.09752394695249045,
+   "held_out_share_explained_with_12_waves": -0.10297538566107134
+  },
+  "resid_shuf1": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.08412364057781974,
+   "held_out_share_explained_with_12_waves": -0.07223105591980628
+  },
+  "resid_shuf2": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.09947654558913344,
+   "held_out_share_explained_with_12_waves": -0.1198985045258727
+  },
+  "resid_shuf3": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.09256298230205229,
+   "held_out_share_explained_with_12_waves": -0.1023469182256731
+  },
+  "resid_shuf4": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.09448883195011559,
+   "held_out_share_explained_with_12_waves": -0.08467320717270366
+  },
+  "resid_shuf5": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.09747944322911528,
+   "held_out_share_explained_with_12_waves": -0.11521859903020482
+  },
+  "resid_shuf6": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.08456804352342795,
+   "held_out_share_explained_with_12_waves": -0.11905809746209761
+  },
+  "resid_shuf7": {
+   "waves_selected": 1,
+   "held_out_share_explained": 0.00014322871115179936,
+   "frequencies": [
+    5.4541735102975855
+   ],
+   "search_share_explained_with_12_waves": 0.1089375868636494,
+   "held_out_share_explained_with_12_waves": -0.08261858516481935
+  },
+  "resid_shuf8": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.08744108642813608,
+   "held_out_share_explained_with_12_waves": -0.04906709630932338
+  },
+  "resid_shuf9": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.09243811505860189,
+   "held_out_share_explained_with_12_waves": -0.10838912016570568
+  },
+  "resid_shuf10": {
+   "waves_selected": 0,
+   "held_out_share_explained": 0.0,
+   "frequencies": [],
+   "search_share_explained_with_12_waves": 0.09833334162271268,
+   "held_out_share_explained_with_12_waves": -0.15506021670690884
+  },
+  "resid_plantA": {
+   "waves_selected": 1,
+   "held_out_share_explained": 0.05833642795210536,
+   "frequencies": [
+    0.9001342869255576
+   ],
+   "search_share_explained_with_12_waves": 0.13578027310589869,
+   "held_out_share_explained_with_12_waves": -0.049982844532252324
+  },
+  "resid_plantB": {
+   "waves_selected": 1,
+   "held_out_share_explained": 0.17754266515035588,
+   "frequencies": [
+    0.9000743210623433
+   ],
+   "search_share_explained_with_12_waves": 0.25632450047858746,
+   "held_out_share_explained_with_12_waves": 0.08297600608045574
+  },
+  "resid_plantC": {
+   "waves_selected": 1,
+   "held_out_share_explained": 0.44600200712380045,
+   "frequencies": [
+    0.9000391751942033
+   ],
+   "search_share_explained_with_12_waves": 0.5183807898927573,
+   "held_out_share_explained_with_12_waves": 0.3823117203024642
+  }
+ }
+}

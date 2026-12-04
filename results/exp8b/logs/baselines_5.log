@@ -1,0 +1,44 @@
+--- reread
+control_1_wave_N100                seed 0: Exp. 8 [2] + 0 other  ->  [2] + 0 other 
+control_1_wave_N100                seed 1: Exp. 8 [2] + 0 other  ->  [2] + 0 other 
+control_3_waves_N100               seed 0: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_N100               seed 1: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_plus_noise_N100    seed 0: Exp. 8 [] + 4 other  ->  [5, 29] + 7 other   CHANGED
+control_3_waves_plus_noise_N100    seed 1: Exp. 8 [] + 4 other  ->  [] + 20 other   CHANGED
+zeta_zeros_N100                    seed 0: Exp. 8 [2, 3, 5, 7] + 0 other  ->  [2, 3, 5, 7] + 0 other 
+zeta_zeros_N100                    seed 1: Exp. 8 [5, 7] + 2 other  ->  [2, 3, 5, 7] + 0 other   CHANGED
+random_matrix_N100                 seed 0: Exp. 8 [] + 2 other  ->  [] + 3 other   CHANGED
+random_matrix_N100                 seed 1: Exp. 8 [] + 4 other  ->  [] + 4 other 
+control_1_wave_N1000               seed 0: Exp. 8 [2] + 0 other  ->  [2] + 0 other 
+control_1_wave_N1000               seed 1: Exp. 8 [2] + 0 other  ->  [2] + 0 other 
+control_3_waves_N1000              seed 0: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_N1000              seed 1: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_plus_noise_N1000   seed 0: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+control_3_waves_plus_noise_N1000   seed 1: Exp. 8 [2, 3, 5] + 0 other  ->  [2, 3, 5] + 0 other 
+zeta_zeros_N1000                   seed 0: Exp. 8 [2, 3, 4, 5] + 0 other  ->  [2, 3, 4, 5] + 0 other 
+zeta_zeros_N1000                   seed 1: Exp. 8 [2, 3, 5, 7] + 0 other  ->  [2, 3, 5, 7] + 0 other 
+random_matrix_N1000                seed 0: Exp. 8 [] + 2 other  ->  [] + 2 other 
+random_matrix_N1000                seed 1: Exp. 8 [] + 4 other  ->  [] + 10 other   CHANGED
+--- greedy
+zeta_N100                   :  5 waves chosen, prime powers [2, 3, 4, 5, 7], fake [], other 0 [], held-out share explained 0.842 (0 s)
+planted1_N100               : 17 waves chosen, prime powers [2], fake [], other 0 [], held-out share explained 1.000 (0 s)
+planted3_N100               :  7 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 1.000 (0 s)
+planted3_noise_N100         :  3 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 0.873 (0 s)
+planted3_noise_strong_N100  :  1 waves chosen, prime powers [], fake [], other 1 [1.10959], held-out share explained 0.193 (0 s)
+fake_N100                   : 16 waves chosen, prime powers [], fake ['11+1/2', '13+1/2', '17+1/2', '19+1/2', '2+1/2', '23+1/2', '29+1/2', '3+1/2', '31+1/2', '37+1/2', '41+1/2', '43+1/2', '47+1/2', '5+1/2', '7+1/2'], other 0 [], held-out share explained 1.000 (1 s)
+gue1_N100                   :  0 waves chosen, prime powers [], fake [], other 0 [], held-out share explained 0.000 (0 s)
+gue2_N100                   :  2 waves chosen, prime powers [], fake [], other 2 [0.04755, 0.09694], held-out share explained 0.020 (0 s)
+gue3_N100                   :  3 waves chosen, prime powers [], fake [], other 3 [0.08799, 0.04431, 0.16452], held-out share explained 0.644 (0 s)
+gue4_N100                   :  3 waves chosen, prime powers [], fake [], other 3 [0.08442, 0.11925, 0.23792], held-out share explained 0.453 (0 s)
+gue5_N100                   :  0 waves chosen, prime powers [], fake [], other 0 [], held-out share explained 0.000 (0 s)
+zeta_N1000                  : 41 waves chosen, prime powers [2, 3, 4, 5, 7, 8, 9, 11, 13, 16, 17, 19, 23, 25, 27, 29, 31, 37, 41, 43, 47, 49, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 127, 131, 137, 139], fake [], other 0 [], held-out share explained 0.959 (50 s)
+planted1_N1000              : 55 waves chosen, prime powers [2], fake [], other 0 [], held-out share explained 1.000 (29 s)
+planted3_N1000              :  8 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 1.000 (4 s)
+planted3_noise_N1000        :  3 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 0.707 (3 s)
+planted3_noise_strong_N1000 :  3 waves chosen, prime powers [2, 3, 5], fake [], other 0 [], held-out share explained 0.139 (3 s)
+fake_N1000                  : 30 waves chosen, prime powers [], fake ['11+1/2', '13+1/2', '17+1/2', '19+1/2', '2+1/2', '23+1/2', '29+1/2', '3+1/2', '31+1/2', '37+1/2', '41+1/2', '43+1/2', '47+1/2', '5+1/2', '7+1/2'], other 0 [], held-out share explained 1.000 (13 s)
+gue1_N1000                  : 11 waves chosen, prime powers [128], fake [], other 10 [0.03906, 0.02645, 0.05311, 0.06971, 0.06329, 0.08829], held-out share explained 0.254 (6 s)
+gue2_N1000                  :  8 waves chosen, prime powers [], fake [], other 8 [0.02758, 0.06666, 0.07689, 0.12417, 0.04084, 0.04084], held-out share explained 0.109 (7 s)
+gue3_N1000                  :  2 waves chosen, prime powers [], fake [], other 2 [0.04447, 0.02991], held-out share explained 0.059 (3 s)
+gue4_N1000                  :  6 waves chosen, prime powers [], fake [], other 6 [0.01909, 0.03887, 0.06581, 0.02705, 0.06018, 0.04917], held-out share explained 0.227 (5 s)
+gue5_N1000                  :  4 waves chosen, prime powers [], fake [], other 4 [0.01833, 0.024, 0.03739, 0.04959], held-out share explained 0.173 (4 s)

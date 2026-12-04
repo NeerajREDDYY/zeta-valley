@@ -1,0 +1,30 @@
+A    5 levels: double-precision algebraic recursion wrong by 9.81e-13
+A   10 levels: double-precision algebraic recursion wrong by 1.97e-07
+A   15 levels: double-precision algebraic recursion wrong by 2.53e-02
+A   20 levels: double-precision algebraic recursion wrong by 1.59e+03
+A   30 levels: double-precision algebraic recursion wrong by 4.01e+07
+A   40 levels: double-precision algebraic recursion wrong by 3.11e+03
+A   50 levels: double-precision algebraic recursion wrong by 2.78e+03
+A   60 levels: double-precision algebraic recursion wrong by 1.64e+04
+B  step 2e-04: |V_ode - V_certified| max = 1.51e-07 (x<10), 5.84e-06 (x<x_turn=38.5), 9.56e-06 (x<70)
+B  step 1e-04: |V_ode - V_certified| max = 7.76e-08 (x<10), 5.26e-07 (x<x_turn=38.5), 1.70e-05 (x<70)
+B  step 5e-05: |V_ode - V_certified| max = 1.78e-07 (x<10), 5.52e-07 (x<x_turn=38.5), 6.94e-05 (x<70)
+C  N=  500 step 5.969e-04 (x0.7): max level error 2.34e-04 (without top 10: 1.28e-04)  C = 0.0112 (0.0061)
+C  N=  500 step 8.527e-04 (x1.0): max level error 9.76e-04 (without top 10: 5.31e-04)  C = 0.0112 (0.0061)
+C  N=  500 step 1.279e-03 (x1.5): max level error 4.94e-03 (without top 10: 2.69e-03)  C = 0.0112 (0.0061)
+C  N=  500 step 1.705e-03 (x2.0): max level error 1.56e-02 (without top 10: 8.49e-03)  C = 0.0112 (0.0061)
+C  N=  500 step 2.558e-03 (x3.0): max level error 7.93e-02 (without top 10: 4.29e-02)  C = 0.0113 (0.0061)
+C  N= 1000 step 3.191e-04 (x0.7): max level error 2.60e-04 (without top 10: 1.27e-04)  C = 0.0124 (0.0061)
+C  N= 1000 step 4.558e-04 (x1.0): max level error 1.08e-03 (without top 10: 5.28e-04)  C = 0.0124 (0.0061)
+C  N= 1000 step 6.837e-04 (x1.5): max level error 5.47e-03 (without top 10: 2.68e-03)  C = 0.0124 (0.0061)
+C  N= 1000 step 9.116e-04 (x2.0): max level error 1.73e-02 (without top 10: 8.45e-03)  C = 0.0124 (0.0061)
+C  N= 1000 step 1.367e-03 (x3.0): max level error 8.75e-02 (without top 10: 4.27e-02)  C = 0.0124 (0.0061)
+C  N= 2000 step 1.695e-04 (x0.7): max level error 1.71e-04 (without top 10: 1.63e-04)  C = 0.0082 (0.0078)
+C  N= 2000 step 2.421e-04 (x1.0): max level error 7.13e-04 (without top 10: 6.77e-04)  C = 0.0082 (0.0078)
+C  N= 2000 step 3.632e-04 (x1.5): max level error 3.61e-03 (without top 10: 3.43e-03)  C = 0.0082 (0.0078)
+C  N= 2000 step 4.842e-04 (x2.0): max level error 1.14e-02 (without top 10: 1.08e-02)  C = 0.0082 (0.0078)
+C  N= 2000 step 7.263e-04 (x3.0): max level error 5.75e-02 (without top 10: 5.52e-02)  C = 0.0082 (0.0078)
+C  constant: {'geometric_mean_constant': 0.010457753292755381, 'min': 0.008167123997057468, 'max': 0.01243306291400176, 'value_used_in_exp7': 0.0115}
+D  N=  500 step 8.527e-04: level error by DVR max 7.87e-04 (rms 2.13e-04); on the sampled levels DVR 5.31e-04, shooting 5.31e-04, largest difference between the two 3.46e-07  (8 s)
+D  N= 1000 step 4.558e-04: level error by DVR max 9.48e-04 (rms 2.04e-04); on the sampled levels DVR 5.28e-04, shooting 5.28e-04, largest difference between the two 1.46e-07  (39 s)
+D  N= 2000 step 2.421e-04: level error by DVR max 9.58e-04 (rms 1.89e-04); on the sampled levels DVR 6.77e-04, shooting 6.77e-04, largest difference between the two 7.71e-08  (272 s)

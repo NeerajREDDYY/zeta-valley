@@ -1,0 +1,2 @@
+sweep dh c=7643/250 N=2880: even -1.832804e-32 (-, lowest=None) odd nanenan (lowest=None) 320 bits 660.8s
+QUEUE5 DONE

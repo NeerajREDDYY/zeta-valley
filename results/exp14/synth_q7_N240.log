@@ -1,0 +1,25 @@
+q7 gamma=  51.140 gap=0.314 delta=3/10     N=240  c* in (26.01953125, 26.0234375]  even  106s
+q7 gamma=  51.140 gap=0.314 delta=1/10     N=240  c* in (28.796875, 28.80078125]  even  113s
+q7 gamma=  51.140 gap=0.314 delta=1/100    N=240  c* in (33.4609375, 33.46484375]  even  117s
+q7 gamma=  51.140 gap=0.314 delta=1/1000   N=240  c* in (37.29296875, 37.296875]  even  116s
+q7 gamma=  51.140 gap=0.314 delta=1/10000  N=240  c* in (40.890625, 40.8984375]  even  119s
+q7 gamma=  51.140 gap=0.314 delta=1/1000000 N=240  c* in (47.125, 47.1328125]  even  124s
+q7 gamma= 113.100 gap=0.592 delta=3/10     N=240  c* in (56.484375, 56.4921875]  even  129s
+q7 gamma= 113.100 gap=0.592 delta=1/10     N=240  c* in (62.3984375, 62.40625]  even  133s
+q7 gamma= 113.100 gap=0.592 delta=1/100    N=240  c* in (68.75, 68.7578125]  even  138s
+q7 gamma= 113.100 gap=0.592 delta=1/1000   N=240  c* in (73.75, 73.7578125]  even  146s
+q7 gamma= 113.100 gap=0.592 delta=1/10000  N=240  c* in (78.015625, 78.0234375]  even  174s
+q7 gamma= 113.100 gap=0.592 delta=1/1000000 N=240  c* in (85.5625, 85.578125]  even  162s
+q7 gamma= 150.434 gap=1.374 delta=3/10     N=240  c* in (59.5859375, 59.59375]  even  135s
+q7 gamma= 150.434 gap=1.374 delta=1/10     N=240  c* in (82.09375, 82.109375]  even  157s
+q7 gamma= 150.434 gap=1.374 delta=1/100    N=240  c* in (89.6875, 89.703125]  even  163s
+q7 gamma= 150.434 gap=1.374 delta=1/1000   N=240  c* in (95.125, 95.140625]  even  167s
+q7 gamma= 150.434 gap=1.374 delta=1/10000  N=240  c* in (99.875, 99.890625]  even  168s
+q7 gamma= 150.434 gap=1.374 delta=1/1000000 N=240  c* in (108.09375, 108.109375]  even  167s
+q7 gamma= 249.806 gap=0.719 delta=3/10     N=240  c* in (101.890625, 101.90625]  even  162s
+q7 gamma= 249.806 gap=0.719 delta=1/10     N=240  c* in (136.0, 136.015625]  even  266s
+q7 gamma= 249.806 gap=0.719 delta=1/100    N=240  c* in (146.109375, 146.125]  even  275s
+q7 gamma= 249.806 gap=0.719 delta=1/1000   N=240  c* in (152.515625, 152.53125]  even  294s
+q7 gamma= 249.806 gap=0.719 delta=1/10000  N=240  c* in (158.25, 158.28125]  even  286s
+q7 gamma= 249.806 gap=0.719 delta=1/1000000 N=240  c* in (168.1875, 168.21875]  even  277s
+total 1422 s

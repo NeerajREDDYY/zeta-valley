@@ -1,0 +1,322 @@
+{
+ "windows": [
+  {
+   "window": "1-100",
+   "zeros": 100,
+   "mean_height": 139.71875190248392,
+   "height_over_2pi": 22.236930007910473,
+   "baseline_rms_in_spacings": 0.21762316165880682,
+   "sharp": {
+    "best_rms_in_spacings": 0.005581875434296026,
+    "best_X": 10000,
+    "improvement_over_baseline": 38.98746294510475,
+    "rms_at_X_13": 0.045230526483718524,
+    "rms_at_largest_X": 0.2349051114168414,
+    "largest_X": 10000000,
+    "fraction_several_solutions_at_largest_X": 0.5,
+    "fraction_no_solution_at_largest_X": 0.0
+   },
+   "euler": {
+    "best_rms_in_spacings": 0.005544819361816182,
+    "best_X": 10000,
+    "improvement_over_baseline": 39.248016474160714,
+    "rms_at_X_13": 0.04292217044941554,
+    "rms_at_largest_X": 0.23796226725607522,
+    "largest_X": 10000000,
+    "fraction_several_solutions_at_largest_X": 0.5,
+    "fraction_no_solution_at_largest_X": 0.0
+   },
+   "gonek": {
+    "best_rms_in_spacings": 0.00029732640529589113,
+    "best_X": 3162,
+    "improvement_over_baseline": 731.9335174493976,
+    "rms_at_X_13": 0.0142115193885051,
+    "rms_at_largest_X": 0.00029732640529589113,
+    "largest_X": 3162,
+    "fraction_several_solutions_at_largest_X": 0.0,
+    "fraction_no_solution_at_largest_X": 0.0
+   },
+   "leclair_rule": [
+    {
+     "X": 30,
+     "primes": 10,
+     "measured_rms": 0.033611671756903244,
+     "rule_rms": 0.14832941541679,
+     "correlation_with_rule": 0.07574852983319084,
+     "inside_stated_range": true
+    },
+    {
+     "X": 50,
+     "primes": 15,
+     "measured_rms": 0.027512847201286217,
+     "rule_rms": 0.13677501592432809,
+     "correlation_with_rule": 0.010785910040160926,
+     "inside_stated_range": true
+    },
+    {
+     "X": 100,
+     "primes": 25,
+     "measured_rms": 0.019365402622183482,
+     "rule_rms": 0.12545356811178626,
+     "correlation_with_rule": 0.11491490440748224,
+     "inside_stated_range": true
+    },
+    {
+     "X": 200,
+     "primes": 46,
+     "measured_rms": 0.013867540638668406,
+     "rule_rms": 0.11503044081839693,
+     "correlation_with_rule": 0.20930893343783966,
+     "inside_stated_range": true
+    },
+    {
+     "X": 500,
+     "primes": 95,
+     "measured_rms": 0.009338120139563382,
+     "rule_rms": 0.10547377414684356,
+     "correlation_with_rule": 0.2386331104098508,
+     "inside_stated_range": true
+    },
+    {
+     "X": 1000,
+     "primes": 168,
+     "measured_rms": 0.008642746072504849,
+     "rule_rms": 0.09943335549560132,
+     "correlation_with_rule": 0.2619419800976418,
+     "inside_stated_range": true
+    },
+    {
+     "X": 2000,
+     "primes": 303,
+     "measured_rms": 0.00807471863869193,
+     "rule_rms": 0.09416188973766805,
+     "correlation_with_rule": 0.3895716945670507,
+     "inside_stated_range": true
+    },
+    {
+     "X": 5000,
+     "primes": 669,
+     "measured_rms": 0.00610332540738164,
+     "rule_rms": 0.08824402468269575,
+     "correlation_with_rule": 0.48220792463537715,
+     "inside_stated_range": true
+    },
+    {
+     "X": 10000,
+     "primes": 1229,
+     "measured_rms": 0.005544819361816182,
+     "rule_rms": 0.08438777548547721,
+     "correlation_with_rule": 0.5303272260421211,
+     "inside_stated_range": true
+    },
+    {
+     "X": 30000,
+     "primes": 3245,
+     "measured_rms": 0.05635543646904961,
+     "rule_rms": 0.07915868883150178,
+     "correlation_with_rule": 0.11582378086653886,
+     "inside_stated_range": true
+    },
+    {
+     "X": 100000,
+     "primes": 9592,
+     "measured_rms": 0.10061794871275631,
+     "rule_rms": 0.07433299138646098,
+     "correlation_with_rule": -0.06747085289571039,
+     "inside_stated_range": true
+    },
+    {
+     "X": 300000,
+     "primes": 25997,
+     "measured_rms": 0.08349339574571743,
+     "rule_rms": 0.07059366128907109,
+     "correlation_with_rule": 0.2578430390814005,
+     "inside_stated_range": false
+    },
+    {
+     "X": 1000000,
+     "primes": 78498,
+     "measured_rms": 0.21912988971649003,
+     "rule_rms": 0.06704358207117407,
+     "correlation_with_rule": 0.0332384858268322,
+     "inside_stated_range": false
+    },
+    {
+     "X": 3000000,
+     "primes": 216816,
+     "measured_rms": 0.22176431526452892,
+     "rule_rms": 0.0642119203234212,
+     "correlation_with_rule": 0.19159017424455577,
+     "inside_stated_range": false
+    },
+    {
+     "X": 10000000,
+     "primes": 664579,
+     "measured_rms": 0.23796226725607522,
+     "rule_rms": 0.06147107358451229,
+     "correlation_with_rule": 0.17142031514742842,
+     "inside_stated_range": false
+    }
+   ]
+  },
+  {
+   "window": "101-1000",
+   "zeros": 900,
+   "mean_height": 861.8860276335109,
+   "height_over_2pi": 137.17342167971117,
+   "baseline_rms_in_spacings": 0.2633827939580273,
+   "sharp": {
+    "best_rms_in_spacings": 0.00664324678132997,
+    "best_X": 1000000,
+    "improvement_over_baseline": 39.64669725927273,
+    "rms_at_X_13": 0.07622214762193659,
+    "rms_at_largest_X": 0.010348234236509898,
+    "largest_X": 10000000,
+    "fraction_several_solutions_at_largest_X": 0.0,
+    "fraction_no_solution_at_largest_X": 0.0
+   },
+   "euler": {
+    "best_rms_in_spacings": 0.006663655592609917,
+    "best_X": 1000000,
+    "improvement_over_baseline": 39.52527112147307,
+    "rms_at_X_13": 0.0764864287593622,
+    "rms_at_largest_X": 0.010344285046084553,
+    "largest_X": 10000000,
+    "fraction_several_solutions_at_largest_X": 0.0,
+    "fraction_no_solution_at_largest_X": 0.0
+   },
+   "gonek": {
+    "best_rms_in_spacings": 0.0022166135222407633,
+    "best_X": 3162,
+    "improvement_over_baseline": 118.82215429768512,
+    "rms_at_X_13": 0.03262316750344979,
+    "rms_at_largest_X": 0.0022166135222407633,
+    "largest_X": 3162,
+    "fraction_several_solutions_at_largest_X": 0.0,
+    "fraction_no_solution_at_largest_X": 0.0
+   },
+   "leclair_rule": [
+    {
+     "X": 30,
+     "primes": 10,
+     "measured_rms": 0.06169980247876525,
+     "rule_rms": 0.14832941541679,
+     "correlation_with_rule": -0.013253469771457907,
+     "inside_stated_range": true
+    },
+    {
+     "X": 50,
+     "primes": 15,
+     "measured_rms": 0.05220264770671585,
+     "rule_rms": 0.13677501592432809,
+     "correlation_with_rule": 0.00100199652102951,
+     "inside_stated_range": true
+    },
+    {
+     "X": 100,
+     "primes": 25,
+     "measured_rms": 0.04414310685339792,
+     "rule_rms": 0.12545356811178626,
+     "correlation_with_rule": -0.03135594431859182,
+     "inside_stated_range": true
+    },
+    {
+     "X": 200,
+     "primes": 46,
+     "measured_rms": 0.03353229349352646,
+     "rule_rms": 0.11503044081839693,
+     "correlation_with_rule": -0.041373644210500216,
+     "inside_stated_range": true
+    },
+    {
+     "X": 500,
+     "primes": 95,
+     "measured_rms": 0.025174882710412624,
+     "rule_rms": 0.10547377414684356,
+     "correlation_with_rule": 0.010759737422788714,
+     "inside_stated_range": true
+    },
+    {
+     "X": 1000,
+     "primes": 168,
+     "measured_rms": 0.020696226947286508,
+     "rule_rms": 0.09943335549560132,
+     "correlation_with_rule": -0.013492465366618286,
+     "inside_stated_range": true
+    },
+    {
+     "X": 2000,
+     "primes": 303,
+     "measured_rms": 0.01628414891815572,
+     "rule_rms": 0.09416188973766805,
+     "correlation_with_rule": 0.0708002123695188,
+     "inside_stated_range": true
+    },
+    {
+     "X": 5000,
+     "primes": 669,
+     "measured_rms": 0.012906020110014342,
+     "rule_rms": 0.08824402468269575,
+     "correlation_with_rule": 0.11654070668734923,
+     "inside_stated_range": true
+    },
+    {
+     "X": 10000,
+     "primes": 1229,
+     "measured_rms": 0.010815950043526803,
+     "rule_rms": 0.08438777548547721,
+     "correlation_with_rule": 0.05192498134854884,
+     "inside_stated_range": true
+    },
+    {
+     "X": 30000,
+     "primes": 3245,
+     "measured_rms": 0.008797151803388862,
+     "rule_rms": 0.07915868883150178,
+     "correlation_with_rule": 0.09228432637517191,
+     "inside_stated_range": true
+    },
+    {
+     "X": 100000,
+     "primes": 9592,
+     "measured_rms": 0.007477561016067181,
+     "rule_rms": 0.07433299138646098,
+     "correlation_with_rule": 0.21099314175261566,
+     "inside_stated_range": true
+    },
+    {
+     "X": 300000,
+     "primes": 25997,
+     "measured_rms": 0.006857872143115631,
+     "rule_rms": 0.07059366128907109,
+     "correlation_with_rule": 0.41807627585577567,
+     "inside_stated_range": true
+    },
+    {
+     "X": 1000000,
+     "primes": 78498,
+     "measured_rms": 0.006663655592609917,
+     "rule_rms": 0.06704358207117407,
+     "correlation_with_rule": 0.6041217725092711,
+     "inside_stated_range": true
+    },
+    {
+     "X": 3000000,
+     "primes": 216816,
+     "measured_rms": 0.00751152559582917,
+     "rule_rms": 0.0642119203234212,
+     "correlation_with_rule": 0.7533824923583761,
+     "inside_stated_range": true
+    },
+    {
+     "X": 10000000,
+     "primes": 664579,
+     "measured_rms": 0.010344285046084553,
+     "rule_rms": 0.06147107358451229,
+     "correlation_with_rule": 0.8479747528146712,
+     "inside_stated_range": true
+    }
+   ]
+  },
+  {
+   "window": "1001

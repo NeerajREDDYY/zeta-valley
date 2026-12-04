@@ -1,0 +1,388 @@
+{
+ "key": "chi3_j36_d1_1000000_N120",
+ "base": "chi3",
+ "q": 3,
+ "j": 36,
+ "ga": 84.41228663829341,
+ "gb": 86.32764628301416,
+ "gamma": 85.36996646065379,
+ "gap": 1.915359644720752,
+ "delta": 1e-06,
+ "delta_str": "1/1000000",
+ "N": 120,
+ "cmax": 110.0,
+ "done": true,
+ "note": "",
+ "c_pos": "7525/256",
+ "c_neg": "3763/128",
+ "c_pos_float": 29.39453125,
+ "c_neg_float": 29.3984375,
+ "first_negative_block": "even",
+ "evaluations": [
+  {
+   "c": "5/2",
+   "c_float": 2.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "11/4",
+   "c_float": 2.75,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "3",
+   "c_float": 3.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "13/4",
+   "c_float": 3.25,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "7/2",
+   "c_float": 3.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "15/4",
+   "c_float": 3.75,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "4",
+   "c_float": 4.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "17/4",
+   "c_float": 4.25,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "9/2",
+   "c_float": 4.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "19/4",
+   "c_float": 4.75,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "5",
+   "c_float": 5.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "21/4",
+   "c_float": 5.25,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "11/2",
+   "c_float": 5.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "23/4",
+   "c_float": 5.75,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "6",
+   "c_float": 6.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "25/4",
+   "c_float": 6.25,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "13/2",
+   "c_float": 6.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "7",
+   "c_float": 7.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "15/2",
+   "c_float": 7.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "8",
+   "c_float": 8.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "17/2",
+   "c_float": 8.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "9",
+   "c_float": 9.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "19/2",
+   "c_float": 9.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "10",
+   "c_float": 10.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "21/2",
+   "c_float": 10.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "45/4",
+   "c_float": 11.25,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "12",
+   "c_float": 12.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "51/4",
+   "c_float": 12.75,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "27/2",
+   "c_float": 13.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "57/4",
+   "c_float": 14.25,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 256
+  },
+  {
+   "c": "15",
+   "c_float": 15.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "16",
+   "c_float": 16.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "17",
+   "c_float": 17.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "18",
+   "c_float": 18.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "19",
+   "c_float": 19.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "81/4",
+   "c_float": 20.25,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "43/2",
+   "c_float": 21.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "91/4",
+   "c_float": 22.75,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "24",
+   "c_float": 24.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "51/2",
+   "c_float": 25.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "27",
+   "c_float": 27.0,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "57/2",
+   "c_float": 28.5,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "235/8",
+   "c_float": 29.375,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "1881/64",
+   "c_float": 29.390625,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "7525/256",
+   "c_float": 29.39453125,
+   "neg_even": 0,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "3763/128",
+   "c_float": 29.3984375,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "941/32",
+   "c_float": 29.40625,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "471/16",
+   "c_float": 29.4375,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "59/2",
+   "c_float": 29.5,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "237/8",
+   "c_float": 29.625,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "477/16",
+   "c_float": 29.8125,
+   "neg_even": 1,
+   "neg_odd": 0,
+   "prec_bits": 512
+  },
+  {
+   "c": "121/4",
+   "c_float": 30.25,
+   "neg_even": 1,
+   "neg_odd": 1,
+   "prec_bits": 512
+  }
+ ],
+ "seconds": 19.1
+}

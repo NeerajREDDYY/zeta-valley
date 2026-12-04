@@ -1,0 +1,969 @@
+{
+ "strong_waves": [
+  2,
+  3,
+  5,
+  7,
+  11,
+  13,
+  4,
+  17
+ ],
+ "cases": {
+  "zeta_first_1000": {
+   "resolution": 0.00447110229291342,
+   "peaks_at_prime_powers": 8,
+   "peaks_elsewhere": 34,
+   "elsewhere_at_ln_of_composite_integer": 30,
+   "chance_share_composite_integer": 0.045159774201128995,
+   "elsewhere_at_sum_or_difference_of_strong_waves": 17,
+   "chance_share_sum_or_difference": 0.02346488267558662,
+   "elsewhere_at_ln_of_fraction_with_denominator_2_3_5_7": 4,
+   "chance_share_fraction": 0.44548277258613705,
+   "elsewhere_at_integer_or_fraction": 34,
+   "chance_share_integer_or_fraction": 0.46990265048674756,
+   "elsewhere_at_either": 30,
+   "strongest_elsewhere": [
+    {
+     "frequency": 3.555440652673365,
+     "amplitude": 0.057353555403330606,
+     "ln_of_composite_integer": 35,
+     "sum_or_difference_of_strong_waves": "ln(5*7)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.0910387448392087,
+     "amplitude": 0.056268057256614164,
+     "ln_of_composite_integer": 22,
+     "sum_or_difference_of_strong_waves": "ln(2*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.044527981647664,
+     "amplitude": 0.05579151359470413,
+     "ln_of_composite_integer": 21,
+     "sum_or_difference_of_strong_waves": "ln(3*7)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.496598103011244,
+     "amplitude": 0.05546875116615232,
+     "ln_of_composite_integer": 33,
+     "sum_or_difference_of_strong_waves": "ln(3*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.663667241146793,
+     "amplitude": 0.05496213414252888,
+     "ln_of_composite_integer": 39,
+     "sum_or_difference_of_strong_waves": "ln(3*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.257772596202925,
+     "amplitude": 0.054929548449704386,
+     "ln_of_composite_integer": 26,
+     "sum_or_difference_of_strong_waves": "ln(2*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.526348816927492,
+     "amplitude": 0.05417274994200229,
+     "ln_of_composite_integer": 34,
+     "sum_or_difference_of_strong_waves": "ln(2*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.948395375766221,
+     "amplitude": 0.05374904026936213,
+     "ln_of_composite_integer": 141,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.043364905460634,
+     "amplitude": 0.05225449989539475,
+     "ln_of_composite_integer": 57,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.9319044744879377,
+     "amplitude": 0.05177665303451304,
+     "ln_of_composite_integer": 51,
+     "sum_or_difference_of_strong_waves": "ln(3*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 2.708045553181119,
+     "amplitude": 0.05119356475273901,
+     "ln_of_composite_integer": 15,
+     "sum_or_difference_of_strong_waves": "ln(3*5)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.985690027937115,
+     "amplitude": 0.050604152825119667,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "439/3"
+    },
+    {
+     "frequency": 4.4647305922507865,
+     "amplitude": 0.05058530736630191,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "608/7"
+    },
+    {
+     "frequency": 4.007292334728356,
+     "amplitude": 0.05034576562813076,
+     "ln_of_composite_integer": 55,
+     "sum_or_difference_of_strong_waves": "ln(5*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.744555494196875,
+     "amplitude": 0.05005880709213832,
+     "ln_of_composite_integer": 115,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 2.639001544763254,
+     "amplitude": 0.04991222030015761,
+     "ln_of_composite_integer": 14,
+     "sum_or_difference_of_strong_waves": "ln(2*7)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.859218039938024,
+     "amplitude": 0.049736031108642206,
+     "ln_of_composite_integer": 129,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.7796008877514815,
+     "amplitude": 0.0496575856656103,
+     "ln_of_composite_integer": 119,
+     "sum_or_difference_of_strong_waves": "ln(7*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.343419413121856,
+     "amplitude": 0.04948528866405288,
+     "ln_of_composite_integer": 77,
+     "sum_or_difference_of_strong_waves": "ln(7*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.8282628208083898,
+     "amplitude": 0.04816340841947423,
+     "ln_of_composite_integer": 46,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.5545313036913,
+     "amplitude": 0.04728057159280259,
+     "ln_of_composite_integer": 95,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.89862023477993,
+     "amplitude": 0.04721040812688067,
+     "ln_of_composite_integer": 134,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.510602511890299,
+     "amplitude": 0.047083684320125226,
+     "ln_of_composite_integer": 91,
+     "sum_or_difference_of_strong_waves": "ln(7*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.174360564040568,
+     "amplitude": 0.04701256396468471,
+     "ln_of_composite_integer": 65,
+     "sum_or_difference_of_strong_waves": "ln(5*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.710569467146523,
+     "amplitude": 0.046821468916656096,
+     "ln_of_composite_integer": 111,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    }
+   ]
+  },
+  "zeta_first_10000": {
+   "resolution": 0.0006370042151234176,
+   "peaks_at_prime_powers": 42,
+   "peaks_elsewhere": 275,
+   "elsewhere_at_ln_of_composite_integer": 94,
+   "chance_share_composite_integer": 0.006449967750161249,
+   "elsewhere_at_sum_or_difference_of_strong_waves": 41,
+   "chance_share_sum_or_difference": 0.0033299833500832496,
+   "elsewhere_at_ln_of_fraction_with_denominator_2_3_5_7": 165,
+   "chance_share_fraction": 0.12150439247803761,
+   "elsewhere_at_integer_or_fraction": 259,
+   "chance_share_integer_or_fraction": 0.12795436022819887,
+   "elsewhere_at_either": 111,
+   "strongest_elsewhere": [
+    {
+     "frequency": 4.343811442404683,
+     "amplitude": 0.03087839494643336,
+     "ln_of_composite_integer": 77,
+     "sum_or_difference_of_strong_waves": "ln(7*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.174393529347999,
+     "amplitude": 0.030566071957090803,
+     "ln_of_composite_integer": 65,
+     "sum_or_difference_of_strong_waves": "ln(5*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.007327634930905,
+     "amplitude": 0.030505513656171497,
+     "ln_of_composite_integer": 55,
+     "sum_or_difference_of_strong_waves": "ln(5*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.5108587978121495,
+     "amplitude": 0.03031456896215978,
+     "ln_of_composite_integer": 91,
+     "sum_or_difference_of_strong_waves": "ln(7*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.8286440371087607,
+     "amplitude": 0.030224550425348617,
+     "ln_of_composite_integer": 46,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.442659472084701,
+     "amplitude": 0.03018773359344531,
+     "ln_of_composite_integer": 85,
+     "sum_or_difference_of_strong_waves": "ln(5*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.931826125119216,
+     "amplitude": 0.030120992966146752,
+     "ln_of_composite_integer": 51,
+     "sum_or_difference_of_strong_waves": "ln(3*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.0430526019905155,
+     "amplitude": 0.02998795454783745,
+     "ln_of_composite_integer": 57,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.06045143242787,
+     "amplitude": 0.02968179184743501,
+     "ln_of_composite_integer": 58,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.6375925239806697,
+     "amplitude": 0.02967677047064412,
+     "ln_of_composite_integer": 38,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.23410710663632,
+     "amplitude": 0.029612780021933446,
+     "ln_of_composite_integer": 69,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.127145375901975,
+     "amplitude": 0.029327317815925926,
+     "ln_of_composite_integer": 62,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.5263619753126942,
+     "amplitude": 0.029307667982015975,
+     "ln_of_composite_integer": 34,
+     "sum_or_difference_of_strong_waves": "ln(2*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.779122191135274,
+     "amplitude": 0.029121461823243246,
+     "ln_of_composite_integer": 119,
+     "sum_or_difference_of_strong_waves": "ln(7*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.663565309690998,
+     "amplitude": 0.029036907668648936,
+     "ln_of_composite_integer": 39,
+     "sum_or_difference_of_strong_waves": "ln(3*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.55387771118802,
+     "amplitude": 0.028954310891913342,
+     "ln_of_composite_integer": 95,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.465906190431199,
+     "amplitude": 0.02877333700293457,
+     "ln_of_composite_integer": 87,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.532617857554749,
+     "amplitude": 0.028750180980676297,
+     "ln_of_composite_integer": 93,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.4965132909624006,
+     "amplitude": 0.02857088012339805,
+     "ln_of_composite_integer": 33,
+     "sum_or_difference_of_strong_waves": "ln(3*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.744944620895585,
+     "amplitude": 0.028435911886767938,
+     "ln_of_composite_integer": 115,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.89035504396128,
+     "amplitude": 0.02836086966224479,
+     "ln_of_composite_integer": 133,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.555350609612685,
+     "amplitude": 0.02814781128451689,
+     "ln_of_composite_integer": 35,
+     "sum_or_difference_of_strong_waves": "ln(5*7)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.304067065951915,
+     "amplitude": 0.028125002124873805,
+     "ln_of_composite_integer": 74,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.962860679886217,
+     "amplitude": 0.028051421934672225,
+     "ln_of_composite_integer": 143,
+     "sum_or_difference_of_strong_waves": "ln(11*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.406725301780492,
+     "amplitude": 0.027993993324373533,
+     "ln_of_composite_integer": 82,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    }
+   ]
+  },
+  "zeta_first_100000": {
+   "resolution": 8.388015909538121e-05,
+   "peaks_at_prime_powers": 44,
+   "peaks_elsewhere": 611,
+   "elsewhere_at_ln_of_composite_integer": 99,
+   "chance_share_composite_integer": 0.0008449957750211249,
+   "elsewhere_at_sum_or_difference_of_strong_waves": 42,
+   "chance_share_sum_or_difference": 0.00045499772501137495,
+   "elsewhere_at_ln_of_fraction_with_denominator_2_3_5_7": 389,
+   "chance_share_fraction": 0.016214918925405372,
+   "elsewhere_at_integer_or_fraction": 488,
+   "chance_share_integer_or_fraction": 0.017059914700426497,
+   "elsewhere_at_either": 117,
+   "strongest_elsewhere": [
+    {
+     "frequency": 4.454348466832894,
+     "amplitude": 0.017540433946549465,
+     "ln_of_composite_integer": 86,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.4067197076091364,
+     "amplitude": 0.017470582725613897,
+     "ln_of_composite_integer": 82,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.543294933845873,
+     "amplitude": 0.017414244945545273,
+     "ln_of_composite_integer": 94,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.304064987990507,
+     "amplitude": 0.01741073398450665,
+     "ln_of_composite_integer": 74,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.7791234754564655,
+     "amplitude": 0.01729344840284345,
+     "ln_of_composite_integer": 119,
+     "sum_or_difference_of_strong_waves": "ln(7*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.962845130451911,
+     "amplitude": 0.01725544562007157,
+     "ln_of_composite_integer": 143,
+     "sum_or_difference_of_strong_waves": "ln(11*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.127134115714692,
+     "amplitude": 0.017233645004333123,
+     "ln_of_composite_integer": 62,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.532599389378523,
+     "amplitude": 0.017216466216103968,
+     "ln_of_composite_integer": 93,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.812183811331282,
+     "amplitude": 0.01717667748597804,
+     "ln_of_composite_integer": 123,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.744932321465379,
+     "amplitude": 0.01717224707521275,
+     "ln_of_composite_integer": 115,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.890349532240089,
+     "amplitude": 0.01716236856413238,
+     "ln_of_composite_integer": 133,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.553877225588667,
+     "amplitude": 0.017111021731657915,
+     "ln_of_composite_integer": 95,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.6634392394981665,
+     "amplitude": 0.01711027947320862,
+     "ln_of_composite_integer": 106,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.804020884058287,
+     "amplitude": 0.01707286778245814,
+     "ln_of_composite_integer": 122,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.770685010749649,
+     "amplitude": 0.017032476153527785,
+     "ln_of_composite_integer": 118,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.060442899129323,
+     "amplitude": 0.017026779057041076,
+     "ln_of_composite_integer": 58,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.976733247222844,
+     "amplitude": 0.01700698120199943,
+     "ln_of_composite_integer": 145,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.7095298013790545,
+     "amplitude": 0.01695118893836845,
+     "ln_of_composite_integer": 111,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.859812713750026,
+     "amplitude": 0.016949405949666686,
+     "ln_of_composite_integer": 129,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.465907973226622,
+     "amplitude": 0.016935718320988166,
+     "ln_of_composite_integer": 87,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.510859411703056,
+     "amplitude": 0.016881960695457433,
+     "ln_of_composite_integer": 91,
+     "sum_or_difference_of_strong_waves": "ln(7*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.948760636768749,
+     "amplitude": 0.01682076561082786,
+     "ln_of_composite_integer": 141,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.442651483386324,
+     "amplitude": 0.016790013664917978,
+     "ln_of_composite_integer": 85,
+     "sum_or_difference_of_strong_waves": "ln(5*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.983605952190297,
+     "amplitude": 0.016744157156270995,
+     "ln_of_composite_integer": 146,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.897839504664251,
+     "amplitude": 0.016708065037499335,
+     "ln_of_composite_integer": 134,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    }
+   ]
+  },
+  "three_pure_waves_at_first_1000_zeros": {
+   "resolution": 0.00447110229291342,
+   "peaks_at_prime_powers": 3,
+   "peaks_elsewhere": 27,
+   "elsewhere_at_ln_of_composite_integer": 17,
+   "chance_share_composite_integer": 0.045159774201128995,
+   "elsewhere_at_sum_or_difference_of_strong_waves": 11,
+   "chance_share_sum_or_difference": 0.02346488267558662,
+   "elsewhere_at_ln_of_fraction_with_denominator_2_3_5_7": 10,
+   "chance_share_fraction": 0.44548277258613705,
+   "elsewhere_at_integer_or_fraction": 27,
+   "chance_share_integer_or_fraction": 0.46990265048674756,
+   "elsewhere_at_either": 20,
+   "strongest_elsewhere": [
+    {
+     "frequency": 4.986053255897534,
+     "amplitude": 0.05181120019345204,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "293/2"
+    },
+    {
+     "frequency": 4.948062161232386,
+     "amplitude": 0.0506628520939849,
+     "ln_of_composite_integer": 141,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.899482106886052,
+     "amplitude": 0.0480052544240808,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "403/3"
+    },
+    {
+     "frequency": 4.661597862221487,
+     "amplitude": 0.046637206920099705,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "529/5"
+    },
+    {
+     "frequency": 4.859171391506067,
+     "amplitude": 0.04553911312321967,
+     "ln_of_composite_integer": 129,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.638481681239885,
+     "amplitude": 0.04457530312222003,
+     "ln_of_composite_integer": 38,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.711164535800411,
+     "amplitude": 0.04373960401374593,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "556/5"
+    },
+    {
+     "frequency": 4.059370495018707,
+     "amplitude": 0.042809113839636426,
+     "ln_of_composite_integer": 58,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.454142545855398,
+     "amplitude": 0.04227638490906925,
+     "ln_of_composite_integer": 86,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.805947557237835,
+     "amplitude": 0.04206456310218529,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "367/3"
+    },
+    {
+     "frequency": 4.543028791742718,
+     "amplitude": 0.04188248205453434,
+     "ln_of_composite_integer": 94,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.0911862933316216,
+     "amplitude": 0.041647806814148834,
+     "ln_of_composite_integer": 22,
+     "sum_or_difference_of_strong_waves": "ln(2*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.827830409753218,
+     "amplitude": 0.04152079891832544,
+     "ln_of_composite_integer": 46,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.5262303592199653,
+     "amplitude": 0.041322368579293396,
+     "ln_of_composite_integer": 34,
+     "sum_or_difference_of_strong_waves": "ln(2*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.3057020040324945,
+     "amplitude": 0.041249369909705506,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "371/5"
+    },
+    {
+     "frequency": 3.2577765894196062,
+     "amplitude": 0.0404690459270146,
+     "ln_of_composite_integer": 26,
+     "sum_or_difference_of_strong_waves": "ln(2*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.74385577738306,
+     "amplitude": 0.04007989150721161,
+     "ln_of_composite_integer": 115,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.1274537580135275,
+     "amplitude": 0.038432767721070786,
+     "ln_of_composite_integer": 62,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.4966153373411824,
+     "amplitude": 0.03794170701175714,
+     "ln_of_composite_integer": 33,
+     "sum_or_difference_of_strong_waves": "ln(3*11)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.9318287394414377,
+     "amplitude": 0.03665677752535657,
+     "ln_of_composite_integer": 51,
+     "sum_or_difference_of_strong_waves": "ln(3*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 2.6391169197669844,
+     "amplitude": 0.03577440051056628,
+     "ln_of_composite_integer": 14,
+     "sum_or_difference_of_strong_waves": "ln(2*7)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 2.7081084825348816,
+     "amplitude": 0.03519115789947857,
+     "ln_of_composite_integer": 15,
+     "sum_or_difference_of_strong_waves": "ln(3*5)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.0445266339463313,
+     "amplitude": 0.03497446431270398,
+     "ln_of_composite_integer": 21,
+     "sum_or_difference_of_strong_waves": "ln(3*7)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 1.8719054587883357,
+     "amplitude": 0.03493113055583893,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": "ln(13/2)",
+     "ln_of_fraction_with_denominator_2_3_5_7": "13/2"
+    },
+    {
+     "frequency": 1.7047380493736064,
+     "amplitude": 0.03492392260263404,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": "ln(11/2)",
+     "ln_of_fraction_with_denominator_2_3_5_7": "11/2"
+    }
+   ]
+  },
+  "three_pure_waves_at_first_10000_zeros": {
+   "resolution": 0.0006370042151234176,
+   "peaks_at_prime_powers": 17,
+   "peaks_elsewhere": 311,
+   "elsewhere_at_ln_of_composite_integer": 78,
+   "chance_share_composite_integer": 0.006449967750161249,
+   "elsewhere_at_sum_or_difference_of_strong_waves": 39,
+   "chance_share_sum_or_difference": 0.0033299833500832496,
+   "elsewhere_at_ln_of_fraction_with_denominator_2_3_5_7": 219,
+   "chance_share_fraction": 0.12150439247803761,
+   "elsewhere_at_integer_or_fraction": 297,
+   "chance_share_integer_or_fraction": 0.12795436022819887,
+   "elsewhere_at_either": 94,
+   "strongest_elsewhere": [
+    {
+     "frequency": 4.060448152526829,
+     "amplitude": 0.02291591649802741,
+     "ln_of_composite_integer": 58,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.828636847818025,
+     "amplitude": 0.022786149540931472,
+     "ln_of_composite_integer": 46,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.127133991600628,
+     "amplitude": 0.02266102357973275,
+     "ln_of_composite_integer": 62,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.30406598190426,
+     "amplitude": 0.02248866388321365,
+     "ln_of_composite_integer": 74,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.406720849229584,
+     "amplitude": 0.022293879595937587,
+     "ln_of_composite_integer": 82,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.63758473422213,
+     "amplitude": 0.022249473734534085,
+     "ln_of_composite_integer": 38,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.5263673785419707,
+     "amplitude": 0.021818753941436717,
+     "ln_of_composite_integer": 34,
+     "sum_or_difference_of_strong_waves": "ln(2*17)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.454358092040659,
+     "amplitude": 0.02178313705571645,
+     "ln_of_composite_integer": 86,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 2.251294283549282,
+     "amplitude": 0.0215743293453735,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "19/2"
+    },
+    {
+     "frequency": 4.543284263562014,
+     "amplitude": 0.02157345194413289,
+     "ln_of_composite_integer": 94,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 2.4423504397882834,
+     "amplitude": 0.021485166763854965,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "23/2"
+    },
+    {
+     "frequency": 2.140065744587743,
+     "amplitude": 0.021404485541179605,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": "ln(17/2)",
+     "ln_of_fraction_with_denominator_2_3_5_7": "17/2"
+    },
+    {
+     "frequency": 2.6741501536487,
+     "amplitude": 0.021250540109629575,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "29/2"
+    },
+    {
+     "frequency": 2.740842222186717,
+     "amplitude": 0.021158464562479246,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "31/2"
+    },
+    {
+     "frequency": 2.9177748469074003,
+     "amplitude": 0.020950026573821234,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "37/2"
+    },
+    {
+     "frequency": 1.8718056936566732,
+     "amplitude": 0.020696268328195665,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": "ln(13/2)",
+     "ln_of_fraction_with_denominator_2_3_5_7": "13/2"
+    },
+    {
+     "frequency": 3.020423885092196,
+     "amplitude": 0.02052311861135569,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "41/2"
+    },
+    {
+     "frequency": 4.663437687519992,
+     "amplitude": 0.020521570301465543,
+     "ln_of_composite_integer": 106,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.068051895914072,
+     "amplitude": 0.020224493605751435,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "43/2"
+    },
+    {
+     "frequency": 4.955823830386635,
+     "amplitude": 0.020209508596043826,
+     "ln_of_composite_integer": 142,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.234108718333307,
+     "amplitude": 0.020140474608442722,
+     "ln_of_composite_integer": 69,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 4.804035661549428,
+     "amplitude": 0.020111994577724987,
+     "ln_of_composite_integer": 122,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.258096414948656,
+     "amplitude": 0.02004669091543759,
+     "ln_of_composite_integer": 26,
+     "sum_or_difference_of_strong_waves": "ln(2*13)",
+     "ln_of_fraction_with_denominator_2_3_5_7": null
+    },
+    {
+     "frequency": 3.1569995029027265,
+     "amplitude": 0.020039422564320508,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": null,
+     "ln_of_fraction_with_denominator_2_3_5_7": "47/2"
+    },
+    {
+     "frequency": 1.7047474345548048,
+     "amplitude": 0.020001803690990097,
+     "ln_of_composite_integer": null,
+     "sum_or_difference_of_strong_waves": "ln(11/2)",
+     "ln_of_fraction_with_denominator_2_3_5_7": "11/2"
+    }
+   ]
+  }
+ }
+}

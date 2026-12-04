@@ -1,0 +1,76 @@
+gue        N= 10000 seed=1: nine prime powers 1.15-1.75  other integers <=21 1.27-1.96 (all 1.27-1.96)  clear windows median 1.27 max 1.62  all windows p95 1.78 p99 1.96 max 1.96  below ln2 0.877
+gue        N= 20000 seed=1: nine prime powers 1.00-1.53  other integers <=21 1.14-1.93 (all 1.14-1.93)  clear windows median 1.18 max 1.23  all windows p95 1.53 p99 1.93 max 1.93  below ln2 0.874
+gue        N= 50000 seed=1: nine prime powers 1.00-1.29  other integers <=21 1.10-1.36 (all 1.09-1.41)  clear windows median 1.08 max 1.24  all windows p95 1.37 p99 1.41 max 1.41  below ln2 0.841
+gue        N= 10000 seed=2: nine prime powers 1.12-1.50  other integers <=21 1.07-1.77 (all 1.07-1.77)  clear windows median 1.09 max 1.42  all windows p95 1.61 p99 1.77 max 1.77  below ln2 0.894
+transplant N= 10000 seed=0: nine prime powers 0.68-1.48  other integers <=21 1.30-1.61 (all 1.30-1.61)  clear windows median 1.58 max 1.81  all windows p95 1.69 p99 1.81 max 1.81  below ln2 0.289
+     bumps: [{'tau': 0.535, 'height': 1.6403036566123472}, {'tau': 0.855, 'height': 1.629196361076198}, {'tau': 1.295, 'height': 1.4166030673977341}] {'at_top_level': 0.8240868958449049, 'at_middle_level': 0.7640892913429025, 'mean_over_upper_half': 0.797883263185516} [0.7718418468755955, 0.7782545387659459, 0.8046287402546973]
+transplant N= 50000 seed=0: nine prime powers 0.58-2.41  other integers <=21 1.05-1.84 (all 1.05-1.84)  clear windows median 1.73 max 2.59  all windows p95 2.25 p99 2.59 max 2.59  below ln2 0.132
+     bumps: [{'tau': 0.625, 'height': 2.4997647336191973}, {'tau': 0.995, 'height': 2.3057308183127505}, {'tau': 1.475, 'height': 1.965892072505233}] {'at_top_level': 0.9342905474968118, 'at_middle_level': 0.8936036107668746, 'mean_over_upper_half': 0.9172658732528838} [0.9016844005556022, 0.9056880304937032, 0.9164690284754275]
+zeros      N= 10000 seed=0: nine prime powers 1.86-5.58  other integers <=21 1.32-4.67 (all 1.32-4.67)  clear windows median 0.59 max 1.41  all windows p95 5.54 p99 5.58 max 5.58  below ln2 0.150
+     prime powers: 2:4.72@0.695  3:5.54@1.095  4:2.80@1.395  5:5.58@1.605  7:4.86@1.955  8:1.86@2.075  9:2.66@2.195  11:4.51@2.395  13:4.09@2.575  16:3.33@2.825  17:4.64@2.835  19:4.67@2.945
+     others:       6:1.41  10:1.32  12:2.44  14:2.94  15:1.51  18:4.67  20:4.67  21:1.54  22:4.26
+     height x m^2 n: 2:9  3:17  4:45  5:28  7:34  8:134  9:96  11:50  13:53   area x m^2 n: 2:0.44  3:0.79  4:1.54  5:1.21  7:1.46  8:1.90  9:2.74  11:1.87  13:1.99
+zeros      N= 20000 seed=0: nine prime powers 2.12-6.74  other integers <=21 1.37-5.35 (all 1.37-5.35)  clear windows median 0.63 max 1.51  all windows p95 6.57 p99 6.74 max 6.74  below ln2 0.151
+     prime powers: 2:6.07@0.685  3:6.74@1.095  4:3.46@1.385  5:6.57@1.615  7:5.77@1.945  8:2.12@2.075  9:2.96@2.195  11:5.45@2.395  13:4.84@2.565  16:4.27@2.825  17:4.94@2.835  19:5.35@2.945  23:4.49@3.135  25:2.78@3.215  27:3.18@3.355  29:4.17@3.375
+     others:       6:1.51  10:1.46  12:2.65  14:2.71  15:1.37  18:5.35  20:5.35  21:1.77  22:4.49  24:4.49  26:2.78  28:4.17  30:5.15
+     height x m^2 n: 2:12  3:20  4:55  5:33  7:40  8:153  9:107  11:60  13:63   area x m^2 n: 2:0.55  3:0.93  4:1.85  5:1.39  7:1.63  8:2.49  9:2.92  11:2.01  13:2.07
+zeros      N= 50000 seed=0: nine prime powers 2.66-9.72  other integers <=21 1.64-6.36 (all 1.64-6.36)  clear windows median 0.85 max 2.03  all windows p95 9.11 p99 9.72 max 9.72  below ln2 0.173
+     prime powers: 2:8.75@0.695  3:9.72@1.095  4:4.82@1.385  5:9.11@1.615  7:8.52@1.945  8:2.66@2.075  9:4.04@2.195  11:7.10@2.395  13:6.69@2.565  16:5.53@2.825  17:5.88@2.835  19:6.36@2.945  23:5.81@3.135  25:3.04@3.215  27:3.30@3.355  29:5.61@3.365  31:5.66@3.435  32:5.66@3.435  37:4.89@3.615
+     others:       6:2.03  10:1.79  12:1.64  14:2.92  15:1.76  18:6.36  20:6.36  21:1.91  22:5.81  24:5.81  26:3.04  28:5.61  30:5.66  33:3.28  34:1.84  35:4.89  36:4.89  38:4.89  39:5.28
+     height x m^2 n: 2:18  3:29  4:77  5:46  7:60  8:191  9:145  11:78  13:87   area x m^2 n: 2:0.71  3:1.14  4:2.32  5:1.65  7:1.94  8:3.41  9:3.53  11:2.28  13:2.37
+largest difference from the stored peak heights of experiment 5: 0.0
+zeros N=10000 (tau bin 0.0025): 2: h 6.1 w 0.0600 a 0.253  3: h 7.3 w 0.0500 a 0.291  4: h 3.9 w 0.0350 a 0.114  5: h 6.4 w 0.0550 a 0.267  7: h 8.1 w 0.0250 a 0.226  8: h 2.3 w 0.0225 a 0.034  9: h 3.5 w 0.0400 a 0.089  11: h 5.8 w 0.0425 a 0.186  13: h 5.8 w 0.0375 a 0.172
+zeros N=20000 (tau bin 0.0025): 2: h 8.4 w 0.0375 a 0.297  3: h 9.3 w 0.0400 a 0.332  4: h 3.9 w 0.0475 a 0.127  5: h 7.7 w 0.0425 a 0.294  7: h 6.8 w 0.0425 a 0.253  8: h 2.4 w 0.0300 a 0.039  9: h 3.5 w 0.0350 a 0.090  11: h 6.0 w 0.0375 a 0.196  13: h 5.4 w 0.0350 a 0.171
+zeros N=50000 (tau bin 0.0025): 2: h 9.6 w 0.0425 a 0.364  3: h 10.6 w 0.0375 a 0.388  4: h 5.3 w 0.0325 a 0.149  5: h 10.7 w 0.0350 a 0.337  7: h 9.1 w 0.0325 a 0.282  8: h 2.9 w 0.0275 a 0.049  9: h 4.3 w 0.0325 a 0.100  11: h 8.0 w 0.0300 a 0.211  13: h 7.8 w 0.0275 a 0.185
+second-order test, gue N=20000: mean 0.15<tau<0.5 {'full': 0.874277040033763, 'first_order_sum': 0.8094216337276329, 'residual': 1.1270213438908008}  median 0.76<tau<3.6 {'full': 1.0124021692042005, 'first_order_sum': 0.9056715671234363, 'residual': 1.1258888939251663}
+     ln3-ln2  tau=0.405: full 0.99  first-order 0.865  residual 1.62 (local background 1.17, ratio 1.4)
+     ln5-ln3  tau=0.511: full 1.00  first-order 0.941  residual 1.29 (local background 1.12, ratio 1.1)
+     ln7-ln5  tau=0.336: full 0.85  first-order 1.056  residual 1.32 (local background 1.15, ratio 1.2)
+     ln4-ln3  tau=0.288: full 1.16  first-order 1.059  residual 1.38 (local background 1.09, ratio 1.3)
+     ln5-ln2  tau=0.916: full 1.20  first-order 1.005  residual 1.80 (local background 1.30, ratio 1.4)
+     ln7-ln3  tau=0.847: full 1.12  first-order 1.392  residual 2.03 (local background 1.33, ratio 1.5)
+     ln7-ln2  tau=1.253: full 1.10  first-order 1.161  residual 1.75 (local background 1.31, ratio 1.3)
+     ln6      tau=1.792: full 1.18  first-order 1.087  residual 1.86 (local background 1.42, ratio 1.3)
+     ln10     tau=2.303: full 1.32  first-order 1.233  residual 1.23 (local background 1.14, ratio 1.1)
+     ln12     tau=2.485: full 1.14  first-order 0.953  residual 1.21 (local background 1.10, ratio 1.1)
+     ln14     tau=2.639: full 1.33  first-order 1.129  residual 1.34 (local background 0.90, ratio 1.5)
+     ln15     tau=2.708: full 1.17  first-order 1.006  residual 1.26 (local background 0.88, ratio 1.4)
+second-order test, zeros N=10000: mean 0.15<tau<0.5 {'full': 0.1500802419686205, 'first_order_sum': 0.00204809066033384, 'residual': 0.1239502905613955}  median 0.76<tau<3.6 {'full': 1.065657398374115, 'first_order_sum': 0.7239401346320696, 'residual': 0.15343059375979762}
+     ln3-ln2  tau=0.405: full 0.32  first-order 0.005  residual 0.25 (local background 0.11, ratio 2.2)
+     ln5-ln3  tau=0.511: full 0.29  first-order 0.013  residual 0.23 (local background 0.18, ratio 1.3)
+     ln7-ln5  tau=0.336: full 0.20  first-order 0.003  residual 0.16 (local background 0.10, ratio 1.6)
+     ln4-ln3  tau=0.288: full 0.14  first-order 0.001  residual 0.13 (local background 0.10, ratio 1.2)
+     ln5-ln2  tau=0.916: full 0.59  first-order 0.042  residual 0.35 (local background 0.21, ratio 1.7)
+     ln7-ln3  tau=0.847: full 0.40  first-order 0.041  residual 0.25 (local background 0.24, ratio 1.0)
+     ln7-ln2  tau=1.253: full 0.72  first-order 0.111  residual 0.36 (local background 0.21, ratio 1.7)
+     ln6      tau=1.792: full 1.41  first-order 0.434  residual 0.35 (local background 0.23, ratio 1.5)
+     ln10     tau=2.303: full 1.32  first-order 0.655  residual 0.16 (local background 0.12, ratio 1.3)
+     ln12     tau=2.485: full 0.92  first-order 0.495  residual 0.11 (local background 0.13, ratio 0.8)
+     ln14     tau=2.639: full 1.83  first-order 1.160  residual 0.13 (local background 0.09, ratio 1.5)
+     ln15     tau=2.708: full 1.51  first-order 1.007  residual 0.09 (local background 0.09, ratio 1.0)
+second-order test, zeros N=20000: mean 0.15<tau<0.5 {'full': 0.15104718926361105, 'first_order_sum': 0.0017639837947844713, 'residual': 0.12608759488733653}  median 0.76<tau<3.6 {'full': 1.0816793720927158, 'first_order_sum': 0.7198227779142402, 'residual': 0.16921699268597304}
+     ln3-ln2  tau=0.405: full 0.36  first-order 0.005  residual 0.29 (local background 0.11, ratio 2.6)
+     ln5-ln3  tau=0.511: full 0.27  first-order 0.005  residual 0.21 (local background 0.18, ratio 1.2)
+     ln7-ln5  tau=0.336: full 0.20  first-order 0.002  residual 0.17 (local background 0.12, ratio 1.5)
+     ln4-ln3  tau=0.288: full 0.13  first-order 0.001  residual 0.11 (local background 0.09, ratio 1.2)
+     ln5-ln2  tau=0.916: full 0.63  first-order 0.041  residual 0.38 (local background 0.19, ratio 2.0)
+     ln7-ln3  tau=0.847: full 0.36  first-order 0.025  residual 0.23 (local background 0.22, ratio 1.0)
+     ln7-ln2  tau=1.253: full 0.71  first-order 0.091  residual 0.36 (local background 0.24, ratio 1.5)
+     ln6      tau=1.792: full 1.51  first-order 0.435  residual 0.40 (local background 0.26, ratio 1.6)
+     ln10     tau=2.303: full 1.46  first-order 0.670  residual 0.24 (local background 0.17, ratio 1.5)
+     ln12     tau=2.485: full 0.97  first-order 0.432  residual 0.16 (local background 0.17, ratio 0.9)
+     ln14     tau=2.639: full 1.73  first-order 0.990  residual 0.17 (local background 0.12, ratio 1.4)
+     ln15     tau=2.708: full 1.33  first-order 0.789  residual 0.12 (local background 0.12, ratio 1.0)
+second-order test, zeros N=50000: mean 0.15<tau<0.5 {'full': 0.17312173029201625, 'first_order_sum': 0.0015048339015738738, 'residual': 0.14883867233904005}  median 0.76<tau<3.6 {'full': 1.0756298689768016, 'first_order_sum': 0.6022951323208661, 'residual': 0.21595328485472995}
+     ln3-ln2  tau=0.405: full 0.42  first-order 0.006  residual 0.34 (local background 0.15, ratio 2.3)
+     ln5-ln3  tau=0.511: full 0.35  first-order 0.005  residual 0.29 (local background 0.19, ratio 1.5)
+     ln7-ln5  tau=0.336: full 0.22  first-order 0.001  residual 0.20 (local background 0.12, ratio 1.6)
+     ln4-ln3  tau=0.288: full 0.14  first-order 0.001  residual 0.13 (local background 0.11, ratio 1.1)
+     ln5-ln2  tau=0.916: full 0.85  first-order 0.047  residual 0.53 (local background 0.22, ratio 2.4)
+     ln7-ln3  tau=0.847: full 0.38  first-order 0.018  residual 0.26 (local background 0.23, ratio 1.1)
+     ln7-ln2  tau=1.253: full 0.86  first-order 0.095  residual 0.42 (local background 0.26, ratio 1.6)
+     ln6      tau=1.792: full 2.03  first-order 0.505  residual 0.61 (local background 0.32, ratio 1.9)
+     ln10     tau=2.303: full 1.79  first-order 0.714  residual 0.36 (local background 0.24, ratio 1.5)
+     ln12     tau=2.485: full 1.12  first-order 0.387  residual 0.26 (local background 0.24, ratio 1.1)
+     ln14     tau=2.639: full 1.74  first-order 0.868  residual 0.24 (local background 0.20, ratio 1.2)
+     ln15     tau=2.708: full 1.76  first-order 0.876  residual 0.24 (local background 0.19, ratio 1.3)

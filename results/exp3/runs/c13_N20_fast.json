@@ -1,0 +1,233 @@
+{
+ "key": "c13_N20_fast",
+ "cutoff": "13",
+ "cutoff_float": 13.0,
+ "N": 20,
+ "matrix_size": 41,
+ "even_block_size": 21,
+ "odd_block_size": 20,
+ "method": "fast",
+ "prec_bits": 1024,
+ "prec_digits": 308,
+ "precision_attempts": [
+  [
+   1024,
+   "ok"
+  ]
+ ],
+ "L": "2.56494935746153673605348744157",
+ "prime_powers_used": [
+  2,
+  3,
+  4,
+  5,
+  7,
+  8,
+  9,
+  11,
+  13
+ ],
+ "quadrature": "none (closed forms; see NOTES.md)",
+ "series_terms": 146,
+ "series_tail_bound": "1.36e-325",
+ "lowest_eigenvalue": "1.56610785511170e-39",
+ "lowest_eigenvalue_radius": "1.30e-302",
+ "lowest_eigenvalue_log10": -38.8052,
+ "lowest_even_eigenvalues": [
+  "1.56610785511e-39"
+ ],
+ "lowest_odd_eigenvalues": [],
+ "all_eigenvalues_certified_positive": true,
+ "largest_eigenvalue": null,
+ "smallest_eigenvalue_simple_and_even_certified": true,
+ "zeros_certified": 20,
+ "zero_start_prec_bits": 768,
+ "zeros": [
+  {
+   "k": 1,
+   "approx": "14.134725141734693790457251983562470293468857453046588658",
+   "true": "14.134725141734693790457251983562470270784257115699243176",
+   "abs_error": "2.26846003373e-35",
+   "abs_error_radius": "1.25e-244",
+   "log10_abs_error": -34.6443,
+   "approx_radius": "1.25e-244"
+  },
+  {
+   "k": 2,
+   "approx": "21.02203963877155499262847959389701807810957322532585",
+   "true": "21.02203963877155499262847959389690277733434052490278",
+   "abs_error": "1.15300775233e-31",
+   "abs_error_radius": "3.64e-243",
+   "log10_abs_error": -30.9382,
+   "approx_radius": "3.64e-243"
+  },
+  {
+   "k": 3,
+   "approx": "25.010857580145688763213790992587222331842364793881",
+   "true": "25.010857580145688763213790992562821818659549672558",
+   "abs_error": "2.44005131828e-29",
+   "abs_error_radius": "2.03e-242",
+   "log10_abs_error": -28.6126,
+   "approx_radius": "2.03e-242"
+  },
+  {
+   "k": 4,
+   "approx": "30.424876125859513210311897625871097134960474027",
+   "true": "30.424876125859513210311897530584091320181560024",
+   "abs_error": "9.52870058148e-26",
+   "abs_error_radius": "1.16e-240",
+   "log10_abs_error": -25.021,
+   "approx_radius": "1.16e-240"
+  },
+  {
+   "k": 5,
+   "approx": "32.9350615877391896906623734111186348874448667",
+   "true": "32.9350615877391896906623689640749034888127156",
+   "abs_error": "4.44704373140e-24",
+   "abs_error_radius": "6.43e-240",
+   "log10_abs_error": -23.3519,
+   "approx_radius": "6.43e-240"
+  },
+  {
+   "k": 6,
+   "approx": "37.5861781588256712572228490900709399132646",
+   "true": "37.5861781588256712572177634807053328214056",
+   "abs_error": "5.08560936561e-21",
+   "abs_error_radius": "1.33e-238",
+   "log10_abs_error": -20.2937,
+   "approx_radius": "1.33e-238"
+  },
+  {
+   "k": 7,
+   "approx": "40.9187190121474951907142517597843922076",
+   "true": "40.9187190121474951873981269146332543957",
+   "abs_error": "3.31612484515e-18",
+   "abs_error_radius": "2.40e-237",
+   "log10_abs_error": -17.4794,
+   "approx_radius": "2.40e-237"
+  },
+  {
+   "k": 8,
+   "approx": "43.32707328091499974812883876773728231",
+   "true": "43.32707328091499951949612216540680578",
+   "abs_error": "2.28632716602e-16",
+   "abs_error_radius": "1.73e-236",
+   "log10_abs_error": -15.6409,
+   "approx_radius": "1.73e-236"
+  },
+  {
+   "k": 9,
+   "approx": "48.005150881180144520247602150322",
+   "true": "48.005150881167159727942472749428",
+   "abs_error": "1.29847923051e-11",
+   "abs_error_radius": "3.35e-234",
+   "log10_abs_error": -10.8866,
+   "approx_radius": "3.35e-234"
+  },
+  {
+   "k": 10,
+   "approx": "49.7738324811122738591267584463",
+   "true": "49.7738324776723021819167846786",
+   "abs_error": "3.43997167721e-9",
+   "abs_error_radius": "4.20e-233",
+   "log10_abs_error": -8.4634,
+   "approx_radius": "4.20e-233"
+  },
+  {
+   "k": 11,
+   "approx": "52.970342968377530688710052",
+   "true": "52.970321477714460644147297",
+   "abs_error": "2.14906630700e-5",
+   "abs_error_radius": "2.76e-231",
+   "log10_abs_error": -4.6678,
+   "approx_radius": "2.76e-231"
+  },
+  {
+   "k": 12,
+   "approx": "56.80271316463551944698432",
+   "true": "56.44624769706339480436776",
+   "abs_error": "0.356465467572",
+   "abs_error_radius": "4.65e-230",
+   "log10_abs_error": -0.448,
+   "approx_radius": "4.65e-230"
+  },
+  {
+   "k": 13,
+   "approx": "59.77377284307312254079441",
+   "true": "59.34704400260235307965365",
+   "abs_error": "0.426728840471",
+   "abs_error_radius": "1.46e-229",
+   "log10_abs_error": -0.3698,
+   "approx_radius": "1.46e-229"
+  },
+  {
+   "k": 14,
+   "approx": "65.79141337078731283751587",
+   "true": "60.83177852460980984425990",
+   "abs_error": "4.95963484618",
+   "abs_error_radius": "4.31e-229",
+   "log10_abs_error": 0.6954,
+   "approx_radius": "4.31e-229"
+  },
+  {
+   "k": 15,
+   "approx": "72.01244218272293542681127",
+   "true": "65.11254404808160666087505",
+   "abs_error": "6.89989813464",
+   "abs_error_radius": "7.45e-229",
+   "log10_abs_error": 0.8388,
+   "approx_radius": "7.45e-229"
+  },
+  {
+   "k": 16,
+   "approx": "83.65055787154278088389314",
+   "true": "67.07981052949417371447883",
+   "abs_error": "16.5707473420",
+   "abs_error_radius": "9.40e-229",
+   "log10_abs_error": 1.2193,
+   "approx_radius": "9.40e-229"
+  },
+  {
+   "k": 17,
+   "approx": "104.1851757170943291026677",
+   "true": "69.54640171117397925292686",
+   "abs_error": "34.6387740059",
+   "abs_error_radius": "1.22e-228",
+   "log10_abs_error": 1.5396,
+   "approx_radius": "1.22e-228"
+  },
+  {
+   "k": 18,
+   "approx": "141.4107697104121422256171",
+   "true": "72.06715767448190758252211",
+   "abs_error": "69.3436120359",
+   "abs_error_radius": "1.52e-228",
+   "log10_abs_error": 1.841,
+   "approx_radius": "1.52e-228"
+  },
+  {
+   "k": 19,
+   "approx": "233.7537466510663817358088",
+   "true": "75.70469069908393316832692",
+   "abs_error": "158.049055952",
+   "abs_error_radius": "1.77e-228",
+   "log10_abs_error": 2.1988,
+   "approx_radius": "1.77e-228"
+  },
+  {
+   "k": 20,
+   "approx": "746.1128481309255996172142",
+   "true": "77.14484006887480537268266",
+   "abs_error": "668.968008062",
+   "abs_error_radius": "2.07e-228",
+   "log10_abs_error": 2.8254,
+   "approx_radius": "2.07e-228"
+  }
+ ],
+ "seconds": 0.3,
+ "sigma_separation_level": "1.56611e-37",
+ "residual_bound": "1.26e-302",
+ "inverse_iterations": 52,
+ "rqi_steps": 1,
+ "note": "fast method: only the smallest eigenvalue is computed; all other eigenvalues of both parity blocks are proved to exceed sigma_separation_level"
+}

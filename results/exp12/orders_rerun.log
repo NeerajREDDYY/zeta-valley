@@ -1,0 +1,197 @@
+zeros_500: rms shift raw 0.387 (mean -0.000), slow part rms 0.000, fast part rms 0.387; rms of fast shift x density 0.248; eps = +-0.150, +-0.300
+  eps +0.000: built in 0.5 s
+  eps +0.150: built in 0.3 s
+  eps -0.150: built in 0.3 s
+  eps +0.300: built in 0.3 s
+  eps -0.300: built in 0.3 s
+  eps +1.000: built in 0.3 s
+  wave sums in 0.2 s
+  exact second-order level shifts (moments of W2) against the formula: {"levels_used": 400, "reference_level_error_max": 1.8942453380077495e-05, "m1_minus_delta_rms": 0.0001063679926427253, "rms_m2": 0.1579874890953189, "rms_m3": 0.08979900502088936, "rms_m4": 0.061446040090610825, "m2_vs_d_H": {"corr": 0.9894586981651917, "rms_diff": 0.01756882202584242, "mean_diff": -0.09344681812186312}, "m2_vs_d_F": {"corr": 0.9846300099379308, "rms_diff": 0.02226080847570263, "mean_diff": -0.01634065716102602}}
+  matrix model: {"a2_vs_m2_corr": 0.9897497992282022, "a3_vs_m3_corr": 0.7982842040395092, "a4_vs_m4_corr": 0.9313982491072318, "rms_a3": 0.07208507368739588, "rms_a4": 0.057484888503170975}
+  x    2.0-  10.0 blur 0.00: rms W1  11.636 W2  1.278 W3  1.337 W4  0.297 | W1 law plain 0.9998 uniform 0.9994 | W2 formula corr 0.946 share 0.897 (H: 0.887) mean +0.214 pred +0.201 | beyond first order rms 1.825: W2 measured 0.429, formula 0.363, matrix model 0.343
+  x    2.0-  10.0 blur 0.05: rms W1   4.875 W2  0.829 W3  0.702 W4  0.229 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.976 share 0.952 (H: 0.944) mean +0.212 pred +0.198 | beyond first order rms 1.025: W2 measured 0.526, formula 0.503, matrix model 0.332
+  x    2.0-  10.0 blur 0.20: rms W1   0.423 W2  0.315 W3  0.146 W4  0.093 | W1 law plain 0.9992 uniform 1.0000 | W2 formula corr 0.975 share 0.964 (H: 0.873) mean +0.188 pred +0.173 | beyond first order rms 0.354: W2 measured 0.814, formula 0.750, matrix model 0.849
+  x   10.0-  30.0 blur 0.00: rms W1  10.159 W2  2.238 W3  2.466 W4  1.033 | W1 law plain 0.9998 uniform 0.9994 | W2 formula corr 0.991 share 0.981 (H: 0.978) mean +0.022 pred +0.016 | beyond first order rms 3.186: W2 measured 0.387, formula 0.390, matrix model 0.780
+  x   10.0-  30.0 blur 0.05: rms W1   4.730 W2  1.416 W3  1.305 W4  0.739 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.996 share 0.991 (H: 0.988) mean +0.022 pred +0.016 | beyond first order rms 1.768: W2 measured 0.515, formula 0.515, matrix model 0.817
+  x   10.0-  30.0 blur 0.20: rms W1   0.104 W2  0.292 W3  0.263 W4  0.227 | W1 law plain 0.9981 uniform 0.9998 | W2 formula corr 0.996 share 0.990 (H: 0.903) mean +0.027 pred +0.022 | beyond first order rms 0.371: W2 measured 0.606, formula 0.606, matrix model 0.951
+  x    3.9-  19.3 blur 0.00: rms W1  11.457 W2  1.778 W3  1.953 W4  0.618 | W1 law plain 0.9998 uniform 0.9995 | W2 formula corr 0.977 share 0.955 (H: 0.950) mean +0.100 pred +0.092 | beyond first order rms 2.564: W2 measured 0.410, formula 0.395, matrix model 0.591
+  x    3.9-  19.3 blur 0.05: rms W1   4.858 W2  1.084 W3  0.990 W4  0.461 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.989 share 0.978 (H: 0.972) mean +0.101 pred +0.093 | beyond first order rms 1.347: W2 measured 0.520, formula 0.520, matrix model 0.583
+  x    3.9-  19.3 blur 0.20: rms W1   0.258 W2  0.301 W3  0.219 W4  0.159 | W1 law plain 0.9992 uniform 1.0000 | W2 formula corr 0.990 share 0.981 (H: 0.884) mean +0.107 pred +0.099 | beyond first order rms 0.353: W2 measured 0.684, formula 0.668, matrix model 0.899
+zeros_500: done in 7 s
+zeros_1000: rms shift raw 0.359 (mean -0.000), slow part rms 0.000, fast part rms 0.359; rms of fast shift x density 0.259; eps = +-0.150, +-0.300
+  eps +0.000: built in 1.4 s
+  eps +0.150: built in 1.2 s
+  eps -0.150: built in 1.2 s
+  eps +0.300: built in 1.1 s
+  eps -0.300: built in 1.2 s
+  eps +1.000: built in 1.1 s
+  wave sums in 0.4 s
+  exact second-order level shifts (moments of W2) against the formula: {"levels_used": 800, "reference_level_error_max": 1.680170703366457e-05, "m1_minus_delta_rms": 0.00010971454006915238, "rms_m2": 0.15077631764488075, "rms_m3": 0.09176570085867303, "rms_m4": 0.0627578087283626, "m2_vs_d_H": {"corr": 0.9928608201915629, "rms_diff": 0.01400844929875338, "mean_diff": -0.08762428434674761}, "m2_vs_d_F": {"corr": 0.9901363732478021, "rms_diff": 0.01692497889822167, "mean_diff": -0.010969583527356577}}
+  matrix model: no solution found at eps = 1.0
+  matrix model: {"a2_vs_m2_corr": 0.9929169283349933, "a3_vs_m3_corr": 0.7926867435416785, "a4_vs_m4_corr": 0.9190291695453399, "rms_a3": 0.07420647246264879, "rms_a4": 0.059026081022225535}
+  x    2.0-  10.0 blur 0.00: rms W1  15.112 W2  1.357 W3  1.469 W4  0.299 | W1 law plain 1.0000 uniform 0.9998 | W2 formula corr 0.946 share 0.898 (H: 0.895) mean +0.240 pred +0.230 | beyond first order rms 1.971: W2 measured 0.402, formula 0.374
+  x    2.0-  10.0 blur 0.05: rms W1   4.876 W2  0.837 W3  0.696 W4  0.229 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.976 share 0.951 (H: 0.944) mean +0.235 pred +0.226 | beyond first order rms 1.019: W2 measured 0.529, formula 0.523
+  x    2.0-  10.0 blur 0.20: rms W1   0.424 W2  0.329 W3  0.146 W4  0.093 | W1 law plain 0.9992 uniform 1.0000 | W2 formula corr 0.973 share 0.966 (H: 0.887) mean +0.212 pred +0.201 | beyond first order rms 0.367: W2 measured 0.827, formula 0.773
+  x   10.0-  30.0 blur 0.00: rms W1  14.118 W2  2.698 W3  2.854 W4  1.081 | W1 law plain 1.0000 uniform 0.9998 | W2 formula corr 0.990 share 0.979 (H: 0.977) mean +0.069 pred +0.069 | beyond first order rms 3.897: W2 measured 0.431, formula 0.417
+  x   10.0-  30.0 blur 0.05: rms W1   4.763 W2  1.420 W3  1.257 W4  0.733 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.995 share 0.989 (H: 0.987) mean +0.069 pred +0.068 | beyond first order rms 1.740: W2 measured 0.541, formula 0.533
+  x   10.0-  30.0 blur 0.20: rms W1   0.104 W2  0.296 W3  0.263 W4  0.228 | W1 law plain 0.9982 uniform 1.0000 | W2 formula corr 0.995 share 0.990 (H: 0.913) mean +0.075 pred +0.074 | beyond first order rms 0.370: W2 measured 0.610, formula 0.622
+  x    5.8-  28.8 blur 0.00: rms W1  14.342 W2  2.551 W3  2.670 W4  0.995 | W1 law plain 1.0000 uniform 0.9998 | W2 formula corr 0.988 share 0.976 (H: 0.974) mean +0.106 pred +0.103 | beyond first order rms 3.638: W2 measured 0.447, formula 0.431
+  x    5.8-  28.8 blur 0.05: rms W1   4.804 W2  1.361 W3  1.185 W4  0.680 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.994 share 0.987 (H: 0.984) mean +0.102 pred +0.100 | beyond first order rms 1.658: W2 measured 0.563, formula 0.556
+  x    5.8-  28.8 blur 0.20: rms W1   0.164 W2  0.305 W3  0.252 W4  0.216 | W1 law plain 0.9989 uniform 1.0000 | W2 formula corr 0.993 share 0.987 (H: 0.911) mean +0.101 pred +0.099 | beyond first order rms 0.370: W2 measured 0.637, formula 0.639
+zeros_1000: done in 28 s
+zeros_2000: rms shift raw 0.333 (mean -0.000), slow part rms 0.000, fast part rms 0.333; rms of fast shift x density 0.269; eps = +-0.150, +-0.300
+  eps +0.000: built in 5.0 s
+  eps +0.150: built in 130.7 s
+  eps -0.150: built in 5.0 s
+  eps +0.300: built in 4.8 s
+  eps -0.300: built in 4.8 s
+  eps +1.000: built in 4.8 s
+  wave sums in 1.6 s
+  exact second-order level shifts (moments of W2) against the formula: {"levels_used": 1600, "reference_level_error_max": 1.5046904081827961e-05, "m1_minus_delta_rms": 0.00011654715692510238, "rms_m2": 0.14375664028401697, "rms_m3": 0.09221763165241653, "rms_m4": 0.06432609412109869, "m2_vs_d_H": {"corr": 0.9952052674861713, "rms_diff": 0.011020760764220181, "mean_diff": -0.08164635033112809}, "m2_vs_d_F": {"corr": 0.9933408002809673, "rms_diff": 0.013093633474520415, "mean_diff": -0.006624924816609248}}
+  matrix model: {"a2_vs_m2_corr": 0.9947743825828307, "a3_vs_m3_corr": 0.7861446930184175, "a4_vs_m4_corr": 0.9119455419906297, "rms_a3": 0.07499904072988238, "rms_a4": 0.061046310280972044}
+  x    2.0-  10.0 blur 0.00: rms W1  19.052 W2  1.424 W3  1.557 W4  0.300 | W1 law plain 1.0000 uniform 0.9999 | W2 formula corr 0.943 share 0.892 (H: 0.889) mean +0.259 pred +0.257 | beyond first order rms 2.081: W2 measured 0.400, formula 0.387, matrix model 0.140
+  x    2.0-  10.0 blur 0.05: rms W1   4.876 W2  0.846 W3  0.694 W4  0.229 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.975 share 0.950 (H: 0.945) mean +0.255 pred +0.253 | beyond first order rms 1.018: W2 measured 0.531, formula 0.537, matrix model 0.003
+  x    2.0-  10.0 blur 0.20: rms W1   0.424 W2  0.341 W3  0.146 W4  0.093 | W1 law plain 0.9992 uniform 1.0000 | W2 formula corr 0.970 share 0.967 (H: 0.901) mean +0.232 pred +0.227 | beyond first order rms 0.378: W2 measured 0.837, formula 0.790, matrix model 0.829
+  x   10.0-  30.0 blur 0.00: rms W1  18.765 W2  2.978 W3  3.173 W4  1.097 | W1 law plain 1.0000 uniform 0.9998 | W2 formula corr 0.989 share 0.979 (H: 0.978) mean +0.101 pred +0.106 | beyond first order rms 4.323: W2 measured 0.425, formula 0.415, matrix model 0.478
+  x   10.0-  30.0 blur 0.05: rms W1   4.764 W2  1.425 W3  1.245 W4  0.732 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.995 share 0.989 (H: 0.987) mean +0.098 pred +0.103 | beyond first order rms 1.738: W2 measured 0.549, formula 0.538, matrix model 0.461
+  x   10.0-  30.0 blur 0.20: rms W1   0.104 W2  0.303 W3  0.263 W4  0.228 | W1 law plain 0.9983 uniform 1.0000 | W2 formula corr 0.995 share 0.991 (H: 0.928) mean +0.103 pred +0.109 | beyond first order rms 0.378: W2 measured 0.627, formula 0.633, matrix model 0.885
+  x   30.0-  60.0 blur 0.00: rms W1  17.143 W2  4.567 W3  4.707 W4  2.345 | W1 law plain 1.0000 uniform 0.9997 | W2 formula corr 0.997 share 0.994 (H: 0.993) mean +0.017 pred +0.011 | beyond first order rms 6.447: W2 measured 0.436, formula 0.433, matrix model 0.772
+  x   30.0-  60.0 blur 0.05: rms W1   4.331 W2  1.862 W3  1.679 W4  1.339 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.998 share 0.997 (H: 0.995) mean +0.026 pred +0.019 | beyond first order rms 2.337: W2 measured 0.524, formula 0.522, matrix model 0.853
+  x   30.0-  60.0 blur 0.20: rms W1   0.026 W2  0.235 W3  0.332 W4  0.311 | W1 law plain 0.9940 uniform 0.9994 | W2 formula corr 0.998 share 0.994 (H: 0.879) mean +0.031 pred +0.024 | beyond first order rms 0.536: W2 measured 0.358, formula 0.356, matrix model 0.956
+  x    8.6-  42.9 blur 0.00: rms W1  18.479 W2  3.510 W3  3.596 W4  1.465 | W1 law plain 1.0000 uniform 0.9998 | W2 formula corr 0.993 share 0.986 (H: 0.986) mean +0.100 pred +0.101 | beyond first order rms 4.945: W2 measured 0.453, formula 0.445, matrix model 0.588
+  x    8.6-  42.9 blur 0.05: rms W1   4.675 W2  1.550 W3  1.353 W4  0.934 | W1 law plain 0.9999 uniform 1.0000 | W2 formula corr 0.996 share 0.992 (H: 0.990) mean +0.097 pred +0.099 | beyond first order rms 1.824: W2 measured 0.556, formula 0.549, matrix model 0.585
+  x    8.6-  42.9 blur 0.20: rms W1   0.096 W2  0.287 W3  0.285 W4  0.267 | W1 law plain 0.9985 uniform 1.0000 | W2 formula corr 0.995 share 0.991 (H: 0.919) mean +0.094 pred +0.096 | beyond first order rms 0.402: W2 measured 0.571, formula 0.568, matrix model 0.915
+zeros_2000: done in 407 s
+transplant_500: constant offset of the level count +0.1499 put into the reference (bottom of the reference valley 11.5342)
+transplant_500: rms shift raw 0.504 (mean +0.237), slow part rms 0.073, fast part rms 0.505; rms of fast shift x density 0.314; eps = +-0.150, +-0.300
+  eps +0.000: built in 0.4 s
+  eps +0.150: built in 0.3 s
+  eps -0.150: built in 0.3 s
+  eps +0.300: built in 0.3 s
+  eps -0.300: built in 0.3 s
+  eps +1.000: built in 0.3 s
+  reference valley: blurred built reference minus (smooth + first-order slow part): rms 0.0539
+  wave sums in 0.2 s
+  exact second-order level shifts (moments of W2) against the formula: {"levels_used": 400, "reference_level_error_max": 1.8904625562754518e-05, "m1_minus_delta_rms": 0.0001796660453868202, "rms_m2": 0.24103818426066717, "rms_m3": 0.14818718753022206, "rms_m4": 0.10240597127644224, "m2_vs_d_H": {"corr": 0.9483329884668139, "rms_diff": 0.06549983446583675, "mean_diff": -0.14015904362408943}, "m2_vs_d_F": {"corr": 0.9542931785153402, "rms_diff": 0.060430920588789995, "mean_diff": 0.003205230900132775}}
+  matrix model: {"a2_vs_m2_corr": 0.9447605917535244, "a3_vs_m3_corr": 0.503142400750392, "a4_vs_m4_corr": 0.6639490543432681, "rms_a3": 0.1309658494675659, "rms_a4": 0.10285758851659355}
+  x    2.0-  10.0 blur 0.00: rms W1  13.260 W2  2.555 W3  2.056 W4  0.711 | W1 law plain 0.9989 uniform 0.9992 | W2 formula corr 0.913 share 0.835 (H: 0.827) mean +0.272 pred +0.327 | beyond first order rms 3.895: W2 measured 0.359, formula 0.360, matrix model 0.099
+  x    2.0-  10.0 blur 0.05: rms W1   5.865 W2  1.842 W3  1.327 W4  0.580 | W1 law plain 0.9957 uniform 1.0000 | W2 formula corr 0.912 share 0.834 (H: 0.823) mean +0.254 pred +0.305 | beyond first order rms 2.928: W2 measured 0.330, formula 0.345, matrix model -0.090
+  x    2.0-  10.0 blur 0.20: rms W1   2.188 W2  0.768 W3  0.671 W4  0.337 | W1 law plain 0.9867 uniform 1.0000 | W2 formula corr 0.906 share 0.833 (H: 0.760) mean +0.230 pred +0.259 | beyond first order rms 1.771: W2 measured 0.331, formula 0.331, matrix model -0.202
+  x   10.0-  30.0 blur 0.00: rms W1  11.258 W2  3.566 W3  3.318 W4  1.590 | W1 law plain 0.9992 uniform 0.9992 | W2 formula corr 0.978 share 0.956 (H: 0.952) mean +0.034 pred -0.003 | beyond first order rms 5.536: W2 measured 0.456, formula 0.431, matrix model 0.743
+  x   10.0-  30.0 blur 0.05: rms W1   6.265 W2  2.287 W3  1.992 W4  1.220 | W1 law plain 0.9984 uniform 1.0000 | W2 formula corr 0.979 share 0.958 (H: 0.954) mean +0.038 pred +0.003 | beyond first order rms 3.307: W2 measured 0.499, formula 0.466, matrix model 0.720
+  x   10.0-  30.0 blur 0.20: rms W1   1.388 W2  0.900 W3  0.635 W4  0.605 | W1 law plain 0.9950 uniform 1.0000 | W2 formula corr 0.976 share 0.949 (H: 0.923) mean +0.045 pred +0.016 | beyond first order rms 1.214: W2 measured 0.638, formula 0.603, matrix model 0.777
+  x    3.9-  19.3 blur 0.00: rms W1  12.352 W2  3.213 W3  2.787 W4  1.085 | W1 law plain 0.9989 uniform 0.9992 | W2 formula corr 0.958 share 0.917 (H: 0.912) mean +0.114 pred +0.101 | beyond first order rms 4.765: W2 measured 0.472, formula 0.474, matrix model 0.511
+  x    3.9-  19.3 blur 0.05: rms W1   6.135 W2  2.170 W3  1.729 W4  0.840 | W1 law plain 0.9969 uniform 1.0000 | W2 formula corr 0.955 share 0.910 (H: 0.905) mean +0.108 pred +0.094 | beyond first order rms 3.126: W2 measured 0.482, formula 0.497, matrix model 0.368
+  x    3.9-  19.3 blur 0.20: rms W1   1.944 W2  0.875 W3  0.639 W4  0.422 | W1 law plain 0.9923 uniform 1.0000 | W2 formula corr 0.955 share 0.901 (H: 0.855) mean +0.104 pred +0.088 | beyond first order rms 1.345: W2 measured 0.426, formula 0.460, matrix model 0.072
+transplant_500: done in 6 s
+transplant_2000: constant offset of the level count +0.1508 put into the reference (bottom of the reference valley 11.5435)
+transplant_2000: rms shift raw 0.400 (mean +0.188), slow part rms 0.048, fast part rms 0.399; rms of fast shift x density 0.314; eps = +-0.150, +-0.300
+  eps +0.000: built in 4.8 s
+  eps +0.150: built in 4.7 s
+  eps -0.150: built in 4.8 s
+  eps +0.300: built in 4.7 s
+  eps -0.300: built in 4.9 s
+  eps +1.000: built in 5.0 s
+  reference valley: blurred built reference minus (smooth + first-order slow part): rms 0.0362
+  wave sums in 1.6 s
+  exact second-order level shifts (moments of W2) against the formula: {"levels_used": 1600, "reference_level_error_max": 1.5039633581181988e-05, "m1_minus_delta_rms": 0.0003954360589747006, "rms_m2": 0.19502811922271074, "rms_m3": 0.14814055345432586, "rms_m4": 0.1475859574748024, "m2_vs_d_H": {"corr": 0.9789192952699212, "rms_diff": 0.03435013624094697, "mean_diff": -0.11269164655304363}, "m2_vs_d_F": {"corr": 0.9777908294422962, "rms_diff": 0.03590671011161378, "mean_diff": 0.006399632463252094}}
+  matrix model: {"a2_vs_m2_corr": 0.9745433966927974, "a3_vs_m3_corr": 0.6549814803196046, "a4_vs_m4_corr": 0.8857048450698806, "rms_a3": 0.13251330861534852, "rms_a4": 0.1440458079259282}
+  x    2.0-  10.0 blur 0.00: rms W1  20.927 W2  2.735 W3  2.290 W4  0.725 | W1 law plain 0.9996 uniform 0.9998 | W2 formula corr 0.912 share 0.833 (H: 0.830) mean +0.318 pred +0.400 | beyond first order rms 4.132: W2 measured 0.352, formula 0.368, matrix model -0.050
+  x    2.0-  10.0 blur 0.05: rms W1   5.866 W2  1.849 W3  1.322 W4  0.579 | W1 law plain 0.9957 uniform 1.0000 | W2 formula corr 0.913 share 0.836 (H: 0.827) mean +0.300 pred +0.378 | beyond first order rms 2.921: W2 measured 0.330, formula 0.353, matrix model -0.332
+  x    2.0-  10.0 blur 0.20: rms W1   2.188 W2  0.779 W3  0.669 W4  0.337 | W1 law plain 0.9867 uniform 1.0000 | W2 formula corr 0.904 share 0.833 (H: 0.776) mean +0.276 pred +0.331 | beyond first order rms 1.771: W2 measured 0.332, formula 0.340, matrix model -0.420
+  x   10.0-  30.0 blur 0.00: rms W1  19.773 W2  4.544 W3  4.186 W4  1.758 | W1 law plain 0.9998 uniform 0.9997 | W2 formula corr 0.983 share 0.966 (H: 0.966) mean +0.115 pred +0.112 | beyond first order rms 6.623: W2 measured 0.453, formula 0.442, matrix model 0.435
+  x   10.0-  30.0 blur 0.05: rms W1   6.298 W2  2.286 W3  1.947 W4  1.210 | W1 law plain 0.9985 uniform 1.0000 | W2 formula corr 0.979 share 0.958 (H: 0.956) mean +0.119 pred +0.117 | beyond first order rms 3.268: W2 measured 0.509, formula 0.480, matrix model 0.295
+  x   10.0-  30.0 blur 0.20: rms W1   1.388 W2  0.899 W3  0.635 W4  0.604 | W1 law plain 0.9950 uniform 1.0000 | W2 formula corr 0.975 share 0.950 (H: 0.933) mean +0.126 pred +0.131 | beyond first order rms 1.211: W2 measured 0.638, formula 0.605, matrix model 0.502
+  x   30.0-  60.0 blur 0.00: rms W1  18.222 W2  6.161 W3  5.832 W4  4.114 | W1 law plain 0.9999 uniform 0.9997 | W2 formula corr 0.995 share 0.991 (H: 0.990) mean +0.005 pred -0.011 | beyond first order rms 8.485: W2 measured 0.483, formula 0.485, matrix model 0.731
+  x   30.0-  60.0 blur 0.05: rms W1   6.206 W2  2.668 W3  2.749 W4  3.013 | W1 law plain 0.9997 uniform 1.0000 | W2 formula corr 0.996 share 0.991 (H: 0.989) mean +0.015 pred -0.000 | beyond first order rms 3.400: W2 measured 0.529, formula 0.522, matrix model 0.757
+  x   30.0-  60.0 blur 0.20: rms W1   0.363 W2  0.642 W3  0.893 W4  1.293 | W1 law plain 0.9990 uniform 0.9999 | W2 formula corr 0.993 share 0.985 (H: 0.956) mean +0.024 pred +0.009 | beyond first order rms 0.930: W2 measured 0.491, formula 0.466, matrix model 0.910
+  x    8.6-  43.0 blur 0.00: rms W1  19.563 W2  5.132 W3  4.961 W4  3.431 | W1 law plain 0.9998 uniform 0.9997 | W2 formula corr 0.989 share 0.978 (H: 0.978) mean +0.075 pred +0.085 | beyond first order rms 7.385: W2 measured 0.467, formula 0.464, matrix model 0.557
+  x    8.6-  43.0 blur 0.05: rms W1   6.285 W2  2.496 W3  2.543 W4  2.709 | W1 law plain 0.9988 uniform 1.0000 | W2 formula corr 0.987 share 0.973 (H: 0.972) mean +0.077 pred +0.086 | beyond first order rms 3.447: W2 measured 0.501, formula 0.482, matrix model 0.480
+  x    8.6-  43.0 blur 0.20: rms W1   1.160 W2  0.832 W3  0.888 W4  1.244 | W1 law plain 0.9941 uniform 1.0000 | W2 formula corr 0.979 share 0.957 (H: 0.942) mean +0.081 pred +0.090 | beyond first order rms 1.068: W2 measured 0.603, formula 0.573, matrix model 0.581
+transplant_2000: done in 156 s
+guefast_500: rms shift raw 0.892 (mean -0.304), slow part rms 0.000, fast part rms 0.480; rms of fast shift x density 0.307; eps = +-0.150, +-0.300
+  eps +0.000: built in 0.3 s
+  eps +0.150: built in 0.3 s
+  eps -0.150: built in 0.3 s
+  eps +0.300: built in 0.3 s
+  eps -0.300: built in 0.3 s
+  eps +1.000: built in 0.3 s
+  wave sums in 0.2 s
+  exact second-order level shifts (moments of W2) against the formula: {"levels_used": 400, "reference_level_error_max": 1.8936753917841997e-05, "m1_minus_delta_rms": 0.00018593055257435574, "rms_m2": 0.24534219746754163, "rms_m3": 0.13588688401156446, "rms_m4": 0.11059582723656909, "m2_vs_d_H": {"corr": 0.9573849878526622, "rms_diff": 0.05850604694347522, "mean_diff": -0.12016981852327029}, "m2_vs_d_F": {"corr": 0.9645957754925557, "rms_diff": 0.05416330448001552, "mean_diff": -0.0022302574736535307}}
+  matrix model: {"a2_vs_m2_corr": 0.9533662521561157, "a3_vs_m3_corr": 0.4834940199316192, "a4_vs_m4_corr": 0.7025638016787213, "rms_a3": 0.11049105246001176, "rms_a4": 0.10847821659365267}
+  x    2.0-  10.0 blur 0.00: rms W1  13.858 W2  2.277 W3  2.486 W4  1.080 | W1 law plain 0.9997 uniform 0.9997 | W2 formula corr 0.926 share 0.856 (H: 0.854) mean +0.286 pred +0.249 | beyond first order rms 3.158: W2 measured 0.391, formula 0.297, matrix model 0.121
+  x    2.0-  10.0 blur 0.05: rms W1   6.086 W2  1.707 W3  1.712 W4  0.938 | W1 law plain 0.9988 uniform 1.0000 | W2 formula corr 0.942 share 0.880 (H: 0.884) mean +0.283 pred +0.246 | beyond first order rms 2.056: W2 measured 0.406, formula 0.319, matrix model -0.025
+  x    2.0-  10.0 blur 0.20: rms W1   1.428 W2  0.903 W3  0.550 W4  0.465 | W1 law plain 0.9926 uniform 1.0000 | W2 formula corr 0.973 share 0.914 (H: 0.896) mean +0.269 pred +0.237 | beyond first order rms 1.007: W2 measured 0.749, formula 0.662, matrix model 0.366
+  x   10.0-  30.0 blur 0.00: rms W1  11.237 W2  3.995 W3  3.145 W4  1.979 | W1 law plain 0.9995 uniform 0.9994 | W2 formula corr 0.985 share 0.970 (H: 0.967) mean +0.024 pred +0.032 | beyond first order rms 5.219: W2 measured 0.582, formula 0.550, matrix model 0.736
+  x   10.0-  30.0 blur 0.05: rms W1   5.584 W2  2.364 W3  1.630 W4  1.363 | W1 law plain 0.9986 uniform 1.0000 | W2 formula corr 0.984 share 0.967 (H: 0.965) mean +0.024 pred +0.031 | beyond first order rms 3.008: W2 measured 0.681, formula 0.645, matrix model 0.723
+  x   10.0-  30.0 blur 0.20: rms W1   1.119 W2  0.831 W3  0.573 W4  0.570 | W1 law plain 0.9929 uniform 1.0000 | W2 formula corr 0.968 share 0.937 (H: 0.916) mean +0.023 pred +0.028 | beyond first order rms 0.994: W2 measured 0.730, formula 0.671, matrix model 0.850
+  x    3.9-  19.3 blur 0.00: rms W1  12.482 W2  3.294 W3  2.978 W4  1.491 | W1 law plain 0.9995 uniform 0.9995 | W2 formula corr 0.965 share 0.930 (H: 0.928) mean +0.184 pred +0.170 | beyond first order rms 4.608: W2 measured 0.532, formula 0.481, matrix model 0.515
+  x    3.9-  19.3 blur 0.05: rms W1   5.995 W2  2.210 W3  1.778 W4  1.247 | W1 law plain 0.9985 uniform 1.0000 | W2 formula corr 0.965 share 0.929 (H: 0.929) mean +0.176 pred +0.162 | beyond first order rms 2.837: W2 measured 0.635, formula 0.566, matrix model 0.437
+  x    3.9-  19.3 blur 0.20: rms W1   1.411 W2  0.940 W3  0.684 W4  0.644 | W1 law plain 0.9930 uniform 1.0000 | W2 formula corr 0.959 share 0.917 (H: 0.893) mean +0.152 pred +0.137 | beyond first order rms 1.075: W2 measured 0.755, formula 0.664, matrix model 0.582
+guefast_500: done in 6 s
+guefast_1000: rms shift raw 0.862 (mean +0.840), slow part rms 0.000, fast part rms 0.419; rms of fast shift x density 0.294; eps = +-0.150, +-0.300
+  eps +0.000: built in 1.0 s
+  eps +0.150: built in 1.1 s
+  eps -0.150: built in 1.1 s
+  eps +0.300: built in 1.0 s
+  eps -0.300: built in 1.0 s
+  eps +1.000: built in 1.1 s
+  wave sums in 0.4 s
+  exact second-order level shifts (moments of W2) against the formula: {"levels_used": 800, "reference_level_error_max": 1.680119862612628e-05, "m1_minus_delta_rms": 0.00028119484470164724, "rms_m2": 0.20930294578887862, "rms_m3": 0.15356830289505818, "rms_m4": 0.13184216329670814, "m2_vs_d_H": {"corr": 0.9612824742225524, "rms_diff": 0.0496794682162814, "mean_diff": -0.11860415245696984}, "m2_vs_d_F": {"corr": 0.9629030193087457, "rms_diff": 0.0488551095540122, "mean_diff": -0.0026603925715817643}}
+  matrix model: {"a2_vs_m2_corr": 0.9616954596313351, "a3_vs_m3_corr": 0.7373814114840778, "a4_vs_m4_corr": 0.8642027981053517, "rms_a3": 0.13121790785878193, "rms_a4": 0.1272336846191249}
+  x    2.0-  10.0 blur 0.00: rms W1  16.294 W2  1.869 W3  2.612 W4  1.495 | W1 law plain 0.9999 uniform 0.9995 | W2 formula corr 0.949 share 0.900 (H: 0.899) mean +0.097 pred +0.140 | beyond first order rms 2.885: W2 measured 0.252, formula 0.238, matrix model 0.145
+  x    2.0-  10.0 blur 0.05: rms W1   5.540 W2  1.369 W3  1.691 W4  1.344 | W1 law plain 0.9992 uniform 1.0000 | W2 formula corr 0.977 share 0.949 (H: 0.948) mean +0.101 pred +0.144 | beyond first order rms 1.653: W2 measured 0.296, formula 0.376, matrix model -0.002
+  x    2.0-  10.0 blur 0.20: rms W1   1.059 W2  0.802 W3  0.843 W4  0.897 | W1 law plain 0.9945 uniform 1.0000 | W2 formula corr 0.983 share 0.951 (H: 0.931) mean +0.115 pred +0.157 | beyond first order rms 0.677: W2 measured 0.553, formula 0.724, matrix model 0.542
+  x   10.0-  30.0 blur 0.00: rms W1  14.930 W2  3.645 W3  4.013 W4  2.134 | W1 law plain 0.9999 uniform 0.9997 | W2 formula corr 0.986 share 0.971 (H: 0.970) mean +0.083 pred +0.105 | beyond first order rms 5.140: W2 measured 0.349, formula 0.355, matrix model 0.549
+  x   10.0-  30.0 blur 0.05: rms W1   5.420 W2  2.024 W3  2.040 W4  1.586 | W1 law plain 0.9991 uniform 1.0000 | W2 formula corr 0.987 share 0.973 (H: 0.972) mean +0.080 pred +0.102 | beyond first order rms 2.410: W2 measured 0.385, formula 0.405, matrix model 0.491
+  x   10.0-  30.0 blur 0.20: rms W1   0.838 W2  0.676 W3  0.557 W4  0.621 | W1 law plain 0.9898 uniform 1.0000 | W2 formula corr 0.976 share 0.948 (H: 0.933) mean +0.076 pred +0.098 | beyond first order rms 0.809: W2 measured 0.630, formula 0.633, matrix model 0.767
+  x    5.8-  28.8 blur 0.00: rms W1  15.200 W2  3.375 W3  3.786 W4  1.986 | W1 law plain 0.9999 uniform 0.9997 | W2 formula corr 0.984 share 0.968 (H: 0.966) mean +0.085 pred +0.115 | beyond first order rms 4.828: W2 measured 0.344, formula 0.348, matrix model 0.524
+  x    5.8-  28.8 blur 0.05: rms W1   5.370 W2  1.877 W3  1.926 W4  1.480 | W1 law plain 0.9991 uniform 1.0000 | W2 formula corr 0.986 share 0.971 (H: 0.970) mean +0.085 pred +0.115 | beyond first order rms 2.266: W2 measured 0.371, formula 0.392, matrix model 0.459
+  x    5.8-  28.8 blur 0.20: rms W1   0.840 W2  0.641 W3  0.525 W4  0.583 | W1 law plain 0.9905 uniform 1.0000 | W2 formula corr 0.974 share 0.945 (H: 0.932) mean +0.082 pred +0.111 | beyond first order rms 0.771: W2 measured 0.635, formula 0.640, matrix model 0.767
+guefast_1000: done in 26 s
+guefast_2000: rms shift raw 0.930 (mean +0.740), slow part rms 0.000, fast part rms 0.395; rms of fast shift x density 0.316; eps = +-0.150, +-0.300
+  eps +0.000: built in 4.6 s
+  eps +0.150: built in 4.7 s
+  eps -0.150: built in 4.8 s
+  eps +0.300: built in 4.9 s
+  eps -0.300: built in 5.0 s
+  eps +1.000: built in 4.7 s
+  wave sums in 1.6 s
+  exact second-order level shifts (moments of W2) against the formula: {"levels_used": 1600, "reference_level_error_max": 1.504895044490695e-05, "m1_minus_delta_rms": 0.00022378357114911132, "rms_m2": 0.20890384142739188, "rms_m3": 0.14495122709721356, "rms_m4": 0.1112064219617451, "m2_vs_d_H": {"corr": 0.982157189312616, "rms_diff": 0.03342495728832058, "mean_diff": -0.10713431863136583}, "m2_vs_d_F": {"corr": 0.979373801384457, "rms_diff": 0.035849489600063136, "mean_diff": 0.0029636189275410642}}
+  matrix model: {"a2_vs_m2_corr": 0.9804001826049878, "a3_vs_m3_corr": 0.6974211460680031, "a4_vs_m4_corr": 0.8308114881930869, "rms_a3": 0.12653373796272374, "rms_a4": 0.11215102493106022}
+  x    2.0-  10.0 blur 0.00: rms W1  22.467 W2  2.611 W3  3.524 W4  1.534 | W1 law plain 0.9999 uniform 0.9999 | W2 formula corr 0.936 share 0.882 (H: 0.881) mean +0.568 pred +0.507 | beyond first order rms 3.689: W2 measured 0.152, formula 0.193, matrix model -0.132
+  x    2.0-  10.0 blur 0.05: rms W1   6.433 W2  1.636 W3  2.023 W4  1.164 | W1 law plain 0.9993 uniform 1.0000 | W2 formula corr 0.946 share 0.906 (H: 0.895) mean +0.558 pred +0.497 | beyond first order rms 2.045: W2 measured 0.194, formula 0.264, matrix model -0.266
+  x    2.0-  10.0 blur 0.20: rms W1   1.098 W2  0.840 W3  0.538 W4  0.449 | W1 law plain 0.9909 uniform 1.0000 | W2 formula corr 0.925 share 0.905 (H: 0.860) mean +0.526 pred +0.474 | beyond first order rms 0.988: W2 measured 0.700, formula 0.761, matrix model 0.579
+  x   10.0-  30.0 blur 0.00: rms W1  19.563 W2  4.429 W3  4.521 W4  2.256 | W1 law plain 0.9999 uniform 0.9997 | W2 formula corr 0.989 share 0.978 (H: 0.978) mean +0.002 pred +0.055 | beyond first order rms 6.674: W2 measured 0.406, formula 0.391, matrix model 0.363
+  x   10.0-  30.0 blur 0.05: rms W1   5.593 W2  2.260 W3  2.018 W4  1.685 | W1 law plain 0.9989 uniform 1.0000 | W2 formula corr 0.990 share 0.979 (H: 0.980) mean -0.003 pred +0.050 | beyond first order rms 2.980: W2 measured 0.472, formula 0.468, matrix model 0.308
+  x   10.0-  30.0 blur 0.20: rms W1   0.942 W2  0.690 W3  0.608 W4  0.696 | W1 law plain 0.9928 uniform 1.0000 | W2 formula corr 0.973 share 0.938 (H: 0.938) mean +0.006 pred +0.056 | beyond first order rms 0.909: W2 measured 0.596, formula 0.594, matrix model 0.750
+  x   30.0-  60.0 blur 0.00: rms W1  19.120 W2  6.245 W3  6.358 W4  3.368 | W1 law plain 0.9999 uniform 0.9997 | W2 formula corr 0.995 share 0.990 (H: 0.990) mean +0.057 pred +0.051 | beyond first order rms 9.972: W2 measured 0.394, formula 0.388, matrix model 0.708
+  x   30.0-  60.0 blur 0.05: rms W1   5.435 W2  2.535 W3  2.243 W4  1.836 | W1 law plain 0.9994 uniform 1.0000 | W2 formula corr 0.994 share 0.987 (H: 0.987) mean +0.064 pred +0.058 | beyond first order rms 3.970: W2 measured 0.450, formula 0.439, matrix model 0.762
+  x   30.0-  60.0 blur 0.20: rms W1   0.535 W2  0.757 W3  0.562 W4  0.572 | W1 law plain 0.9884 uniform 1.0000 | W2 formula corr 0.978 share 0.954 (H: 0.943) mean +0.065 pred +0.059 | beyond first order rms 1.217: W2 measured 0.497, formula 0.486, matrix model 0.894
+  x    8.6-  42.9 blur 0.00: rms W1  19.478 W2  5.116 W3  5.015 W4  2.615 | W1 law plain 0.9999 uniform 0.9997 | W2 formula corr 0.992 share 0.983 (H: 0.983) mean +0.048 pred +0.083 | beyond first order rms 7.641: W2 measured 0.440, formula 0.428, matrix model 0.497
+  x    8.6-  42.9 blur 0.05: rms W1   5.524 W2  2.291 W3  2.129 W4  1.776 | W1 law plain 0.9990 uniform 1.0000 | W2 formula corr 0.991 share 0.981 (H: 0.982) mean +0.048 pred +0.083 | beyond first order rms 3.153: W2 measured 0.467, formula 0.454, matrix model 0.427
+  x    8.6-  42.9 blur 0.20: rms W1   0.847 W2  0.699 W3  0.620 W4  0.665 | W1 law plain 0.9915 uniform 1.0000 | W2 formula corr 0.978 share 0.950 (H: 0.945) mean +0.058 pred +0.092 | beyond first order rms 0.945: W2 measured 0.506, formula 0.521, matrix model 0.776
+guefast_2000: done in 152 s
+transplant_5000: constant offset of the level count +0.1508 put into the reference (bottom of the reference valley 11.5431)
+transplant_5000: rms shift raw 0.348 (mean +0.164), slow part rms 0.037, fast part rms 0.347; rms of fast shift x density 0.314; eps = +-0.150, +-0.300
+  eps +0.000: built in 17.6 s
+  eps +0.150: built in 17.7 s
+  eps -0.150: built in 17.7 s
+  eps +0.300: built in 17.7 s
+  eps -0.300: built in 17.9 s
+  eps +1.000: built in 17.7 s
+  reference valley: blurred built reference minus (smooth + first-order slow part): rms 0.0280
+  wave sums in 7.7 s
+  x    2.0-  10.0 blur 0.00: rms W1  27.693 W2  2.808 W3  2.401 W4  0.731 | W1 law plain 0.9998 uniform 0.9997 | W2 formula corr 0.892 share 0.796 (H: 0.803) mean +0.341 pred +0.439 | beyond first order rms 4.254: W2 measured 0.352, formula 0.347
+  x    2.0-  10.0 blur 0.05: rms W1   5.866 W2  1.852 W3  1.321 W4  0.579 | W1 law plain 0.9957 uniform 1.0000 | W2 formula corr 0.913 share 0.836 (H: 0.829) mean +0.323 pred +0.417 | beyond first order rms 2.923: W2 measured 0.331, formula 0.354
+  x    2.0-  10.0 blur 0.20: rms W1   2.188 W2  0.789 W3  0.669 W4  0.337 | W1 law plain 0.9867 uniform 1.0000 | W2 formula corr 0.905 share 0.834 (H: 0.789) mean +0.299 pred +0.370 | beyond first order rms 1.776: W2 measured 0.336, formula 0.343
+  x   10.0-  30.0 blur 0.00: rms W1  27.872 W2  4.833 W3  4.629 W4  1.765 | W1 law plain 0.9999 uniform 0.9997 | W2 formula corr 0.980 share 0.961 (H: 0.963) mean +0.145 pred +0.156 | beyond first order rms 7.165: W2 measured 0.437, formula 0.423
+  x   10.0-  30.0 blur 0.05: rms W1   6.298 W2  2.283 W3  1.941 W4  1.208 | W1 law plain 0.9985 uniform 1.0000 | W2 formula corr 0.979 share 0.958 (H: 0.956) mean +0.149 pred +0.162 | beyond first order rms 3.263: W2 measured 0.509, formula 0.480
+  x   10.0-  30.0 blur 0.20: rms W1   1.388 W2  0.902 W3  0.635 W4  0.604 | W1 law plain 0.9950 uniform 1.0000 | W2 formula corr 0.975 share 0.949 (H: 0.937) mean +0.157 pred +0.175 | beyond first order rms 1.215: W2 measured 0.640, formula 0.605
+  x   30.0-  60.0 blur 0.00: rms W1  27.185 W2  7.284 W3  6.867 W4  4.172 | W1 law plain 1.0000 uniform 0.9997 | W2 formula corr 0.995 share 0.990 (H: 0.990) mean +0.055 pred +0.059 | beyond first order rms 10.200: W2 measured 0.475, formula 0.474
+  x   30.0-  60.0 blur 0.05: rms W1   6.206 W2  2.666 W3  2.729 W4  3.010 | W1 law plain 0.9997 uniform 1.0000 | W2 formula corr 0.996 share 0.991 (H: 0.990) mean +0.065 pred +0.068 | beyond first order rms 3.382: W2 measured 0.533, formula 0.527
+  x   30.0-  60.0 blur 0.20: rms W1   0.363 W2  0.643 W3  0.893 W4  1.293 | W1 law plain 0.9990 uniform 0.9999 | W2 formula corr 0.993 share 0.986 (H: 0.966) mean +0.074 pred +0.078 | beyond first order rms 0.929: W2 measured 0.492, formula 0.470
+  x   14.5-  72.3 blur 0.00: rms W1  27.122 W2  7.001 W3  6.701 W4  4.061 | W1 law plain 0.9999 uniform 0.9997 | W2 formula corr 0.994 share 0.988 (H: 0.989) mean +0.085 pred +0.092 | beyond first order rms 9.870: W2 measured 0.448, formula 0.444
+  x   14.5-  72.3 blur 0.05: rms W1   6.146 W2  2.581 W3  2.626 W4  2.777 | W1 law plain 0.9994 uniform 1.0000 | W2 formula corr 0.994 share 0.987 (H: 0.986) mean +0.082 pred +0.088 | beyond first order rms 3.437: W2 measured 0.486, formula 0.475
+  x   14.5-  72.3 blur 0.20: rms W1   0.686 W2  0.693 W3  0.823 W4  1.114 | W1 law plain 0.9956 uniform 1.0000 | W2 formula corr 0.988 share 0.976 (H: 0.958) mean +0.081 pred +0.088 | beyond first order rms 1.113: W2 measured 0.488, formula 0.462
+transplant_5000: done in 148 s

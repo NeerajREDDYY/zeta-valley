@@ -1,0 +1,4 @@
+fam11_1_tm1_10         N= 240  c* in (75.453125, 75.4609375]  first block even  evals 68    126 s
+fam11_1_tinf           N= 240  c* in (125.375, 125.390625]  first block even  evals 77    154 s
+fam11_1_tm3_10         N= 240  c* in (7.064453125, 7.0654296875]  first block even  evals 28    49 s
+total 175 s

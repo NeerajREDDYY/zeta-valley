@@ -1,0 +1,22 @@
+{
+ "first_index": 1,
+ "t_start": 0.0,
+ "t_end": 10000.0,
+ "expected_total": 12703,
+ "found_total": 12703,
+ "blocks": 157,
+ "blocks_refined": 7,
+ "mismatched_blocks": [],
+ "max_edge_fraction": 3.637978807091713e-12,
+ "evaluations": 193602,
+ "name": "chi5c_b",
+ "q": 5,
+ "l": 3,
+ "order": 4,
+ "parity": 1,
+ "arg_root_number": -0.5535743588970453,
+ "seconds": 732.257303237915,
+ "mean_offset": 5.2158166259984856e-06,
+ "max_abs_offset": 0.9838545876282296,
+ "min_gap_in_mean_gaps": 0.03512439112740853
+}

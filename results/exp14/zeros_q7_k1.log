@@ -1,0 +1,43 @@
+t=inf      T= 390.3 on-line   271 off-line pairs   22 complete=True real-axis count -0.000     15 s
+t=10       T= 390.3 on-line   277 off-line pairs   19 complete=True real-axis count -0.000      7 s
+t=3        T= 390.3 on-line   283 off-line pairs   16 complete=True real-axis count -0.000      7 s
+t=2        T= 390.3 on-line   285 off-line pairs   15 complete=True real-axis count -0.000      7 s
+t=17/10    T= 390.3 on-line   287 off-line pairs   14 complete=True real-axis count -0.000      7 s
+t=13/10    T= 390.3 on-line   293 off-line pairs   11 complete=True real-axis count -0.000      7 s
+t=1        T= 390.3 on-line   301 off-line pairs    7 complete=True real-axis count 0.000      7 s
+t=1/2      T= 390.3 on-line   309 off-line pairs    3 complete=True real-axis count -0.000      7 s
+t=7/20     T= 390.3 on-line   309 off-line pairs    3 complete=True real-axis count -0.000      7 s
+t=8/25     T= 390.3 on-line   309 off-line pairs    3 complete=True real-axis count 0.000      7 s
+t=31/100   T= 590.3 on-line   512 off-line pairs    2 complete=True real-axis count -0.000     12 s
+t=3/10     T= 590.3 on-line   514 off-line pairs    1 complete=True real-axis count 0.000     13 s
+t=1/4      T= 590.3 on-line   514 off-line pairs    1 complete=True real-axis count 0.000     13 s
+t=1/5      T=1290.3 on-line  1269 off-line pairs    9 complete=True real-axis count 0.000     44 s
+t=17/100   T=1290.3 on-line  1271 off-line pairs    8 complete=True real-axis count 0.000     43 s
+t=3/20     T=1290.3 on-line  1273 off-line pairs    7 complete=True real-axis count -0.000     43 s
+t=3/25     T=1290.3 on-line  1277 off-line pairs    5 complete=True real-axis count -0.000     48 s
+t=1/10     T=1290.3 on-line  1281 off-line pairs    3 complete=True real-axis count 0.000     44 s
+t=1/20     T=1990.3 on-line  2116 off-line pairs    4 complete=True real-axis count 0.000    109 s
+t=3/100    T=1990.3 on-line  2120 off-line pairs    2 complete=True real-axis count -0.000    126 s
+t=1/50     T=1990.3 on-line  2122 off-line pairs    1 complete=True real-axis count -0.000    130 s
+t=17/1000  T=2990.3 on-line  3381 off-line pairs    2 complete=True real-axis count 0.000    261 s
+t=1/100    T=2990.3 on-line  3385 off-line pairs    0 complete=True real-axis count 0.000    307 s
+t=0        T=2990.3 on-line  3385 off-line pairs    0 complete=True real-axis count -0.000    355 s
+t=-1/1000  T=2990.3 on-line  3385 off-line pairs    0 complete=True real-axis count 0.000    360 s
+t=-1/200   T=1990.3 on-line  2122 off-line pairs    1 complete=True real-axis count -0.000    172 s
+t=-1/100   T=1990.3 on-line  2120 off-line pairs    2 complete=True real-axis count 0.000    181 s
+t=-1/80    T= 790.3 on-line   725 off-line pairs    1 complete=True real-axis count 0.000     42 s
+t=-3/200   T= 790.3 on-line   725 off-line pairs    1 complete=True real-axis count -0.000     36 s
+t=-2/125   T= 790.3 on-line   723 off-line pairs    2 complete=True real-axis count -0.000     35 s
+t=-1/50    T= 790.3 on-line   721 off-line pairs    3 complete=True real-axis count 0.000     36 s
+t=-3/100   T= 390.3 on-line   309 off-line pairs    3 complete=True real-axis count 0.000     13 s
+t=-1/20    T= 390.3 on-line   307 off-line pairs    4 complete=True real-axis count 0.000     13 s
+t=-1/10    T= 390.3 on-line   293 off-line pairs   11 complete=True real-axis count 0.000     13 s
+t=-19/100  T= 390.3 on-line   261 off-line pairs   27 complete=True real-axis count 0.000     14 s
+t=-21/100  T= 190.3 on-line   108 off-line pairs   12 complete=True real-axis count 0.000      4 s
+t=-3/10    T= 190.3 on-line    88 off-line pairs   22 complete=True real-axis count 0.000     14 s
+t=-43/100  T= 190.3 on-line    70 off-line pairs   31 complete=True real-axis count 0.000     20 s
+t=-9/20    T= 190.3 on-line    68 off-line pairs   32 complete=True real-axis count 0.000     25 s
+t=-3/5     T= 190.3 on-line    66 off-line pairs   33 complete=True real-axis count 0.000     53 s
+t=-3       T= 190.3 on-line    78 off-line pairs   27 complete=True real-axis count 0.000     20 s
+t=-10      T= 190.3 on-line   108 off-line pairs   12 complete=True real-axis count 0.000      5 s
+written zeros_summary for 42 values of t

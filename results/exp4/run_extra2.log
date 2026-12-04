@@ -1,0 +1,24 @@
+true zeros ...
+  chi3  T=790.3 on-line 621, off-line pairs 0, windows consistent: True (12 s)
+  chi4  T=790.3 on-line 657, off-line pairs 0, windows consistent: True (12 s)
+  chi5  T=790.3 on-line 685, off-line pairs 0, windows consistent: True (25 s)
+  dh    T=790.3 on-line 643, off-line pairs 21, windows consistent: True (78 s)
+  dh off-line zeros to 1024 bits: 8 (max |f(rho)| <= 9.0e-318)
+checks ...
+  (cached in results/exp4/checks.json; --stage checks recomputes)
+  regression: [('13', True, '4.2e-173'), ('30', True, '3.9e-173'), ('27/2', True, '6.7e-174')]
+  Fourier-side check max diff 3.5e-46; quadrature max diff 4.3e-70
+  zero side zeta  max diff 5.40e-07
+  zero side chi3  max diff 7.11e-06
+  zero side chi4  max diff 6.86e-06
+  zero side chi5  max diff 6.84e-06
+  zero side dh    max diff 5.31e-06
+  DH: kappa 0.284079043840412296; FE max rel diff 2.2e-72; c6 check 2.5e-76
+runs ...
+  2 runs to compute, 211 cached
+  done zeta_drop29_c30_N120       prec=  256 odd  eps=  -2.462e-1 d1=  5.288e-3 res=  0    42.1s
+  done zeta_drop29_c30_N240       prec=  256 odd  eps=  -2.578e-1 d1=  6.732e-3 res=  0   236.1s
+pipeline regression vs exp3 (cutoff 13, N=120): eps 3.48398819933128e-59 vs 3.48398819933128e-59; max rel. diff of 50 errors 0.0e+00
+wrote <repo>/results/exp4/summary.json
+wall time 237 s
+finished

@@ -1,0 +1,378 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../results/}}
+
+\newcommand{\dd}{\mathrm{d}}
+
+\title{Zeros of the Riemann zeta function from primes only:\\ a like-for-like numerical comparison of prime sums and the Weil-form method}
+\author{[AUTHOR NAME]\thanks{[Affiliation and contact to be added.]}}
+\date{Draft of 3 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Several methods estimate the nontrivial zeros of the Riemann zeta function from the primes below a cut-off, without evaluating zeta: truncated prime sums for the function $S(t)$ in several forms, and the recent method of Connes, Consani and Moscovici based on the Weil quadratic form. They have not been compared on the same zeros with the same measure of error. We do this.
+For the prime sums we use eight windows of zeros, from the first $100$ to zero number $10^{10}$, and cut-offs $X$ from $2$ to $10^7$. The error, in units of the mean gap, depends almost only on $u=\ln X/\ln(t/2\pi)$: it is $0.07$ to $0.09$ at $u=\tfrac12$, $0.038$ to $0.041$ at $u=1$ and $0.017$ to $0.018$ at $u=1.5$, at all heights. We explain this curve: by the explicit formula a cut-off at $X$ is a band limit on the counting function of the zeros, equal to $u$ cycles per mean gap, and the same band limit applied to random-matrix levels, with no primes and no fitted parameter, reproduces the measured errors (for example $0.0392$ at $u=1$) within $5\%$ for $0.7\le u\le1.5$. The sharp sum and the Euler product give the same error to two digits. The sums break down when $X$ exceeds about $t^2$; adding the closed-form contribution of the pole of zeta removes the breakdown (error $0.23\to0.0013$ of a gap for the first $100$ zeros at $X=10^7$).
+For the Weil-form method we give an independent implementation in ball arithmetic with closed forms and no quadrature. It reproduces the published errors (first zero at cut-off $13$: $2.436\times10^{-55}$). We show that the published values are limited by the size of the matrix: with the matrix large enough, the first zero gains $5.2$ to $5.4$ decimal digits per unit of cut-off, up to $3.3\times10^{-346}$ at cut-off $67$, which is $178$ orders of magnitude below the value obtained with the matrix size used in the literature. The two families are in different regimes: the sums converge slowly and treat all zeros alike, the Weil-form method converges exponentially for the lowest zeros and covers only a limited number of them.
+Finally we ask what in the Weil-form method is special to zeta. We run it on Dirichlet $L$-functions, on the Davenport--Heilbronn function, which has a functional equation but zeros off the critical line, and on zeta with perturbed prime weights. The exponential accuracy at small cut-off is not special: the Davenport--Heilbronn function shows it too (first zero to $1.8\times10^{-27}$ at cut-off $30$). What discriminates is positivity: its matrix acquires a negative eigenvalue between cut-offs $30.5$ and $30.75$, before the first off-line zero is resolved, while the matrices of the $L$-functions stay positive up to the largest cut-offs tested. Positivity is also a sharp test of the arithmetic: at cut-off $13$ the matrix of zeta becomes indefinite if the weight of the prime $2$ is wrong by a relative $7\times10^{-58}$.
+\end{abstract}
+
+\section{Introduction}
+
+The explicit formulas of prime number theory tie the zeros of the zeta function to the primes. In one direction, the number of zeros with height below $t$ is
+\begin{equation}
+  N(t)=\frac{\theta(t)}{\pi}+1+S(t), \label{eq:N}
+\end{equation}
+with $\theta$ the Riemann--Siegel theta function, which is smooth and contains no primes, and
+\begin{equation}
+  S(t)\;\text{``}=\text{''}\;-\frac1\pi\sum_{n=p^m}\frac{\Lambda(n)}{\sqrt n\,\ln n}\,\sin(t\ln n). \label{eq:S}
+\end{equation}
+The sum does not converge and has to be cut off. With a cut-off version $S_X$, the equation
+\begin{equation}
+  \frac{\theta(t)}{\pi}+1+S_X(t)=n-\frac12 \label{eq:quant}
+\end{equation}
+gives an estimate of the $n$th zero that uses the primes up to the cut-off and no value of zeta. Variants of this idea appear in the work of Berry and Keating~\cite{BerryKeating1999}, Gonek~\cite{Gonek2012}, Gonek, Hughes and Keating~\cite{GonekHughesKeating2007}, and Fran\c{c}a and LeClair~\cite{FrancaLeClair2014,LeClair2021}. The same quantisation rule with a truncated sum over periodic orbits is used in quantum chaos~\cite{Keppeler2001}, where it was tested on $649$ zeros, and it was noted there that a sharp cut-off acts as a sinc kernel~\cite{Doron1995}. The reported accuracies were obtained on different zeros with different measures. One unrefereed report~\cite{Ghosh2022} studied the tapered variant statistically up to zero $20{,}000$ and fitted separate powers of $\ln X$ and $\ln t$ to the error.
+
+A different method appeared recently. Connes, Consani and Moscovici~\cite{CCM2025} restrict the Weil quadratic form to functions supported in $[\lambda^{-1},\lambda]$, which involves only the prime powers below $c=\lambda^2$, and obtain approximations to the zeros from the ground state of a finite matrix. With $c=13$ they report an error of $2.4\times10^{-55}$ for the first zero. See also~\cite{Connes2026,ConnesVanSuijlekom2025} and the unrefereed numerical study~\cite{Groskin2026}.
+
+This paper puts the two families side by side. Our contributions are numerical: (1) a benchmark of three forms of the prime sum over eight ranges of height with one measure of error, a scaling law for that error, and a parameter-free prediction of the scaling curve from random-matrix statistics; (2) a demonstration that the known breakdown at $X\approx t^2$ is repaired by the closed-form pole term; (3) an independent, certified implementation of the Weil-form method, a reproduction of the published numbers, a list of misprints, and the dependence of the error on the matrix size, which the literature has not separated from the dependence on the cut-off; (4) the comparison of the two families on the same $50$ zeros; (5) two tests of the random-matrix prediction, on Dirichlet $L$-functions and on the shape of the cut-off; (6) a negative control for the Weil-form method with the Davenport--Heilbronn function, which separates what is a property of the construction (the accuracy) from what is a property of the input (positivity); (7) a measurement of how sharply positivity fixes the weight of each prime
+.
+
+\section{Prime sums}
+
+\subsection{Methods}
+
+We use three cut-offs of \eqref{eq:S} from the literature.
+\emph{Sharp}: prime powers $n\le X$.
+\emph{Euler product}: all powers of every prime $p\le X$, that is $S_X=-\pi^{-1}\,\mathrm{Im}\sum_{p\le X}\ln(1-p^{-1/2-it})$~\cite{FrancaLeClair2014,LeClair2021}.
+\emph{Tapered}: Gonek's weights, equal to $\Lambda(n)$ for $n\le X$ and decreasing linearly in $\ln n$ to zero at $n=X^2$~\cite{Gonek2012}; the zeros of Gonek's model function on the critical line are exactly the solutions of \eqref{eq:quant} with these weights. Note that the tapered rule with parameter $X$ uses prime powers up to $X^2$.
+
+Each zero is estimated by solving \eqref{eq:quant} on a tabulated grid in $t$ (step $0.025$). If there are several solutions the one nearest the middle is taken, and the fraction of zeros with several solutions is recorded. The baseline is the solution with $S_X=0$. The error is the root mean square of (estimate $-$ true zero) over a window of zeros, divided by the mean gap $2\pi/\ln(t/2\pi)$ at that height. The true zeros were computed with Arb~\cite{Johansson2017}. The windows are zeros $1$--$100$, $101$--$1000$, $1001$--$2000$, and $1000$ zeros starting at zero number $10^4$, $10^5$, $10^6$, $10^8$ and $500$ zeros at $10^{10}$ (height $3.3\times10^9$). The cut-offs are $22$ values of $X$ from $2$ to $10^7$ for the sharp sum and the Euler product and $14$ values from $2$ to $3162$ for the tapered sum (largest prime power $10^7$).
+
+\subsection{Results}
+
+\begin{table}[t]
+\centering\small
+\begin{tabular}{lrcccc}
+\toprule
+window & mean height & no primes & sharp, $X=13$ & sharp, best & tapered, best \\
+\midrule
+zeros 1--100 & $1.4\times10^2$ & 0.218 & 0.045 & 0.0056 ($X=10^4$) & 0.0003 \\
+zeros 101--1000 & $8.6\times10^2$ & 0.263 & 0.076 & 0.0066 ($X=10^6$) & 0.0022 \\
+zeros 1001--2000 & $2.0\times10^3$ & 0.279 & 0.091 & 0.0066 & 0.0032 \\
+from zero $10^4$ & $1.0\times10^4$ & 0.301 & 0.127 & 0.0087 & 0.0068 \\
+from zero $10^5$ & $7.5\times10^4$ & 0.319 & 0.164 & 0.0137 & 0.0124 \\
+from zero $10^6$ & $6.0\times10^5$ & 0.334 & 0.195 & 0.0203 & 0.0200 \\
+from zero $10^8$ & $4.3\times10^7$ & 0.358 & 0.233 & 0.0372 & 0.0343 \\
+from zero $10^{10}$ & $3.3\times10^9$ & 0.368 & 0.254 & 0.0486 & 0.0468 \\
+\bottomrule
+\end{tabular}
+\caption{Root-mean-square error of the zeros estimated from primes only, in units of the mean gap. ``Best'' is the smallest error over the cut-offs tested; where no cut-off is given it is the largest one ($X=10^7$ for the sharp sum; $X=3162$, prime powers up to $10^7$, for the tapered sum).}
+\label{tab:bench}
+\end{table}
+
+\emph{Primes help at every height, and less with height.} Table~\ref{tab:bench} and Fig.~\ref{fig:err} give the errors. With no primes the smooth formula misses a zero by $0.22$ of a gap for the first hundred zeros and by $0.37$ at zero $10^{10}$. With primes up to $10^7$ the improvement is a factor $42$ for zeros $1001$--$2000$ and a factor $7.6$ at zero $10^{10}$.
+
+\emph{One curve for all heights.} The error of the sharp sum depends almost only on
+\begin{equation}
+  u=\frac{\ln X}{\ln(t/2\pi)},
+\end{equation}
+the power of the height at which the sum is cut (Fig.~\ref{fig:collapse}, Table~\ref{tab:u}). At $u=1$ the error is $0.038$ to $0.041$ of a gap in all seven windows in which this value of $u$ is reached. To keep a fixed accuracy in units of the gap the number of primes must therefore grow as a fixed power of the height. The value $u=1$ is the cut-off $p<t/2\pi$ of Berry and Keating~\cite{BerryKeating1999}. The report~\cite{Ghosh2022} fitted the error of Gonek's model with separate powers of $\ln X$ and $\ln t$ and did not identify a single variable. What we add is the single variable $u$, the whole curve, three methods, and heights up to $3\times10^9$. It is an observed regularity over the tested range, not a proven law.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{lcccccccc}
+\toprule
+$u$ & 1--100 & 101--1000 & 1001--2000 & $10^4$ & $10^5$ & $10^6$ & $10^8$ & $10^{10}$ \\
+\midrule
+0.25 & 0.134 & 0.150 & 0.158 & 0.168 & 0.178 & 0.183 & 0.188 & 0.186 \\
+0.5 & 0.073 & 0.081 & 0.081 & 0.088 & 0.091 & 0.089 & 0.093 & 0.083 \\
+0.8 & 0.048 & 0.052 & 0.054 & 0.052 & 0.053 & 0.054 & 0.055 & 0.049 \\
+1.0 & 0.038 & 0.039 & 0.040 & 0.039 & 0.041 & 0.039 & 0.039 & -- \\
+1.5 & 0.018 & 0.017 & 0.018 & 0.017 & 0.018 & -- & -- & -- \\
+\bottomrule
+\end{tabular}
+\caption{Error of the sharp sum (in gaps) at fixed $u=\ln X/\ln(t/2\pi)$, interpolated in $\ln X$, for the eight windows. A dash means that this $u$ needs $X>10^7$.}
+\label{tab:u}
+\end{table}
+
+\emph{The Euler product is the same sum.} The sharp sum and the Euler product give the same error to two digits at every height and cut-off (for example $0.0486$ and $0.0486$ at zero $10^{10}$).
+
+\emph{Breakdown at $X\approx t^2$ and its repair.} For zeros $1$--$100$ the error of the sharp sum falls to $0.0056$ at $X=10^4$ and then rises to $0.056$ at $X=3\times10^4$ and $0.23$ at $X=10^7$, where half of the zeros have several candidate solutions. That the pole of zeta at $s=1$ limits the cut-off to about $t^2$ is stated in~\cite{FrancaLeClair2014,LeClair2021}, and the corresponding tail term is part of the hybrid product of~\cite{GonekHughesKeating2007}. The smooth part of the neglected tail of \eqref{eq:S} is
+\begin{equation}
+  \frac1\pi\,\mathrm{Im}\,E_1\!\big((-\tfrac12+it)\ln X\big), \label{eq:pole}
+\end{equation}
+with $E_1$ the exponential integral; its size is about $\sqrt X/(t\ln X)$. Adding \eqref{eq:pole} to the sharp sum gives $0.0034$ at $X=3\times10^4$ and $0.0013$ at $X=10^7$ for zeros $1$--$100$, with no zero having several solutions, and $0.0034$ in place of $0.0103$ for zeros $101$--$1000$ at $X=10^7$ (Fig.~\ref{fig:pole}). From zero $10^4$ upward the term changes nothing, as expected, since $X\ll t^2$ there. We did not find this repair applied to primes-only zero estimates in the literature; we have checked this only to the extent of the papers cited here.
+
+\emph{Tapering.} Compared at the same largest prime power used, the tapered sum is much better for low zeros and hardly better for high ones: with prime powers up to $10^7$, $0.0003$ against $0.0013$ (sharp sum with pole term) for zeros $1$--$100$, and $0.047$ against $0.049$ at zero $10^{10}$.
+
+\emph{An error rule that does not hold in general.} LeClair~\cite{LeClair2021} gives the rule $\cos(t\ln p_N)/(\pi\sqrt{\ln N})$ for the error of the Euler product with $N$ primes. In our data the error at fixed $N$ depends strongly on the height ($0.034$ of a gap for zeros $1$--$100$ and $0.23$ at zero $10^{10}$ with $10$ primes; the rule gives $0.15$ for both), and the zero-by-zero correlation between the measured error and the rule is near zero, except close to the breakdown, where it is $0.6$ to $0.85$. The rule describes the pole term \eqref{eq:pole}, not the general error.
+
+\subsection{Why one curve: a random-matrix prediction}\label{sec:rmt}
+
+The scaling in $u$ has a simple origin, and it leads to a prediction with no free parameter.
+
+For $s$ different from $1$ and from the zeros, and $X$ not a prime power, the explicit formula gives
+\begin{equation}
+  \sum_{n\le X}\frac{\Lambda(n)}{n^{s}}=-\frac{\zeta'}{\zeta}(s)+\frac{X^{1-s}}{1-s}-\sum_\rho\frac{X^{\rho-s}}{\rho-s}+\dots,
+\end{equation}
+where the dots are the small contribution of the trivial zeros. Integrating along the critical line turns the sum over zeros into a sum of sine integrals: apart from the pole term \eqref{eq:pole} and small smooth terms,
+\begin{equation}
+  \frac{\theta(t)}{\pi}+1+S_X(t)\;\approx\;\sum_{\gamma}\Big[\frac12+\frac1\pi\,\mathrm{Si}\big((t-\gamma)\ln X\big)\Big]. \label{eq:si}
+\end{equation}
+The model counting function is the true staircase with every unit step replaced by a smoothed step, that is, the staircase with its Fourier components above the frequency $\ln X$ removed. This is the statement, in the other direction, that the spectrum of the staircase consists of lines at $\ln p^m$. In the unfolded variable $x=\theta(t)/\pi+1$, in which the mean gap is $1$, we have $(t-\gamma)\ln X=2\pi u\,(x-x_\gamma)$: the band limit is $u$ cycles per mean gap. The estimate of the $n$th zero is the point where the band-limited staircase crosses $n-\tfrac12$. This recipe contains the height only through $u$ and through the local configuration of the unfolded zeros. Since that configuration has the same statistics at all heights, those of the eigenvalues of large random Hermitian matrices, the error must be a function of $u$ alone, and that function can be computed from random matrices.
+
+We tested both steps. \emph{(A)} We applied the recipe to the true zeros of each window, with a Fourier filter and no primes, treating the window as periodic and discarding $15\%$ of the points at each end. The errors agree with those of the real prime sums: for the window at zero $10^{10}$ and $u=0.1$, $0.15$, $0.2$, $0.25$, $0.3$, $0.4$, $0.5$, $0.6$ the recipe gives $0.272$, $0.240$, $0.213$, $0.184$, $0.158$, $0.108$, $0.080$, $0.068$, and the prime sums give $0.272$, $0.240$, $0.212$, $0.186$, $0.160$, $0.109$, $0.083$, $0.069$; the other windows agree in the same way. \emph{(B)} We applied the same recipe to unfolded eigenvalues of the $\beta=2$ ensemble ($12$ samples of $2000$ levels~\cite{DumitriuEdelman2002}). The result is the curve in Fig.~\ref{fig:rmt} and Table~\ref{tab:rmt}. For $0.7\le u\le1.5$ the measured errors of all windows from zero $101$ upward lie within $5\%$ of it. Beyond $u=2$, where the plain sum fails, the errors of the sum with the pole term \eqref{eq:pole} continue along the random-matrix curve.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lcccccccc}
+\toprule
+$u$ & 0.25 & 0.5 & 0.8 & 1.0 & 1.5 & 2.0 & 2.5 & 3.0 \\
+\midrule
+random matrices & 0.192 & 0.092 & 0.054 & 0.0392 & 0.0183 & 0.0104 & 0.0069 & 0.0049 \\
+zeta zeros & 0.13--0.19 & 0.07--0.09 & 0.05--0.06 & 0.038--0.041 & 0.017--0.018 & & & \\
+\bottomrule
+\end{tabular}
+\caption{Error (in mean gaps) of the crossing points of the band-limited staircase for random-matrix levels, compared with the range, over the windows, of the measured errors of the sharp prime sum on zeta zeros (Table~\ref{tab:u}). The spread between random-matrix samples is $0.5$ to $3\%$ of the value.}
+\label{tab:rmt}
+\end{table}
+
+At small $u$ the measured error depends on the height: at $u=0.25$ it rises from $0.134$ for the first hundred zeros to $0.186$ at zero $10^{10}$, towards the random-matrix value $0.192$. This is expected. A narrow band means a wide smoothing kernel, which feels the long-range statistics of the zeros, and it is known since Berry's work on the number variance that low zeros are more rigid at long range than random-matrix levels, with the difference fading as the height grows.
+
+The consequence is practical: how well the primes up to $X$ locate the zeros near height $t$ can be read from a universal curve, without computing primes or zeros. The ingredients are known separately: the quantisation rule \eqref{eq:quant}, the sinc kernel of a sharp cut-off~\cite{Doron1995}, and the random-matrix statistics of the zeros. We did not find the scaling in $u$ or the random-matrix prediction of the error in the literature~\cite{BerryKeating1999,Gonek2012,GonekHughesKeating2007,FrancaLeClair2014,LeClair2021,Ghosh2022,Keppeler2001,Doron1995}.
+
+\subsection{Two tests of the explanation}\label{sec:tests}
+
+If the error curve is a property of random-matrix statistics and of the band limit, two things follow that can be tested. The curve cannot be special to zeta, and the same reasoning must predict what happens when the prime sum is cut in a different way.
+
+\paragraph{Other $L$-functions.} For a primitive real character $\chi$ modulo $q$ the mean gap between zeros at height $t$ is $2\pi/\ln(qt/2\pi)$, so the natural variable is $u=\ln X/\ln(qt/2\pi)$. We took the characters modulo $3$, $4$ and $5$ and all their zeros with $65<\gamma<790$ ($591$, $627$ and $655$ zeros; they were computed and counted independently for Section~\ref{sec:control}), and estimated them from primes only with the analogue of \eqref{eq:quant},
+\begin{equation}
+  \frac{\theta_\chi(t)}{\pi}-\frac1\pi\sum_{n\le X}\frac{\chi(n)\Lambda(n)}{\sqrt n\,\ln n}\sin(t\ln n)=n-\frac12,\qquad
+  \theta_\chi(t)=\frac t2\ln\frac q\pi+\mathrm{Im}\ln\Gamma\!\Big(\frac{\tfrac12+a+it}{2}\Big),
+\end{equation}
+with $a=0$ for even and $a=1$ for odd characters, and $19$ cut-offs from $2$ to $10^6$. Each pair (zero, cut-off) was assigned its own $u$, and the errors were collected in bins of $u$ (Fig.~\ref{fig:lfun}). For $0.6\le u\le2.5$ the ratio of the measured error to the random-matrix curve of Table~\ref{tab:rmt} lies between $0.85$ and $1.13$ for the three characters, with mean $0.97$ for each; zeta zeros in the same range of heights, run through the same code, give $0.92$ to $1.07$ with mean $0.98$. Nothing is fitted; the modulus enters only through $u$. Below $u=0.6$ all four functions lie $10$ to $23\%$ under the curve, as expected at these low heights. Near $u=2.8$ zeta is $11\%$ above the curve, because its pole term begins to matter, while the three characters, which have no pole, remain $10$ to $16\%$ below.
+
+\paragraph{The shape of the cut-off.} A weight $w(\ln n/\ln X)$ on the terms of the prime sum is, by the argument of Section~\ref{sec:rmt}, the filter $w(f/u_{\max})$ on the Fourier components of the staircase, with $u_{\max}=\ln X/\ln(t/2\pi)$ and $X$ now the largest prime power used. The error of any weight can therefore be predicted from random-matrix levels before a single prime is used. We did this for the family ``$w=1$ up to the fraction $a$ of the range, then linear to zero'': $a=1$ is the sharp cut, $a=\tfrac12$ is Gonek's taper, $a=0$ a triangle. The random-matrix computation predicts that the sharp cut is the best member for $u_{\max}\le0.5$, that the best $a$ falls to about $0.25$ for $u_{\max}$ between $1.5$ and $2$, with a gain of $14$ to $15\%$ over the sharp cut, and that the triangle is $60$ to $80\%$ worse than the sharp cut. We then measured all shapes with real primes on $1000$ zeros near zero number $10^6$ (Table~\ref{tab:shape}, Fig.~\ref{fig:shape}). The predicted errors agree with the measured ones within $9\%$ for every shape and cut-off, the predicted ranking is the measured one, and the predicted best shape is the measured best shape in all three cases. Over all $143$ comparisons that we made (including Gonek's taper in seven windows), the ratio of measured to predicted error is $0.92$ to $1.02$ in the windows at zero $10^6$ and $10^8$; for low zeros the measured errors are smaller than predicted, by up to a third at large $u_{\max}$, and the tapers gain more than predicted. In practical terms: with the same primes, full weight up to $X^{1/4}$ followed by a linear decrease in $\ln n$ is $12$ to $16\%$ better than the sharp cut for $1.2\le u_{\max}\le1.6$, where the taper with full weight up to $X^{1/2}$ gains $2$ to $6\%$. The gain is modest; the point is that it was found without primes.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+ & \multicolumn{2}{c}{$X=10^4$ ($u_{\max}=0.8$)} & \multicolumn{2}{c}{$X=10^6$ ($u_{\max}=1.2$)} & \multicolumn{2}{c}{$X=10^8$ ($u_{\max}=1.6$)} \\
+shape $a$ & primes & predicted & primes & predicted & primes & predicted \\
+\midrule
+1 (sharp) & 0.0537 & 0.0535 & 0.0276 & 0.0287 & 0.0160 & 0.0162 \\
+0.75 & 0.0527 & 0.0530 & 0.0283 & 0.0289 & 0.0156 & 0.0160 \\
+0.5 (Gonek) & 0.0497 & 0.0522 & 0.0271 & 0.0275 & 0.0151 & 0.0157 \\
+0.375 & 0.0513 & 0.0540 & 0.0253 & 0.0264 & 0.0145 & 0.0150 \\
+0.25 & 0.0569 & 0.0595 & 0.0242 & 0.0262 & 0.0134 & 0.0139 \\
+0.125 & 0.0679 & 0.0706 & 0.0286 & 0.0312 & 0.0152 & 0.0161 \\
+0 (triangle) & 0.0849 & 0.0892 & 0.0424 & 0.0463 & 0.0261 & 0.0277 \\
+\bottomrule
+\end{tabular}
+\caption{Error (in mean gaps) of $1000$ zeros near zero number $10^6$ estimated from weighted prime sums with largest prime power $X$ (``primes''), and the prediction from random-matrix levels alone (``predicted''). The weight is $1$ for $\ln n\le a\ln X$ and falls linearly in $\ln n$ to zero at $X$.}
+\label{tab:shape}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{exp6/fig5_universal_curve.png}
+\caption{Measured errors of the prime sums for all windows (dots; open circles: with the pole term) and the parameter-free prediction from random-matrix levels (line).}
+\label{fig:rmt}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{exp6/fig1_error_vs_cutoff.png}
+\caption{Error of the zeros estimated from primes only against the cut-off, for the eight windows.}
+\label{fig:err}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{exp6/fig3_collapse.png}
+\caption{The same errors (sharp sum) against $u=\ln X/\ln(t/2\pi)$.}
+\label{fig:collapse}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.8\textwidth]{exp6/fig4_pole_term.png}
+\caption{Breakdown of the sharp sum for low zeros at large cut-off, and the effect of the pole term \eqref{eq:pole}.}
+\label{fig:pole}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{exp6/fig7_other_lfunctions.png}
+\caption{Error of zeros estimated from primes only, against $u=\ln X/\ln(qt/2\pi)$, for zeta and for the $L$-functions of the real characters modulo $3$, $4$, $5$ (heights below $790$), with the random-matrix prediction.}
+\label{fig:lfun}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{exp6/fig6_best_cutoff.png}
+\caption{Left: error of weighted prime sums relative to the sharp cut, as a function of the shape of the weight; lines are predictions from random-matrix levels, dots are measurements with real primes. Right: all measured errors against their predictions.}
+\label{fig:shape}
+\end{figure}
+
+\section{The Weil-form method}\label{sec:weil}
+
+\subsection{Implementation}
+
+We implemented the construction of~\cite{CCM2025} from the paper alone. Let $c=\lambda^2>1$ be the cut-off, $L=\ln c$, and $V_n$, $|n|\le N$, the orthonormal exponentials on $[\lambda^{-1},\lambda]$ with frequencies $2\pi n/L$. The matrix of the restricted Weil form in this basis is $\tau=W_{0,2}-W_{\mathbb R}-\sum_pW_p$: a rank-two term from the pole of zeta, an archimedean term, and a prime term that contains exactly the prime powers $k\le c$ with weights $\Lambda(k)k^{-1/2}$. The matrix commutes with $n\to-n$. If its smallest eigenvalue is simple with an even eigenvector $\xi$, the approximate zeros are the zeros of the Fourier transform of $\xi$, which reduce to the $N$ roots of a rational function~\cite{CCM2025}.
+
+Our implementation differs from earlier ones in three ways. All quantities are computed in ball arithmetic (Arb~\cite{Johansson2017}, $1024$ to $8192$ bits), so every reported number has a proven error bound relative to our formulas. The archimedean term is evaluated by closed forms (digamma and trigamma functions plus a geometrically convergent series with a rigorous tail bound), with no numerical quadrature; the closed forms were compared with direct quadrature of the defining integral to $5\times10^{-70}$. And the hypothesis ``smallest eigenvalue simple, eigenvector even'' is certified for every matrix that was run. As an independent check of all signs and constants, the matrix was also computed from the zero side of the explicit formula (first $2000$ zeros and a tail estimate); the two agree to $2\times10^{-7}$.
+
+Three displays of~\cite{CCM2025} between Eq.~(4.11) and Proposition~4.3 are not consistent with each other as printed (a correction term is printed with $1-e^{-x/2}$ where the derivation requires $e^{x/2}-1$; the printed closed form of the sum of two constants equals the required integral, not the printed one; and one definition counts the correction twice). We re-derived the diagonal of the archimedean term from Eq.~(4.4). The corrected form is the one that reproduces the published table. Details are in the supplementary notes.
+
+\subsection{Reproduction of published values}
+
+With $c=13$ and $N=120$, the setting of the table in~\cite{CCM2025}, the error of the first zero is $2.43629\times10^{-55}$ (published: $2.44\times10^{-55}$), the error of zero $50$ is $2.044\times10^{-3}$, and the smallest eigenvalue is $3.48\times10^{-59}$. All $150$ entries of the published table ($c=12,13,14$; $50$ zeros each) agree with ours within $0.5\%$, which is the precision to which they are printed. With $N=100$ we reproduce $46$ of the $50$ errors listed in~\cite{Connes2026} to all six printed digits; the other four (zeros $44$, $45$, $46$, $48$) are exactly ten times larger there, which we take to be a misprint. The values of~\cite{Groskin2026} differ from ours by a factor $1.3$ to $1.5$ ($3.4$ at $c=14$); we attribute most of this to the truncated integral used there, but we did not run that code. In every run, all eigenvalues are certified positive; the spurious negative eigenvalues reported in~\cite{Groskin2026} do not occur with closed forms.
+
+\subsection{Dependence on the matrix size}
+
+The error is not a function of the cut-off alone (Table~\ref{tab:N}, Fig.~\ref{fig:cut}). For $c=13$ the first-zero error is $2.60\times10^{-55}$ at $N=100$, $2.44\times10^{-55}$ at $N=120$ and $1.77\times10^{-55}$ at $N=640$. There are two regimes: up to a size $N^*$ the error falls roughly geometrically in $N$, and beyond it the error creeps down slowly. $N^*$ is about $60$ at $c=13$, $200$ at $c=30$ and $500$ at $c=67$, that is, five to eight times the cut-off. For large cut-offs the effect is very large: at $c=67$ the first-zero error is $2.1\times10^{-168}$ at $N=100$ and $3.3\times10^{-346}$ at $N=560$. Values quoted for large cut-offs with $N=100$ or $120$ therefore measure the matrix size, not the cut-off.
+
+With $N\approx8c$ the logarithm of the first-zero error is almost exactly linear in the cut-off: $5.2$ to $5.4$ decimal digits per unit of $c$, from $2.9\times10^{-50}$ at $c=12$ to $3.6\times10^{-254}$ at $c=50$ and $3.3\times10^{-346}$ at $c=67$. The dependence on $c$ is smooth; there is no jump when $c$ passes a prime, because a prime power $k$ enters with a weight proportional to $1-\ln k/L$.
+
+\begin{table}[t]
+\centering
+\begin{tabular}{rrcc}
+\toprule
+cut-off $c$ & $N$ & error of zero 1 & error of zero 50 \\
+\midrule
+13 & 60 & $7.1\times10^{-55}$ & $1.6\times10^{-2}$ \\
+13 & 120 & $2.4\times10^{-55}$ & $2.0\times10^{-3}$ \\
+13 & 640 & $1.8\times10^{-55}$ & $1.7\times10^{-3}$ \\
+30 & 120 & $2.2\times10^{-131}$ & $1.9\times10^{-58}$ \\
+30 & 480 & $2.0\times10^{-146}$ & $3.0\times10^{-76}$ \\
+67 & 100 & $2.1\times10^{-168}$ & $3.9\times10^{-52}$ \\
+67 & 120 & $3.2\times10^{-188}$ & $7.0\times10^{-89}$ \\
+67 & 540 & $5.7\times10^{-346}$ & $3.9\times10^{-269}$ \\
+\bottomrule
+\end{tabular}
+\caption{Weil-form method: dependence of the error on the matrix parameter $N$ at fixed cut-off.}
+\label{tab:N}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{exp3/fig2_first_zero_vs_cutoff.png}
+\caption{Weil-form method: error of the first zero against the cut-off, for fixed matrix size and for matrix size grown with the cut-off.}
+\label{fig:cut}
+\end{figure}
+
+\section{The two families compared}
+
+On the first $50$ zeros with primes up to $13$ (Fig.~\ref{fig:two}): the sharp prime sum has a median absolute error of $0.073$, the Euler product $0.060$, and the tapered sum (which uses prime powers up to $169$) $0.0067$. The Weil-form method with $c=13$ and $N=120$ is better than the sharp sum for all $50$ zeros and better than the tapered sum for zeros $1$ to $49$; its error rises from $2.4\times10^{-55}$ at zero $1$ through $1.3\times10^{-19}$ at zero $25$ to $2.0\times10^{-3}$ at zero $50$. The sharp sum with primes up to $10^7$ and the pole term reaches $0.0014$.
+
+The two families are in different regimes. The error of the sums falls like a power of the cut-off and is the same for all zeros at a given height. The error of the Weil-form method falls exponentially in the cut-off for the low zeros, but each cut-off covers a limited number of zeros: at $c=13$ the error passes $10^{-3}$ near zero $50$, and at $c=5$ the tenth zero already has an error of $0.05$.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{exp3/fig1_two_regimes.png}
+\caption{Absolute error of each of the first $50$ zeros for the Weil-form method at three cut-offs and for three prime sums.}
+\label{fig:two}
+\end{figure}
+
+\section{A negative control: what is special to zeta, and what is not}\label{sec:control}
+
+The Weil-form method gives $55$ digits of the first zero from the primes up to $13$. Is this accuracy a signature of zeta, that is, of an Euler product and of zeros on the critical line? We ran the same code on inputs for which the answer is known.
+
+\subsection{Inputs and generalised matrix}
+
+The construction needs only the gamma factor, the conductor, the pole (if any) and the coefficients $c(k)$ of $-L'/L(s)=\sum_kc(k)k^{-s}$. We generalised our implementation accordingly; for zeta it reproduces the matrix entries of Section~\ref{sec:weil} to $4\times10^{-173}$ and the published values digit for digit. The inputs are: (i) the $L$-functions of the real primitive characters modulo $3$, $4$ and $5$, as positive controls; (ii) the Davenport--Heilbronn function~\cite{DavenportHeilbronn1936,Titchmarsh1986}, the Dirichlet series with the period-$5$ coefficients $1,\kappa,-\kappa,-1,0$, $\kappa=0.28407904\ldots$, which satisfies the functional equation of an odd character modulo $5$, has no Euler product, and has zeros off the critical line; (iii) zeta with damaged arithmetic: all weights $\ln p$ multiplied by $1+\varepsilon$, one prime removed, or one prime replaced by a neighbouring composite. For (ii) the coefficients $c(k)$ do not vanish at composite $k$ (for example $c(6)=(1+\kappa^2)\ln6$) and were obtained by recursion in ball arithmetic. For comparison we computed all zeros of the four functions with $0<\gamma<790.3$ by sign changes on the line, an argument-principle count in $80$ windows, and Newton iteration off the line: $621$, $657$ and $685$ zeros for the characters, all on the line, and for the Davenport--Heilbronn function $643$ zeros on the line and $21$ quadruples off it, the lowest at $0.80852+85.69935\,i$. The general archimedean closed form was checked against its Fourier-side definition ($3.5\times10^{-46}$) and against quadrature ($4.3\times10^{-70}$), and every assembled matrix against the sum over the true zeros (to $5\times10^{-7}$ to $7\times10^{-6}$; the check fails at the level $2\times10^{-3}$ if the off-line zeros are omitted).
+
+\subsection{Results}
+
+\paragraph{The accuracy at small cut-off does not discriminate.} For the Davenport--Heilbronn function the smallest eigenvalue is certified positive, simple, with an even eigenvector, at every cut-off tested up to $30.5$, and the zeros of the Fourier transform of the eigenvector are certified real and converge to the zeros on the line at the same rate as for a genuine $L$-function of the same conductor (Table~\ref{tab:control}). At cut-off $30$: smallest eigenvalue $8.9\times10^{-29}$ and first zero to $1.8\times10^{-27}$; for the character modulo $5$: $1.0\times10^{-30}$ and $2.4\times10^{-28}$. For all inputs the small eigenvalue gains $4.4$ to $5.3$ digits per unit of $c/q$, and zeros are resolved to $10^{-3}$ up to a height of roughly $10.5\,c/q$.
+
+\paragraph{Positivity at larger cut-off does.} Between $c=30.5$ and $c=30.75$ the matrix of the Davenport--Heilbronn function acquires a negative eigenvalue ($+7.6\times10^{-30}$ and $-4.6\times10^{-30}$ at $N=240$; the sign at $30.75$ then holds for all larger $N$, since the bases are nested). At this cut-off the method resolves zeros only up to height $62$, while the first off-line zero is at height $85.7$: the form becomes indefinite before the zero that causes it is resolved. The negative eigenvalue grows quickly ($-1.9\times10^{-18}$ at $c=34$, $-0.026$ at $40$, $-0.95$ at $60$, $-3.4$ at $200$); the ground state is odd at some cut-offs, and from $c=40$ on it matches no zero. The three characters remain positive, with an even simple ground state and certified real zeros, at every cut-off tested (to $100$, $100$ and $150$). With closed forms the matrix of the character modulo $3$ is positive at $c=23$ and $29$ as well, where~\cite{Groskin2026} reported negative eigenvalues and suspected a numerical origin; the first-zero errors there are $1.2\times10^{-34}$ and $2.6\times10^{-45}$.
+
+\paragraph{The information survives in another eigenvector.} When the matrix is indefinite, the eigenvector of the smallest positive even eigenvalue takes over the role of the ground state. At $c=200$ ($N=240$) there are five negative eigenvalues in each parity block, the smallest positive even eigenvalue is $3.4\times10^{-189}$, and the Fourier transform of its eigenvector has its first zero within $8.0\times10^{-188}$ of the first zero on the line and five pairs of certified non-real zeros that agree with the first five off-line zeros to $1.1\times10^{-137}$, $9.9\times10^{-120}$, $2.5\times10^{-88}$, $2.9\times10^{-83}$ and $1.9\times10^{-46}$. All $118$ zeros below height $185$ are matched one to one. The finite matrix therefore encodes the zeros of its input with exponential accuracy whether or not they lie on the line. What requires positivity is the prescription ``take the minimum'' and the reality of the zeros.
+
+\paragraph{Damaged arithmetic.} Every modification of the prime weights of zeta makes the matrix indefinite and destroys the accuracy in proportion: with all weights multiplied by $1+10^{-10}$ at $c=13$ the smallest eigenvalue is $-2.6\times10^{-10}$ and the first zero is off by $1.4\times10^{-10}$; with the factor $1.01$, $-0.030$ and $8.4\times10^{-3}$; with the prime $2$ removed, $-0.56$; with $7$ replaced by $6$, $-0.77$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrccc}
+\toprule
+input & $c$ & smallest eigenvalue & error of zero 1 & zeros resolved \\
+\midrule
+zeta & 13 & $2.8\times10^{-59}$ & $2.0\times10^{-55}$ & 47 \\
+character mod 3 & 30 & $5.7\times10^{-50}$ & $3.1\times10^{-47}$ & $\ge50$ \\
+character mod 3 & 100 & $1.2\times10^{-171}$ & $7.5\times10^{-169}$ & $\ge50$ \\
+character mod 5 & 30 & $1.0\times10^{-30}$ & $2.4\times10^{-28}$ & 28 \\
+character mod 5 & 150 & $2.7\times10^{-157}$ & $7.6\times10^{-155}$ & $\ge50$ \\
+Davenport--Heilbronn & 20 & $3.6\times10^{-18}$ & $6.7\times10^{-17}$ & 14 \\
+Davenport--Heilbronn & 30 & $8.9\times10^{-29}$ & $1.8\times10^{-27}$ & 28 \\
+Davenport--Heilbronn & 30.5 & $7.6\times10^{-30}$ & $1.5\times10^{-28}$ & 29 \\
+Davenport--Heilbronn & 30.75 & $-4.6\times10^{-30}$ & $9.4\times10^{-29}$ & 28 \\
+Davenport--Heilbronn & 34 & $-1.9\times10^{-18}$ & $1.8\times10^{-18}$ & 24 \\
+Davenport--Heilbronn & 40 & $-2.6\times10^{-2}$ & $1.1\times10^{-2}$ & 0 \\
+Davenport--Heilbronn & 200 & $-3.4$ & $9.9\times10^{-2}$ & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Weil-form method with $N=240$ for zeta, two Dirichlet $L$-functions and the Davenport--Heilbronn function: certified smallest eigenvalue, distance from the first zero on the line to the nearest zero given by the lowest even eigenvector, and number of consecutive zeros matched to $10^{-3}$.}
+\label{tab:control}
+\end{table}
+
+\subsection{How sharply positivity fixes the primes}\label{sec:sens}
+
+The last observation can be made quantitative. We multiplied the weight $\ln p$ of all powers of one prime by $1+\varepsilon$ and located, by bisection with certified signs, the smallest $|\varepsilon|$ for which the matrix of zeta has a negative eigenvalue (Table~\ref{tab:sens}, Fig.~\ref{fig:sens}). At $c=13$ ($N=80$, smallest eigenvalue $\epsilon_0=4.48\times10^{-59}$) the form becomes indefinite when the weight of the prime $2$ is too large by $7.4\times10^{-58}$, that of $3$ by $8.0\times10^{-56}$, of $5$ by $1.9\times10^{-50}$, of $7$ by $7.7\times10^{-44}$ and of $11$ by $6.8\times10^{-25}$. At $c=8$ and $c=20$ the thresholds for the prime $2$ are $9.9\times10^{-32}$ and $3.8\times10^{-95}$. Positivity thus fixes $\ln2$ to $31$, $57$ and $94$ digits at cut-offs $8$, $13$ and $20$, which is essentially the accuracy of the method itself.
+
+The thresholds follow a first-order law. For small $\varepsilon$ the smallest eigenvalue is $\epsilon_0-\varepsilon s_p$ with $s_p=\langle\xi,W_p\xi\rangle$, the prime term of $p$ evaluated on the normalised ground state, and the threshold for $\varepsilon>0$ is $\epsilon_0/s_p$ (for $p=2$: $7.38\times10^{-58}$, against $7.43\times10^{-58}$ from the bisection, whose resolution is $2\%$). At $c=13$ we find $s_2=0.0608$, $s_3=5.6\times10^{-4}$, $s_5=2.4\times10^{-9}$, $s_7=5.8\times10^{-16}$, $s_{11}=6.4\times10^{-35}$: on the ground state the prime $2$ carries $99.1\%$ of the prime side of the form and the largest prime below the cut-off carries a fraction $10^{-33}$. This steep hierarchy is consistent with the smooth dependence on the cut-off noted in Section~\ref{sec:weil}, and with the observation above that damaging only the largest prime leaves an accurate eigenvector in the spectrum. For $\varepsilon<0$ the even ground state moves up, and the form becomes indefinite later, when an odd state crosses zero: at $1.2\times10^{-54}$ for $p=2$ and $3.6\times10^{-24}$ for $p=11$.
+
+The effect on the zeros has two parts. While $|\varepsilon|$ is of the order of the threshold, the first zero moves linearly, by $134\,\varepsilon$ for $p=2$, $2.4\,\varepsilon$ for $p=3$ and $1.4\times10^{-5}\varepsilon$ for $p=5$. For larger $\varepsilon$ the transform of the lowest even eigenvector acquires additional real zeros that correspond to no zero of zeta (for $p=2$: one at $4.88$ for $\varepsilon=10^{-50}$; four below the first zero for $\varepsilon=10^{-10}$), while the true zeros are still approximated to about $|\varepsilon|$. With $N=160$ in place of $80$ all thresholds at $c=13$ are $30\%$ smaller, in proportion to $\epsilon_0$.
+
+\begin{table}[t]
+\centering\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rccc}
+\toprule
+prime & $c=8$ & $c=13$ & $c=20$ \\
+\midrule
+2 & $9.9\times10^{-32}$ & $7.4\times10^{-58}$ & $3.8\times10^{-95}$ \\
+3 & $1.7\times10^{-29}$ & $8.0\times10^{-56}$ & $3.4\times10^{-93}$ \\
+5 & $4.1\times10^{-23}$ & $1.9\times10^{-50}$ & $3.3\times10^{-88}$ \\
+7 & $5.6\times10^{-13}$ & $7.7\times10^{-44}$ & $2.0\times10^{-82}$ \\
+11 & & $6.8\times10^{-25}$ & $9.7\times10^{-69}$ \\
+13 & & & $1.5\times10^{-60}$ \\
+17 & & & $3.6\times10^{-39}$ \\
+19 & & & $6.8\times10^{-22}$ \\
+\midrule
+$\epsilon_0$ & $5.2\times10^{-33}$ & $4.5\times10^{-59}$ & $2.5\times10^{-96}$ \\
+\bottomrule
+\end{tabular}
+\caption{Smallest relative increase of the weight $\ln p$ of one prime that makes the Weil-form matrix of zeta indefinite ($N=60$, $80$, $120$ for $c=8$, $13$, $20$), and the smallest eigenvalue $\epsilon_0$ of the unperturbed matrix.}
+\label{tab:sens}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{exp11/fig1_sensitivity.png}
+\caption{Number of digits of $\ln p$ fixed by positivity: $-\log_{10}$ of the smallest relative error of the weight of the prime $p$ that makes the matrix indefinite, for errors of both signs, at three cut-offs.}
+\label{fig:sens}
+\end{figure}
+
+\paragraph{Reading.} The exponential accuracy of the Weil-form method for low zeros is a property of the construction, shared by a function with zeros off the critical line. The discriminating property is the one in Weil's criterion: positivity. It fails for the Davenport--Heilbronn function at a moderate cut-off, before the responsible zero is within the resolved range, and it fails at once for zeta with inexact primes.
+
+
+\section{Limits}
+
+All results are numerical. The windows above zero $2000$ contain $500$ to $1000$ zeros each. The scaling in $u$ is an observation over heights from $14$ to $3.3\times10^9$ and cut-offs up to $10^7$. The pole term was added to the sharp sum only. For the Weil-form method the limit $N\to\infty$ was not reached at any cut-off; ``certified'' means certified given Arb and our formulas, which were checked numerically as described but not proved here; only the first $50$ zeros were compared. In the control of Section~\ref{sec:control}, the argument-principle counts and the off-line zeros of the Davenport--Heilbronn function are numerical, not certified; positivity below cut-off $30.5$ was checked for $N\le240$ only; one function without Euler product and three real characters of small modulus were tried. The thresholds of Section~\ref{sec:sens} depend on $N$ through $\epsilon_0$ and were not extrapolated to large $N$. The tests of Section~\ref{sec:tests} use $1000$ zeros near zero $10^6$ and about $600$ zeros of each character at heights below $790$; statistical errors are a few percent.
+
+\paragraph{Code and data.} All code and all numbers are in the project repository ([LINK TO BE ADDED]).
+
+\paragraph{Use of AI tools.} The code, the experiments and the first draft of this text were produced with the assistance of an AI system (Claude, Anthropic) working under the direction of the author, who is responsible for the content. [Adapt to the journal's policy.]
+
+\bibliographystyle{unsrt}
+\bibliography{refs}
+
+\end{document}
