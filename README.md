@@ -435,7 +435,7 @@ Experiment 8 uses PySR, which needs the Julia language. Julia was installed by P
 
 ## Author and licence
 
-This project is by Neeraj Reddy Mandadi.
+This project is by Neeraj Reddy Mandadi (independent researcher, Hyderabad, India; neerajreddy2004@gmail.com).
 
 The code (the folders `experiments/` and `src/`, and the scripts in `results/`) is under the MIT licence: see [LICENSE](LICENSE). You may use, change and share it if you keep the copyright notice.
 

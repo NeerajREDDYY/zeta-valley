@@ -257,7 +257,7 @@ Not done yet, in order of importance:
 1. **A specialist has not read any of it.** This is the most important open point. The claims marked "to our knowledge new" rest on web searches, not on an expert and not on the professional databases (MathSciNet, zbMATH).
 2. **Some papers by others were not read in full.** Six 2026 preprints close to Paper II were read only as abstracts. A few references in Paper I are cited second-hand and marked CHECK in the source.
 3. **Old papers that could not be opened.** The formula behind the fine structure (experiment 15) is a 1982 theorem of Fujii. His papers could not be opened; we know them through a 2025 paper that quotes them. They must be read in the original. Report: `writeup/novelty_exp12_exp15.md`.
-4. **Affiliation and contact** of the author are not yet in the drafts. The code is public at https://github.com/NeerajREDDYY/zeta-valley.
+4. The code is public at https://github.com/NeerajREDDYY/zeta-valley. Nothing is open here.
 5. **No theory** for three observed rules: the matrix size rule (2 × cut-off × ln cut-off), the early detection of zeros far from the line (experiment 14), and the missing 15 to 25% in the two-prime bumps (experiment 12).
 6. **No proof anywhere.** The formula of experiment 13 is derived, but one correction in it is an argument, not a proof.
 7. Smaller things that were planned and not run are listed under "Limits" in each section of [FINDINGS.md](FINDINGS.md).
