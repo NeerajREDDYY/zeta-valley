@@ -378,7 +378,7 @@ Drafts are in [writeup/](writeup/) (LaTeX source and PDF). After the reviews, th
 | [noteC_symbolic.pdf](writeup/noteC_symbolic.pdf) | Short note: formula search with controls, against classical fits | 9 | 8, 8b |
 | [paperB_primes.pdf](writeup/paperB_primes.pdf) | The old combined draft. Kept for the record only; it is replaced by Paper I and Paper II and contains claims that were later corrected | 14 | |
 
-They are drafts, not ready to submit. Open in every paper: the author name (placeholder "[AUTHOR NAME]"), the link to the code, and reference details marked CHECK. Several 2026 preprints by others were read only as abstracts and must be read in full first. A specialist should look at the claims of novelty.
+They are drafts, not ready to submit. Open in every paper: the author name (placeholder "[AUTHOR NAME]") and reference details marked CHECK. The code is public at https://github.com/NeerajREDDYY/zeta-valley. Several 2026 preprints by others were read only as abstracts and must be read in full first. A specialist should look at the claims of novelty.
 
 ## Folder layout
 
