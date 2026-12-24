@@ -1,0 +1,33 @@
+theory: A2 = 1/(16 pi) = 0.0198944   A4 = 1/(3072 pi^3) = 1.0499e-05   A6 = 1/(163840 pi^5) = 1.994e-08
+
+fit of ln G / c = A2 s^2 + A4 s^4 + A6 s^6 + A8 s^8 on s <= smax (largest N)
+ smax = 6
+   c =  5  points   7   A2 = 0.0211536   A4 = 1.4419e-05   A6 = 3.66e-08
+   c =  8  points  15   A2 = 0.0206656   A4 = 1.2749e-05   A6 = 2.87e-08
+   c = 13  points  31   A2 = 0.0203377   A4 = 1.1713e-05   A6 = 2.42e-08
+   c = 20  points  57   A2 = 0.0201918   A4 = 1.1298e-05   A6 = 2.25e-08
+   c = 30  points  97   A2 = 0.0200972   A4 = 1.1045e-05   A6 = 2.16e-08
+   c = 40  points 140   A2 = 0.0200454   A4 = 1.0905e-05   A6 = 2.11e-08
+   c = 50  points 186   A2 = 0.0200172   A4 = 1.0830e-05   A6 = 2.08e-08
+   A2: c -> infinity:  0.01990648 (linear, c >= 13)  0.01989593 (linear, last three)  0.01989183 (quadratic)   theory 0.01989437 ;  slope in 1/c: 0.0056364
+   A4: c -> infinity:  1.052171e-05 (linear, c >= 13)  1.05048e-05 (linear, last three)  1.050879e-05 (quadratic)   theory 1.049855e-05 ;  slope in 1/c: 1.5504e-05
+ smax = 8
+   c =  5  points  10   A2 = 0.0211533   A4 = 1.4540e-05   A6 = 2.83e-08
+   c =  8  points  21   A2 = 0.0206654   A4 = 1.2802e-05   A6 = 2.51e-08
+   c = 13  points  42   A2 = 0.0203377   A4 = 1.1741e-05   A6 = 2.22e-08
+   c = 20  points  76   A2 = 0.0201917   A4 = 1.1321e-05   A6 = 2.09e-08
+   c = 30  points 129   A2 = 0.0200972   A4 = 1.1064e-05   A6 = 2.02e-08
+   c = 40  points 187   A2 = 0.0200453   A4 = 1.0923e-05   A6 = 1.98e-08
+   c = 50  points 249   A2 = 0.0200172   A4 = 1.0849e-05   A6 = 1.95e-08
+   A2: c -> infinity:  0.01990645 (linear, c >= 13)  0.01989589 (linear, last three)  0.0198918 (quadratic)   theory 0.01989437 ;  slope in 1/c: 0.005636
+   A4: c -> infinity:  1.053546e-05 (linear, c >= 13)  1.052133e-05 (linear, last three)  1.052549e-05 (quadratic)   theory 1.049855e-05 ;  slope in 1/c: 1.5695e-05
+   theory for the 1/c slope of A2: prolate part 13/(256 pi^2) = 0.005145, plus kappa_c (measured minus prolate, about 3e-4 to 1e-3)
+
+old fit  ln G = b x + q x^2  (x = t^2/(16 pi c), x < 4):  measured  |  prolate guess (model B)  | theory: b - 1 = 13/(16 pi c) = 0.2586/c (prolate part), q = 1/(12 pi c) = 0.02653/c
+   c =  5   measured: (b-1) c = 0.3085  q c = 0.0428   |  prolate guess: (b-1) c = 0.2828  q c = 0.0414
+   c =  8   measured: (b-1) c = 0.3070  q c = 0.0349   |  prolate guess: (b-1) c = 0.2742  q c = 0.0341
+   c = 13   measured: (b-1) c = 0.2884  q c = 0.0308   |  prolate guess: (b-1) c = 0.2683  q c = 0.0306
+   c = 20   measured: (b-1) c = 0.2981  q c = 0.0293   |  prolate guess: (b-1) c = 0.2647  q c = 0.0291
+   c = 30   measured: (b-1) c = 0.3054  q c = 0.0284   |  prolate guess: (b-1) c = 0.2627  q c = 0.0282
+   c = 40   measured: (b-1) c = 0.3032  q c = 0.0279   |  prolate guess: (b-1) c = 0.2617  q c = 0.0277
+   c = 50   measured: (b-1) c = 0.3084  q c = 0.0276   |  prolate guess: (b-1) c = 0.2611  q c = 0.0275

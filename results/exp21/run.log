@@ -1,0 +1,80 @@
+A. disorder sweep (top height 101.5 at c=13, 150.0 at c=20)
+  c  kind      eta      energy shift  true found/of   false lines (min-max)  predicted   all lines  ring count
+ 13  strength   1e-40   10^ -40.7      30.0 / 30       1.5 ( 1- 2)            2         31.5      41.4
+ 13  strength   1e-35   10^ -35.7      30.0 / 30       2.5 ( 2- 3)            3         32.5      41.4
+ 13  strength   1e-30   10^ -30.6      30.0 / 30       3.4 ( 2- 4)            4         33.4      41.4
+ 13  strength   1e-25   10^ -25.6      30.0 / 30       4.1 ( 3- 5)            5         34.1      41.4
+ 13  strength   1e-20   10^ -20.5      30.0 / 30       5.2 ( 5- 6)            6         35.2      41.4
+ 13  strength   1e-16   10^ -16.5      30.0 / 30       6.4 ( 6- 7)            7         36.4      41.4
+ 13  strength   1e-12   10^ -12.4      30.0 / 30       7.4 ( 7- 8)            8         37.4      41.4
+ 13  strength   1e-10   10^ -10.4      28.9 / 30       8.5 ( 7-11)            8         37.4      41.4
+ 13  strength   1e-08   10^  -8.4      26.9 / 30      11.2 (10-13)            9         38.1      41.4
+ 13  strength   1e-06   10^  -6.4      23.0 / 30      15.5 (12-19)            9         38.5      41.4
+ 13  strength   1e-05   10^  -5.4      23.2 / 30      15.9 (13-18)            9         39.1      41.4
+ 13  strength   1e-04   10^  -4.3      24.9 / 30      14.4 (10-17)           10         39.2      41.4
+ 13  strength   1e-03   10^  -3.3      21.1 / 30      18.1 (14-21)           10         39.2      41.4
+ 13  strength   1e-02   10^  -2.3      15.0 / 30      24.4 (21-27)           10         39.4      41.4
+ 13  strength   3e-02   10^  -1.8      12.0 / 30      27.4 (24-32)           11         39.4      41.4
+ 13  strength   1e-01   10^  -1.3       7.2 / 30      32.5 (25-37)           11         39.8      41.4
+ 13  strength   3e-01   10^  -0.8       3.5 / 30      36.5 (23-40)           11         40.0      41.4
+ 13  strength   1e+00   10^  -0.3       1.5 / 30      38.9 (32-40)           12         40.4      41.4
+ 13  length     1e-40   10^ -39.8      30.0 / 30       2.0 ( 2- 2)            2         32.0      41.4
+ 13  length     1e-35   10^ -34.7      30.0 / 30       2.9 ( 2- 3)            3         32.9      41.4
+ 13  length     1e-30   10^ -29.4      30.0 / 30       3.8 ( 3- 4)            4         33.8      41.4
+ 13  length     1e-25   10^ -24.4      30.0 / 30       4.8 ( 4- 5)            5         34.8      41.4
+ 13  length     1e-20   10^ -19.2      30.0 / 30       5.9 ( 5- 6)            6         35.9      41.4
+ 13  length     1e-16   10^ -15.1      30.0 / 30       6.8 ( 6- 7)            7         36.8      41.4
+ 13  length     1e-12   10^ -10.9      29.9 / 30       7.9 ( 7- 8)            8         37.8      41.4
+ 13  length     1e-10   10^  -8.9      28.4 / 30       9.9 ( 8-12)            8         38.2      41.4
+ 13  length     1e-08   10^  -6.9      26.2 / 30      12.5 ( 8-17)            9         38.8      41.4
+ 13  length     1e-06   10^  -4.8      24.1 / 30      15.0 (11-17)           10         39.1      41.4
+ 13  length     1e-05   10^  -3.8      23.4 / 30      16.2 (14-19)           10         39.6      41.4
+ 13  length     1e-04   10^  -2.8      17.2 / 30      22.4 (19-25)           10         39.6      41.4
+ 13  length     1e-03   10^  -1.8       9.0 / 30      30.8 (23-34)           11         39.8      41.4
+ 13  length     1e-02   10^  -0.8       2.0 / 30      38.1 (31-40)           11         40.1      41.4
+ 13  length     3e-02   10^  -0.3       1.0 / 30      39.0 (35-40)           12         40.0      41.4
+ 13  length     1e-01   10^  -0.0       0.4 / 30      39.6 (38-41)           18         40.0      41.4
+ 13  length     3e-01   10^   0.2       0.2 / 30      39.9 (38-41)           22         40.1      41.4
+ 13  length     1e+00   10^   0.5       0.2 / 30      40.0 (39-41)           39         40.2      41.4
+ 20  strength   1e-40   10^ -40.6      52.0 / 52       7.3 ( 7- 8)            8         59.3      71.5
+ 20  strength   1e-30   10^ -30.4      52.0 / 52       9.3 ( 9-10)           10         61.3      71.5
+ 20  strength   1e-20   10^ -20.4      52.0 / 52      11.7 (11-12)           12         63.7      71.5
+ 20  strength   1e-12   10^ -12.4      52.0 / 52      13.7 (13-14)           14         65.7      71.5
+ 20  strength   1e-08   10^  -8.4      49.7 / 52      17.7 (16-20)           15         67.3      71.5
+ 20  strength   1e-06   10^  -6.4      46.3 / 52      21.7 (17-25)           16         68.0      71.5
+ 20  strength   1e-04   10^  -4.4      45.3 / 52      23.3 (22-25)           17         68.7      71.5
+ 20  strength   1e-03   10^  -3.4      41.3 / 52      28.0 (20-34)           17         69.3      71.5
+ 20  strength   1e-02   10^  -2.4      27.0 / 52      42.7 (39-47)           17         69.7      71.5
+ 20  strength   1e-01   10^  -1.3      12.7 / 52      57.0 (49-66)           18         69.7      71.5
+B. random primes, c = 13 (40 samples, lines below height 123):
+     samples                            40
+     top                                122.52211349000193
+     lowest_energy_min_median_max       [-2.3978318597698483, -1.5108219337190893, -0.685632069086341]
+     share_positive                     0.0
+     share_odd_lower                    0.275
+     lines_below_top_mean               48.85
+     zeta_zeros_below_top               39
+     ring_levels_below_top              50.01651247049997
+     first_line_mean                    1.5439349912686797
+     ratio_r_mean                       0.7416273695433411
+     ratio_r_zeta_same_range            0.6244599793896769
+     spacing_std_over_ring_spacing      0.2595381569233922
+     zeros_within_0.05_mean             3.2
+     not_real_mean                      0.3
+B. random primes, c = 20 (20 samples, lines below height 188):
+     samples                            20
+     top                                188.49555921538757
+     lowest_energy_min_median_max       [-3.2661505312264834, -2.2808310825821296, -0.8061518696790966]
+     share_positive                     0.0
+     share_odd_lower                    0.55
+     lines_below_top_mean               88.55
+     zeta_zeros_below_top               73
+     ring_levels_below_top              89.87196820661971
+     first_line_mean                    1.2988911868445017
+     ratio_r_mean                       0.7725660862046932
+     ratio_r_zeta_same_range            0.6151530644369665
+     spacing_std_over_ring_spacing      0.23610417279783502
+     zeros_within_0.05_mean             5.15
+     not_real_mean                      0.55
+C. eta = 1e-2, 48 copies, heights 5 to 60 (13 true zeros): average spectrum has 17 dips, 13 at true zeros, 4 elsewhere; one copy alone: 21 dips, 13 at true zeros, 8 elsewhere
+C. eta = 1e-3, 48 copies, heights 5 to 60 (13 true zeros): average spectrum has 16 dips, 13 at true zeros, 3 elsewhere; one copy alone: 21 dips, 13 at true zeros, 8 elsewhere

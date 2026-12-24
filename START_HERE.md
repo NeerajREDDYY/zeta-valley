@@ -77,6 +77,13 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 | 13 | The error curve as a formula; the best weights for the primes | New (to our knowledge) |
 | 14 | A whole family of fake zetas, from true to fake | New (to our knowledge) |
 | 15 | The error curve for 15 more sets of functions (190,000 zeros) | New |
+| 18 | The Connes operator drawn as an "object": a ring plus one term made from primes; how many zeros it gets right | Picture of known work, plus a count that is ours |
+| 19 | What the Connes object tends to (Riemann's own bump), and how the uncertainty principle sets its key number | Mostly a confirmation of a November 2026 paper by Connes and co-authors; a few small points are ours |
+| 20 | Could the Connes system be a real physical thing? Primes as hops, energy as brightness at the zeros, and what random errors do | Checks of known theorems, plus a robustness test that is ours |
+| 21 | The uncertain environment: small random errors in the primes, fully random primes, and averaging over many imperfect copies | A counting rule for false lines and the melting back to the plain ring were not found elsewhere; that single wrong primes spoil the zeros is known (Bieg, Blum, Joubert) |
+| 22 | The whole system as one landscape made from the primes, and a simulated laser cavity with a slit and a prime mask | The cavity shows the first 8 zeros. The landscape formula is known (Zhu 2026, CCM); other optical designs for the zeros exist (Papanokechi 2026), but none for this system |
+| 23 | What a real device must keep (sharp slit, weak mask, every prime power), and how far up it shows the zeros | Every zero below height 2 pi c and none above: 1,412 of 1,412 at cut-off 300. That the whole near-zero sector shares these zeros is mostly known (ACL, Joubert); the recipe with tolerances is ours |
+| 24 | One curve, g(x) = 2 pi (x arcsin x + sqrt(1 - x^2) - 1), for the shape of the lowest state, the error of every zero, and the end of the method at height 4 pi c | Matches our data to 4-5 digits and nine published numbers of Connes's group to 0.05 digit. The curve itself was already public as a conjecture (rStation papers 80 and 81, October 2026); the derivation from prolate functions, the next term and the constant are ours as far as we found |
 | 7b, 7c, 16, 17, 8b | Checks and corrections after a critical review of each draft; 7c is a valley from 100,000 zeros | Corrections |
 
 (There is no experiment 9: that number was used for the write-up.)
@@ -240,7 +247,7 @@ After the reviews the old paper on primes was split in two, because it held two 
 |---|---|---|---|
 | [paperA_valley.pdf](writeup/paperA_valley.pdf) | 23 | Physicists (quantum chaos) | The valley: experiments 1, 2, 5, 7, 7b, 7c, 10, 12 |
 | [paperB1_primesums.pdf](writeup/paperB1_primesums.pdf) | 23 | Number theorists | Paper I. Zeros from prime sums: the one curve, its prediction and formula, better weights, other functions. Experiments 6, 6c to 6e, 13, 15, 16 |
-| [paperB2_weilform.pdf](writeup/paperB2_weilform.pdf) | 24 | Number theorists, computational mathematicians | Paper II. The Connes matrix: certified computation, matrix size, fake zetas, sensitivity. Experiments 3, 4, 11, 14, 17 |
+| [paperB2_weilform.pdf](writeup/paperB2_weilform.pdf) | 25 | Number theorists, computational mathematicians | Paper II. The Connes matrix: certified computation, matrix size, fake zetas, sensitivity. Experiments 3, 4, 11, 14, 17 |
 | [noteC_symbolic.pdf](writeup/noteC_symbolic.pdf) | 9 | Machine-learning-for-science readers | Formula search against classical fits, with controls: experiments 8, 8b |
 | [paperB_primes.pdf](writeup/paperB_primes.pdf) | 14 | Nobody | The old combined draft. Kept for the record only. It contains claims that were later corrected |
 
@@ -250,7 +257,7 @@ They are drafts. Open points are listed in section 10.
 
 ## 10. Status and open points
 
-Status on 4 December 2026: all experiments in the table of section 3 are finished and logged. The four drafts compile and contain the corrected numbers.
+Status on 7 December 2026: all experiments in the table of section 3 are finished and logged (three long check runs of experiment 19 were still going). The four drafts compile and contain the corrected numbers.
 
 Not done yet, in order of importance:
 
@@ -258,6 +265,6 @@ Not done yet, in order of importance:
 2. **Some papers by others were not read in full.** Six 2026 preprints close to Paper II were read only as abstracts. A few references in Paper I are cited second-hand and marked CHECK in the source.
 3. **Old papers that could not be opened.** The formula behind the fine structure (experiment 15) is a 1982 theorem of Fujii. His papers could not be opened; we know them through a 2025 paper that quotes them. They must be read in the original. Report: `writeup/novelty_exp12_exp15.md`.
 4. The code is public at https://github.com/NeerajREDDYY/zeta-valley. Nothing is open here.
-5. **No theory** for three observed rules: the matrix size rule (2 × cut-off × ln cut-off), the early detection of zeros far from the line (experiment 14), and the missing 15 to 25% in the two-prime bumps (experiment 12).
+5. **No theory** for two observed rules: the early detection of zeros far from the line (experiment 14), and the missing 15 to 25% in the two-prime bumps (experiment 12). The third one, the matrix size rule (2 × cut-off × ln cut-off), now has a partial explanation (experiment 19), and a similar rule was published by others in November 2026.
 6. **No proof anywhere.** The formula of experiment 13 is derived, but one correction in it is an argument, not a proof.
 7. Smaller things that were planned and not run are listed under "Limits" in each section of [FINDINGS.md](FINDINGS.md).

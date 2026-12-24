@@ -1,0 +1,20 @@
+jobs: [(50, 1040), (40, 800), (30, 560), (50, 520), (5, 480), (8, 480), (13, 480), (20, 480), (40, 400), (30, 280), (5, 240), (8, 240), (13, 240), (20, 240)]
+cut-off 8  N 240  done  22 s
+cut-off 5  N 240  done  22 s
+cut-off 20  N 240  done  94 s
+cut-off 13  N 240  done  95 s
+jobs: [(50, 1040), (40, 800), (30, 560), (50, 520), (5, 480), (8, 480), (13, 480), (20, 480), (40, 400), (30, 280), (5, 240), (8, 240), (13, 240), (20, 240)]
+cut-off 5  N 240  kept  0 s
+cut-off 8  N 240  kept  0 s
+cut-off 13  N 240  kept  0 s
+cut-off 20  N 240  kept  0 s
+cut-off 30  N 280  done  43 s
+cut-off 8  N 480  done  140 s
+cut-off 5  N 480  done  140 s
+cut-off 13  N 480  done  140 s
+cut-off 20  N 480  done  140 s
+cut-off 40  N 400  done  202 s
+cut-off 30  N 560  done  288 s
+cut-off 50  N 520  done  892 s
+cut-off 40  N 800  done  1212 s
+cut-off 50  N 1040  done  42804 s

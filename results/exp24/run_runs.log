@@ -1,0 +1,8 @@
+c =  8  N =  240  done  19 s
+c = 13  N =  240  done  19 s
+c = 20  N =  240  done  19 s
+c =  5  N =  240  done  20 s
+c = 30  N =  280  done  45 s
+c = 40  N =  400  done  213 s
+c = 50  N =  520  done  907 s
+exit 0

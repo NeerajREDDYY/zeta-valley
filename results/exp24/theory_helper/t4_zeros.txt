@@ -1,0 +1,19 @@
+c =  5 N =  240: zeros right up to number 9, height 48.0 = 1.528 x 2 pi c = 0.7640 x 4 pi c ; first miss at 49.8 ; Lambda(height) = 3.44
+        error first above 10^-k of a gap at s = t/c:  k=40: 2.83 (Lambda 21.1)  k=20: 2.83 (Lambda 21.1)  k=10: 6.08 (Lambda 11.3)  k=6: 7.52 (Lambda 7.7)  k=2: 9.95 (Lambda 2.8) 
+c =  8 N =  240: zeros right up to number 23, height 84.7 = 1.686 x 2 pi c = 0.8429 x 4 pi c ; first miss at 87.4 ; Lambda(height) = 2.98
+        error first above 10^-k of a gap at s = t/c:  k=40: 1.77 (Lambda 39.7)  k=20: 4.70 (Lambda 24.3)  k=10: 7.42 (Lambda 12.7)  k=6: 9.01 (Lambda 7.2)  k=2: 10.93 (Lambda 2.2) 
+c = 13 N =  240: zeros right up to number 52, height 147.4 = 1.805 x 2 pi c = 0.9024 x 4 pi c ; first miss at 150.1 ; Lambda(height) = 2.36
+        error first above 10^-k of a gap at s = t/c:  k=40: 1.09 (Lambda 70.9)  k=20: 6.73 (Lambda 25.0)  k=10: 8.94 (Lambda 12.1)  k=6: 9.97 (Lambda 7.3)  k=2: 11.54 (Lambda 1.8) 
+c = 20 N =  240: zeros right up to number 96, height 229.3 = 1.825 x 2 pi c = 0.9125 x 4 pi c ; first miss at 231.3 ; Lambda(height) = 3.08
+        error first above 10^-k of a gap at s = t/c:  k=40: 0.71 (Lambda 114.8)  k=20: 8.28 (Lambda 24.1)  k=10: 9.84 (Lambda 12.1)  k=6: 10.67 (Lambda 7.0)  k=2: 11.56 (Lambda 2.7) 
+c = 30 N =  280: zeros right up to number 173, height 356.0 = 1.889 x 2 pi c = 0.9444 x 4 pi c ; first miss at 357.2 ; Lambda(height) = 2.34
+        error first above 10^-k of a gap at s = t/c:  k=40: 0.47 (Lambda 177.5)  k=20: 9.28 (Lambda 24.1)  k=10: 10.59 (Lambda 11.2)  k=6: 11.12 (Lambda 7.0)  k=2: 11.91 (Lambda 2.2) 
+c = 40 N =  400: zeros right up to number 257, height 481.8 = 1.917 x 2 pi c = 0.9586 x 4 pi c ; first miss at 482.8 ; Lambda(height) = 2.00
+        error first above 10^-k of a gap at s = t/c:  k=40: 0.35 (Lambda 240.3)  k=20: 9.89 (Lambda 23.6)  k=10: 10.94 (Lambda 11.1)  k=6: 11.37 (Lambda 7.0)  k=2: 12.07 (Lambda 1.9) 
+c = 50 N =  520: zeros right up to number 347, height 608.4 = 1.937 x 2 pi c = 0.9683 x 4 pi c ; first miss at 609.4 ; Lambda(height) = 1.67
+        error first above 10^-k of a gap at s = t/c:  k=40: 0.28 (Lambda 303.1)  k=20: 10.23 (Lambda 24.0)  k=10: 11.14 (Lambda 11.4)  k=6: 11.50 (Lambda 7.3)  k=2: 12.19 (Lambda 1.6) 
+
+prediction t_z = 4 pi c cos(theta), 2 pi c (sin theta - theta cos theta) = Lambda:
+  Lambda = 2.0: c=5: 52.5 (1.670 x 2 pi c)  c=8: 88.4 (1.759 x 2 pi c)  c=13: 149.1 (1.825 x 2 pi c)  c=20: 234.8 (1.869 x 2 pi c)  c=30: 358.1 (1.900 x 2 pi c)  c=40: 481.8 (1.917 x 2 pi c)  c=50: 605.9 (1.929 x 2 pi c)  c=100: 1228.4 (1.955 x 2 pi c)  c=250: 3103.2 (1.976 x 2 pi c)
+  Lambda = 3.0: c=5: 49.3 (1.569 x 2 pi c)  c=8: 84.6 (1.684 x 2 pi c)  c=13: 144.7 (1.771 x 2 pi c)  c=20: 229.7 (1.828 x 2 pi c)  c=30: 352.2 (1.869 x 2 pi c)  c=40: 475.4 (1.892 x 2 pi c)  c=50: 599.0 (1.907 x 2 pi c)  c=100: 1219.6 (1.941 x 2 pi c)  c=250: 3091.3 (1.968 x 2 pi c)
+  Lambda = 4.0: c=5: 46.4 (1.478 x 2 pi c)  c=8: 81.3 (1.618 x 2 pi c)  c=13: 140.7 (1.723 x 2 pi c)  c=20: 225.2 (1.792 x 2 pi c)  c=30: 347.0 (1.841 x 2 pi c)  c=40: 469.7 (1.869 x 2 pi c)  c=50: 592.8 (1.887 x 2 pi c)  c=100: 1211.8 (1.929 x 2 pi c)  c=250: 3080.7 (1.961 x 2 pi c)

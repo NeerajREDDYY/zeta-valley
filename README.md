@@ -376,7 +376,7 @@ Drafts are in [writeup/](writeup/) (LaTeX source and PDF). After the reviews, th
 |---|---|---|---|
 | [paperA_valley.pdf](writeup/paperA_valley.pdf) | The valley: no limit, stable blurred shape, no single fractal dimension, where the primes sit, second-order structure, no prediction | 23 | 1, 2, 5, 7, 7b, 7c, 10, 12 |
 | [paperB1_primesums.pdf](writeup/paperB1_primesums.pdf) | Paper I. Zeros from prime sums: the one-curve law, its random-matrix prediction and formula, better weights, other L-functions, the pole term | 23 | 6, 6c to 6e, 13, 15, 16 |
-| [paperB2_weilform.pdf](writeup/paperB2_weilform.pdf) | Paper II. The Connes matrix: certified computation, matrix size, the fake zeta and where it fails, sensitivity with controls | 24 | 3, 4, 11, 14, 17 |
+| [paperB2_weilform.pdf](writeup/paperB2_weilform.pdf) | Paper II. The Connes matrix: certified computation, matrix size, the fake zeta and where it fails, sensitivity with controls | 25 | 3, 4, 11, 14, 17, 19 (in part) |
 | [noteC_symbolic.pdf](writeup/noteC_symbolic.pdf) | Short note: formula search with controls, against classical fits | 9 | 8, 8b |
 | [paperB_primes.pdf](writeup/paperB_primes.pdf) | The old combined draft. Kept for the record only; it is replaced by Paper I and Paper II and contains claims that were later corrected | 14 | |
 

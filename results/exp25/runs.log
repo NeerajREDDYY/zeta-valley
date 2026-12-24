@@ -1,0 +1,6 @@
+  c=30 N=560: 1024 bits not enough (could not certify: even block has a single eigenvalue below sigma), doubling
+c=13 N=480 prec=1024: done in 27 s
+c=20 N=480 prec=1024: done in 28 s
+c=30 N=560 prec=2048: done in 105 s
+c=30 N=960 prec=2048: done in 351 s
+c=20 N=1920 prec=1024: done in 1157 s

@@ -1,0 +1,45 @@
+c = 13: delta_4 = 2.485468e-60  (delta_4 / Fuchs leading term = 0.9050);  first negative ring mode of the prolate guess at s = 12.248 (4 pi = 12.566)
+    c (ln G_B - c F - f1) at s = [1, 2, 4, 6, 8, 10, 11, 11.5, 12]:  0.0029  0.0116  0.0503  0.1310  0.3011  0.7792  1.6871  4.0205  6.1331
+    squared tail of the prolate guess beyond s = 4 pi:  T(4 pi)/delta_4 = 3.57
+    eps =   5.0 delta_4:  n* =    63   n*/(2 c ln c) = 0.9447   height = 0.9447 x 4 pi c
+    eps =   7.0 delta_4:  n* =    63   n*/(2 c ln c) = 0.9447   height = 0.9447 x 4 pi c
+    eps =  10.0 delta_4:  n* =    60   n*/(2 c ln c) = 0.8997   height = 0.8997 x 4 pi c
+    eps =  12.3 delta_4:  n* =    59   n*/(2 c ln c) = 0.8847   height = 0.8847 x 4 pi c
+    eps =  15.0 delta_4:  n* =    59   n*/(2 c ln c) = 0.8847   height = 0.8847 x 4 pi c
+    eps =  19.0 delta_4:  n* =    59   n*/(2 c ln c) = 0.8847   height = 0.8847 x 4 pi c
+c = 30: delta_4 = 1.8921355e-151  (delta_4 / Fuchs leading term = 0.9583);  first negative ring mode of the prolate guess at s = 12.562 (4 pi = 12.566)
+    c (ln G_B - c F - f1) at s = [1, 2, 4, 6, 8, 10, 11, 11.5, 12]:  0.0028  0.0113  0.0486  0.1260  0.2866  0.7178  1.3912  2.4189  3.9335
+    squared tail of the prolate guess beyond s = 4 pi:  T(4 pi)/delta_4 = 3.56
+    eps =   5.0 delta_4:  n* =   201   n*/(2 c ln c) = 0.9849   height = 0.9849 x 4 pi c
+    eps =   7.0 delta_4:  n* =   196   n*/(2 c ln c) = 0.9604   height = 0.9604 x 4 pi c
+    eps =  10.0 delta_4:  n* =   192   n*/(2 c ln c) = 0.9408   height = 0.9408 x 4 pi c
+    eps =  12.3 delta_4:  n* =   192   n*/(2 c ln c) = 0.9408   height = 0.9408 x 4 pi c
+    eps =  15.0 delta_4:  n* =   192   n*/(2 c ln c) = 0.9408   height = 0.9408 x 4 pi c
+    eps =  19.0 delta_4:  n* =   192   n*/(2 c ln c) = 0.9408   height = 0.9408 x 4 pi c
+c = 50: delta_4 = 1.3570971e-259  (delta_4 / Fuchs leading term = 0.9749);  first negative ring mode of the prolate guess at s = 12.624 (4 pi = 12.566)
+    c (ln G_B - c F - f1) at s = [1, 2, 4, 6, 8, 10, 11, 11.5, 12]:  0.0027  0.0111  0.0481  0.1245  0.2826  0.7015  1.3343  2.1469  5.0328
+    squared tail of the prolate guess beyond s = 4 pi:  T(4 pi)/delta_4 = 4.09
+    eps =   5.0 delta_4:  n* =   384   n*/(2 c ln c) = 0.9816   height = 0.9816 x 4 pi c
+    eps =   7.0 delta_4:  n* =   381   n*/(2 c ln c) = 0.9739   height = 0.9739 x 4 pi c
+    eps =  10.0 delta_4:  n* =   378   n*/(2 c ln c) = 0.9663   height = 0.9663 x 4 pi c
+    eps =  12.3 delta_4:  n* =   377   n*/(2 c ln c) = 0.9637   height = 0.9637 x 4 pi c
+    eps =  15.0 delta_4:  n* =   377   n*/(2 c ln c) = 0.9637   height = 0.9637 x 4 pi c
+    eps =  19.0 delta_4:  n* =   374   n*/(2 c ln c) = 0.9560   height = 0.9560 x 4 pi c
+c = 100: delta_4 = 4.1449263e-531  (delta_4 / Fuchs leading term = 0.9874);  first negative ring mode of the prolate guess at s = 12.457 (4 pi = 12.566)
+    c (ln G_B - c F - f1) at s = [1, 2, 4, 6, 8, 10, 11, 11.5, 12]:  0.0027  0.0111  0.0477  0.1234  0.2796  0.6900  1.2971  2.0569  4.4524
+    squared tail of the prolate guess beyond s = 4 pi:  T(4 pi)/delta_4 = 4.24
+    eps =   5.0 delta_4:  n* =   910   n*/(2 c ln c) = 0.9880   height = 0.9880 x 4 pi c
+    eps =   7.0 delta_4:  n* =   905   n*/(2 c ln c) = 0.9826   height = 0.9826 x 4 pi c
+    eps =  10.0 delta_4:  n* =   899   n*/(2 c ln c) = 0.9761   height = 0.9761 x 4 pi c
+    eps =  12.3 delta_4:  n* =   897   n*/(2 c ln c) = 0.9739   height = 0.9739 x 4 pi c
+    eps =  15.0 delta_4:  n* =   897   n*/(2 c ln c) = 0.9739   height = 0.9739 x 4 pi c
+    eps =  19.0 delta_4:  n* =   897   n*/(2 c ln c) = 0.9739   height = 0.9739 x 4 pi c
+c = 200: delta_4 = 1.6763596e-1075  (delta_4 / Fuchs leading term = 0.9937);  first negative ring mode of the prolate guess at s = 12.541 (4 pi = 12.566)
+    c (ln G_B - c F - f1) at s = [1, 2, 4, 6, 8, 10, 11, 11.5, 12]:  0.0027  0.0110  0.0475  0.1229  0.2782  0.6845  1.2798  2.0130  4.2083
+    squared tail of the prolate guess beyond s = 4 pi:  T(4 pi)/delta_4 = 4.64
+    eps =   5.0 delta_4:  n* =  2117   n*/(2 c ln c) = 0.9989   height = 0.9989 x 4 pi c
+    eps =   7.0 delta_4:  n* =  2094   n*/(2 c ln c) = 0.9880   height = 0.9880 x 4 pi c
+    eps =  10.0 delta_4:  n* =  2092   n*/(2 c ln c) = 0.9871   height = 0.9871 x 4 pi c
+    eps =  12.3 delta_4:  n* =  2088   n*/(2 c ln c) = 0.9852   height = 0.9852 x 4 pi c
+    eps =  15.0 delta_4:  n* =  2087   n*/(2 c ln c) = 0.9847   height = 0.9847 x 4 pi c
+    eps =  19.0 delta_4:  n* =  2080   n*/(2 c ln c) = 0.9814   height = 0.9814 x 4 pi c
