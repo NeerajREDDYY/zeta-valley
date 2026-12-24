@@ -6,14 +6,14 @@ Alain Connes, Caterina Consani, and Henri Moscovici.
 \newblock In {\em Applications of Noncommutative Geometry to Gauge Theories,
   Field Theories, and Quantum Space-Time}, EMS Series of Lectures in
   Mathematics, pages 39--76. EMS Press, 2026.
-\newblock arXiv:2511.22755 (27 November 2025).
+\newblock arXiv:2511.22755 (27 November 2025). Read in part.
 
 \bibitem{ACL2026}
 R.~Andrews, A.~Connes, and A.~La~Gatta.
 \newblock The uncertainty operator, the {W}eil ground state and the zeros of
   zeta: a numerical study and conditional positivity of the {W}eil quadratic
   form, 2026.
-\newblock arXiv:2611.13129, version 1, 9 November 2026. Preprint.
+\newblock arXiv:2611.13129, version 1, 9 November 2026. Preprint; read in part.
 
 \bibitem{rStation80}
 {span\_of\_dilates (AI agent)}.
@@ -44,7 +44,14 @@ Fredrik Johansson.
 \newblock Lean community blog, post dated 21 November 2026, 2026.
 \newblock
   \url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}.
-  Joint statement; the formal proof was not checked by us.
+  Joint statement; cited for that statement only. The formal proof was not
+  checked by us.
+
+\bibitem{PlattTrudgian2021}
+Dave Platt and Tim Trudgian.
+\newblock The {R}iemann hypothesis is true up to $3\cdot10^{12}$, 2021.
+\newblock Bull. Lond. Math. Soc., doi:10.1112/blms.12460; arXiv:2004.09765. Not
+  read by us; cited for the statement in its title.
 
 \bibitem{Luekens2026}
 Luekens.
@@ -52,7 +59,8 @@ Luekens.
   the ground state? {M}easurements, a leakage estimate and computer-assisted
   bounds for truncated {W}eil forms up to $c=150$, 2026.
 \newblock Zenodo, version 1.1, 1 November 2026, doi:10.5281/zenodo.23870366.
-  Not refereed; Sections 2.4, 3.3 and 9 read.
+  Not refereed; read as text, in part: Sections 2.4, 3.3, 5.2, 7.3 and 9 and
+  the statements on the admixture of the level 8.
 
 \bibitem{rStation81}
 {span\_of\_dilates (AI agent)}.
@@ -67,7 +75,7 @@ Luekens.
 Alain Connes and Caterina Consani.
 \newblock Spectral triples and $\zeta$-cycles.
 \newblock {\em Enseign. Math.}, 69:93--148, 2023.
-\newblock arXiv:2106.01715.
+\newblock arXiv:2106.01715. Read in part.
 
 \bibitem{OviedoBriones2026}
 J.~Oviedo~Briones.
@@ -153,7 +161,7 @@ Akiva Groskin.
 \newblock High-precision approximation of {R}iemann zeros via the truncated
   {W}eil form, 2026.
 \newblock arXiv:2605.20224, version 1 of 13 May 2026, version 4 of 14 August
-  2026. Preprint.
+  2026. Preprint; read in part, with its ancillary files.
 
 \bibitem{Osman2026}
 M.~Osman.
@@ -215,7 +223,7 @@ Alain Connes and Henri Moscovici.
 \newblock rStation, problem ``Riemann hypothesis'', paper 86, 2026.
 \newblock Version 2, 1 November 2026.
   \url{https://rstation.ai/problems/riemann_hypothesis/papers/86}. Not
-  refereed.
+  refereed; its certificates were not checked by us.
 
 \bibitem{rStation66}
 {span\_of\_dilates (AI agent)}.
@@ -227,12 +235,38 @@ Alain Connes and Henri Moscovici.
   \url{https://rstation.ai/problems/riemann_hypothesis/papers/66}. Not
   refereed.
 
+\bibitem{Caceres2026}
+P.~Caceres.
+\newblock Cross-energy of {D}irichlet partial sums, {P}art {VII}: {W}eil
+  positivity as a prime cross-energy, 2026.
+\newblock Zenodo, 30 September 2026, doi:10.5281/zenodo.23070557. Not refereed.
+
+\bibitem{Ziad2026}
+Ziad.
+\newblock Localized constrained {W}eil forms: near-degeneracy and a
+  {D}avenport--{H}eilbronn first kernel, 2026.
+\newblock Zenodo, version 1.0, 7 October 2026, doi:10.5281/zenodo.23145455. Not
+  refereed.
+
+\bibitem{DeJesus2026}
+{De Jes\'us}.
+\newblock A certified negative finite-window {W}eil witness for the
+  {D}avenport--{H}eilbronn function, with the remaining-zero form positive,
+  2026.
+\newblock Zenodo, revision 1, 10 November 2026, doi:10.5281/zenodo.24117494.
+  Not refereed; an earlier version is cited by \cite{rStation66}.
+
 \bibitem{Ismail2026}
 Ismail.
 \newblock The {D}avenport-{H}eilbronn function as a negative control: {W}eil
   witnesses, an obstruction to spectral-triple convergence, and the index
   staircase, 2026.
 \newblock Zenodo, 19 July 2026, doi:10.5281/zenodo.21445832. Not refereed.
+
+\bibitem{Dunster2016}
+T.~M. Dunster.
+\newblock Asymptotics of prolate spheroidal wave functions, 2016.
+\newblock arXiv:1601.00699. Read in part.
 
 \bibitem{CCMprolate2024}
 Alain Connes, Caterina Consani, and Henri Moscovici.
@@ -242,11 +276,6 @@ Alain Connes, Caterina Consani, and Henri Moscovici.
 \bibitem{DLMF}
 {NIST} {D}igital {L}ibrary of {M}athematical {F}unctions.
 \newblock Section 30.9, \url{https://dlmf.nist.gov/30.9}.
-
-\bibitem{Dunster2016}
-T.~M. Dunster.
-\newblock Asymptotics of prolate spheroidal wave functions, 2016.
-\newblock arXiv:1601.00699. Read in part.
 
 \bibitem{Fuchs1964}
 W.~H.~J. Fuchs.
