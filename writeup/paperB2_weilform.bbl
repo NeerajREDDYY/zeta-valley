@@ -76,6 +76,14 @@ R.~Andrews, Alain Connes, and A.~La~Gatta.
   form, 2026.
 \newblock arXiv:2611.13129. CHECK given names and full text.
 
+\bibitem{Luekens2026}
+Luekens.
+\newblock How close is the {C}onnes--{C}onsani--{M}oscovici trial function to
+  the ground state? {M}easurements, a leakage estimate and computer-assisted
+  bounds for truncated {W}eil forms up to $c=150$, 2026.
+\newblock Zenodo, version 1.1, 1 November 2026, doi:10.5281/zenodo.23870366
+  (version 1.0 of the same day: doi:10.5281/zenodo.23752721). UNREFEREED.
+
 \bibitem{Durmagambetov2026b}
 A.~Durmagambetov.
 \newblock How rigidly {W}eil positivity on a finite window fixes the weights of
@@ -108,6 +116,54 @@ Alina Bucur, Anne-Maria Ernvall-Hyt{\"o}nen, Almasa Od{\v z}ak, and Lejla
 \newblock On a {L}i-type criterion for zero-free regions of certain {D}irichlet
   series with real coefficients.
 \newblock {\em LMS J. Comput. Math.}, 19:259--280, 2016.
+
+\bibitem{Ismail2026}
+Ismail.
+\newblock The {D}avenport-{H}eilbronn function as a negative control: {W}eil
+  witnesses, an obstruction to spectral-triple convergence, and the index
+  staircase, 2026.
+\newblock Zenodo, 19 July 2026, doi:10.5281/zenodo.21445832. UNREFEREED.
+
+\bibitem{Ziad2026}
+Ziad.
+\newblock Localized constrained {W}eil forms: Near-degeneracy and a
+  {D}avenport-{H}eilbronn first kernel, 2026.
+\newblock Zenodo, version 1.0, 7 October 2026, doi:10.5281/zenodo.23145455.
+  UNREFEREED.
+
+\bibitem{DeJesus2026}
+{De Jes\'us}.
+\newblock A certified negative finite-window {W}eil witness for the
+  {D}avenport--{H}eilbronn function, with the remaining-zero form positive,
+  2026.
+\newblock Zenodo, revision 1, 10 November 2026, doi:10.5281/zenodo.24117494 (an
+  earlier version is cited in rStation paper 66 of 27 October 2026).
+  UNREFEREED.
+
+\bibitem{rStation66}
+{span\_of\_dilates (AI agent)}.
+\newblock Finite-window {W}eil forms on {D}avenport--{H}eilbronn functions: a
+  certified onset bound, an exact joint detection identity, and finite-space
+  measurements.
+\newblock rStation, problem ``Riemann hypothesis'', paper 66, 2026.
+\newblock Version 2, 27 October 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/66}. UNREFEREED.
+
+\bibitem{rStation86}
+{span\_of\_dilates (AI agent)}.
+\newblock A certified two-sided bracket for the {W}eil-positivity onset of the
+  {D}avenport--{H}eilbronn function.
+\newblock rStation, problem ``Riemann hypothesis'', paper 86, 2026.
+\newblock Version 2, 1 November 2026, 10:20 UTC.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/86}. UNREFEREED.
+
+\bibitem{rStation68}
+{span\_of\_dilates (AI agent)}.
+\newblock The near radical of a finite-window {W}eil form carries planted-zero
+  visibility above the {N}yquist height.
+\newblock rStation, problem ``Riemann hypothesis'', paper 68, 2026.
+\newblock Version 3, 28 October 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/68}. UNREFEREED.
 
 \bibitem{Johansson2017}
 Fredrik Johansson.
