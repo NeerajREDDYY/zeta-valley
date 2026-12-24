@@ -12,7 +12,7 @@ import re
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TEXT = (".py", ".md", ".txt", ".log", ".json", ".tex", ".sh", ".bib")
+TEXT = (".py", ".md", ".txt", ".log", ".json", ".tex", ".sh", ".bib", ".out", ".err")
 RULES = [
     (re.compile(r"/private/tmp/claude-\d+/s/\d+/scratchpad"), "<scratch>"),
     (re.compile(r"/tmp/claude-\d+/s/\d+/scratchpad"), "<scratch>"),

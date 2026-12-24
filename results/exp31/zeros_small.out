@@ -1,0 +1,6 @@
+c13_N67: prec 1024 (rule asks 977), 67 zeros of F, 61 compared; worst radius of delta 2.0e-247; double-zero check above the edge: 1.8e-09; 28 s; peak 0.05 GB
+2026-12-25 00:19:12 zeros c=13 N=67: 1024 bits (rule asks 977), 67 zeros of F found by the scan, 61 compared with zeta zeros, first error 4.0978570437e-55, worst relative radius of an error 2.0e-247, 28 s, peak 0.05 GB
+c16_N240: prec 1536 (rule asks 1166), 240 zeros of F, 95 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 4.5e-09; 42 s; peak 0.06 GB
+2026-12-25 00:19:54 zeros c=16 N=240: 1536 bits (rule asks 1166), 240 zeros of F found by the scan, 95 compared with zeta zeros, first error 2.2248424498e-71, worst relative radius of an error 0.0e+00, 42 s, peak 0.06 GB
+c20_N120: prec 1536 (rule asks 1411), 120 zeros of F, 111 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-08; 33 s; peak 0.06 GB
+2026-12-25 00:20:27 zeros c=20 N=120: 1536 bits (rule asks 1411), 120 zeros of F found by the scan, 111 compared with zeta zeros, first error 2.1551576128e-92, worst relative radius of an error 0.0e+00, 34 s, peak 0.06 GB

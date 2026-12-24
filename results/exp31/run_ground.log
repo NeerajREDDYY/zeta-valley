@@ -1,0 +1,87 @@
+2026-12-25 00:04:36 c=9 N=44 prec=1024: eps = 4.360794743863e-38, N/N* = 1.113, 0 s, peak 0.03 GB (estimate 0.01 GB), vector radius 1.4e-238
+2026-12-25 00:04:40 c=9 N=240 prec=1024: eps = 2.746806805550e-38, N/N* = 6.068, 4 s, peak 0.25 GB (estimate 0.20 GB), vector radius 3.2e-237
+2026-12-25 00:05:03 c=9 N=40 prec=1024: eps = 5.392744350977e-38, N/N* = 1.011, 0 s, peak 0.03 GB (estimate 0.01 GB), vector radius 2.8e-239
+2026-12-25 00:05:03 c=9 N=60 prec=1024: eps = 3.774220561138e-38, N/N* = 1.517, 0 s, peak 0.04 GB (estimate 0.01 GB), vector radius 4.9e-238
+2026-12-25 00:05:03 c=9 N=87 prec=1024: eps = 3.208628987256e-38, N/N* = 2.200, 0 s, peak 0.05 GB (estimate 0.03 GB), vector radius 8.9e-238
+2026-12-25 00:05:04 c=9 N=120 prec=1024: eps = 2.954058092558e-38, N/N* = 3.034, 1 s, peak 0.07 GB (estimate 0.05 GB), vector radius 1.4e-237
+2026-12-25 00:05:05 c=9 N=160 prec=1024: eps = 2.781668986004e-38, N/N* = 4.046, 1 s, peak 0.13 GB (estimate 0.09 GB), vector radius 2.1e-237
+2026-12-25 00:05:06 c=13 N=67 prec=1024: eps = 5.856795369456e-59, N/N* = 1.005, 0 s, peak 0.13 GB (estimate 0.02 GB), vector radius 6.9e-207
+2026-12-25 00:05:06 c=16 N=89 prec=1536: eps = 6.287785980889e-75, N/N* = 1.003, 1 s, peak 0.13 GB (estimate 0.04 GB), vector radius 0.0e+00
+2026-12-25 00:05:07 c=16 N=98 prec=1536: eps = 4.940034011470e-75, N/N* = 1.105, 1 s, peak 0.15 GB (estimate 0.05 GB), vector radius 0.0e+00
+2026-12-25 00:05:09 c=16 N=130 prec=1536: eps = 3.612661092516e-75, N/N* = 1.465, 1 s, peak 0.20 GB (estimate 0.09 GB), vector radius 0.0e+00
+2026-12-25 00:05:12 c=16 N=195 prec=1536: eps = 3.037866915030e-75, N/N* = 2.198, 4 s, peak 0.33 GB (estimate 0.20 GB), vector radius 0.0e+00
+2026-12-25 00:05:18 c=16 N=240 prec=1536: eps = 2.846311228171e-75, N/N* = 2.705, 6 s, peak 0.50 GB (estimate 0.30 GB), vector radius 0.0e+00
+2026-12-25 00:05:19 c=20 N=120 prec=1536: eps = 2.504714142964e-96, N/N* = 1.001, 1 s, peak 0.50 GB (estimate 0.08 GB), vector radius 2.1e-293
+2026-12-25 00:05:22 c=20 N=160 prec=1536: eps = 1.657433158556e-96, N/N* = 1.335, 2 s, peak 0.50 GB (estimate 0.13 GB), vector radius 5.3e-293
+2026-12-25 00:05:25 c=20 N=200 prec=1536: eps = 1.431651979742e-96, N/N* = 1.669, 4 s, peak 0.51 GB (estimate 0.21 GB), vector radius 8.3e-293
+2026-12-25 00:05:33 c=9 N=320 prec=1024: eps = 2.679443975965e-38, N/N* = 8.091, 8 s, peak 0.69 GB (estimate 0.36 GB), vector radius 4.2e-237
+2026-12-25 00:05:41 c=16 N=320 prec=1024: eps = 2.657466319421e-75, N/N* = 3.607, 8 s, peak 0.74 GB (estimate 0.36 GB), vector radius 8.6e-182
+2026-12-25 00:05:48 c=20 N=300 prec=1024: eps = 1.261808555826e-96, N/N* = 2.504, 7 s, peak 0.74 GB (estimate 0.31 GB), vector radius 7.0e-150
+2026-12-25 00:05:58 c=20 N=360 prec=1024: eps = 1.211718435528e-96, N/N* = 3.004, 11 s, peak 0.86 GB (estimate 0.45 GB), vector radius 8.8e-150
+2026-12-25 00:06:22 c=9 N=480 prec=1024: eps = 2.572657006659e-38, N/N* = 12.137, 24 s, peak 1.29 GB (estimate 0.80 GB), vector radius 6.5e-237
+2026-12-25 00:06:46 c=16 N=480 prec=1024: eps = 2.553473002305e-75, N/N* = 5.410, 24 s, peak 1.41 GB (estimate 0.80 GB), vector radius 1.3e-181
+2026-12-25 00:07:02 c=20 N=420 prec=1024: eps = 1.188871039904e-96, N/N* = 3.505, 16 s, peak 1.41 GB (estimate 0.61 GB), vector radius 1.1e-149
+2026-12-25 00:07:50 c=49 N=382 prec=3264: FAILED (could not certify: even block has a single eigenvalue below sigma)
+2026-12-25 00:08:50 c=67 N=56 prec=4416: eps = 1.809999407697e-119, N/N* = 0.099, 2 s, peak 0.05 GB (estimate 0.05 GB), vector radius 0.0e+00
+2026-12-25 00:08:51 c=49 N=420 prec=3264: FAILED (could not certify: even block has a single eigenvalue below sigma)
+2026-12-25 00:08:55 c=67 N=85 prec=4416: eps = 9.756457799600e-157, N/N* = 0.151, 5 s, peak 0.12 GB (estimate 0.11 GB), vector radius 0.0e+00
+2026-12-25 00:09:02 c=67 N=113 prec=4416: eps = 9.983499851997e-186, N/N* = 0.201, 8 s, peak 0.19 GB (estimate 0.19 GB), vector radius 0.0e+00
+2026-12-25 00:09:14 c=67 N=141 prec=4416: eps = 3.411833670541e-211, N/N* = 0.250, 12 s, peak 0.35 GB (estimate 0.30 GB), vector radius 0.0e+00
+2026-12-25 00:09:31 c=67 N=169 prec=4416: eps = 1.684464315035e-233, N/N* = 0.300, 17 s, peak 0.44 GB (estimate 0.43 GB), vector radius 0.0e+00
+2026-12-25 00:09:33 c=20 N=600 prec=1024: eps = 1.125284474045e-96, N/N* = 5.007, 42 s, peak 2.74 GB (estimate 1.25 GB), vector radius 1.7e-149
+2026-12-25 00:09:42 c=64 N=544: converted from results/exp25/runs/c64_N544.json (700 digits, computed at 5120 bits, vector radius 0.0); eps = 4.574861918603e-334; working precision for the zeros 4224 bits
+2026-12-25 00:10:04 c=67 N=90 prec=4416: eps = 6.243168665130e-162, N/N* = 0.160, 5 s, peak 0.15 GB (estimate 0.12 GB), vector radius 0.0e+00
+2026-12-25 00:10:09 c=67 N=95 prec=4416: eps = 1.676712992019e-167, N/N* = 0.169, 6 s, peak 0.14 GB (estimate 0.14 GB), vector radius 0.0e+00
+2026-12-25 00:10:15 c=67 N=98 prec=4416: eps = 1.042519367575e-170, N/N* = 0.174, 6 s, peak 0.17 GB (estimate 0.14 GB), vector radius 0.0e+00
+2026-12-25 00:10:22 c=67 N=100 prec=4416: eps = 1.137764107109e-172, N/N* = 0.177, 6 s, peak 0.18 GB (estimate 0.15 GB), vector radius 0.0e+00
+2026-12-25 00:10:28 c=67 N=102 prec=4416: eps = 9.996029983608e-175, N/N* = 0.181, 6 s, peak 0.18 GB (estimate 0.16 GB), vector radius 0.0e+00
+2026-12-25 00:10:35 c=67 N=105 prec=4416: eps = 7.266856319110e-178, N/N* = 0.186, 7 s, peak 0.18 GB (estimate 0.17 GB), vector radius 0.0e+00
+2026-12-25 00:10:42 c=67 N=110 prec=4416: eps = 8.427792940093e-183, N/N* = 0.195, 7 s, peak 0.19 GB (estimate 0.18 GB), vector radius 0.0e+00
+2026-12-25 00:10:51 c=67 N=120 prec=4416: eps = 2.004034021134e-192, N/N* = 0.213, 9 s, peak 0.23 GB (estimate 0.22 GB), vector radius 0.0e+00
+2026-12-25 00:11:01 c=67 N=128 prec=4416: eps = 6.865575214133e-200, N/N* = 0.227, 10 s, peak 0.32 GB (estimate 0.25 GB), vector radius 0.0e+00
+2026-12-25 00:14 (about) note: the first queue (one long Python process) was stopped by its owner while it waited for memory for c=20 N=720; later jobs run as one fresh process per job
+2026-12-25 00:14:34 c=30 N=208 prec=2304: eps = 4.234799971425e-150, N/N* = 1.019, 8 s, peak 0.42 GB (estimate 0.34 GB), vector radius 0.0e+00
+2026-12-25 00:14:43 c=30 N=214 prec=2304: eps = 3.863062536318e-150, N/N* = 1.049, 9 s, peak 0.43 GB (estimate 0.36 GB), vector radius 0.0e+00
+2026-12-25 00:14:53 c=30 N=225 prec=2304: eps = 3.589323909422e-150, N/N* = 1.103, 10 s, peak 0.51 GB (estimate 0.40 GB), vector radius 0.0e+00
+2026-12-25 00:15:05 c=30 N=245 prec=2304: eps = 3.124832977133e-150, N/N* = 1.201, 12 s, peak 0.52 GB (estimate 0.47 GB), vector radius 0.0e+00
+2026-12-25 00:15:32 c=30 N=340 prec=2304: eps = 2.386796273593e-150, N/N* = 1.666, 27 s, peak 1.00 GB (estimate 0.90 GB), vector radius 0.0e+00
+2026-12-25 00:16:02 c=67 N=225 prec=4416: eps = 3.237554560621e-269, N/N* = 0.399, 30 s, peak 0.85 GB (estimate 0.76 GB), vector radius 0.0e+00
+2026-12-25 00:16:32 c=40 N=301 prec=3072: eps = 4.780981455956e-204, N/N* = 1.020, 30 s, peak 0.98 GB (estimate 0.94 GB), vector radius 0.0e+00
+2026-12-25 00:17:04 c=40 N=310 prec=3072: eps = 4.283042048267e-204, N/N* = 1.050, 32 s, peak 1.04 GB (estimate 1.00 GB), vector radius 0.0e+00
+2026-12-25 00:17:41 c=40 N=325 prec=3072: eps = 3.791656116579e-204, N/N* = 1.101, 36 s, peak 1.23 GB (estimate 1.10 GB), vector radius 0.0e+00
+2026-12-25 00:19:53 c=49 N=420 prec=3584: eps = 8.460043325331e-253, N/N* = 1.101, 83 s, peak 2.21 GB (estimate 2.14 GB), vector radius 0.0e+00
+2026-12-25 00:20:44 note: the waiting queue was stopped by its owner (the coordinator asked for less than 1 GB in all while the c = 80 run is active); it is restarted when that run has ended
+2026-12-25 00:25:08 c=19 N=100 prec=1536: eps = 1.917534810003e-90, N/N* = 0.894, 1 s, peak 0.09 GB (estimate 0.05 GB), vector radius 2.7e-302
+2026-12-25 00:25:10 c=23 N=100 prec=2048: eps = 8.494232371891e-107, N/N* = 0.693, 1 s, peak 0.12 GB (estimate 0.07 GB), vector radius 0.0e+00
+2026-12-25 00:34:40 c=30 N=205 prec=2304: eps = 4.452212594999e-150, N/N* = 1.005, 8 s, peak 0.37 GB (estimate 0.33 GB), vector radius 0.0e+00
+2026-12-25 00:39:00 c=67 N=282 prec=4416: eps = 3.819474761307e-297, N/N* = 0.501, 50 s, peak 1.30 GB (estimate 1.19 GB), vector radius 0.0e+00
+2026-12-25 00:40:16 c=67 N=338 prec=4416: eps = 6.569334359533e-318, N/N* = 0.600, 76 s, peak 1.77 GB (estimate 1.71 GB), vector radius 0.0e+00
+2026-12-25 00:41:31 note: queue C was stopped by its owner after two jobs (67:282, 67:338): the coordinator started c = 100 and asked for less than 1 GB in all, one job at a time
+2026-12-25 00:41:38 c=80 N=704: converted from results/exp25/runs/c80_N704.json (700 digits, computed at 7680 bits, vector radius 0.0); eps = 7.054871987401e-421; working precision for the zeros 5248 bits
+2026-12-25 00:49:14 c=35 N=250 prec=2816: eps = 5.070706711890e-177, N/N* = 1.005, 17 s, peak 0.66 GB (estimate 0.60 GB), vector radius 0.0e+00
+2026-12-25 00:51:44 c=35 N=254 prec=2816: eps = 5.005165565956e-177, N/N* = 1.021, 18 s, peak 0.67 GB (estimate 0.62 GB), vector radius 0.0e+00
+2026-12-25 00:52:01 c=35 N=249 prec=2816: eps = 5.122865285392e-177, N/N* = 1.001, 17 s, peak 0.58 GB (estimate 0.59 GB), vector radius 0.0e+00
+2026-12-25 00:57:49 c=30 N=190 prec=2304: eps = 1.102935176274e-149, N/N* = 0.931, 7 s, peak 0.33 GB (estimate 0.28 GB), vector radius 0.0e+00
+2026-12-25 00:57:56 c=30 N=196 prec=2304: eps = 6.314419295932e-150, N/N* = 0.960, 7 s, peak 0.34 GB (estimate 0.30 GB), vector radius 0.0e+00
+2026-12-25 00:58:03 c=30 N=200 prec=2304: eps = 5.126576662252e-150, N/N* = 0.980, 7 s, peak 0.37 GB (estimate 0.31 GB), vector radius 0.0e+00
+2026-12-25 00:58:11 c=30 N=202 prec=2304: eps = 5.043092848797e-150, N/N* = 0.990, 8 s, peak 0.30 GB (estimate 0.32 GB), vector radius 0.0e+00
+2026-12-25 01:02:03 c=25 N=161 prec=2048: eps = 4.071726948306e-123, N/N* = 1.000, 4 s, peak 0.16 GB (estimate 0.18 GB), vector radius 0.0e+00
+2026-12-25 01:02:06 c=25 N=162 prec=2048: eps = 4.024069954957e-123, N/N* = 1.007, 4 s, peak 0.21 GB (estimate 0.18 GB), vector radius 0.0e+00
+2026-12-25 01:02:10 c=25 N=164 prec=2048: eps = 4.002522688256e-123, N/N* = 1.019, 4 s, peak 0.19 GB (estimate 0.19 GB), vector radius 0.0e+00
+2026-12-25 01:02:18 c=25 N=217 prec=2048: eps = 2.753654211903e-123, N/N* = 1.348, 7 s, peak 0.32 GB (estimate 0.33 GB), vector radius 0.0e+00
+2026-12-25 01:07:16 c=30 N=203 prec=2304: eps = 5.011014852503e-150, N/N* = 0.995, 8 s, peak 0.36 GB (estimate 0.32 GB), vector radius 0.0e+00
+2026-12-25 01:07:24 c=30 N=206 prec=2304: eps = 4.344237310078e-150, N/N* = 1.009, 8 s, peak 0.38 GB (estimate 0.33 GB), vector radius 0.0e+00
+2026-12-25 01:07:28 c=25 N=155 prec=2048: eps = 4.970481406103e-123, N/N* = 0.963, 3 s, peak 0.18 GB (estimate 0.17 GB), vector radius 0.0e+00
+2026-12-25 01:07:32 c=25 N=158 prec=2048: eps = 4.253898631381e-123, N/N* = 0.982, 4 s, peak 0.19 GB (estimate 0.17 GB), vector radius 0.0e+00
+2026-12-25 01:07:35 c=25 N=160 prec=2048: eps = 4.152218654453e-123, N/N* = 0.994, 4 s, peak 0.20 GB (estimate 0.18 GB), vector radius 0.0e+00
+2026-12-25 01:07:39 c=25 N=168 prec=2048: eps = 3.669824307123e-123, N/N* = 1.044, 4 s, peak 0.22 GB (estimate 0.20 GB), vector radius 0.0e+00
+2026-12-25 01:07:44 c=25 N=177 prec=2048: eps = 3.386868723600e-123, N/N* = 1.100, 5 s, peak 0.23 GB (estimate 0.22 GB), vector radius 0.0e+00
+2026-12-25 01:16:16 c=40 N=296 prec=2816: eps = 5.055907717297e-204, N/N* = 1.003, 25 s, peak 0.85 GB (estimate 0.84 GB), vector radius 0.0e+00
+2026-12-25 01:16:50 c=40 N=294 prec=2816: eps = 5.316080022398e-204, N/N* = 0.996, 25 s, peak 0.79 GB (estimate 0.83 GB), vector radius 0.0e+00
+2026-12-25 01:17:14 c=40 N=292 prec=2816: eps = 5.386922084890e-204, N/N* = 0.989, 24 s, peak 0.85 GB (estimate 0.81 GB), vector radius 0.0e+00
+2026-12-25 01:17:38 c=40 N=288 prec=2816: eps = 6.334111761059e-204, N/N* = 0.976, 24 s, peak 0.88 GB (estimate 0.79 GB), vector radius 0.0e+00
+2026-12-25 01:18:04 c=40 N=298 prec=2816: eps = 4.828073153582e-204, N/N* = 1.010, 26 s, peak 0.95 GB (estimate 0.85 GB), vector radius 0.0e+00
+2026-12-25 01:40:28 c=35 N=244 prec=2816: eps = 5.516925215135e-177, N/N* = 0.980, 16 s, peak 0.57 GB (estimate 0.57 GB), vector radius 0.0e+00
+2026-12-25 01:40:44 c=35 N=247 prec=2816: eps = 5.286794091534e-177, N/N* = 0.992, 16 s, peak 0.58 GB (estimate 0.58 GB), vector radius 0.0e+00
+2026-12-25 01:41:01 c=35 N=248 prec=2816: eps = 5.221946317094e-177, N/N* = 0.996, 16 s, peak 0.58 GB (estimate 0.59 GB), vector radius 0.0e+00
+2026-12-25 01:41:18 c=35 N=252 prec=2816: eps = 5.025289576775e-177, N/N* = 1.013, 17 s, peak 0.61 GB (estimate 0.61 GB), vector radius 0.0e+00

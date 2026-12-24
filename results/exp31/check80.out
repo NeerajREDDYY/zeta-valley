@@ -1,0 +1,1 @@
+2026-12-25 00:48:20 check c=80 N=704: 5 zeros; largest relative change of an error at 7296 bits instead of 5248: 2.7e-40; with the input rounded to 670/620/480/440 digits: 2.7e-40/2.7e-40/2.7e-40/1.1e-23; bound from the vector radius: no radius; 22 s

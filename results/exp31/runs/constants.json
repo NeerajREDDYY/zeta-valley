@@ -1,0 +1,39 @@
+{
+ "Xi_at_0": "0.4971207781883141099127737",
+ "K_limit": "0.31975181196162128512",
+ "mean_t2_limit": "10.207564753485721689",
+ "K_limit_quoted_in_exp24": 0.31975,
+ "I_limit_first_zeros": [
+  {
+   "k": 1,
+   "gamma": "14.13472514173469379",
+   "I_limit": "1.06131257342558",
+   "first_term_only": "1.05109135349859"
+  },
+  {
+   "k": 2,
+   "gamma": "21.022039638771554993",
+   "I_limit": "1.02482329980843",
+   "first_term_only": "1.02309789710391"
+  },
+  {
+   "k": 3,
+   "gamma": "25.010857580145688763",
+   "I_limit": "1.0171476694415",
+   "first_term_only": "1.01631792667197"
+  },
+  {
+   "k": 4,
+   "gamma": "30.42487612585951321",
+   "I_limit": "1.01139590508741",
+   "first_term_only": "1.01102718107917"
+  },
+  {
+   "k": 5,
+   "gamma": "32.935061587739189691",
+   "I_limit": "1.00967670250998",
+   "first_term_only": "1.00941033715838"
+  }
+ ],
+ "note": "K_limit = (1/2pi) * integral of Xi(t)^2 over the real line; integration range |t| < 200. I_limit = limit for large c of the integral part I_k of experiment 28; first_term_only = 1 + <t^2>/gamma^2"
+}

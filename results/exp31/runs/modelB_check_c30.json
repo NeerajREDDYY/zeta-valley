@@ -1,0 +1,5 @@
+{
+ "c": 30,
+ "max_abs_difference_ln_B_s_below_12.4": 0,
+ "note": "modelB_c30.json (exp31_prolate.py) against results/exp24/theory_helper/t3_c30.json"
+}

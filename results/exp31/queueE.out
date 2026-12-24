@@ -1,0 +1,4 @@
+2026-12-25 00:51:44 c=35 N=254 prec=2816: eps = 5.005165565956e-177, N/N* = 1.021, 18 s, peak 0.67 GB (estimate 0.62 GB), vector radius 0.0e+00
+2026-12-25 00:52:01 c=35 N=249 prec=2816: eps = 5.122865285392e-177, N/N* = 1.001, 17 s, peak 0.58 GB (estimate 0.59 GB), vector radius 0.0e+00
+factor c=35 N=254 (N/N* = 1.02, results/exp31/runs/gs_c35_N254.json, 850 digits): Kn = 0.323557, rho(large-c form) = 24.5606, kappa(s<3) = 5.213e-04, G < 0 first at x = 0.9844, 0 s
+factor c=35 N=249 (N/N* = 1.00, results/exp31/runs/gs_c35_N249.json, 850 digits): Kn = 0.323557, rho(large-c form) = 25.1381, kappa(s<3) = 4.892e-04, G < 0 first at x = 0.9844, 0 s

@@ -1,0 +1,10 @@
+2026-12-25 00:08:50 c=67 N=56 prec=4416: eps = 1.809999407697e-119, N/N* = 0.099, 2 s, peak 0.05 GB (estimate 0.05 GB), vector radius 0.0e+00
+2026-12-25 00:08:55 c=67 N=85 prec=4416: eps = 9.756457799600e-157, N/N* = 0.151, 5 s, peak 0.12 GB (estimate 0.11 GB), vector radius 0.0e+00
+2026-12-25 00:09:02 c=67 N=113 prec=4416: eps = 9.983499851997e-186, N/N* = 0.201, 8 s, peak 0.19 GB (estimate 0.19 GB), vector radius 0.0e+00
+2026-12-25 00:09:14 c=67 N=141 prec=4416: eps = 3.411833670541e-211, N/N* = 0.250, 12 s, peak 0.35 GB (estimate 0.30 GB), vector radius 0.0e+00
+2026-12-25 00:09:31 c=67 N=169 prec=4416: eps = 1.684464315035e-233, N/N* = 0.300, 17 s, peak 0.44 GB (estimate 0.43 GB), vector radius 0.0e+00
+2026-12-25 00:09:32 first zero c=67 N=56 (N/N* = 0.099): 4416 bits (rule asks 1680), scan found 56 zeros of S (N = 56), eps = 1.80999940e-119, delta_1 = 7.54091066e-115, delta_1/eps = 41662.503496, C_1 = 1.06236529, 1 s
+2026-12-25 00:09:34 first zero c=67 N=85 (N/N* = 0.151): 4416 bits (rule asks 2113), scan found 85 zeros of S (N = 85), eps = 9.75645779e-157, delta_1 = 2.11864418e-152, delta_1/eps = 21715.301074, C_1 = 1.06213077, 2 s
+2026-12-25 00:09:36 first zero c=67 N=113 (N/N* = 0.201): 4416 bits (rule asks 2450), scan found 113 zeros of S (N = 113), eps = 9.98349985e-186, delta_1 = 1.66682635e-181, delta_1/eps = 16695.811930, C_1 = 1.06190777, 3 s
+2026-12-25 00:09:41 first zero c=67 N=141 (N/N* = 0.250): 4416 bits (rule asks 2747), scan found 141 zeros of S (N = 141), eps = 3.41183367e-211, delta_1 = 4.94037833e-207, delta_1/eps = 14480.126548, C_1 = 1.06197686, 4 s
+2026-12-25 00:09:45 first zero c=67 N=169 (N/N* = 0.300): 4416 bits (rule asks 3006), scan found 169 zeros of S (N = 169), eps = 1.68446431e-233, delta_1 = 2.24091155e-229, delta_1/eps = 13303.407704, C_1 = 1.06224933, 5 s
