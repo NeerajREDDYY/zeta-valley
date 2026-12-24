@@ -1,0 +1,111 @@
+{
+ "runs": [
+  "c8_N120",
+  "c8_N120_b2048"
+ ],
+ "bits": [
+  1024,
+  2048
+ ],
+ "errors_compared": 562,
+ "errors_changed_by_more_than_1e-6": 0,
+ "largest_relative_change_of_an_error": 0.0,
+ "largest_relative_change_of_an_eigenvalue": 0.0,
+ "per_state": [
+  {
+   "parity": "even",
+   "k": 0,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 1,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 2,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 3,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 4,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 5,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 6,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 7,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 8,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "even",
+   "k": 9,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 0,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 1,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 2,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 3,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 4,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 5,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 6,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 7,
+   "largest_relative_change_of_error": 0.0
+  },
+  {
+   "parity": "odd",
+   "k": 8,
+   "largest_relative_change_of_error": 0.0
+  }
+ ]
+}

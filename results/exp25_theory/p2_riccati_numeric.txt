@@ -1,0 +1,24 @@
+c=5 n=0 gamma=31.4159 kappa=chi/gamma=0.975929
+  tau=0.30: max_k |r_k-c_k|/|c_k| * gamma^2 = 1.385 (at k=0);  ln|m/psi(1)| exact = 20.545300  predicted = 20.551012  diff*gamma = -0.1794
+  tau=0.80: max_k |r_k-c_k|/|c_k| * gamma^2 = 0.978 (at k=0);  ln|m/psi(1)| exact = 10.206824  predicted = 10.204237  diff*gamma = 0.0813
+  tau=1.20: max_k |r_k-c_k|/|c_k| * gamma^2 = 1.950 (at k=0);  ln|m/psi(1)| exact = 3.623832  predicted = 3.612119  diff*gamma = 0.3680
+  tau=1.60: max_k |r_k-c_k|/|c_k| * gamma^2 = 13.554 (at k=0);  ln|m/psi(1)| exact = -1.219225  predicted = -1.265984  diff*gamma = 1.4690
+  tau=1.80: max_k |r_k-c_k|/|c_k| * gamma^2 = 63.014 (at k=0);  ln|m/psi(1)| exact = -2.726080  predicted = -2.845172  diff*gamma = 3.7414
+c=5 n=4 gamma=31.4159 kappa=chi/gamma=8.643099
+  tau=0.30: max_k |r_k-c_k|/|c_k| * gamma^2 = 66.120 (at k=0);  ln|m/psi(1)| exact = 15.492432  predicted = 15.596881  diff*gamma = -3.2814
+  tau=0.80: max_k |r_k-c_k|/|c_k| * gamma^2 = 17.469 (at k=1);  ln|m/psi(1)| exact = 7.208837  predicted = 7.201008  diff*gamma = 0.2459
+  tau=1.20: max_k |r_k-c_k|/|c_k| * gamma^2 = 19.103 (at k=1);  ln|m/psi(1)| exact = 1.595349  predicted = 1.506307  diff*gamma = 2.7973
+  tau=1.60: max_k |r_k-c_k|/|c_k| * gamma^2 = 70.907 (at k=0);  ln|m/psi(1)| exact = -2.300717  predicted = -2.594603  diff*gamma = 9.2327
+  tau=1.80: max_k |r_k-c_k|/|c_k| * gamma^2 = 176.735 (at k=0);  ln|m/psi(1)| exact = -3.253711  predicted = -3.740593  diff*gamma = 15.2958
+c=13 n=0 gamma=81.6814 kappa=chi/gamma=0.990789
+  tau=0.30: max_k |r_k-c_k|/|c_k| * gamma^2 = 1.374 (at k=0);  ln|m/psi(1)| exact = 58.572103  predicted = 58.574409  diff*gamma = -0.1884
+  tau=0.80: max_k |r_k-c_k|/|c_k| * gamma^2 = 0.948 (at k=0);  ln|m/psi(1)| exact = 32.004182  predicted = 32.003283  diff*gamma = 0.0734
+  tau=1.20: max_k |r_k-c_k|/|c_k| * gamma^2 = 1.774 (at k=0);  ln|m/psi(1)| exact = 14.902557  predicted = 14.898347  diff*gamma = 0.3439
+  tau=1.60: max_k |r_k-c_k|/|c_k| * gamma^2 = 9.322 (at k=0);  ln|m/psi(1)| exact = 2.073108  predicted = 2.058504  diff*gamma = 1.1929
+  tau=1.80: max_k |r_k-c_k|/|c_k| * gamma^2 = 74.530 (at k=0);  ln|m/psi(1)| exact = -2.246871  predicted = -2.296175  diff*gamma = 4.0273
+c=13 n=4 gamma=81.6814 kappa=chi/gamma=8.866369
+  tau=0.30: max_k |r_k-c_k|/|c_k| * gamma^2 = 71.152 (at k=0);  ln|m/psi(1)| exact = 53.446786  predicted = 53.485615  diff*gamma = -3.1716
+  tau=0.80: max_k |r_k-c_k|/|c_k| * gamma^2 = 17.258 (at k=4);  ln|m/psi(1)| exact = 28.919999  predicted = 28.918420  diff*gamma = 0.1290
+  tau=1.20: max_k |r_k-c_k|/|c_k| * gamma^2 = 17.204 (at k=4);  ln|m/psi(1)| exact = 12.765181  predicted = 12.735295  diff*gamma = 2.4412
+  tau=1.60: max_k |r_k-c_k|/|c_k| * gamma^2 = 46.484 (at k=1);  ln|m/psi(1)| exact = 0.780179  predicted = 0.693770  diff*gamma = 7.0581
+  tau=1.80: max_k |r_k-c_k|/|c_k| * gamma^2 = 250.248 (at k=0);  ln|m/psi(1)| exact = -3.000840  predicted = -3.215935  diff*gamma = 17.5693

@@ -1,0 +1,9 @@
+t=   2.450  ln G_A new (Frobenius) = 0.009373732660   old (Legendre, t3) = 0.009373732660   diff = 1.2e-17
+t=  26.946  ln G_A new (Frobenius) = 1.137016380107   old (Legendre, t3) = 1.137016380107   diff = -6.2e-16
+t=  51.442  ln G_A new (Frobenius) = 4.172109521013   old (Legendre, t3) = 4.172109521013   diff = 1.7e-15
+t=  75.939  ln G_A new (Frobenius) = 9.198344416927   old (Legendre, t3) = 9.198344416927   diff = -1.5e-14
+t= 100.435  ln G_A new (Frobenius) = 16.380552379799   old (Legendre, t3) = 16.380552379799   diff = 7.4e-15
+t= 124.931  ln G_A new (Frobenius) = 26.042873745558   old (Legendre, t3) = 26.042873745558   diff = 8.0e-15
+t= 149.428  ln G_A new (Frobenius) = 39.081431344543   old (Legendre, t3) = 39.081431344543   diff = 1.9e-14
+t= 173.924  ln G_A new (Frobenius) = 56.700368174995   old (Legendre, t3) = 56.700368174995   diff = -6.1e-15
+t= 198.420  ln G_A new (Frobenius) = 75.390444986151   old (Legendre, t3) = 75.390444986151   diff = -3.9e-14

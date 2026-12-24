@@ -1,0 +1,1 @@
+gamma = 2 pi c = 628.318530718..., working precision 1835 bits

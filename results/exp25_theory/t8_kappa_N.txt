@@ -1,0 +1,136 @@
+c = 5   (N* = 2 c ln c = 16; 3 ring modes with s < 3)
+      N    N/N*   source   eps/delta_4     kappa(s<3)     kappa at s=6    s=9      s=11      spread of kappa over the s<3 modes
+     120    7.46   exp24h      7.51313    6.25649e-04    7.3157e-04  1.1109e-03  1.1946e-03    4.7e-06
+     240   14.91   exp19       7.14813    5.43502e-04    6.3945e-04  9.8844e-04  1.0580e-03    4.3e-06
+     480   29.82   exp19       7.07538    5.26946e-04    6.2091e-04  9.6380e-04  1.0305e-03    4.2e-06
+     960   59.65   exp24h      7.06059    5.23433e-04    6.1699e-04  9.5864e-04  1.0248e-03    4.2e-06
+    1920  119.30   exp24h      7.05711    5.22567e-04    6.1603e-04  9.5739e-04  1.0234e-03    4.2e-06
+     eps/delta_4 Aitken, N = 120, 240, 480:  power p = 2.33   limit = 7.05727
+     eps/delta_4 Aitken, N = 240, 480, 960:  power p = 2.30   limit = 7.05681
+     eps/delta_4 Aitken, N = 480, 960, 1920:  power p = 2.09   limit = 7.05604
+     eps/delta_4 fit y_inf + a/N^1.0 on N = [240, 480, 960, 1920]:  limit = 7.03504   (largest misfit 1.3e-02)
+     eps/delta_4 fit y_inf + a/N^1.5 on N = [240, 480, 960, 1920]:  limit = 7.04811   (largest misfit 7.3e-03)
+     eps/delta_4 fit y_inf + a/N^2.0 on N = [240, 480, 960, 1920]:  limit = 7.05433   (largest misfit 2.3e-03)
+     kappa(s<3)  Aitken, N = 120, 240, 480:  power p = 2.31   limit = 0.000522766
+     kappa(s<3)  Aitken, N = 240, 480, 960:  power p = 2.24   limit = 0.000522488
+     kappa(s<3)  Aitken, N = 480, 960, 1920:  power p = 2.02   limit = 0.000522284
+     kappa(s<3)  fit y_inf + a/N^1.0 on N = [240, 480, 960, 1920]:  limit = 0.000517562   (largest misfit 2.9e-06)
+     kappa(s<3)  fit y_inf + a/N^1.5 on N = [240, 480, 960, 1920]:  limit = 0.000520574   (largest misfit 1.6e-06)
+     kappa(s<3)  fit y_inf + a/N^2.0 on N = [240, 480, 960, 1920]:  limit = 0.000522006   (largest misfit 4.1e-07)
+
+c = 8   (N* = 2 c ln c = 33; 7 ring modes with s < 3)
+      N    N/N*   source   eps/delta_4     kappa(s<3)     kappa at s=6    s=9      s=11      spread of kappa over the s<3 modes
+     120    3.61   exp24h      8.79875    8.62831e-04    9.6818e-04  1.2126e-03  1.1248e-03    6.2e-06
+     240    7.21   exp19       8.44086    7.72291e-04    8.7161e-04  1.1034e-03  1.0369e-03    5.8e-06
+     480   14.43   exp19       7.95718    6.61822e-04    7.5308e-04  9.6778e-04  9.3039e-04    5.3e-06
+     960   28.85   exp24h      7.81155    6.30177e-04    7.1899e-04  9.2847e-04  8.9989e-04    5.2e-06
+    1920   57.71   exp24h      7.78151    6.23579e-04    7.1188e-04  9.2028e-04  8.9353e-04    5.2e-06
+     eps/delta_4 Aitken, N = 240, 480, 960:  power p = 1.73   limit = 7.74882
+     eps/delta_4 Aitken, N = 480, 960, 1920:  power p = 2.28   limit = 7.7737
+     eps/delta_4 fit y_inf + a/N^1.0 on N = [240, 480, 960, 1920]:  limit = 7.63339   (largest misfit 6.5e-02)
+     eps/delta_4 fit y_inf + a/N^1.5 on N = [240, 480, 960, 1920]:  limit = 7.73002   (largest misfit 2.2e-02)
+     eps/delta_4 fit y_inf + a/N^2.0 on N = [240, 480, 960, 1920]:  limit = 7.77599   (largest misfit 1.4e-02)
+     kappa(s<3)  Aitken, N = 240, 480, 960:  power p = 1.80   limit = 0.000617473
+     kappa(s<3)  Aitken, N = 480, 960, 1920:  power p = 2.26   limit = 0.000621841
+     kappa(s<3)  fit y_inf + a/N^1.0 on N = [240, 480, 960, 1920]:  limit = 0.000589788   (largest misfit 1.6e-05)
+     kappa(s<3)  fit y_inf + a/N^1.5 on N = [240, 480, 960, 1920]:  limit = 0.000611522   (largest misfit 5.8e-06)
+     kappa(s<3)  fit y_inf + a/N^2.0 on N = [240, 480, 960, 1920]:  limit = 0.00062186   (largest misfit 2.2e-06)
+
+c = 13   (N* = 2 c ln c = 67; 15 ring modes with s < 3)
+      N    N/N*   source   eps/delta_4     kappa(s<3)     kappa at s=6    s=9      s=11      spread of kappa over the s<3 modes
+      40    0.60   exp28    3807254.81584    -3.45461e-02    -5.3929e-02  nan  nan    8.8e-04
+      60    0.90   exp28      40.77956    -2.36266e-04    -2.9819e-04  -4.4638e-04  -7.2262e-04    3.8e-06
+      90    1.35   exp28      16.86015    9.22919e-04    1.0568e-03  1.3552e-03  1.9404e-03    8.6e-06
+     100    1.50   exp28      14.97062    8.38678e-04    9.4356e-04  1.1727e-03  1.6219e-03    6.8e-06
+     120    1.80   exp24h     14.01743    7.88059e-04    8.7978e-04  1.0791e-03  1.4710e-03    6.0e-06
+     240    3.60   exp28      11.34107    5.67081e-04    6.2052e-04  7.3856e-04  9.8401e-04    3.5e-06
+     480    7.20   exp19      10.23122    4.02661e-04    4.4077e-04  5.2723e-04  7.1623e-04    2.5e-06
+     960   14.40   exp24h      9.85677    3.30961e-04    3.6414e-04  4.4031e-04  6.1042e-04    2.1e-06
+    1920   28.79   exp24h      9.49293    2.68423e-04    2.9675e-04  3.6271e-04  5.1405e-04    1.8e-06
+     eps/delta_4 Aitken, N = 60, 120, 240:  power p = 3.32   limit = 11.0437
+     eps/delta_4 Aitken, N = 120, 240, 480:  power p = 1.27   limit = 9.44492
+     eps/delta_4 Aitken, N = 240, 480, 960:  power p = 1.57   limit = 9.6661
+     eps/delta_4 Aitken, N = 480, 960, 1920:  power p = 0.04   limit = -2.97609
+     eps/delta_4 fit y_inf + a/N^1.0 on N = [240, 480, 960, 1920]:  limit = 9.26496   (largest misfit 7.7e-02)
+     eps/delta_4 fit y_inf + a/N^1.5 on N = [240, 480, 960, 1920]:  limit = 9.53288   (largest misfit 1.2e-01)
+     eps/delta_4 fit y_inf + a/N^2.0 on N = [240, 480, 960, 1920]:  limit = 9.65956   (largest misfit 1.9e-01)
+     kappa(s<3)  Aitken, N = 120, 240, 480:  power p = 0.43   limit = -7.53191e-05
+     kappa(s<3)  Aitken, N = 240, 480, 960:  power p = 1.20   limit = 0.000275518
+     kappa(s<3)  Aitken, N = 480, 960, 1920:  power p = 0.20   limit = -0.000158516
+     kappa(s<3)  fit y_inf + a/N^1.0 on N = [240, 480, 960, 1920]:  limit = 0.000236619   (largest misfit 1.1e-05)
+     kappa(s<3)  fit y_inf + a/N^1.5 on N = [240, 480, 960, 1920]:  limit = 0.000280467   (largest misfit 2.5e-05)
+     kappa(s<3)  fit y_inf + a/N^2.0 on N = [240, 480, 960, 1920]:  limit = 0.000301203   (largest misfit 3.7e-05)
+
+c = 20   (N* = 2 c ln c = 120; 28 ring modes with s < 3)
+      N    N/N*   source   eps/delta_4     kappa(s<3)     kappa at s=6    s=9      s=11      spread of kappa over the s<3 modes
+      63    0.53   exp28    146018178853113.31250    -1.07179e-01    -1.9914e-01  nan  nan    3.6e-03
+     240    2.00   exp24h     11.95965    8.78209e-04    9.6061e-04  1.1215e-03  1.3717e-03    6.0e-06
+     480    4.01   exp19      10.37950    6.69107e-04    7.3018e-04  8.4967e-04  1.0332e-03    4.4e-06
+     960    8.01   exp24h      9.61694    5.50664e-04    6.0302e-04  7.0543e-04  8.6047e-04    3.8e-06
+    1920   16.02   exp25       9.43247    5.20407e-04    5.7072e-04  6.6910e-04  8.1731e-04    3.6e-06
+     eps/delta_4 Aitken, N = 240, 480, 960:  power p = 1.05   limit = 8.90572
+     eps/delta_4 Aitken, N = 480, 960, 1920:  power p = 2.05   limit = 9.3736
+     eps/delta_4 fit y_inf + a/N^1.0 on N = [240, 480, 960, 1920]:  limit = 8.95742   (largest misfit 1.0e-01)
+     eps/delta_4 fit y_inf + a/N^1.5 on N = [240, 480, 960, 1920]:  limit = 9.33791   (largest misfit 1.0e-01)
+     eps/delta_4 fit y_inf + a/N^2.0 on N = [240, 480, 960, 1920]:  limit = 9.51892   (largest misfit 2.4e-01)
+     kappa(s<3)  Aitken, N = 240, 480, 960:  power p = 0.82   limit = 0.000395921
+     kappa(s<3)  Aitken, N = 480, 960, 1920:  power p = 1.97   limit = 0.000510026
+     kappa(s<3)  fit y_inf + a/N^1.0 on N = [240, 480, 960, 1920]:  limit = 0.000458308   (largest misfit 1.2e-05)
+     kappa(s<3)  fit y_inf + a/N^1.5 on N = [240, 480, 960, 1920]:  limit = 0.000512693   (largest misfit 2.5e-05)
+     kappa(s<3)  fit y_inf + a/N^2.0 on N = [240, 480, 960, 1920]:  limit = 0.000538565   (largest misfit 4.3e-05)
+
+c = 30   (N* = 2 c ln c = 204; 48 ring modes with s < 3)
+      N    N/N*   source   eps/delta_4     kappa(s<3)     kappa at s=6    s=9      s=11      spread of kappa over the s<3 modes
+     100    0.49   exp28    13047285655932529765515264.00000    -2.23278e-01    -5.0602e-01  nan  nan    8.5e-03
+     108    0.53   exp28    1667568910315662606336.00000    -1.68032e-01    -3.1157e-01  nan  nan    5.7e-03
+     150    0.74   exp28    8366039.50946    -2.89614e-02    -3.8736e-02  -9.3567e-02  nan    5.8e-04
+     204    1.00   exp28      23.98058    5.45441e-04    6.2995e-04  8.3084e-04  1.3136e-03    5.8e-06
+     280    1.37   exp28      14.59948    1.00046e-03    1.1271e-03  1.3930e-03  1.8740e-03    9.0e-06
+     560    2.74   exp19      10.64752    8.56617e-04    9.4428e-04  1.1249e-03  1.4479e-03    6.3e-06
+     960    4.70   exp25       9.65871    7.19968e-04    7.9576e-04  9.5371e-04  1.2406e-03    5.4e-06
+    1440    7.06   exp25       9.26551    6.56648e-04    7.2805e-04  8.7756e-04  1.1507e-03    5.1e-06
+     eps/delta_4 fit y_inf + a/N^1.0 on N = [560, 960, 1440]:  limit = 8.35892   (largest misfit 3.0e-02)
+     eps/delta_4 fit y_inf + a/N^1.5 on N = [560, 960, 1440]:  limit = 8.83554   (largest misfit 1.4e-02)
+     eps/delta_4 fit y_inf + a/N^2.0 on N = [560, 960, 1440]:  limit = 9.0645   (largest misfit 5.2e-02)
+     kappa(s<3)  fit y_inf + a/N^1.0 on N = [560, 960, 1440]:  limit = 0.000529216   (largest misfit 2.0e-07)
+     kappa(s<3)  fit y_inf + a/N^1.5 on N = [560, 960, 1440]:  limit = 0.000597953   (largest misfit 6.0e-06)
+     kappa(s<3)  fit y_inf + a/N^2.0 on N = [560, 960, 1440]:  limit = 0.000630966   (largest misfit 1.1e-05)
+
+c = 40   (N* = 2 c ln c = 295; 70 ring modes with s < 3)
+      N    N/N*   source   eps/delta_4     kappa(s<3)     kappa at s=6    s=9      s=11      spread of kappa over the s<3 modes
+     150    0.51   exp28    14092601614128057327464698871808.00000    -2.68533e-01    -5.5591e-01  nan  nan    9.8e-03
+     156    0.53   exp28    28383659304454577826316681216.00000    -2.31452e-01    -4.3694e-01  nan  nan    7.9e-03
+     220    0.75   exp28    203554106.15668    -3.59328e-02    -4.7890e-02  -1.0676e-01  nan    7.1e-04
+     295    1.00   exp28      27.23592    4.51525e-04    5.2715e-04  7.0644e-04  1.1327e-03    5.1e-06
+     400    1.36   exp19      15.60487    9.91211e-04    1.1197e-03  1.3820e-03  1.8326e-03    9.1e-06
+     800    2.71   exp19      11.64173    8.32982e-04    9.2104e-04  1.0979e-03  1.3994e-03    6.3e-06
+     eps/delta_4 fit y_inf + a/N^1.0 on N = [800]:  limit = 11.6417   (largest misfit 1.8e-15)
+     eps/delta_4 fit y_inf + a/N^1.5 on N = [800]:  limit = 11.6417   (largest misfit 1.8e-15)
+     eps/delta_4 fit y_inf + a/N^2.0 on N = [800]:  limit = 11.6417   (largest misfit 0.0e+00)
+     kappa(s<3)  fit y_inf + a/N^1.0 on N = [800]:  limit = 0.00083298   (largest misfit 0.0e+00)
+     kappa(s<3)  fit y_inf + a/N^1.5 on N = [800]:  limit = 0.000832982   (largest misfit 1.1e-19)
+     kappa(s<3)  fit y_inf + a/N^2.0 on N = [800]:  limit = 0.000832982   (largest misfit 0.0e+00)
+
+c = 50   (N* = 2 c ln c = 391; 93 ring modes with s < 3)
+      N    N/N*   source   eps/delta_4     kappa(s<3)     kappa at s=6    s=9      s=11      spread of kappa over the s<3 modes
+     200    0.51   exp28    419862854732469656436326474893559332864.00000    -3.35033e-01    -6.8782e-01  nan  nan    1.2e-02
+     207    0.53   exp28    330474741189087903639831878079348736.00000    -2.92191e-01    -5.5183e-01  nan  nan    1.0e-02
+     300    0.77   exp28    622426023.86634    -3.71855e-02    -4.8900e-02  -9.8938e-02  nan    7.1e-04
+     391    1.00   exp28      29.64441    4.37891e-04    5.0846e-04  6.7369e-04  1.0522e-03    4.8e-06
+     520    1.33   exp19      15.35519    1.09954e-03    1.2478e-03  1.5562e-03  2.0930e-03    1.0e-05
+    1040    2.66   exp19      10.79575    9.50642e-04    1.0549e-03  1.2688e-03  1.6411e-03    7.4e-06
+     eps/delta_4 fit y_inf + a/N^1.0 on N = [1040]:  limit = 10.7957   (largest misfit 1.8e-15)
+     eps/delta_4 fit y_inf + a/N^1.5 on N = [1040]:  limit = 10.7957   (largest misfit 1.8e-15)
+     eps/delta_4 fit y_inf + a/N^2.0 on N = [1040]:  limit = 10.7957   (largest misfit 3.6e-15)
+     kappa(s<3)  fit y_inf + a/N^1.0 on N = [1040]:  limit = 0.000950641   (largest misfit 1.1e-19)
+     kappa(s<3)  fit y_inf + a/N^1.5 on N = [1040]:  limit = 0.000950642   (largest misfit 0.0e+00)
+     kappa(s<3)  fit y_inf + a/N^2.0 on N = [1040]:  limit = 0.000950642   (largest misfit 3.3e-19)
+
+Summary (largest stored N; last Aitken triple):
+  c =  5   eps/delta_4: 7.0571 (Aitken limit 7.0560, p = 2.09)    kappa: 5.2257e-04 (Aitken limit 5.2228e-04, p = 2.02)
+  c =  8   eps/delta_4: 7.7815 (Aitken limit 7.7737, p = 2.28)    kappa: 6.2358e-04 (Aitken limit 6.2184e-04, p = 2.26)
+  c = 13   eps/delta_4: 9.4929 (Aitken limit -2.9761, p = 0.04)    kappa: 2.6842e-04 (Aitken limit -1.5852e-04, p = 0.20)
+  c = 20   eps/delta_4: 9.4325 (Aitken limit 9.3736, p = 2.05)    kappa: 5.2041e-04 (Aitken limit 5.1003e-04, p = 1.97)
+  c = 30   eps/delta_4: 9.2655 (Aitken limit none)    kappa: 6.5665e-04 (Aitken limit none)
+  c = 40   eps/delta_4: 11.6417 (Aitken limit none)    kappa: 8.3298e-04 (Aitken limit none)
+  c = 50   eps/delta_4: 10.7957 (Aitken limit none)    kappa: 9.5064e-04 (Aitken limit none)

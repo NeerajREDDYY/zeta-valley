@@ -1,0 +1,14 @@
+gamma = 2 pi c, working precision 626 bits
+n=0: Sturm counts below x_lo, x_hi = 0, 1 (need 0, 1) -> CERTIFIED; interval width 2e-88; i0=48
+n=0: Frobenius series length 551, tail constant A = [2.1173e-59 +/- 7.45e-65], q = 0.6
+n=4: Sturm counts below x_lo, x_hi = 2, 3 (need 2, 3) -> CERTIFIED; interval width 2e-88; i0=50
+n=4: Frobenius series length 501, tail constant A = [5.7289e-59 +/- 2.79e-64], q = 0.6
+ring points checked: 14 (x from 0.0621 to 0.8699)
+  x = 0.1243 : ln G_A - c g - f1 in [0.0015602554 +/- 4.54e-12]  (c times it ~ 0.0078)
+  x = 0.3107 : ln G_A - c g - f1 in [0.010658031 +/- 1.68e-10]  (c times it ~ 0.0533)
+  x = 0.4971 : ln G_A - c g - f1 in [0.033150943 +/- 1.15e-10]  (c times it ~ 0.1658)
+  x = 0.6835 : ln G_A - c g - f1 in [0.094940921 +/- 3.67e-10]  (c times it ~ 0.4747)
+  x = 0.8077 : ln G_A - c g - f1 in [0.24113174 +/- 4.68e-10]  (c times it ~ 1.2057)
+  x = 0.8699 : ln G_A - c g - f1 in [0.36588036 +/- 2.47e-9]  (c times it ~ 1.8294)
+CERTIFIED: |ln G_A(t_j) - c g(x_j) - f1(x_j)| <= B_c = [0.365880 +/- 3.58e-7] for all ring points with x <= 0.9 (largest at x = 0.8699); largest ball radius 2.1e-73
+time 0 s

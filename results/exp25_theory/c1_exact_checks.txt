@@ -1,0 +1,30 @@
+c = 2, gamma = 12.566371, precision 500 bits
+  n=0 chi/gamma=0.938989  v-series vs Legendre: rel diff <= 1.7e-146 ;  recurrence residual / size <= 3.5e-149
+  n=1 chi/gamma=2.853749  v-series vs Legendre: rel diff <= 9.6e-148 ;  recurrence residual / size <= 1.1e-149
+  n=2 chi/gamma=4.679362  v-series vs Legendre: rel diff <= 2.6e-148 ;  recurrence residual / size <= 1.6e-149
+  n=3 chi/gamma=6.407424  v-series vs Legendre: rel diff <= 4.1e-149 ;  recurrence residual / size <= 1.0e-149
+  n=4 chi/gamma=8.025717  v-series vs Legendre: rel diff <= 1.2e-148 ;  recurrence residual / size <= 1.9e-149
+  n=5 chi/gamma=9.514130  v-series vs Legendre: rel diff <= 6.8e-149 ;  recurrence residual / size <= 2.0e-149
+  n=0 Bessel expansion vs exact: rel diff <= 2.8e-148 ; beta_1..4 = -0.46949 0.30417 -0.20167 0.12952 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 4.562e-02 4.785e-04 5.354e-11 1.815e+47
+  n=2 Bessel expansion vs exact: rel diff <= 5.9e-147 ; beta_1..4 = -2.33968 2.70778 -2.56336 2.12080 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 1.057e+00 1.868e-02 3.083e-09 1.965e+46
+  n=4 Bessel expansion vs exact: rel diff <= 2.5e-145 ; beta_1..4 = -4.01286 7.82252 -10.39499 10.97464 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 7.637e+00 2.210e-01 5.214e-08 1.470e+47
+c = 5, gamma = 31.415927, precision 556 bits
+  n=0 chi/gamma=0.975929  v-series vs Legendre: rel diff <= 4.4e-156 ;  recurrence residual / size <= 3.0e-166
+  n=1 chi/gamma=2.943288  v-series vs Legendre: rel diff <= 8.5e-157 ;  recurrence residual / size <= 4.0e-166
+  n=2 chi/gamma=4.877556  v-series vs Legendre: rel diff <= 2.0e-158 ;  recurrence residual / size <= 4.4e-166
+  n=3 chi/gamma=6.777825  v-series vs Legendre: rel diff <= 1.6e-158 ;  recurrence residual / size <= 4.0e-166
+  n=4 chi/gamma=8.643099  v-series vs Legendre: rel diff <= 1.1e-159 ;  recurrence residual / size <= 3.4e-166
+  n=5 chi/gamma=10.472277  v-series vs Legendre: rel diff <= 8.6e-160 ;  recurrence residual / size <= 3.6e-166
+  n=0 Bessel expansion vs exact: rel diff <= 4.1e-163 ; beta_1..4 = -0.48796 0.34576 -0.26354 0.20421 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 3.567e-03 3.949e-08 2.893e-24 6.305e+27
+  n=2 Bessel expansion vs exact: rel diff <= 2.9e-162 ; beta_1..4 = -2.43878 3.10738 -3.41575 3.45386 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 2.048e-01 4.029e-06 4.354e-22 2.451e+28
+  n=4 Bessel expansion vs exact: rel diff <= 2.8e-160 ; beta_1..4 = -4.32155 9.38156 -14.67965 19.27002 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 3.840e+00 1.332e-04 2.102e-20 9.697e+27
+c = 13, gamma = 81.681409, precision 706 bits
+  n=0 chi/gamma=0.990789  v-series vs Legendre: rel diff <= 4.6e-179 ;  recurrence residual / size <= 3.5e-208
+  n=1 chi/gamma=2.978432  v-series vs Legendre: rel diff <= 2.2e-180 ;  recurrence residual / size <= 8.1e-209
+  n=2 chi/gamma=4.953656  v-series vs Legendre: rel diff <= 4.4e-182 ;  recurrence residual / size <= 2.9e-208
+  n=3 chi/gamma=6.916343  v-series vs Legendre: rel diff <= 3.3e-183 ;  recurrence residual / size <= 5.3e-209
+  n=4 chi/gamma=8.866369  v-series vs Legendre: rel diff <= 4.0e-184 ;  recurrence residual / size <= 1.2e-208
+  n=5 chi/gamma=10.803606  v-series vs Legendre: rel diff <= 3.8e-185 ;  recurrence residual / size <= 1.5e-208
+  n=0 Bessel expansion vs exact: rel diff <= 4.6e-202 ; beta_1..4 = -0.49539 0.36361 -0.29290 0.24471 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 4.939e-06 1.966e-18 8.189e-61 3.034e+37
+  n=2 Bessel expansion vs exact: rel diff <= 4.6e-201 ; beta_1..4 = -2.47683 3.27185 -3.80617 4.15708 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 7.504e-04 5.270e-16 3.273e-58 6.895e+36
+  n=4 Bessel expansion vs exact: rel diff <= 4.0e-200 ; beta_1..4 = -4.43318 9.99515 -16.57882 23.55562 ; |beta_j| at j = [gamma/2], [gamma], [2 gamma], last: 3.771e-02 4.662e-14 4.301e-56 1.665e+36

@@ -1,0 +1,44 @@
+chi3: q = 3, odd (n = 1), d = 13, c = 39, N = 191, ring top at x = 2.01; 167 zeros (64 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 3, nothing fitted):  x=0.6: -0.054 (7)   x=0.8: +0.012 (11)   x=0.9: +0.005 (12)   x=1.0: -0.025 (13)   x=1.1: +0.093 (13)   x=1.2: +0.118 (14)   x=1.4: +0.144 (16)   x=1.6: +0.183 (18)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.203, above (x > 1.03) 0.201;  fitted index excess delta = 0.95 (rms left 0.162); main term at the edge 2d(1 - ln 2) = 8.0
+
+chi4: q = 4, odd (n = 1), d = 13, c = 52, N = 206, ring top at x = 2.01; 181 zeros (69 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 3, nothing fitted):  x=0.6: -0.040 (9)   x=0.8: -0.015 (12)   x=0.9: -0.010 (14)   x=1.0: +0.032 (14)   x=1.1: +0.068 (14)   x=1.2: +0.066 (16)   x=1.4: +0.101 (18)   x=1.6: +0.206 (19)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.189, above (x > 1.03) 0.205;  fitted index excess delta = 1.05 (rms left 0.158); main term at the edge 2d(1 - ln 2) = 8.0
+
+chi4: q = 4, odd (n = 1), d = 13, c = 52, N = 309, ring top at x = 3.01; 275 zeros (163 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 3, nothing fitted):  x=0.6: -0.040 (9)   x=0.8: -0.015 (12)   x=0.9: -0.011 (14)   x=1.0: +0.028 (14)   x=1.1: +0.027 (15)   x=1.2: +0.050 (16)   x=1.4: +0.076 (18)   x=1.6: +0.144 (19)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.189, above (x > 1.03) 0.185;  fitted index excess delta = 0.73 (rms left 0.145); main term at the edge 2d(1 - ln 2) = 8.0
+
+chi7: q = 7, odd (n = 1), d = 13, c = 91, N = 235, ring top at x = 2.00; 207 zeros (79 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 3, nothing fitted):  x=0.6: +0.033 (10)   x=0.8: +0.004 (12)   x=0.9: +0.004 (14)   x=1.0: +0.087 (16)   x=1.1: +0.019 (16)   x=1.2: +0.023 (17)   x=1.4: +0.132 (20)   x=1.6: +0.200 (22)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.253, above (x > 1.03) 0.235;  fitted index excess delta = 1.23 (rms left 0.180); main term at the edge 2d(1 - ln 2) = 8.0
+
+chi5: q = 5, even (n = 0), d = 13, c = 65, N = 218, ring top at x = 2.01; 192 zeros (74 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 1, nothing fitted):  x=0.6: -0.056 (9)   x=0.8: +0.021 (12)   x=0.9: +0.019 (13)   x=1.0: -0.010 (14)   x=1.1: +0.163 (15)   x=1.2: +0.097 (16)   x=1.4: +0.154 (18)   x=1.6: +0.153 (20)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.237, above (x > 1.03) 0.241;  fitted index excess delta = 1.33 (rms left 0.177); main term at the edge 2d(1 - ln 2) = 8.0
+
+chi8: q = 8, even (n = 0), d = 13, c = 104, N = 242, ring top at x = 2.00; 213 zeros (81 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 1, nothing fitted):  x=0.6: -0.017 (9)   x=0.8: +0.012 (13)   x=0.9: +0.009 (14)   x=1.0: +0.005 (16)   x=1.1: +0.032 (17)   x=1.2: +0.096 (19)   x=1.4: +0.157 (19)   x=1.6: +0.144 (22)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.200, above (x > 1.03) 0.212;  fitted index excess delta = 1.05 (rms left 0.168); main term at the edge 2d(1 - ln 2) = 8.0
+
+chi3: q = 3, odd (n = 1), d = 20, c = 60, N = 328, ring top at x = 2.00; 289 zeros (111 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 3, nothing fitted):  x=0.6: +0.014 (14)   x=0.8: -0.028 (18)   x=0.9: -0.001 (20)   x=1.0: +0.246 (23)   x=1.1: +0.214 (24)   x=1.2: +0.118 (25)   x=1.4: +0.175 (28)   x=1.6: +0.165 (30)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.216, above (x > 1.03) 0.251;  fitted index excess delta = 1.50 (rms left 0.171); main term at the edge 2d(1 - ln 2) = 12.3
+
+chi4: q = 4, odd (n = 1), d = 20, c = 80, N = 351, ring top at x = 2.00; 309 zeros (117 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 3, nothing fitted):  x=0.6: +0.020 (15)   x=0.8: -0.005 (19)   x=0.9: -0.004 (22)   x=1.0: +0.021 (23)   x=1.1: +0.022 (25)   x=1.2: +0.064 (26)   x=1.4: +0.114 (29)   x=1.6: +0.194 (33)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.195, above (x > 1.03) 0.215;  fitted index excess delta = 1.08 (rms left 0.169); main term at the edge 2d(1 - ln 2) = 12.3
+
+chi7: q = 7, odd (n = 1), d = 20, c = 140, N = 396, ring top at x = 2.00; 350 zeros (133 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 3, nothing fitted):  x=0.6: -0.009 (17)   x=0.8: +0.015 (21)   x=0.9: +0.004 (25)   x=1.0: +0.066 (26)   x=1.1: +0.163 (27)   x=1.2: +0.218 (30)   x=1.4: +0.132 (33)   x=1.6: +0.205 (35)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.254, above (x > 1.03) 0.254;  fitted index excess delta = 1.33 (rms left 0.193); main term at the edge 2d(1 - ln 2) = 12.3
+
+chi5: q = 5, even (n = 0), d = 20, c = 100, N = 369, ring top at x = 2.00; 326 zeros (124 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 1, nothing fitted):  x=0.6: +0.030 (15)   x=0.8: -0.025 (21)   x=0.9: +0.005 (22)   x=1.0: +0.007 (25)   x=1.1: -0.004 (26)   x=1.2: +0.100 (27)   x=1.4: +0.153 (30)   x=1.6: +0.255 (33)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.246, above (x > 1.03) 0.253;  fitted index excess delta = 1.38 (rms left 0.188); main term at the edge 2d(1 - ln 2) = 12.3
+
+chi8: q = 8, even (n = 0), d = 20, c = 160, N = 407, ring top at x = 2.00; 360 zeros (137 found here), overlap with the stored list agrees
+   mean of m - formula (kappa = 1, nothing fitted):  x=0.6: -0.005 (17)   x=0.8: -0.013 (22)   x=0.9: +0.004 (24)   x=1.0: +0.032 (26)   x=1.1: +0.094 (28)   x=1.2: +0.094 (30)   x=1.4: +0.076 (34)   x=1.6: +0.222 (37)
+   rms of m - formula: below the edge (0.3 < x < 0.9) 0.212, above (x > 1.03) 0.237;  fitted index excess delta = 1.20 (rms left 0.186); main term at the edge 2d(1 - ln 2) = 12.3
+

@@ -1,0 +1,41 @@
+c = 30, N = 1440, R = 4 pi c = 376.991, ring top t_N = 2660.2 = 7.06 R, eps = 1.75316e-150, file results/exp25/runs/c30_N1440.json
+(a) 2 * sum over the zeros from 0.85 R to the 3000th zero of F(gamma)^2 / eps = 0.93814  (zeros up to 3533 = 9.4 R)
+     x      share below x R (measured)   arcsine law (2/pi) arccos(1/x)   difference
+    0.90        0.00000                     0.00000                      +0.0000
+    0.95        0.00181                     0.00000                      +0.0018
+    1.00        0.14016                     0.00000                      +0.1402
+    1.05        0.22031                     0.19725                      +0.0231
+    1.10        0.28327                     0.27356                      +0.0097
+    1.20        0.40717                     0.37286                      +0.0343
+    1.35        0.47890                     0.46895                      +0.0100
+    1.50        0.54862                     0.53544                      +0.0132
+    2.00        0.66761                     0.66667                      +0.0009
+    3.00        0.78101                     0.78365                      -0.0026
+    4.00        0.83912                     0.83914                      -0.0000
+    5.00        0.87154                     0.87181                      -0.0003
+    6.00        0.89355                     0.89340                      +0.0002
+    8.00        0.92241                     0.92021                      +0.0022
+(b) real zeros of F against the deficit rate.  N_F = zeros of F in (R, X R); N_zeta = zeta zeros there; deficit = 2c (q cosh q - sinh q)
+     X      N_F     N_zeta    N_zeta - N_F    predicted deficit    Nyquist count L (X-1) R / 2 pi
+    1.10      23       24           1               1.8                 20.4
+    1.25      56       63           7               7.0                 51.0
+    1.50     109      129          20              19.5                102.0
+    2.00     214      268          54              54.1                204.1
+    3.00     421      569         148             147.6                408.1
+    4.00     626      889         263             262.8                612.2
+    5.00     831     1225         394             393.8                816.3
+    6.00    1035     1573         538             537.1               1020.4
+    8.00    1444     2297         853             852.7               1428.5
+(c), (d) by bands of x = t/R:  matched = zeta zeros with a zero of F within 0.1 mean gap;
+     mean over zeta zeros of w = F(gamma)^2 t^2/(eps R)   [arcsine law predicts mean of w * (zero density) = (2/pi)/sqrt(1-1/x^2) / 2];
+     env = mean of the local maxima of F(t)^2 t^2/(eps R) between consecutive zeros of F
+   band of x        zeta zeros  matched   share matched   1 - deficit/density   mean w    mean w * density * 2 * (pi/2) sqrt(1-1/x^2)   env     mean w / env
+    1.00 -  1.10        24         8      0.333            0.928             1.2210        0.6781                                 7.5717   0.1613
+    1.10 -  1.25        39        15      0.385            0.864             1.0277        1.1196                                 9.3099   0.1104
+    1.25 -  1.50        66        16      0.242            0.810             0.5939        0.9039                                 3.2279   0.1840
+    1.50 -  2.00       139        29      0.209            0.752             0.4903        0.9348                                 2.3089   0.2124
+    2.00 -  3.00       301        48      0.159            0.689             0.4181        0.9519                                 1.3905   0.3007
+    3.00 -  4.00       320        39      0.122            0.641             0.4049        1.0336                                 1.1898   0.3403
+    4.00 -  6.00       684       103      0.151            0.599             0.3590        1.0008                                 1.0646   0.3372
+    6.00 -  8.00       724        87      0.120            0.564             0.3762        1.1281                                 0.8968   0.4194
+    8.00 -  9.37       515        57      0.111            0.544             0.4180        1.2951                                 0.8338   0.5013

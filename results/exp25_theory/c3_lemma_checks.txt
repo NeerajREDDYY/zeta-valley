@@ -1,0 +1,30 @@
+kappa= 1 tau=0.1 h=0.01   : max |F|(1+|W|^2)/h^2 =    4.000 ; max (ln lam + 2 xi)(1+|W|)/h =   -1.096 ; min|mu| = 0.1000 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=0.1 h=0.0001 : max |F|(1+|W|^2)/h^2 =    4.000 ; max (ln lam + 2 xi)(1+|W|)/h =   -0.556 ; min|mu| = 0.1000 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=0.5 h=0.01   : max |F|(1+|W|^2)/h^2 =    4.000 ; max (ln lam + 2 xi)(1+|W|)/h =   -0.828 ; min|mu| = 0.4843 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=0.5 h=0.0001 : max |F|(1+|W|^2)/h^2 =    4.000 ; max (ln lam + 2 xi)(1+|W|)/h =   -0.775 ; min|mu| = 0.4843 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=1.0 h=0.01   : max |F|(1+|W|^2)/h^2 =    4.000 ; max (ln lam + 2 xi)(1+|W|)/h =   -1.224 ; min|mu| = 0.8319 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=1.0 h=0.0001 : max |F|(1+|W|^2)/h^2 =    4.000 ; max (ln lam + 2 xi)(1+|W|)/h =   -1.155 ; min|mu| = 0.8319 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=1.5 h=0.01   : max |F|(1+|W|^2)/h^2 =   30.081 ; max (ln lam + 2 xi)(1+|W|)/h =   -2.166 ; min|mu| = 0.9466 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=1.5 h=0.0001 : max |F|(1+|W|^2)/h^2 =   29.959 ; max (ln lam + 2 xi)(1+|W|)/h =   -1.893 ; min|mu| = 0.9466 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=1.9 h=0.01   : max |F|(1+|W|^2)/h^2 = 1193.044 ; max (ln lam + 2 xi)(1+|W|)/h =   -4.951 ; min|mu| = 0.9623 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 1 tau=1.9 h=0.0001 : max |F|(1+|W|^2)/h^2 = 1210.694 ; max (ln lam + 2 xi)(1+|W|)/h =   -4.715 ; min|mu| = 0.9623 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=0.1 h=0.01   : max |F|(1+|W|^2)/h^2 =  122.679 ; max (ln lam + 2 xi)(1+|W|)/h =   38.796 ; min|mu| = 0.1000 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=0.1 h=0.0001 : max |F|(1+|W|^2)/h^2 =  122.121 ; max (ln lam + 2 xi)(1+|W|)/h =   39.196 ; min|mu| = 0.1000 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=0.5 h=0.01   : max |F|(1+|W|^2)/h^2 =   36.458 ; max (ln lam + 2 xi)(1+|W|)/h =    7.790 ; min|mu| = 0.4843 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=0.5 h=0.0001 : max |F|(1+|W|^2)/h^2 =   36.114 ; max (ln lam + 2 xi)(1+|W|)/h =    8.089 ; min|mu| = 0.4843 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=1.0 h=0.01   : max |F|(1+|W|^2)/h^2 =   51.298 ; max (ln lam + 2 xi)(1+|W|)/h =    2.521 ; min|mu| = 0.8319 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=1.0 h=0.0001 : max |F|(1+|W|^2)/h^2 =   50.810 ; max (ln lam + 2 xi)(1+|W|)/h =    2.664 ; min|mu| = 0.8319 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=1.5 h=0.01   : max |F|(1+|W|^2)/h^2 =  171.696 ; max (ln lam + 2 xi)(1+|W|)/h =   -1.161 ; min|mu| = 0.9466 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=1.5 h=0.0001 : max |F|(1+|W|^2)/h^2 =  170.176 ; max (ln lam + 2 xi)(1+|W|)/h =   -1.149 ; min|mu| = 0.9466 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=1.9 h=0.01   : max |F|(1+|W|^2)/h^2 = 2742.965 ; max (ln lam + 2 xi)(1+|W|)/h =   -2.107 ; min|mu| = 0.9623 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa= 9 tau=1.9 h=0.0001 : max |F|(1+|W|^2)/h^2 = 2798.588 ; max (ln lam + 2 xi)(1+|W|)/h =   -2.100 ; min|mu| = 0.9623 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=0.1 h=0.01   : max |F|(1+|W|^2)/h^2 =  882.849 ; max (ln lam + 2 xi)(1+|W|)/h =   83.005 ; min|mu| = 0.1000 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=0.1 h=0.0001 : max |F|(1+|W|^2)/h^2 =  912.674 ; max (ln lam + 2 xi)(1+|W|)/h =  107.510 ; min|mu| = 0.1000 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=0.5 h=0.01   : max |F|(1+|W|^2)/h^2 =  246.997 ; max (ln lam + 2 xi)(1+|W|)/h =   25.517 ; min|mu| = 0.4843 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=0.5 h=0.0001 : max |F|(1+|W|^2)/h^2 =  249.206 ; max (ln lam + 2 xi)(1+|W|)/h =   25.170 ; min|mu| = 0.4843 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=1.0 h=0.01   : max |F|(1+|W|^2)/h^2 =  282.239 ; max (ln lam + 2 xi)(1+|W|)/h =   12.183 ; min|mu| = 0.8319 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=1.0 h=0.0001 : max |F|(1+|W|^2)/h^2 =  281.424 ; max (ln lam + 2 xi)(1+|W|)/h =   12.844 ; min|mu| = 0.8319 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=1.5 h=0.01   : max |F|(1+|W|^2)/h^2 =  680.048 ; max (ln lam + 2 xi)(1+|W|)/h =    4.530 ; min|mu| = 0.9466 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=1.5 h=0.0001 : max |F|(1+|W|^2)/h^2 =  677.489 ; max (ln lam + 2 xi)(1+|W|)/h =    4.575 ; min|mu| = 0.9466 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=1.9 h=0.01   : max |F|(1+|W|^2)/h^2 = 6401.961 ; max (ln lam + 2 xi)(1+|W|)/h =    2.132 ; min|mu| = 0.9623 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00
+kappa=21 tau=1.9 h=0.0001 : max |F|(1+|W|^2)/h^2 = 6672.484 ; max (ln lam + 2 xi)(1+|W|)/h =    2.187 ; min|mu| = 0.9623 ; min |nu|/|W| = 1.0000 ; min(xi - asinh(X/2)) = 0.00e+00

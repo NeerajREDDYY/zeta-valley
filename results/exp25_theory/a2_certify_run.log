@@ -1,0 +1,61 @@
+c=30: gamma = 2 pi c = 188.495559215..., working precision 943 bits
+c=30: n=0: eigenvalue counts below x_lo, x_hi = 0, 1 (need 0, 1) -> CERTIFIED; chi_n in [x_lo, x_hi], width 2e-229, chi_n/gamma = 0.996015813927530; induction start i0=173
+c=30: n=0: Frobenius series length 1501, tail constant A = [1.1484e+73 +/- 2.52e+68], q = 0.6
+c=30: n=1: eigenvalue counts below x_lo, x_hi = 0, 1 (need 0, 1) -> CERTIFIED; chi_n in [x_lo, x_hi], width 2e-229, chi_n/gamma = 2.99068932762205; induction start i0=174
+c=30: n=1: Frobenius series length 1501, tail constant A = [2.3640e+72 +/- 3.94e+67], q = 0.6
+c=30: n=2: eigenvalue counts below x_lo, x_hi = 1, 2 (need 1, 2) -> CERTIFIED; chi_n in [x_lo, x_hi], width 2e-229, chi_n/gamma = 4.98002551375148; induction start i0=176
+c=30: n=2: Frobenius series length 1501, tail constant A = [4.8635e+71 +/- 6.65e+65], q = 0.6
+c=30: n=4: eigenvalue counts below x_lo, x_hi = 2, 3 (need 2, 3) -> CERTIFIED; chi_n in [x_lo, x_hi], width 2e-229, chi_n/gamma = 8.94259886415577; induction start i0=177
+c=30: n=4: Frobenius series length 1501, tail constant A = [2.0551e+70 +/- 4.29e+65], q = 0.6
+c=30: n=0: connection constant K_n in [0.00133138638056 +/- 4.15e-15] ;  gamma * K_n = 0.25096
+c=30: n=1: connection constant K_n in [0.00266836180398 +/- 2.42e-15] ;  gamma * K_n = 0.50297
+c=30: n=2: connection constant K_n in [0.00801590387663 +/- 2.35e-16] ;  gamma * K_n = 1.51096
+c=30: n=4: connection constant K_n in [0.0227987318495 +/- 6.24e-15] ;  gamma * K_n = 4.29746
+c=30: n=0: CERTIFIED |theta_n| <= [0.016595401 +/- 3.46e-10] at the 163 ring points with 0.1 <= x <= 0.9 (largest at x = 0.8967); gamma * bound = 3.1282; samples theta: x=0.103: -0.001411; x=0.299: -0.000149; x=0.500: 0.000971; x=0.701: 0.003133; x=0.897: 0.016595
+c=30: n=1: CERTIFIED |theta_n| <= [0.026582414 +/- 1.09e-10] at the 163 ring points with 0.1 <= x <= 0.9 (largest at x = 0.8967); gamma * bound = 5.0107; samples theta: x=0.103: -0.002708; x=0.299: 0.000213; x=0.500: 0.002546; x=0.701: 0.006482; x=0.897: 0.026582
+c=30: n=2: CERTIFIED |theta_n| <= [0.039265747 +/- 3.11e-10] at the 163 ring points with 0.1 <= x <= 0.9 (largest at x = 0.8967); gamma * bound = 7.4014; samples theta: x=0.103: -0.006526; x=0.299: -0.000509; x=0.500: 0.003927; x=0.701: 0.010552; x=0.897: 0.039266
+c=30: n=4: CERTIFIED |theta_n| <= [0.073001342 +/- 2.26e-10] at the 163 ring points with 0.1 <= x <= 0.9 (largest at x = 0.8967); gamma * bound = 13.7604; samples theta: x=0.103: -0.022416; x=0.299: -0.005288; x=0.500: 0.006092; x=0.701: 0.020888; x=0.897: 0.073001
+c=30:   model A, x = 0.0980 : ln G_A - c g - f1 in [0.00014019394 +/- 1.91e-12]  (c times it = 0.0042)
+c=30:   model A, x = 0.2989 : ln G_A - c g - f1 in [0.0014101203 +/- 1.30e-11]  (c times it = 0.0423)
+c=30:   model A, x = 0.4998 : ln G_A - c g - f1 in [0.0047271159 +/- 3.26e-11]  (c times it = 0.1418)
+c=30:   model A, x = 0.7007 : ln G_A - c g - f1 in [0.013442261 +/- 1.57e-11]  (c times it = 0.4033)
+c=30:   model A, x = 0.7987 : ln G_A - c g - f1 in [0.024422917 +/- 4.84e-10]  (c times it = 0.7327)
+c=30:   model A, x = 0.8967 : ln G_A - c g - f1 in [0.059544042 +/- 1.21e-10]  (c times it = 1.7863)
+c=30: CERTIFIED: |ln G_A(t_j) - c g(x_j) - f1(x_j)| <= B_c = [0.059544042 +/- 1.21e-10] at all 183 ring points with x <= 0.9 (largest at x = 0.8967); largest ball radius 3.2e-136
+c=30: time 4 s
+c=50: gamma = 2 pi c = 314.159265359..., working precision 1199 bits
+c=50: n=0: eigenvalue counts below x_lo, x_hi = 0, 1 (need 0, 1) -> CERTIFIED; chi_n in [x_lo, x_hi], width 2e-342, chi_n/gamma = 0.997610768476704; induction start i0=271
+c=50: n=0: Frobenius series length 2251, tail constant A = [1.2504e+172 +/- 2.94e+167], q = 0.6
+c=50: n=1: eigenvalue counts below x_lo, x_hi = 0, 1 (need 0, 1) -> CERTIFIED; chi_n in [x_lo, x_hi], width 2e-342, chi_n/gamma = 2.99442002478823; induction start i0=272
+c=50: n=1: Frobenius series length 2251, tail constant A = [2.6263e+171 +/- 4.47e+166], q = 0.6
+c=50: n=2: eigenvalue counts below x_lo, x_hi = 1, 2 (need 1, 2) -> CERTIFIED; chi_n in [x_lo, x_hi], width 2e-342, chi_n/gamma = 4.98803467649653; induction start i0=273
+c=50: n=2: Frobenius series length 2251, tail constant A = [5.5138e+170 +/- 3.31e+165], q = 0.6
+c=50: n=4: eigenvalue counts below x_lo, x_hi = 2, 3 (need 2, 3) -> CERTIFIED; chi_n in [x_lo, x_hi], width 2e-342, chi_n/gamma = 8.96564921462231; induction start i0=275
+c=50: n=4: Frobenius series length 2251, tail constant A = [2.4276e+169 +/- 2.48e+164], q = 0.6
+c=50: n=0: connection constant K_n in [0.000797603487122 +/- 3.12e-16] ;  gamma * K_n = 0.25057
+c=50: n=1: connection constant K_n in [0.00159720563825 +/- 2.12e-15] ;  gamma * K_n = 0.50178
+c=50: n=2: connection constant K_n in [0.00479547296121 +/- 2.16e-15] ;  gamma * K_n = 1.50654
+c=50: n=4: connection constant K_n in [0.0136181015772 +/- 3.23e-14] ;  gamma * K_n = 4.27825
+c=50: n=0: CERTIFIED |theta_n| <= [0.0099676175 +/- 2.68e-11] at the 313 ring points with 0.1 <= x <= 0.9 (largest at x = 0.8998); gamma * bound = 3.1314; samples theta: x=0.102: -0.000856; x=0.299: -0.000091; x=0.501: 0.000584; x=0.700: 0.001861; x=0.900: 0.009968
+c=50: n=1: CERTIFIED |theta_n| <= [0.015895235 +/- 2.56e-10] at the 313 ring points with 0.1 <= x <= 0.9 (largest at x = 0.8998); gamma * bound = 4.9936; samples theta: x=0.102: -0.001630; x=0.299: 0.000125; x=0.501: 0.001528; x=0.700: 0.003851; x=0.900: 0.015895
+c=50: n=2: CERTIFIED |theta_n| <= [0.023385841 +/- 2.07e-10] at the 313 ring points with 0.1 <= x <= 0.9 (largest at x = 0.8998); gamma * bound = 7.3469; samples theta: x=0.102: -0.003940; x=0.299: -0.000312; x=0.501: 0.002353; x=0.700: 0.006260; x=0.900: 0.023386
+c=50: n=4: CERTIFIED |theta_n| <= [0.043141506 +/- 2.29e-11] at the 313 ring points with 0.1 <= x <= 0.9 (largest at x = 0.8998); gamma * bound = 13.5533; samples theta: x=0.102: -0.013420; x=0.299: -0.003179; x=0.501: 0.003642; x=0.700: 0.012349; x=0.900: 0.043142
+c=50:   model A, x = 0.0997 : ln G_A - c g - f1 in [8.6212530e-5 +/- 4.75e-13]  (c times it = 0.0043)
+c=50:   model A, x = 0.2991 : ln G_A - c g - f1 in [0.00083833211 +/- 2.05e-12]  (c times it = 0.0419)
+c=50:   model A, x = 0.5010 : ln G_A - c g - f1 in [0.0028204076 +/- 3.44e-12]  (c times it = 0.1410)
+c=50:   model A, x = 0.7004 : ln G_A - c g - f1 in [0.0079198588 +/- 2.36e-12]  (c times it = 0.3960)
+c=50:   model A, x = 0.8001 : ln G_A - c g - f1 in [0.014449081 +/- 3.95e-10]  (c times it = 0.7225)
+c=50:   model A, x = 0.8998 : ln G_A - c g - f1 in [0.035043403 +/- 2.78e-10]  (c times it = 1.7522)
+c=50: CERTIFIED: |ln G_A(t_j) - c g(x_j) - f1(x_j)| <= B_c = [0.035043403 +/- 2.78e-10] at all 352 ring points with x <= 0.9 (largest at x = 0.8998); largest ball radius 7.9e-187
+c=50: time 14 s
+c=100: gamma = 2 pi c = 628.318530718..., working precision 1835 bits
+Traceback (most recent call last):
+  File "results/exp25_theory/a2_certify.py", line 178, in <module>
+    run(int(a))
+  File "results/exp25_theory/a2_certify.py", line 97, in run
+    nlo, i0 = sturm_count(gamma, xlo, e)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "results/exp25_theory/a2_certify.py", line 43, in sturm_count
+    raise RuntimeError("pivot ball contains 0 at i=%d" % i)
+RuntimeError: pivot ball contains 0 at i=475
+done

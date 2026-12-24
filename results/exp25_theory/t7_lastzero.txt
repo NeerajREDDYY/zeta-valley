@@ -1,0 +1,24 @@
+Last zero with error below 1% of the mean gap: number and height
+   c    log10 eps   observed          (P0) phase 2, S fitted    (P1) no fitted number     (P2) closed form, Zs = 1.5: height (zero below it)
+   5      -17.03      9     48.0         9     48.0                9     48.0                50.6  (10, 49.8)
+   8      -32.37     23     84.7        23     84.7               23     84.7                87.1  (23, 84.7)
+  13      -58.55     52    147.4        51    146.0               51    146.0               148.5  (52, 147.4)
+  20      -95.87     96    229.3        96    229.3               96    229.3               234.9  (99, 233.7)
+  30     -149.56    173    356.0       173    356.0              172    353.5               358.8  (175, 358.0)
+  40     -203.54    257    481.8       257    481.8              254    476.8               483.1  (258, 482.8)
+  50     -257.68    347    608.4       342    601.6              342    601.6               607.6  (346, 606.4)
+ 100     -529.29      -        -       835   1225.9              835   1225.9              1231.7  (840, 1231.6)     eps = 12.3 delta_4 assumed
+          error below 10^-6 of a gap up to height: (P0) 1191.5   (P1) 1190.0
+          error below 10^-12 of a gap up to height: (P0) 1152.9   (P1) 1152.9
+ 250    -1345.94      -        -      2579   3111.9             2561   3093.2              3109.4  (2576, 3108.3)     eps from ACL (N = 4000); ACL: agreement 'disappears near t = 3110'
+          error below 10^-6 of a gap up to height: (P0) 3050.0   (P1) 3050.0
+          error below 10^-12 of a gap up to height: (P0) 3003.5   (P1) 3001.7
+
+Sensitivity of (P1) to eps (the eigenvalue at N = infinity is lower than the stored one): heights for eps, eps/1.2, eps/1.5
+   5      9    48.0      9    48.0      9    48.0
+   8     23    84.7     23    84.7     23    84.7
+  13     51   146.0     51   146.0     52   147.4
+  20     96   229.3     96   229.3     96   229.3
+  30    172   353.5    173   356.0    173   356.0
+  40    254   476.8    254   476.8    257   481.8
+  50    342   601.6    342   601.6    342   601.6

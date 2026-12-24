@@ -1,0 +1,8 @@
+cut-off 13, matrix size 1920, 314 levels from ring 202 to 957 (x = 3.04 to 14.4); zero in interval 300 has number 299; 50 ring intervals with a sign change (two zeros or none)
+   x range        levels   mean rest    scatter   edge-law prediction   mean offset m   main terms alone
+    3.0 -   4.0      58     +0.018      0.079        +0.053              +1.672          +1.654
+    4.0 -   5.0      59     +0.101      0.090        +0.051              +1.418          +1.317
+    5.0 -   7.0      33     +0.090      0.093        +0.048              +1.078          +0.987
+    7.0 -  10.0      67     +0.032      0.070        +0.045              +0.720          +0.688
+   10.0 -  14.0      89     +0.061      0.073        +0.043              +0.547          +0.486
+   14.0 -  20.0       8     +0.101      0.040        +0.041              +0.509          +0.408

@@ -1,0 +1,18 @@
+c=2 n=0: Bessel expansion vs exact, rel diff <= 2.1e-148 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 2.1e-150
+c=2 n=1: Bessel expansion vs exact, rel diff <= 6.9e-148
+c=2 n=2: Bessel expansion vs exact, rel diff <= 5.9e-147 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 4.0e-148
+c=2 n=3: Bessel expansion vs exact, rel diff <= 1.3e-146
+c=2 n=4: Bessel expansion vs exact, rel diff <= 2.5e-145 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 2.6e-146
+c=2 n=5: Bessel expansion vs exact, rel diff <= 5.0e-145
+c=5 n=0: Bessel expansion vs exact, rel diff <= 2.9e-163 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 9.9e-166
+c=5 n=1: Bessel expansion vs exact, rel diff <= 4.9e-163
+c=5 n=2: Bessel expansion vs exact, rel diff <= 2.5e-162 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 6.7e-164
+c=5 n=3: Bessel expansion vs exact, rel diff <= 1.1e-161
+c=5 n=4: Bessel expansion vs exact, rel diff <= 2.8e-160 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 2.3e-161
+c=5 n=5: Bessel expansion vs exact, rel diff <= 9.0e-160
+c=13 n=0: Bessel expansion vs exact, rel diff <= 2.3e-202 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 7.4e-211
+c=13 n=1: Bessel expansion vs exact, rel diff <= 6.4e-202
+c=13 n=2: Bessel expansion vs exact, rel diff <= 9.2e-202 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 2.2e-208
+c=13 n=3: Bessel expansion vs exact, rel diff <= 2.3e-201
+c=13 n=4: Bessel expansion vs exact, rel diff <= 3.4e-201 ; psi(0)/psi(1) - sum beta_j I_j(gamma): rel 3.2e-205
+c=13 n=5: Bessel expansion vs exact, rel diff <= 2.4e-200
