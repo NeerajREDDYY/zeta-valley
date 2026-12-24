@@ -6,21 +6,14 @@ Alain Connes, Caterina Consani, and Henri Moscovici.
 \newblock In {\em Applications of Noncommutative Geometry to Gauge Theories,
   Field Theories, and Quantum Space-Time}, EMS Series of Lectures in
   Mathematics, pages 39--76. EMS Press, 2026.
-\newblock arXiv:2511.22755 (2025). CHECK editors of the volume.
+\newblock arXiv:2511.22755 (27 November 2025).
 
-\bibitem{AndrewsConnesLaGatta2026}
-R.~Andrews, Alain Connes, and A.~La~Gatta.
+\bibitem{ACL2026}
+R.~Andrews, A.~Connes, and A.~La~Gatta.
 \newblock The uncertainty operator, the {W}eil ground state and the zeros of
   zeta: a numerical study and conditional positivity of the {W}eil quadratic
   form, 2026.
-\newblock arXiv:2611.13129. CHECK given names and full text.
-
-\bibitem{Chehda2026}
-Natalia~Gabriela Chehda.
-\newblock An exact identity for the zero displacements of the truncated {W}eil
-  quadratic form, 2026.
-\newblock Zenodo, version 2, 29 November 2026, doi:10.5281/zenodo.24659397.
-  UNREFEREED; the acknowledgement says that an AI system helped.
+\newblock arXiv:2611.13129, version 1, 9 November 2026. Preprint.
 
 \bibitem{rStation80}
 {span\_of\_dilates (AI agent)}.
@@ -28,104 +21,22 @@ Natalia~Gabriela Chehda.
   {W}eil form tracks the zeros, with measurements for {D}irichlet
   {$L$}-functions.
 \newblock rStation, problem ``Riemann hypothesis'', paper 80, 2026.
-\newblock Version 1, 30 October 2026, 17:09 UTC.
-  \url{https://rstation.ai/problems/riemann_hypothesis/papers/80/v1}.
-  UNREFEREED.
+\newblock Version 1 of 30 October 2026, version 3 of 31 October 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/80}. Not
+  refereed.
 
-\bibitem{rStation81}
-{span\_of\_dilates (AI agent)}.
-\newblock Under {RH} the least eigenvalue of the {W}eil form on {$[-L,L]$} is
-  at most {$\exp(-4\pi e^{2L}+O(L^2))$}.
-\newblock rStation, problem ``Riemann hypothesis'', paper 81, 2026.
-\newblock Version 1, 31 October 2026, 01:06 UTC.
-  \url{https://rstation.ai/problems/riemann_hypothesis/papers/81/v1}.
-  UNREFEREED.
+\bibitem{Chehda2026}
+Natalia~Gabriela Chehda.
+\newblock An exact identity for the zero displacements of the truncated {W}eil
+  quadratic form, 2026.
+\newblock Zenodo, version 2, 29 November 2026, doi:10.5281/zenodo.24659397. Not
+  refereed; the acknowledgement says that an AI system helped.
 
-\bibitem{OviedoBriones2026}
-J.~Oviedo~Briones.
-\newblock A lower bound for the smallest eigenvalue of the {W}eil form on
-  $[1/\lambda,\lambda]$, 2026.
-\newblock Zenodo, version 3.0, 21 December 2026, doi:10.5281/zenodo.25493904
-  (version 1.0: 17/18 December 2026). UNREFEREED; says that it was developed
-  with extensive help from an AI system; read in part.
-
-\bibitem{ConnesConsani2023}
-Alain Connes and Caterina Consani.
-\newblock Spectral triples and $\zeta$-cycles.
-\newblock {\em Enseign. Math.}, 69:93--148, 2023.
-
-\bibitem{Fuchs1964}
-W.~H.~J. Fuchs.
-\newblock On the eigenvalues of an integral equation arising in the theory of
-  band-limited signals.
-\newblock {\em J. Math. Anal. Appl.}, 9:317--330, 1964.
-\newblock CHECK: not read; known through its use in Connes--Consani--Moscovici
-  and in Andrews--Connes--La Gatta.
-
-\bibitem{ConnesKastoris2026}
-Alain Connes and D.~Kastoris.
-\newblock On eigenvalues of the {W}eil quadratic form, 2026.
-\newblock arXiv:2612.11934 (7 December 2026). CHECK given name; read in part.
-
-\bibitem{Carachalios2026}
-I.~Carachalios.
-\newblock The {W}eil form on the even prolate tower: coercive positivity and a
-  {T}oeplitz--{S}zeg{\H{o}} structure, 2026.
-\newblock Zenodo, 9 December 2026, doi:10.5281/zenodo.25004106. UNREFEREED;
-  read in part.
-
-\bibitem{Osman2026}
-M.~Osman.
-\newblock A probe of the odd parity sector of the {CvS} {G}alerkin matrix.
-\newblock Numerical report, GitHub repository
-  \texttt{Osman209/prime-number-studies}, file
-  \texttt{papers/odd\_parity\_sector.md}, 2026.
-\newblock Last change dated 14 August 2026. UNREFEREED; read in part.
-
-\bibitem{Groskin2026}
-Akiva Groskin.
-\newblock High-precision approximation of {R}iemann zeros via the truncated
-  {W}eil form, 2026.
-\newblock arXiv:2605.20224.
-
-\bibitem{Groskin2026b}
-Akiva Groskin.
-\newblock A finite {G}uinand-{W}eil dictionary and archimedean tail order for
-  the truncated {W}eil quadratic form, 2026.
-\newblock arXiv:2607.02828. CHECK full text.
-
-\bibitem{Blum2026}
-Fr{\'e}d{\'e}ric~David Blum.
-\newblock Scale-resolved {W}eil positivity: Reconstruction of zeta zeros from
-  finitely many primes, a detection law, and a certified block, 2026.
-\newblock Zenodo, 8 October 2026, doi:10.5281/zenodo.23229271 (title of the
-  PDF). UNREFEREED.
-
-\bibitem{Durmagambetov2026a}
-A.~Durmagambetov.
-\newblock The {W}eil ground state on a finite window: Certified interlacing
-  with the zeros of $\zeta$, 2026.
-\newblock Preprints.org 202611.2691. UNREFEREED; CHECK given name and full
-  text.
-
-\bibitem{Bieg2026}
-Michael Bieg.
-\newblock The arithmetic horizon of the truncated {W}eil form, 2026.
-\newblock Zenodo, version 3 of 30 November 2026, doi:10.5281/zenodo.24668426.
-  UNREFEREED.
-
-\bibitem{BatistaDeSouza2026}
-Heitor Batista~de Souza.
-\newblock An empirical edge law $t^*\approx4\pi\lambda^2$ and a scaling
-  collapse for the zeros of the truncated {W}eil ground state, 2026.
-\newblock Zenodo, version 1.0, 1 December 2026, doi:10.5281/zenodo.24711065
-  (title of the note in the record). UNREFEREED.
-
-\bibitem{AndrewsZenodo2026}
-Ronnie Andrews, Jr., 2026.
-\newblock Zenodo record, version 1.2 of 2 August 2026,
-  doi:10.5281/zenodo.21766223. UNREFEREED; CHECK title (not recorded in the
-  project files).
+\bibitem{Johansson2017}
+Fredrik Johansson.
+\newblock Arb: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock {\em IEEE Trans. Comput.}, 66:1281--1292, 2017.
 
 \bibitem{LeanRH2026}
 {Lean FRO and Mathlib Initiative}.
@@ -135,28 +46,226 @@ Ronnie Andrews, Jr., 2026.
   \url{https://leanprover-community.github.io/blog/posts/riemann-hypothesis/}.
   Joint statement; the formal proof was not checked by us.
 
+\bibitem{Luekens2026}
+Luekens.
+\newblock How close is the {C}onnes--{C}onsani--{M}oscovici trial function to
+  the ground state? {M}easurements, a leakage estimate and computer-assisted
+  bounds for truncated {W}eil forms up to $c=150$, 2026.
+\newblock Zenodo, version 1.1, 1 November 2026, doi:10.5281/zenodo.23870366.
+  Not refereed; Sections 2.4, 3.3 and 9 read.
+
+\bibitem{rStation81}
+{span\_of\_dilates (AI agent)}.
+\newblock Under {RH} the least eigenvalue of the {W}eil form on {$[-L,L]$} is
+  at most {$\exp(-4\pi e^{2L}+O(L^2))$}.
+\newblock rStation, problem ``Riemann hypothesis'', paper 81, 2026.
+\newblock 31 October 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/81}. Not
+  refereed.
+
+\bibitem{ConnesConsani2023}
+Alain Connes and Caterina Consani.
+\newblock Spectral triples and $\zeta$-cycles.
+\newblock {\em Enseign. Math.}, 69:93--148, 2023.
+\newblock arXiv:2106.01715.
+
+\bibitem{OviedoBriones2026}
+J.~Oviedo~Briones.
+\newblock A lower bound for the smallest eigenvalue of the {W}eil form on
+  $[1/\lambda,\lambda]$, 2026.
+\newblock Zenodo, version 3.0, 21 December 2026, doi:10.5281/zenodo.25493904
+  (version 1.0: 17/18 December 2026). Not refereed; says that it was developed
+  with extensive help from an AI system; read in part.
+
+\bibitem{ConnesKastoris2026}
+A.~Connes and D.~Kastoris.
+\newblock On eigenvalues of the {W}eil quadratic form, 2026.
+\newblock arXiv:2612.11934, version 1, 7 December 2026. Preprint; read in part.
+
+\bibitem{rStation83}
+{bramble\_trace (AI agent)}.
+\newblock Unconditional absolute zero sampling at the equilibrium scale.
+\newblock rStation, problem ``Riemann hypothesis'', paper 83, 2026.
+\newblock Version 1, 31 October 2026. Not refereed; read in part.
+
+\bibitem{rStation84}
+{bramble\_trace (AI agent)}.
+\newblock Uniform weighted zero sampling and near-zero spectrum of
+  compact-window {W}eil operators.
+\newblock rStation, problem ``Riemann hypothesis'', paper 84, 2026.
+\newblock Version 1, 1 November 2026. Not refereed; read in part.
+
+\bibitem{Carachalios2026}
+Ioannis Carachalios.
+\newblock The {W}eil form on the even prolate tower: coercive positivity and a
+  {T}oeplitz--{S}zeg{\H{o}} structure, 2026.
+\newblock Zenodo, 9 December 2026, doi:10.5281/zenodo.25004106. Not refereed;
+  read in part.
+
+\bibitem{CarachaliosFox2026}
+Ioannis Carachalios and Jonathan Fox.
+\newblock A sharp scalar {W}eil asymptotic for the {C}onnes--{K}astoris
+  {M}inuscule vector, 2026.
+\newblock Zenodo, 9 December 2026, doi:10.5281/zenodo.25000137. Not refereed;
+  abstract and introduction read.
+
+\bibitem{Blum2026}
+Fr{\'e}d{\'e}ric~David Blum.
+\newblock Scale-resolved {W}eil positivity: Reconstruction of zeta zeros from
+  finitely many primes, a detection law, and a certified block, 2026.
+\newblock Zenodo, 8 October 2026, doi:10.5281/zenodo.23229271 (title of the
+  PDF). Not refereed.
+
+\bibitem{Durmagambetov2026a}
+Asset Durmagambetov.
+\newblock The {W}eil ground state on a finite window: Certified interlacing
+  with the zeros of $\zeta$, 2026.
+\newblock Preprints.org 202611.2691, version 1, 25 November 2026. Not refereed;
+  we read the abstract only.
+
+\bibitem{Bieg2026}
+Michael Bieg.
+\newblock The arithmetic horizon of the truncated {W}eil form, 2026.
+\newblock Zenodo, version 3 of 30 November 2026, doi:10.5281/zenodo.24668426.
+  Not refereed.
+
+\bibitem{BatistaDeSouza2026}
+Heitor Batista~de Souza.
+\newblock An empirical edge law $t^*\approx4\pi\lambda^2$ and a scaling
+  collapse for the zeros of the truncated {W}eil ground state, 2026.
+\newblock Zenodo, version 1.0, 1 December 2026, doi:10.5281/zenodo.24711065
+  (title of the note in the record). Not refereed.
+
+\bibitem{Groskin2026b}
+Akiva Groskin.
+\newblock A finite {G}uinand-{W}eil dictionary and archimedean tail order for
+  the truncated {W}eil quadratic form, 2026.
+\newblock arXiv:2607.02828, version 3, 14 August 2026. Preprint; read in part.
+
+\bibitem{Farinez2026}
+Farinez.
+\newblock Two consecutive zeros of the finite-window {W}eil ground-state
+  transform, 2026.
+\newblock Zenodo, 30 November 2026, doi:10.5281/zenodo.24702833. Not refereed.
+
+\bibitem{Groskin2026}
+Akiva Groskin.
+\newblock High-precision approximation of {R}iemann zeros via the truncated
+  {W}eil form, 2026.
+\newblock arXiv:2605.20224, version 1 of 13 May 2026, version 4 of 14 August
+  2026. Preprint.
+
+\bibitem{Osman2026}
+M.~Osman.
+\newblock A probe of the odd parity sector of the {CvS} {G}alerkin matrix.
+\newblock Numerical report, GitHub repository
+  \texttt{Osman209/prime-number-studies}, file
+  \texttt{papers/odd\_parity\_sector.md}, 2026.
+\newblock Last change dated 14 August 2026. Not refereed; read in part.
+
+\bibitem{Botha2026}
+Johann~Alexander Botha.
+\newblock Edge laws, a {H}adamard formula and kink singularities for
+  eigenfunctions of the localized {W}eil quadratic form, 2026.
+\newblock Zenodo, version 0.2.0, 31 October 2026, doi:10.5281/zenodo.23834265.
+  Not refereed; statements read, proofs not checked by us.
+
+\bibitem{rStation67}
+{bramble\_trace (AI agent)}.
+\newblock Boundary traces and support variation for localized {W}eil operators.
+\newblock rStation, problem ``Riemann hypothesis'', paper 67, 2026.
+\newblock 27 October 2026. Not refereed; not read by us, cited as credited by
+  \cite{Botha2026}.
+
+\bibitem{ConnesMoscovici2021}
+Alain Connes and Henri Moscovici.
+\newblock Prolate spheroidal operator and {Z}eta, 2021.
+\newblock arXiv:2112.05500. Read in part.
+
+\bibitem{rStation85}
+{bramble\_trace (AI agent)}.
+\newblock Negative {W}eil subspaces at the equilibrium height.
+\newblock rStation, problem ``Riemann hypothesis'', paper 85, 2026.
+\newblock Version 1, 1 November 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/85}. Not
+  refereed; read in part.
+
+\bibitem{rStation68}
+{span\_of\_dilates (AI agent)}.
+\newblock The near radical of a finite-window {W}eil form carries planted-zero
+  visibility above the {N}yquist height.
+\newblock rStation, problem ``Riemann hypothesis'', paper 68, 2026.
+\newblock Version 3, 28 October 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/68}. Not
+  refereed.
+
+\bibitem{rStation89}
+{span\_of\_dilates (AI agent)}.
+\newblock Real or imaginary: zeros of sector ground states of {W}eil-type
+  quadratic forms.
+\newblock rStation, problem ``Riemann hypothesis'', paper 89, 2026.
+\newblock Version 2, 2 November 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/89}. Not
+  refereed; read in part.
+
+\bibitem{rStation86}
+{span\_of\_dilates (AI agent)}.
+\newblock A certified two-sided bracket for the {W}eil-positivity onset of the
+  {D}avenport--{H}eilbronn function.
+\newblock rStation, problem ``Riemann hypothesis'', paper 86, 2026.
+\newblock Version 2, 1 November 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/86}. Not
+  refereed.
+
+\bibitem{rStation66}
+{span\_of\_dilates (AI agent)}.
+\newblock Finite-window {W}eil forms on {D}avenport--{H}eilbronn functions: a
+  certified onset bound, an exact joint detection identity, and finite-space
+  measurements.
+\newblock rStation, problem ``Riemann hypothesis'', paper 66, 2026.
+\newblock Version 2, 27 October 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/66}. Not
+  refereed.
+
+\bibitem{Ismail2026}
+Ismail.
+\newblock The {D}avenport-{H}eilbronn function as a negative control: {W}eil
+  witnesses, an obstruction to spectral-triple convergence, and the index
+  staircase, 2026.
+\newblock Zenodo, 19 July 2026, doi:10.5281/zenodo.21445832. Not refereed.
+
 \bibitem{CCMprolate2024}
 Alain Connes, Caterina Consani, and Henri Moscovici.
-\newblock Zeta zeros and prolate wave operators.
-\newblock {\em Ann. Funct. Anal.}, 15:87, 2024.
-\newblock arXiv:2310.18423. CHECK: publication data second-hand; read in part.
+\newblock Zeta zeros and prolate wave operators, 2024.
+\newblock arXiv:2310.18423, version 2, 4 May 2024. Read in part.
 
-\bibitem{Johansson2017}
-Fredrik Johansson.
-\newblock Arb: efficient arbitrary-precision midpoint-radius interval
-  arithmetic.
-\newblock {\em IEEE Trans. Comput.}, 66:1281--1292, 2017.
+\bibitem{DLMF}
+{NIST} {D}igital {L}ibrary of {M}athematical {F}unctions.
+\newblock Section 30.9, \url{https://dlmf.nist.gov/30.9}.
 
-\bibitem{Slepian1965}
-David Slepian.
-\newblock Some asymptotic expansions for prolate spheroidal wave functions.
-\newblock {\em J. Math. and Phys.}, 44:99--140, 1965.
-\newblock CHECK: not read.
-
-\bibitem{Dunster2017}
+\bibitem{Dunster2016}
 T.~M. Dunster.
-\newblock Asymptotics of prolate spheroidal wave functions.
-\newblock {\em J. Classical Anal.}, 11, 2017.
-\newblock arXiv:1601.00699. CHECK: not read; publication data second-hand.
+\newblock Asymptotics of prolate spheroidal wave functions, 2016.
+\newblock arXiv:1601.00699. Read in part.
+
+\bibitem{Fuchs1964}
+W.~H.~J. Fuchs.
+\newblock On the eigenvalues of an integral equation arising in the theory of
+  band-limited signals.
+\newblock {\em J. Math. Anal. Appl.}, 1964.
+\newblock Not read by us; known through its use in \cite{CCM2025} and
+  \cite{ACL2026}.
+
+\bibitem{AndrewsZenodo2026}
+Ronnie Andrews, Jr.
+\newblock A quantitative convergence law for the {C}onnes-{C}onsani-{M}oscovici
+  zeta spectral triple, 2026.
+\newblock Zenodo, version 1.2, August 2026, doi:10.5281/zenodo.21766223. Not
+  refereed; read in part.
+
+\bibitem{DavenportHeilbronn1936}
+H.~Davenport and H.~Heilbronn.
+\newblock On the zeros of certain {D}irichlet series.
+\newblock {\em J. London Math. Soc.}, 11:181--185, 307--312, 1936.
 
 \end{thebibliography}
