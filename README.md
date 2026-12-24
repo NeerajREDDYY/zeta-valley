@@ -496,13 +496,13 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 | Does the eigenvalue fall smoothly when the matrix grows? | No. Near the rule size it falls in steps: at cut-off 30 the single step from size 203 to 204 lowers it by 9.45% |
 | Does the ratio "lowest eigenvalue / classical reference value" grow with the cut-off? | Only at the rule size (22.3 at cut-off 20, 32.99 at cut-off 80). For an infinite matrix it stays near 9 from cut-off 13 to 50 |
 | A published ratio of 18489 at cut-off 67 (Groskin) | It belongs to a matrix of size 100 (ours at that size: 18469.908). At the proper size it is 11226; the law gives 11215.0 |
-| Cut-off 100 | A prediction was written down before the run: 11642.5 for "error of the first zero / lowest eigenvalue". Measured: 11649.7, which is 0.06% away. All 861 zero errors are positive |
+| Cut-off 100 | A prediction was written down before the run: 11642.5 for "error of the first zero / lowest eigenvalue". Measured: 11649.7, which is 0.06% away. All 861 zero errors are positive. A second prediction missed: the last zero the method still gets right was predicted as number 840 and is number 835 |
 
 ![Larger cut-offs](results/exp31/fig1_large_cutoffs.png)
 
 ### The last checks (25 December 2026)
 
-- **Theory report** ([writeup/phase3_proofs.md](writeup/phase3_proofs.md)). Proved for the guess: the curve g and the second term, for every index, with an error of at most a constant times ln(c)/c. Also proved: the exact identity for the zero errors. Checked with error bounds, for the guess, at cut-offs 5, 13, 30 and 50 (largest difference 0.366 at cut-off 5, down to 0.035 at cut-off 50). Checked by numbers but not proved: everything above the end. Not proved by anyone: the step from the guess to the true lowest state. No mathematician has read these proofs.
+- **Theory report** ([writeup/phase3_proofs.md](writeup/phase3_proofs.md)). Proved for each single prolate function (for the guess, which is built from two of them, it follows if one formula cited from the literature is granted, and it is certified by computer at four cut-offs): the curve g and the second term, for every index, with an error of at most a constant times ln(c)/c. Also proved: the exact identity for the zero errors. Checked with error bounds, for the guess, at cut-offs 5, 13, 30 and 50 (largest difference 0.366 at cut-off 5, down to 0.035 at cut-off 50). Checked by numbers but not proved: everything above the end. Not proved by anyone: the step from the guess to the true lowest state. No mathematician has read these proofs.
 - **Critical review of the draft note** ([writeup/noteD_referee_report.md](writeup/noteD_referee_report.md)): 5 points that must be fixed, 17 that should be, 11 minor. The note is being revised.
 - **Search for earlier work** ([writeup/lit_check_exp26_30.md](writeup/lit_check_exp26_30.md)). Nothing of experiments 26 to 30 is fully taken, several parts are partly public, and three of our earlier sentences were wrong. The most important one: the matrix size rule 2 c ln c was published by Luekens on 1 November 2026.
 
@@ -512,11 +512,11 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 > - The end at 4 pi c, as a measurement (Blum, Bieg, Batista de Souza, ACL and others).
 > - The matrix size rule 2 c ln c (Luekens, 1 November 2026).
 > - The sum rule and the structure of the zero-error identity (Groskin, rStation paper 80, Chehda).
-> - The far end of the arcsec law (a theorem of Botha, October 2026).
+> - The far end of the arcsec law (a result proved in a paper by Botha (October 2026, not refereed)).
 > - The cut-off where the fake zeta turns negative, bracketed with certificates (Ziad, De Jesús, rStation papers 66 and 86).
 >
 > **What is ours** (not found in our searches; no specialist has confirmed it)
-> - The derivation of the curve from the prolate functions, with the second term (a theorem for the guess) and the constant of the zero-error law.
+> - The derivation of the curve from the prolate functions, with the second term (a theorem for each prolate function; for the guess see above) and the constant of the zero-error law.
 > - The closed form of that constant (an approximation), and the arcsec law for all heights above 4 pi c.
 > - That the true lowest state follows the level formula above the end, with its second term, also for characters.
 > - The law for even characters, the fits that separate the powers, and the reading 7/2 in place of 9/2.
@@ -527,7 +527,7 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 > **What is open**
 > - No specialist has read any of it.
 > - The step from the guess to the true lowest state is not proved by anyone.
-> - The true lowest state carries one extra factor (an index excess of about 0.65 to 0.8) that nobody can explain.
+> - The true lowest state carries one extra factor (an index excess of about 0.65 to 0.8). What it is, is clear (a small part of the "level 8" state, first seen by Luekens in November 2026 at small matrices); a formula for it is open.
 > - The small rest of the level formula above the end.
 > - Much larger matrices at cut-offs of 30 and more (needed for a sharp test of the extra factor) do not fit in this machine's memory.
 > - Three preprints of Durmagambetov that a machine could not read; a person must open them in a browser.

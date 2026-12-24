@@ -1,0 +1,42 @@
+D0 state c=13 N=240: len(xi)=241, L - ln c = 0.0, eps = 2.81878633199508e-59
+D0 xi_0^2 + 2 sum_{j>=1} xi_j^2 = 1.0  (if not 1, the stored vector is rescaled below)
+D0 F(0) = sqrt(L) xi_0 = 0.864766676727 ; F(tau_3)/(-sqrt(L) xi_3) = 1.0
+D1 z_1 - gamma_1 = 1.97202234988e-55 ;  (z_1-gamma_1)/eps = 6995.997985  (note, Table zeros: 6996.0; stored error 1.97202234987503e-55)
+D1 C_1 (left side of the identity) = 1.0698395239896  (note: 1.0698395240)
+D1 I_1 = 1.0660664052069  (note: 1.0660664052)
+D2 zeta zeros below 4 pi c = 163.36282: 60 ;  zeros used in all: 40000 (largest 33190.012)
+    largest |mpmath zero - stored double| below the edge: 0.00e+00
+D2 sum rule: 2 sum_{k<=M} F(gamma_k)^2/eps = 0.992381807244 ; missing share above T=33190.012: 0.00761819 ; arcsec law (2/pi)arcsin(4 pi c/T) = 0.00313349 ; 8c/T = 0.00313347
+D2 all shares positive: True ; share below 4 pi c: 0.112789  (stored closed_form_check: 0.1128)
+    sigma(X=1.5) = 0.524975 ; arcsec law 0.535441 ; diff -0.0105
+    sigma(X=2) = 0.666808 ; arcsec law 0.666667 ; diff +0.0001
+    sigma(X=3) = 0.793083 ; arcsec law 0.783653 ; diff +0.0094
+    sigma(X=5) = 0.85899 ; arcsec law 0.871812 ; diff -0.0128
+    sigma(X=10) = 0.951282 ; arcsec law 0.936231 ; diff +0.0151
+    sigma(X=20) = 0.956068 ; arcsec law 0.968156 ; diff -0.0121
+D2b top of the lattice tau_N = 587.912 (X = 3.599);  S = sum xi_j = 5.29302e-29;  K_jump = 2 S^2/(pi L eps) = 24.6687;  8c = 104
+    T = 293.956 (0.5 tau_N): 1 - sigma = 0.371254 ;  arcsec law 0.375129 ;  ratio 0.9897 ;  jump formula K_jump (ln(T/2pi)+1)/T = 0.406637 ;  ratio 0.913
+    T = 587.912 (1.0 tau_N): 1 - sigma = 0.167324 ;  arcsec law 0.179257 ;  ratio 0.9334 ;  jump formula K_jump (ln(T/2pi)+1)/T = 0.232403 ;  ratio 0.72
+    T = 1175.82 (2.0 tau_N): 1 - sigma = 0.0777539 ;  arcsec law 0.0887357 ;  ratio 0.8762 ;  jump formula K_jump (ln(T/2pi)+1)/T = 0.130744 ;  ratio 0.5947
+    T = 2351.65 (4.0 tau_N): 1 - sigma = 0.0460801 ;  arcsec law 0.04426 ;  ratio 1.041 ;  jump formula K_jump (ln(T/2pi)+1)/T = 0.0726429 ;  ratio 0.6343
+    T = 4703.3 (8.0 tau_N): 1 - sigma = 0.0373239 ;  arcsec law 0.0221166 ;  ratio 1.688 ;  jump formula K_jump (ln(T/2pi)+1)/T = 0.039957 ;  ratio 0.9341
+    T = 9406.59 (16.0 tau_N): 1 - sigma = 0.0227261 ;  arcsec law 0.0110566 ;  ratio 2.055 ;  jump formula K_jump (ln(T/2pi)+1)/T = 0.0217963 ;  ratio 1.043
+    T = 17637.4 (30.0 tau_N): 1 - sigma = 0.0133435 ;  arcsec law 0.00589666 ;  ratio 2.263 ;  jump formula K_jump (ln(T/2pi)+1)/T = 0.0125039 ;  ratio 1.067
+D3 T_1 (sum over 40000 zeros) = 0.00377311835328 ; tail estimate = 4.0e-10 ; total = 0.00377311875344 (note: 0.0037731188)
+D3 C_1 - I_1 - T_1 = 2.927e-11   (without the tail estimate: 4.294e-10)
+D3 closed form (1-x_1^2)^(-1/2) - 1 = 0.0037643081 ; ratio T_1/closed form = 1.00234
+D4 k, x_k, I_k, T_k, I_k+T_k, closed form I_k+(1-x^2)^(-1/2)-1, rel. error of the closed form
+      5  x=0.2016  I=1.0103082  T=0.021025875  I+T=1.0313341  left side=1.0313341  closed=1.0312722  rel.err=-0.0060%  (z-g=5.77e-46)
+     10  x=0.3047  I=1.0044379  T=0.050123281  I+T=1.05456118  left side=1.05456118  closed=1.0543575  rel.err=-0.0193%  (z-g=3.24e-37)
+     20  x=0.4722  I=1.0018337  T=0.13554523  I+T=1.13737892  left side=1.13737892  closed=1.1362954  rel.err=-0.0953%  (z-g=2.91e-24)
+     30  x=0.6202  I=1.0010607  T=0.27950301  I+T=1.28056375  left side=1.28056375  closed=1.2758513  rel.err=-0.3680%  (z-g=3.52e-15)
+     36  x=0.6998  I=1.0008326  T=0.41118326  I+T=1.41201589  left side=1.41201589  closed=1.4007158  rel.err=-0.8003%  (z-g=1.57e-10)
+     40  x=0.7526  I=1.0007196  T=0.54040649  I+T=1.54112614  left side=1.54112614  closed=1.5193729  rel.err=-1.4115%  (z-g=1.71e-7)
+     45  x=0.8172  I=1.0006102  T=0.79192529  I+T=1.79253549  left side=1.79253549  closed=1.7355928  rel.err=-3.1767%  (z-g=4.63e-5)
+     50  x=0.876  I=1.0005308  T=1.2598374  I+T=2.26036823  left side=2.26036823  closed=2.0741691  rel.err=-8.2376%  (z-g=0.00183)
+    [46 s]
+D5 c=13 N=480, t/c=1: ln G = 0.2645428466 ; ln G - c g - f_1 = 0.00062058  (note, Table next: 0.00062, 0.01053, 0.05424, 0.1194)
+D5 c=13 N=480, t/c=4: ln G = 4.270605188 ; ln G - c g - f_1 = 0.010528  (note, Table next: 0.00062, 0.01053, 0.05424, 0.1194)
+D5 c=13 N=480, t/c=8: ln G = 17.65259286 ; ln G - c g - f_1 = 0.054242  (note, Table next: 0.00062, 0.01053, 0.05424, 0.1194)
+D5 c=13 N=480, t/c=10: ln G = 28.46729053 ; ln G - c g - f_1 = 0.11946  (note, Table next: 0.00062, 0.01053, 0.05424, 0.1194)
+    [46 s]

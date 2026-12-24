@@ -1,0 +1,91 @@
+A1  three-term recurrence  -(w-1)(w-2) m(w-2) + (w(w-1)-chi) m(w) + a^2 m(w+2) = 0
+    c=2 n=0: chi_n = 11.79968500025679876394815   (DLMF two terms: 11.8163706144)   last |b_K| = 1.26e-381
+        w=(2.7 + 1.3j): |residual|/max term = 1.08e-120
+        w=(2.5 + 8.0j): |residual|/max term = 6.3e-121
+        w=(0.3 + 2.0j): |residual|/max term = 4.85e-120
+        w=(-1.6 + 5.5j): |residual|/max term = 3.02e-121
+        non-eigenvalue chi = chi_n + 0.777a, w=(2.5 + 8.0j): 2.57e-120
+        direct quadrature of m(1/2+3i) against the Beta series: rel. diff = 9.72e-64
+    c=2 n=3: chi_n = 80.51805967946424024588464   (DLMF two terms: 81.2145943005)   last |b_K| = 1.23e-383
+        w=(2.7 + 1.3j): |residual|/max term = 3.71e-120
+        w=(2.5 + 8.0j): |residual|/max term = 1.03e-120
+        w=(0.3 + 2.0j): |residual|/max term = 4.25e-120
+        w=(-1.6 + 5.5j): |residual|/max term = 1.24e-120
+        non-eigenvalue chi = chi_n + 0.777a, w=(2.5 + 8.0j): 9.89e-121
+        direct quadrature of m(1/2+3i) against the Beta series: rel. diff = 1.36e-120
+    c=5 n=4: chi_n = 271.5309542269991368174058   (DLMF two terms: 271.993338823)   last |b_K| = 5.39e-493
+        w=(2.7 + 1.3j): |residual|/max term = 9.14e-158
+        w=(2.5 + 20.0j): |residual|/max term = 6.3e-161
+        w=(0.3 + 2.0j): |residual|/max term = 8.77e-156
+        w=(-1.6 + 5.5j): |residual|/max term = 3.9e-157
+        non-eigenvalue chi = chi_n + 0.777a, w=(2.5 + 20.0j): 1.05e-160
+    c=13 n=4: chi_n = 724.2175529925163611641425   (DLMF two terms: 724.38268094)   last |b_K| = 9.35e-838
+        w=(2.7 + 1.3j): |residual|/max term = 5.68e-250
+        w=(2.5 + 52.0j): |residual|/max term = 1.86e-260
+        w=(0.3 + 2.0j): |residual|/max term = 4.03e-248
+        w=(-1.6 + 5.5j): |residual|/max term = 3.8e-249
+        non-eigenvalue chi = chi_n + 0.777a, w=(2.5 + 52.0j): 1.29e-260
+    [43 s]
+A2  Theorem (main): theta = ln(m(w)/psi(1)) - Phi, printed as a*theta (complex), w = 1/2 + i a tau
+    c=13 n=0 chi_n/a = 0.990789440594491  last |b_K| = 1.87e-835
+        tau=0.2: a*theta = (-0.28053 - 0.52753j)   |theta| a/ln a = 0.1357
+        tau=0.6: a*theta = (-0.055686 + 0.066954j)   |theta| a/ln a = 0.01978
+        tau=1.0: a*theta = (0.15246 + 0.23016j)   |theta| a/ln a = 0.06271
+        tau=1.4: a*theta = (0.56291 + 0.38266j)   |theta| a/ln a = 0.1546
+        tau=1.8: a*theta = (3.9663 + 0.52337j)   |theta| a/ln a = 0.9087
+    [44 s]
+    c=13 n=4 chi_n/a = 8.8663694948212  last |b_K| = 9.35e-838
+        tau=0.2: a*theta = (-4.4937 + 8.4089j)   |theta| a/ln a = 2.165
+        tau=0.6: a*theta = (-1.0096 + 5.7778j)   |theta| a/ln a = 1.332
+        tau=1.0: a*theta = (1.1727 + 5.3578j)   |theta| a/ln a = 1.246
+        tau=1.4: a*theta = (4.0641 + 5.3582j)   |theta| a/ln a = 1.527
+        tau=1.8: a*theta = (17.515 + 4.1963j)   |theta| a/ln a = 4.091
+        x=0.3: ln|m| - (T1) = -0.011888 ;  ln|m| - (shape, kappa=2n+1) = 0.050711 ;  (kappa_n-(2n+1))/4 ln tan(p/2) = 0.0626
+        x=0.8: ln|m| - (T1) = 0.08641 ;  ln|m| - (shape, kappa=2n+1) = 0.10957 ;  (kappa_n-(2n+1))/4 ln tan(p/2) = 0.023156
+    [45 s]
+    c=50 n=0 chi_n/a = 0.997610768476704  last |b_K| = 5.48e-1839
+        tau=0.2: a*theta = (-0.30031 - 0.52427j)   |theta| a/ln a = 0.1051
+        tau=0.6: a*theta = (-0.059887 + 0.067735j)   |theta| a/ln a = 0.01572
+        tau=1.0: a*theta = (0.14634 + 0.23043j)   |theta| a/ln a = 0.04747
+        tau=1.4: a*theta = (0.53993 + 0.38275j)   |theta| a/ln a = 0.1151
+        tau=1.8: a*theta = (3.0724 + 0.88393j)   |theta| a/ln a = 0.556
+    [49 s]
+    c=50 n=4 chi_n/a = 8.96564921462231  last |b_K| = 9.13e-1842
+        tau=0.2: a*theta = (-4.3262 + 8.4238j)   |theta| a/ln a = 1.647
+        tau=0.6: a*theta = (-1.0224 + 5.751j)   |theta| a/ln a = 1.016
+        tau=1.0: a*theta = (1.0967 + 5.3236j)   |theta| a/ln a = 0.9453
+        tau=1.4: a*theta = (3.8285 + 5.3221j)   |theta| a/ln a = 1.14
+        tau=1.8: a*theta = (13.517 + 6.0965j)   |theta| a/ln a = 2.579
+        x=0.3: ln|m| - (T1) = -0.0031454 ;  ln|m| - (shape, kappa=2n+1) = 0.012946 ;  (kappa_n-(2n+1))/4 ln tan(p/2) = 0.016092
+        x=0.8: ln|m| - (T1) = 0.020601 ;  ln|m| - (shape, kappa=2n+1) = 0.026553 ;  (kappa_n-(2n+1))/4 ln tan(p/2) = 0.0059525
+    [54 s]
+A3  Theorem (main) for non-eigenvalues chi = kappa a (psi regular at 1, not an eigenfunction)
+    c=13 kappa=0: a*theta at tau=0.2,1.0,1.8: ['(-0.2869 - 1.2j)', '(-0.008572 + 0.03717j)', '(3.043 + 0.3886j)']
+    c=13 kappa=2.3: a*theta at tau=0.2,1.0,1.8: ['(-0.4182 + 0.5108j)', '(0.3548 + 0.6353j)', '(5.431 + 0.8247j)']
+    c=13 kappa=6.0: a*theta at tau=0.2,1.0,1.8: ['(-1.916 + 4.396j)', '(0.858 + 2.731j)', '(11.2 + 2.382j)']
+    c=50 kappa=0: a*theta at tau=0.2,1.0,1.8: ['(-0.3493 - 1.2j)', '(-0.01508 + 0.03712j)', '(2.323 + 0.6757j)']
+    c=50 kappa=2.3: a*theta at tau=0.2,1.0,1.8: ['(-0.4118 + 0.5058j)', '(0.3431 + 0.6304j)', '(4.234 + 1.303j)']
+    c=50 kappa=6.0: a*theta at tau=0.2,1.0,1.8: ['(-1.867 + 4.351j)', '(0.8144 + 2.686j)', '(8.686 + 3.414j)']
+    [57 s]
+A4  the model factor G^P at c=13 (m_c = combination of m_0, m_4 with m_c(1)=0), against c g + f_1
+    t/c=1  x=0.079577: ln G^P = 0.2641420776 (imag 2.18);  ln G^P - c g - f_1 = 0.00021981482;  times c: 0.0028576;  share of m_0 term: 0.00446
+    t/c=4  x=0.31831: ln G^P = 4.263947822 (imag 2.43);  ln G^P - c g - f_1 = 0.0038705714;  times c: 0.050317;  share of m_0 term: 0.000264
+    t/c=10  x=0.79577: ln G^P = 28.40798272 (imag 2.92);  ln G^P - c g - f_1 = 0.06015007;  times c: 0.78195;  share of m_0 term: 2.74e-5
+    lattice j=60 (largest x<=0.9)  x=0.8997: ln G^P = 37.5549339 (imag -0.0233);  ln G^P - c g - f_1 = 0.18240852;  times c: 2.3713;  share of m_0 term: 1.57e-5
+    lattice j=20  x=0.2999: ln G^P = 3.780886778 (imag -3.91e-38);  ln G^P - c g - f_1 = 0.003394724;  times c: 0.044131;  share of m_0 term: 0.000299
+    psi_n(0)/psi_n(1): n=0: 9.32094e+33, n=4: 6.88666e+28
+    [59 s]
+A5  Proposition (bessel) at c=2: m_n(w) = psi_n(1) (1/2) Gamma(s) (2/a)^s sum beta_j I_{s+j}(a)
+    n=0 w=(0.5 + 3.0j): rel. diff = 7.79e-61   (last term/sum: 6.8e-64)
+    n=0 w=(0.5 + 20.0j): rel. diff = 3.17e-61   (last term/sum: 1.21e-65)
+    n=0 w=2.0: rel. diff = 4.39e-61   (last term/sum: 1.01e-64)
+    n=1 w=(0.5 + 3.0j): rel. diff = 3.97e-61   (last term/sum: 1.6e-63)
+    n=1 w=(0.5 + 20.0j): rel. diff = 4.38e-61   (last term/sum: 2.39e-65)
+    n=1 w=2.0: rel. diff = 1.07e-60   (last term/sum: 2.39e-64)
+    n=2 w=(0.5 + 3.0j): rel. diff = 9.72e-60   (last term/sum: 1.65e-61)
+    n=2 w=(0.5 + 20.0j): rel. diff = 3.28e-61   (last term/sum: 3.05e-64)
+    n=2 w=2.0: rel. diff = 8.61e-60   (last term/sum: 4.95e-62)
+    n=3 w=(0.5 + 3.0j): rel. diff = 1.64e-60   (last term/sum: 6.21e-63)
+    n=3 w=(0.5 + 20.0j): rel. diff = 1.28e-60   (last term/sum: 9.38e-66)
+    n=3 w=2.0: rel. diff = 1.2e-59   (last term/sum: 1.86e-63)
+    [60 s]

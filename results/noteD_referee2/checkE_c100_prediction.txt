@@ -1,0 +1,16 @@
+E1 eps_N: log10 = -528.8443 ;  first error = 1.6672420294e-525 ;  (z_1-gamma_1)/eps_N = 11649.7362   (registered: 11642.5 ; recipe of Table large (ii): 11643.24)
+   measured C_1 = 1.0619477348 , I_1 = 1.0618825498
+E2 last zero with error below 1% of a gap before the first miss: zero 835 at 1225.9 (error/gap 0.0065); first miss: zero 836 at 1227.2 (0.0247)
+   registered (closed form, Zs = 1.5): zero 840 at 1231.7 ;  "P1, no fitted number" in t7_lastzero.txt: zero 835 at 1225.9
+      zero 833  1222.952  error/gap = 0.0008
+      zero 834  1225.018  error/gap = 0.0024
+      zero 835  1225.855  error/gap = 0.0065
+      zero 836  1227.232  error/gap = 0.0247
+      zero 837  1227.917  error/gap = 0.0451
+      zero 838  1228.793  error/gap = 0.0152
+      zero 839  1230.585  error/gap = 0.0086
+      zero 840  1231.562  error/gap = 0.0157
+      zero 841  1232.530  error/gap = 0.0088
+      zero 842  1234.278  error/gap = 0.0074
+E3 zero-by-zero law (P1) with eps of the run: last zero 829 at 1219.1
+E3 zero-by-zero law (P1) with eps assumed in t7_lastzero (log10 = -529.29): last zero 835 at 1225.9
