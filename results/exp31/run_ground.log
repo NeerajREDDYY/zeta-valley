@@ -86,3 +86,4 @@
 2026-12-25 01:41:01 c=35 N=248 prec=2816: eps = 5.221946317094e-177, N/N* = 0.996, 16 s, peak 0.58 GB (estimate 0.59 GB), vector radius 0.0e+00
 2026-12-25 01:41:18 c=35 N=252 prec=2816: eps = 5.025289576775e-177, N/N* = 1.013, 17 s, peak 0.61 GB (estimate 0.61 GB), vector radius 0.0e+00
 2026-12-25 03:43:13 c=100 N=924: converted from results/exp25/runs/c100_N924.json (700 digits, computed at 10240 bits, vector radius 0.0); eps = 1.431141444560e-529; working precision for the zeros 6464 bits
+2026-12-25 05:06:22 c=90 N=810: converted from results/exp25/runs/c90_N810.json (700 digits, computed at 9216 bits, vector radius 0.0); eps = 3.213312630785e-475; working precision for the zeros 5824 bits

@@ -1,0 +1,5 @@
+   c     N    last good zero (number, height, height/4 pi c)    closed form: height, zero number    miss in zeros
+  64   544     471      774.12   0.9625                         781.30    476                    +5
+  80   704     627      973.19   0.9680                         980.93    633                    +6
+  90   810     729     1098.84   0.9716                        1105.80    735                    +6
+ 100   924     835     1225.86   0.9755                        1230.72    839                    +4

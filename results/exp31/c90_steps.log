@@ -1,0 +1,2 @@
+2026-12-25 05:06:22 c=90 N=810: converted from results/exp25/runs/c90_N810.json (700 digits, computed at 9216 bits, vector radius 0.0); eps = 3.213312630785e-475; working precision for the zeros 5824 bits
+factor c=90 N=810 (N/N* = 1.00, results/exp31/runs/gs_c90_N810.json, 700 digits): Kn = 0.321209, rho(large-c form) = 32.7179, kappa(s<3) = 3.668e-04, G < 0 first at x = 0.9828, 1 s
