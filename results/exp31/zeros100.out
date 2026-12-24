@@ -1,0 +1,5 @@
+experiments/exp28_zeros.py:151: RuntimeWarning: overflow encountered in expm1
+  dd = np.abs(np.expm1(lnw_double_mid - lnw[:K_MID]))
+c100_N924: prec 6464 (rule asks 6448), 924 zeros of F, 876 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 5.5e-09; 582 s; peak 0.12 GB
+2026-12-25 03:53:11 zeros c=100 N=924: 6464 bits (rule asks 6448), 924 zeros of F found by the scan, 876 compared with zeta zeros, first error 1.6672420294e-525, worst relative radius of an error 0.0e+00, 585 s, peak 0.12 GB
+2026-12-25 03:53:43 check c=100 N=924: 5 zeros; largest relative change of an error at 8512 bits instead of 6464: 2.6e-40; with the input rounded to 670/620/588/548 digits: 2.6e-40/2.6e-40/2.6e-40/1.1e-22; bound from the vector radius: no radius; 32 s

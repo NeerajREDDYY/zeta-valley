@@ -27,3 +27,5 @@
 2026-12-25 00:27:00 zeros c=49 N=420: 3584 bits (rule asks 3230), 420 zeros of F found by the scan, 397 compared with zeta zeros, first error 9.1122384678e-249, worst relative radius of an error 0.0e+00, 106 s, peak 0.07 GB
 2026-12-25 00:46:57 zeros c=80 N=704: 5248 bits (rule asks 5184), 704 zeros of F found by the scan, 666 compared with zeta zeros, first error 8.0656854898e-417, worst relative radius of an error 0.0e+00, 309 s, peak 0.11 GB
 2026-12-25 00:48:20 check c=80 N=704: 5 zeros; largest relative change of an error at 7296 bits instead of 5248: 2.7e-40; with the input rounded to 670/620/480/440 digits: 2.7e-40/2.7e-40/2.7e-40/1.1e-23; bound from the vector radius: no radius; 22 s
+2026-12-25 03:53:11 zeros c=100 N=924: 6464 bits (rule asks 6448), 924 zeros of F found by the scan, 876 compared with zeta zeros, first error 1.6672420294e-525, worst relative radius of an error 0.0e+00, 585 s, peak 0.12 GB
+2026-12-25 03:53:43 check c=100 N=924: 5 zeros; largest relative change of an error at 8512 bits instead of 6464: 2.6e-40; with the input rounded to 670/620/588/548 digits: 2.6e-40/2.6e-40/2.6e-40/1.1e-22; bound from the vector radius: no radius; 32 s

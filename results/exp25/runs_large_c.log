@@ -5,3 +5,7 @@ c=80 N=704 prec=4096: FAILED (could not certify: even block has a single eigenva
 c=64 N=544 prec=5120: done in 288 s
   c=80 N=704: 6144 bits not enough (could not certify: even block has a single eigenvalue below sigma), raising
 c=80 N=704 prec=7680: done in 1058 s
+  c=100 N=924: 8192 bits not enough (could not certify: even block has a single eigenvalue below sigma), raising
+  c=100 N=924: 10240 bits would need 20.8 GB, above the limit; giving up
+c=100 N=924 prec=8192: FAILED (could not certify: even block has a single eigenvalue below sigma)
+c=100 N=924 prec=10240: done in 6920 s

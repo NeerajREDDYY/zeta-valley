@@ -43,7 +43,7 @@ The background, the literature review and the full plan are in [docs/literature_
 | 28 | Where the lowest eigenvalue comes from; the constant of the error law; small matrices; self-correction | **Done** |
 | 29 | The valley of the Connes spectrum, and the levels above the end of the method | **Done** |
 | 30 | Does the curve belong to the window or to the primes? | **Done** |
-| 31 | Larger cut-offs (64 and 80), and what depends on the matrix size | **Done**, except the run at cut-off 100 (in progress) |
+| 31 | Larger cut-offs (64 and 80), and what depends on the matrix size | **Done** (cut-off 100 finished on 25 December and met its prediction) |
 | 9 | Write-up | Five drafts are in [writeup/](writeup/): three papers and two short notes (the second note is being revised) |
 
 All findings, with numbers, are in [FINDINGS.md](FINDINGS.md). This file explains them in plain language.
@@ -496,7 +496,7 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 | Does the eigenvalue fall smoothly when the matrix grows? | No. Near the rule size it falls in steps: at cut-off 30 the single step from size 203 to 204 lowers it by 9.45% |
 | Does the ratio "lowest eigenvalue / classical reference value" grow with the cut-off? | Only at the rule size (22.3 at cut-off 20, 32.99 at cut-off 80). For an infinite matrix it stays near 9 from cut-off 13 to 50 |
 | A published ratio of 18489 at cut-off 67 (Groskin) | It belongs to a matrix of size 100 (ours at that size: 18469.908). At the proper size it is 11226; the law gives 11215.0 |
-| Cut-off 100 | A prediction was written down before the run: 11642.5 for "error of the first zero / lowest eigenvalue". The run is in progress |
+| Cut-off 100 | A prediction was written down before the run: 11642.5 for "error of the first zero / lowest eigenvalue". Measured: 11649.7, which is 0.06% away. All 861 zero errors are positive |
 
 ![Larger cut-offs](results/exp31/fig1_large_cutoffs.png)
 
@@ -529,7 +529,7 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 > - The step from the guess to the true lowest state is not proved by anyone.
 > - The true lowest state carries one extra factor (an index excess of about 0.65 to 0.8) that nobody can explain.
 > - The small rest of the level formula above the end.
-> - The run at cut-off 100 is not finished.
+> - Much larger matrices at cut-offs of 30 and more (needed for a sharp test of the extra factor) do not fit in this machine's memory.
 > - Three preprints of Durmagambetov that a machine could not read; a person must open them in a browser.
 > - The proofs are not refereed.
 
