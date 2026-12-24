@@ -1,0 +1,521 @@
+Experiment 26: analysis of 2026-12-24 23:57
+
+1. The full runs (lowest state and all its zeros)
+  name   q  a   d    c    N  kappa  bits   state   eps                  zeros<1.15x4pid  count ok  seconds
+  zeta   1  0   5     5  160   19.9   640   even    9.4697946e-18          18             True        17
+  zeta   1  0   8     8  160    9.6   832   even    4.4330666e-33          36             True        24
+  zeta   1  0  13    13  160    4.8  1152   even    3.1234588e-59          73             True        38
+  zeta   1  0  20    20  240    4.0  1600   even    1.3424805e-96         131             True       187
+  chi3   3  1   5    15  160   11.8   640   even    3.6609157e-23          29             True        20
+  chi3   3  1   8    24  160    6.3   832   even    3.240123e-39           55             True        36
+  chi3   3  1  13    39  191    4.0  1152   even    4.6668484e-66         104             True        82
+  chi3   3  1  20    60  328    4.0  1600   even    3.8207125e-104        181             True       567
+  chi4   4  1   5    20  160   10.7   640   even    2.2040298e-23          33             True        20
+  chi4   4  1   8    32  160    5.8   832   even    2.3270716e-39          61             True        29
+  chi4   4  1  13    52  206    4.0  1152   even    3.0387101e-66         113             True        96
+  chi4   4  1  20    80  351    4.0  1600   even    3.5897085e-104        194             True       661
+  chi7   7  1   5    35  160    9.0   640   even    9.514803e-24           39             True        29
+  chi7   7  1   8    56  160    5.0   832   even    1.1086063e-39          71             True        51
+  chi7   7  1  13    91  235    4.0  1152   even    1.2618177e-66         130             True       198
+  chi7   7  1  20   140  396    4.0  1600   even    1.5920623e-104        220             True      1073
+  chi5   5  0   5    25  160    9.9   640   even    3.9218045e-25          35             True        24
+  chi5   5  0   8    40  160    5.4   832   even    2.1413454e-41          65             True        40
+  chi5   5  0  13    65  218    4.0  1152   even    1.6583792e-68         119             True       144
+  chi5   5  0  20   100  369    4.0  1600   even    1.225238e-106         204             True       788
+  chi8   8  0   5    40  160    8.7   640   even    1.7904345e-25          40             True        25
+  chi8   8  0   8    64  160    4.8   832   even    1.2208012e-41          74             True        42
+  chi8   8  0  13   104  242    4.0  1152   even    8.9531605e-69         134             True       173
+  chi8   8  0  20   160  407    4.0  1600   even    7.3111015e-107        226             True      1084
+  all ground states even and certified: True; all zero counts confirmed: True
+
+2. Checks of the numerics
+2a. The same case at twice the precision (digits = -log10 of the largest relative difference; the files keep 25 digits of every error)
+  chi3   d=13, 1152 against 2304 bits (N = 191): eps equal to >= 25 (all stored digits equal) digits; the 104 zero errors (all, also above 4 pi d) equal to >= 25 (all stored digits equal) digits; C equal to >= 25 (all stored digits equal) digits; largest difference of the stored true zeros (60 digits) 0.0e+00
+  chi5   d= 8, 832 against 1664 bits (N = 160): eps equal to >= 25 (all stored digits equal) digits; the 65 zero errors (all, also above 4 pi d) equal to >= 25 (all stored digits equal) digits; C equal to >= 25 (all stored digits equal) digits; largest difference of the stored true zeros (60 digits) 0.0e+00
+  chi4   d=13, N = 206 against 309 (matrix 1.5 times larger, same precision): eps(small)/eps(large) = 1.1136; (error/eps) small/large: 0.99995 at the first zero, 0.9985, 0.9935, 0.9830, 0.9628 at x = 0.2, 0.4, 0.6, 0.8;  C_1: 1.10532 against 1.10531
+  chi5   d= 8, N = 160 against 320 (matrix 2.0 times larger, same precision): eps(small)/eps(large) = 1.1269; (error/eps) small/large: 0.99980 at the first zero, 0.9981, 0.9917, 0.9781, 0.9549 at x = 0.2, 0.4, 0.6, 0.8;  C_1: 1.08825 against 1.08826
+  zeta   d= 8, N = 160 against 320 (matrix 2.0 times larger, same precision): eps(small)/eps(large) = 1.0651; (error/eps) small/large: 0.99931 at the first zero, 0.9984, 0.9935, 0.9846, 0.9702 at x = 0.2, 0.4, 0.6, 0.8;  C_1: 1.08196 against 1.08184
+
+3. N2 = (1/2 pi) int Lambda(1/2+it)^2 dt and the second moment of Lambda^2 (Lambda = completed L; Riemann's xi for zeta)
+  zeta  N2 = 0.319752   <t^2> of Lambda^2 = 10.2076
+  chi3  N2 = 0.278082   <t^2> of Lambda^2 = 4.0311
+  chi4  N2 = 0.522705   <t^2> of Lambda^2 = 2.8328
+  chi7  N2 = 1.578982   <t^2> of Lambda^2 = 1.6919
+  chi5  N2 = 0.619345   <t^2> of Lambda^2 = 2.8914
+  chi8  N2 = 1.644873   <t^2> of Lambda^2 = 1.8600
+
+4. Dependence on the matrix size: eps and the lowest vector at N = kappa d ln c (eps runs)
+  310 eps runs for 102 cases (name, d); largest relative residual of an eigenvalue 2.6e-12
+  ring points next to a zero (spikes in the curve, see shape()): 35 of 19773 points with x <= 0.8 taken out; F and Lambda have the same sign at all kept points with x <= 0.8: True; points with the wrong sign for x <= 0.97: 60 (lowest at x = 0.876)
+  eps of a full run against the eps run of the same matrix size: 11 cases, largest relative difference 1.9e-30
+4a. How fast eps converges: eps(kappa)/eps(largest kappa) - 1 for the cases with the longest lists
+  zeta  d=5: 4: 0.3122, 6: 0.2800, 8: 0.2091, 12: 0.1014, 16: 0.0549, 24: 0.0210, 32: 0.0105, 48: 0.0038, 64: 0.0018, 96: 0.0004, 128: 0.0000
+  chi4  d=5: 4: 0.3251, 6: 0.2098, 8: 0.1632, 12: 0.0971, 16: 0.0564, 24: 0.0236, 32: 0.0121, 48: 0.0044, 64: 0.0018, 96: 0.0000
+  chi5  d=5: 4: 0.2749, 6: 0.1915, 8: 0.1652, 12: 0.0962, 16: 0.0582, 24: 0.0245, 32: 0.0126, 48: 0.0045, 64: 0.0019, 96: 0.0000
+  zeta  d=8: 4: 0.3001, 6: 0.1586, 8: 0.1262, 12: 0.1060, 16: 0.0726, 24: 0.0333, 32: 0.0171, 48: 0.0059, 64: 0.0023, 96: 0.0000
+  chi4  d=8: 4: 0.2757, 6: 0.1838, 8: 0.1243, 12: 0.0967, 16: 0.0695, 24: 0.0314, 32: 0.0133, 48: 0.0000
+  chi5  d=8: 4: 0.2955, 6: 0.1992, 8: 0.1239, 12: 0.1008, 16: 0.0738, 24: 0.0338, 32: 0.0142, 48: 0.0000
+4b. Steps of ln eps, of the fitted index n and of the x^2 coefficient c2 from kappa to 2 kappa (all cases that have both sizes)
+  ln eps   4 ->   8: mean 0.1490, sd 0.0356, min 0.0753, max 0.2117  (36 cases)
+  ln eps   8 ->  16: mean 0.0752, sd 0.0188, min 0.0303, max 0.1364  (102 cases)
+  ln eps  16 ->  32: mean 0.0439, sd 0.0094, min 0.0221, max 0.0577  (26 cases)
+  ln eps  32 ->  64: mean 0.0114, sd 0.0037, min 0.0054, max 0.0188  (15 cases)
+  ln eps  64 -> 128: mean 0.0018, sd 0.0009, min 0.0018, max 0.0018  (1 cases)
+  n_fit    4 ->   8: mean 0.2444, sd 0.0780, min 0.0695, max 0.5272  (36 cases)
+  n_fit    8 ->  16: mean 0.1475, sd 0.0479, min 0.0613, max 0.3500  (102 cases)
+  n_fit   16 ->  32: mean 0.0889, sd 0.0197, min 0.0464, max 0.1184  (26 cases)
+  n_fit   32 ->  64: mean 0.0217, sd 0.0071, min 0.0107, max 0.0393  (15 cases)
+  n_fit   64 -> 128: mean 0.0040, sd 0.0020, min 0.0040, max 0.0040  (1 cases)
+  c2       4 ->   8: mean 0.0292, sd 0.0100, min 0.0071, max 0.0658  (36 cases)
+  c2       8 ->  16: mean 0.0193, sd 0.0061, min 0.0080, max 0.0420  (102 cases)
+  c2      16 ->  32: mean 0.0117, sd 0.0027, min 0.0063, max 0.0156  (26 cases)
+  c2      32 ->  64: mean 0.0028, sd 0.0010, min 0.0013, max 0.0052  (15 cases)
+  c2      64 -> 128: mean 0.0005, sd 0.0002, min 0.0005, max 0.0005  (1 cases)
+  ln eps d <= 8 : 4->8: 0.1294 +- 0.0380 (18); 8->16: 0.0823 +- 0.0265 (30); 16->32: 0.0460 +- 0.0085 (18); 32->64: 0.0109 +- 0.0032 (14); 64->128: 0.0018 +- 0.0009 (1)
+  ln eps d >= 10: 4->8: 0.1685 +- 0.0187 (18); 8->16: 0.0747 +- 0.0111 (66); 16->32: 0.0393 +- 0.0104 (8); 32->64: 0.0188 +- 0.0094 (1)
+  n_fit  d <= 8 : 4->8: 0.2207 +- 0.1017 (18); 8->16: 0.1874 +- 0.0623 (30); 16->32: 0.0906 +- 0.0185 (18); 32->64: 0.0205 +- 0.0054 (14); 64->128: 0.0040 +- 0.0020 (1)
+  n_fit  d >= 10: 4->8: 0.2680 +- 0.0319 (18); 8->16: 0.1353 +- 0.0235 (66); 16->32: 0.0851 +- 0.0231 (8); 32->64: 0.0393 +- 0.0196 (1)
+4c. Correction to the limit of a large matrix (sum of the mean steps, plus a tail)
+  kappa:                            4         8        16        32        64       128
+  eps(kappa)/eps(limit):       1.3257    1.1422    1.0595    1.0139    1.0024    1.0006
+     its relative error:       0.0415    0.0214    0.0102    0.0038    0.0011    0.0006
+  n_fit(kappa) - n_fit(lim):    0.508     0.263     0.116     0.027     0.005     0.001
+     its error:                 0.094     0.052     0.021     0.007     0.002     0.001
+  c2(kappa) - c2(limit):       0.0636    0.0344    0.0151    0.0034    0.0006    0.0002
+  test: limit predicted from kappa = 16 against the limit from kappa >= 64, 15 cases: eps ratio 0.9763 .. 1.0203; n difference -0.049 .. 0.045
+
+5. (a') the lowest state: ln|F(t_j)/F(0)| - ln|Lambda(t_j)/Lambda(0)| = d g(x) + R(x), x = t_j/(4 pi d), d = c/q
+5a. Leading term at d = 20 (largest matrix of each case): [ln ratio]/d against g(x)
+  zeta  kappa 16: x=0.3: 0.2892 (g 0.2849), x=0.6: 1.1892 (g 1.1693), x=0.9: 2.8567 (g 2.7877);  largest relative difference for x <= 0.9: 2.47%
+  chi3  kappa 16: x=0.3: 0.2879 (g 0.2849), x=0.6: 1.1833 (g 1.1693), x=0.9: 2.8443 (g 2.7877);  largest relative difference for x <= 0.9: 2.03%
+  chi4  kappa 16: x=0.3: 0.2873 (g 0.2849), x=0.6: 1.1804 (g 1.1693), x=0.9: 2.8275 (g 2.7877);  largest relative difference for x <= 0.9: 1.43%
+  chi7  kappa 16: x=0.3: 0.2875 (g 0.2849), x=0.6: 1.1813 (g 1.1693), x=0.9: 2.8312 (g 2.7877);  largest relative difference for x <= 0.9: 1.56%
+  chi5  kappa 16: x=0.3: 0.2869 (g 0.2849), x=0.6: 1.1784 (g 1.1693), x=0.9: 2.8208 (g 2.7877);  largest relative difference for x <= 0.9: 1.19%
+  chi8  kappa 16: x=0.3: 0.2867 (g 0.2849), x=0.6: 1.1778 (g 1.1693), x=0.9: 2.8193 (g 2.7877);  largest relative difference for x <= 0.9: 1.13%
+5b. Fit at fixed x of [ln ratio](x; d) = d G(x) + H(x) + H2(x)/d over the cut-offs (kappa = 8 for every d): G against g
+  zeta  d = 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20: 0.03145  0.12611  0.28498  0.50980  0.80331  1.16960  1.61527  2.15096  2.79834
+        g(x) at x = 0.1 .. 0.9:                            0.03144  0.12609  0.28492  0.50970  0.80315  1.16930  1.61428  2.14782  2.78774   for x <= 0.8: largest |G - g| = 0.00314 (0.15%);  D/d = 0.99916
+  chi3  d = 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20: 0.03159  0.12669  0.28633  0.51235  0.80765  1.17657  1.62570  2.16763  2.82954
+        g(x) at x = 0.1 .. 0.9:                            0.03144  0.12609  0.28492  0.50970  0.80315  1.16930  1.61428  2.14782  2.78774   for x <= 0.8: largest |G - g| = 0.01981 (0.92%);  D/d = 0.99309, alpha = 1.00631
+  chi4  d = 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20: 0.03141  0.12595  0.28460  0.50908  0.80206  1.16751  1.61137  2.14481  2.74872
+        g(x) at x = 0.1 .. 0.9:                            0.03144  0.12609  0.28492  0.50970  0.80315  1.16930  1.61428  2.14782  2.78774   for x <= 0.8: largest |G - g| = 0.00301 (0.18%);  D/d = 1.00135, alpha = 0.99903
+  chi7  d = 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20: 0.03146  0.12616  0.28510  0.51002  0.80369  1.17020  1.61597  2.15309  2.77196
+        g(x) at x = 0.1 .. 0.9:                            0.03144  0.12609  0.28492  0.50970  0.80315  1.16930  1.61428  2.14782  2.78774   for x <= 0.8: largest |G - g| = 0.00527 (0.25%);  D/d = 0.99852, alpha = 1.00076
+  chi5  d = 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20: 0.03147  0.12620  0.28518  0.51018  0.80397  1.17065  1.61652  2.15153  2.79901
+        g(x) at x = 0.1 .. 0.9:                            0.03144  0.12609  0.28492  0.50970  0.80315  1.16930  1.61428  2.14782  2.78774   for x <= 0.8: largest |G - g| = 0.00371 (0.17%);  D/d = 0.99869, alpha = 1.00082
+  chi8  d = 5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20: 0.03149  0.12628  0.28537  0.51055  0.80459  1.17164  1.61803  2.15339  2.79325
+        g(x) at x = 0.1 .. 0.9:                            0.03144  0.12609  0.28492  0.50970  0.80315  1.16930  1.61428  2.14782  2.78774   for x <= 0.8: largest |G - g| = 0.00557 (0.26%);  D/d = 0.99792, alpha = 1.00100
+5c. Next term: fitted index n (R = (n + 1/2)(-ln cos(p/2)) + (1/2)(-ln cos p), 0.1 <= x <= 0.8) and x^2 coefficient c2; predicted n: 4 (zeta), 1 (odd), 0 (even); f1_n has c2 = (2n+5)/16
+  name    d  kappa: n_fit at each matrix size ...                       -> limit of a large matrix    minus predicted   c2 limit (f1_n: c2)
+  zeta    4  4: 7.227 8: 6.700 16: 6.481 32: 6.430 64: 6.419            -> 6.41 +- 0.00     +2.41            1.091 (0.8125)
+  zeta    5  4: 6.899 8: 6.632 16: 6.282 32: 6.186 64: 6.167 128: 6.163 -> 6.16 +- 0.00     +2.16            1.021 (0.8125)
+  zeta    6  4: 6.011 8: 5.942 16: 5.728 32: 5.651 64: 5.634            -> 5.63 +- 0.00     +1.63            1.002 (0.8125)
+  zeta    7  8: 5.669 16: 5.422                                         -> 5.31 +- 0.02     +1.31            0.966 (0.8125)
+  zeta    8  4: 6.224 8: 5.942 16: 5.810 32: 5.691 64: 5.661            -> 5.66 +- 0.00     +1.66            0.995 (0.8125)
+  zeta    9  8: 5.835 16: 5.741                                         -> 5.62 +- 0.02     +1.62            0.992 (0.8125)
+  zeta   10  4: 5.850 8: 5.623 16: 5.562 32: 5.446 64: 5.406            -> 5.40 +- 0.00     +1.40            0.979 (0.8125)
+  zeta   11  8: 5.357 16: 5.264                                         -> 5.15 +- 0.02     +1.15            0.949 (0.8125)
+  zeta   12  8: 5.343 16: 5.248                                         -> 5.13 +- 0.02     +1.13            0.955 (0.8125)
+  zeta   13  4: 5.403 8: 5.114 16: 4.953 32: 4.854                      -> 4.83 +- 0.01     +0.83            0.921 (0.8125)
+  zeta   14  8: 5.259 16: 5.124                                         -> 5.01 +- 0.02     +1.01            0.945 (0.8125)
+  zeta   15  8: 5.303 16: 5.152                                         -> 5.04 +- 0.02     +1.04            0.941 (0.8125)
+  zeta   16  4: 5.511 8: 5.216 16: 5.074 32: 5.028                      -> 5.00 +- 0.01     +1.00            0.946 (0.8125)
+  zeta   17  8: 5.081 16: 4.940                                         -> 4.82 +- 0.02     +0.82            0.928 (0.8125)
+  zeta   18  8: 5.262 16: 5.149                                         -> 5.03 +- 0.02     +1.03            0.951 (0.8125)
+  zeta   19  8: 5.021 16: 4.850                                         -> 4.73 +- 0.02     +0.73            0.911 (0.8125)
+  zeta   20  4: 5.377 8: 5.109 16: 4.966                                -> 4.85 +- 0.02     +0.85            0.931 (0.8125)
+  chi3    4  8: 2.304 16: 2.108                                         -> 1.99 +- 0.02     +0.99            0.546 (0.4375)
+  chi3    5  4: 2.751 8: 2.623 16: 2.367 32: 2.279 64: 2.259            -> 2.25 +- 0.00     +1.25            0.573 (0.4375)
+  chi3    6  8: 1.957 16: 1.764                                         -> 1.65 +- 0.02     +0.65            0.518 (0.4375)
+  chi3    7  8: 2.336 16: 2.175                                         -> 2.06 +- 0.02     +1.06            0.552 (0.4375)
+  chi3    8  4: 2.151 8: 1.914 16: 1.832 32: 1.727 64: 1.697            -> 1.69 +- 0.00     +0.69            0.526 (0.4375)
+  chi3    9  8: 1.878 16: 1.802                                         -> 1.69 +- 0.02     +0.69            0.522 (0.4375)
+  chi3   10  8: 1.778 16: 1.702                                         -> 1.59 +- 0.02     +0.59            0.518 (0.4375)
+  chi3   11  8: 2.008 16: 1.902                                         -> 1.79 +- 0.02     +0.79            0.537 (0.4375)
+  chi3   12  8: 1.776 16: 1.671                                         -> 1.55 +- 0.02     +0.55            0.516 (0.4375)
+  chi3   13  4: 2.076 8: 1.841 16: 1.709 32: 1.640                      -> 1.61 +- 0.01     +0.61            0.520 (0.4375)
+  chi3   14  8: 1.844 16: 1.706                                         -> 1.59 +- 0.02     +0.59            0.520 (0.4375)
+  chi3   15  8: 1.833 16: 1.677                                         -> 1.56 +- 0.02     +0.56            0.514 (0.4375)
+  chi3   16  8: 1.686 16: 1.549                                         -> 1.43 +- 0.02     +0.43            0.502 (0.4375)
+  chi3   17  8: 2.228 16: 2.093                                         -> 1.98 +- 0.02     +0.98            0.559 (0.4375)
+  chi3   18  8: 1.839 16: 1.707                                         -> 1.59 +- 0.02     +0.59            0.520 (0.4375)
+  chi3   19  8: 2.367 16: 2.225                                         -> 2.11 +- 0.02     +1.11            0.580 (0.4375)
+  chi3   20  4: 3.264 8: 3.007 16: 2.863                                -> 2.75 +- 0.02     +1.75            0.630 (0.4375)
+  chi4    4  4: 2.660 8: 2.360 16: 2.109 32: 2.040 64: 2.024            -> 2.02 +- 0.00     +1.02            0.550 (0.4375)
+  chi4    5  4: 2.186 8: 2.025 16: 1.830 32: 1.755 64: 1.738            -> 1.73 +- 0.00     +0.73            0.526 (0.4375)
+  chi4    6  4: 2.143 8: 1.887 16: 1.697 32: 1.600 64: 1.576            -> 1.57 +- 0.00     +0.57            0.504 (0.4375)
+  chi4    7  8: 2.019 16: 1.862                                         -> 1.75 +- 0.02     +0.75            0.526 (0.4375)
+  chi4    8  4: 2.169 8: 1.939 16: 1.832 32: 1.722                      -> 1.70 +- 0.01     +0.70            0.525 (0.4375)
+  chi4    9  8: 1.790 16: 1.711                                         -> 1.60 +- 0.02     +0.60            0.517 (0.4375)
+  chi4   10  4: 2.400 8: 2.063 16: 1.981 32: 1.877                      -> 1.85 +- 0.01     +0.85            0.541 (0.4375)
+  chi4   11  8: 2.416 16: 2.312                                         -> 2.20 +- 0.02     +1.20            0.578 (0.4375)
+  chi4   12  8: 1.720 16: 1.576                                         -> 1.46 +- 0.02     +0.46            0.498 (0.4375)
+  chi4   13  4: 2.094 8: 1.852 16: 1.691 32: 1.612                      -> 1.58 +- 0.01     +0.58            0.515 (0.4375)
+  chi4   14  8: 1.874 16: 1.721                                         -> 1.61 +- 0.02     +0.61            0.518 (0.4375)
+  chi4   15  8: 1.823 16: 1.682                                         -> 1.57 +- 0.02     +0.57            0.515 (0.4375)
+  chi4   16  4: 2.073 8: 1.765 16: 1.626                                -> 1.51 +- 0.02     +0.51            0.507 (0.4375)
+  chi4   17  8: 1.701 16: 1.568                                         -> 1.45 +- 0.02     +0.45            0.505 (0.4375)
+  chi4   18  8: 1.621 16: 1.481                                         -> 1.36 +- 0.02     +0.36            0.495 (0.4375)
+  chi4   19  8: 1.756 16: 1.594                                         -> 1.48 +- 0.02     +0.48            0.505 (0.4375)
+  chi4   20  4: 2.009 8: 1.771 16: 1.623                                -> 1.51 +- 0.02     +0.51            0.511 (0.4375)
+  chi7    4  8: 3.685 16: 3.465                                         -> 3.35 +- 0.02     +2.35            0.703 (0.4375)
+  chi7    5  4: 2.351 8: 2.239 16: 2.034 32: 1.956 64: 1.937            -> 1.93 +- 0.00     +0.93            0.537 (0.4375)
+  chi7    6  8: 2.190 16: 1.969                                         -> 1.85 +- 0.02     +0.85            0.532 (0.4375)
+  chi7    7  8: 2.259 16: 2.106                                         -> 1.99 +- 0.02     +0.99            0.555 (0.4375)
+  chi7    8  4: 2.597 8: 2.339 16: 2.238 32: 2.125                      -> 2.10 +- 0.01     +1.10            0.564 (0.4375)
+  chi7    9  8: 1.898 16: 1.816                                         -> 1.70 +- 0.02     +0.70            0.529 (0.4375)
+  chi7   10  8: 1.960 16: 1.847                                         -> 1.73 +- 0.02     +0.73            0.528 (0.4375)
+  chi7   11  8: 1.820 16: 1.702                                         -> 1.59 +- 0.02     +0.59            0.519 (0.4375)
+  chi7   12  8: 2.006 16: 1.862                                         -> 1.75 +- 0.02     +0.75            0.533 (0.4375)
+  chi7   13  4: 2.251 8: 1.999 16: 1.851                                -> 1.74 +- 0.02     +0.74            0.534 (0.4375)
+  chi7   14  8: 1.978 16: 1.829                                         -> 1.71 +- 0.02     +0.71            0.531 (0.4375)
+  chi7   15  8: 1.829 16: 1.700                                         -> 1.58 +- 0.02     +0.58            0.521 (0.4375)
+  chi7   16  8: 1.983 16: 1.848                                         -> 1.73 +- 0.02     +0.73            0.537 (0.4375)
+  chi7   17  8: 1.869 16: 1.744                                         -> 1.63 +- 0.02     +0.63            0.526 (0.4375)
+  chi7   18  8: 1.947 16: 1.780                                         -> 1.66 +- 0.02     +0.66            0.524 (0.4375)
+  chi7   19  8: 1.929 16: 1.757                                         -> 1.64 +- 0.02     +0.64            0.523 (0.4375)
+  chi7   20  4: 2.417 8: 2.157 16: 1.986                                -> 1.87 +- 0.02     +0.87            0.549 (0.4375)
+  chi5    4  4: 1.445 8: 1.235 16: 0.999 32: 0.929 64: 0.913            -> 0.91 +- 0.00     +0.91            0.410 (0.3125)
+  chi5    5  4: 1.516 8: 1.386 16: 1.132 32: 1.034 64: 1.010            -> 1.00 +- 0.00     +1.00            0.419 (0.3125)
+  chi5    6  4: 1.407 8: 1.176 16: 1.041 32: 0.959 64: 0.938            -> 0.93 +- 0.00     +0.93            0.431 (0.3125)
+  chi5    7  8: 1.743 16: 1.607                                         -> 1.49 +- 0.02     +1.49            0.484 (0.3125)
+  chi5    8  4: 1.191 8: 0.948 16: 0.857 32: 0.746                      -> 0.72 +- 0.01     +0.72            0.402 (0.3125)
+  chi5    9  8: 0.674 16: 0.593                                         -> 0.48 +- 0.02     +0.48            0.376 (0.3125)
+  chi5   10  4: 1.148 8: 0.826 16: 0.733 32: 0.635                      -> 0.61 +- 0.01     +0.61            0.391 (0.3125)
+  chi5   11  8: 1.019 16: 0.899                                         -> 0.78 +- 0.02     +0.78            0.410 (0.3125)
+  chi5   12  8: 0.886 16: 0.774                                         -> 0.66 +- 0.02     +0.66            0.405 (0.3125)
+  chi5   13  4: 1.237 8: 0.967 16: 0.826 32: 0.756                      -> 0.73 +- 0.01     +0.73            0.406 (0.3125)
+  chi5   14  8: 0.702 16: 0.571                                         -> 0.45 +- 0.02     +0.45            0.381 (0.3125)
+  chi5   15  8: 0.766 16: 0.615                                         -> 0.50 +- 0.02     +0.50            0.381 (0.3125)
+  chi5   16  4: 1.382 8: 1.128 16: 0.979                                -> 0.86 +- 0.02     +0.86            0.421 (0.3125)
+  chi5   17  8: 1.011 16: 0.857                                         -> 0.74 +- 0.02     +0.74            0.401 (0.3125)
+  chi5   18  8: 0.730 16: 0.589                                         -> 0.47 +- 0.02     +0.47            0.383 (0.3125)
+  chi5   19  8: 0.727 16: 0.577                                         -> 0.46 +- 0.02     +0.46            0.378 (0.3125)
+  chi5   20  4: 1.207 8: 0.980 16: 0.841                                -> 0.73 +- 0.02     +0.73            0.410 (0.3125)
+  chi8    4  8: 1.186 16: 0.921                                         -> 0.81 +- 0.02     +0.81            0.402 (0.3125)
+  chi8    5  4: 1.294 8: 1.176 16: 0.959 32: 0.872 64: 0.851            -> 0.85 +- 0.00     +0.85            0.415 (0.3125)
+  chi8    6  8: 0.854 16: 0.664                                         -> 0.55 +- 0.02     +0.55            0.379 (0.3125)
+  chi8    7  8: 1.139 16: 0.984                                         -> 0.87 +- 0.02     +0.87            0.402 (0.3125)
+  chi8    8  4: 1.001 8: 0.790 16: 0.700 32: 0.594                      -> 0.57 +- 0.01     +0.57            0.387 (0.3125)
+  chi8    9  8: 0.400 16: 0.322                                         -> 0.21 +- 0.02     +0.21            0.350 (0.3125)
+  chi8   10  8: 0.623 16: 0.521                                         -> 0.40 +- 0.02     +0.40            0.366 (0.3125)
+  chi8   11  8: 0.695 16: 0.571                                         -> 0.45 +- 0.02     +0.45            0.381 (0.3125)
+  chi8   12  8: 0.820 16: 0.675                                         -> 0.56 +- 0.02     +0.56            0.388 (0.3125)
+  chi8   13  4: 1.002 8: 0.740 16: 0.587                                -> 0.47 +- 0.02     +0.47            0.379 (0.3125)
+  chi8   14  8: 0.997 16: 0.866                                         -> 0.75 +- 0.02     +0.75            0.417 (0.3125)
+  chi8   15  8: 0.809 16: 0.676                                         -> 0.56 +- 0.02     +0.56            0.389 (0.3125)
+  chi8   16  8: 0.731 16: 0.579                                         -> 0.46 +- 0.02     +0.46            0.374 (0.3125)
+  chi8   17  8: 0.688 16: 0.551                                         -> 0.43 +- 0.02     +0.43            0.377 (0.3125)
+  chi8   18  8: 1.052 16: 0.905                                         -> 0.79 +- 0.02     +0.79            0.409 (0.3125)
+  chi8   19  8: 0.685 16: 0.518                                         -> 0.40 +- 0.02     +0.40            0.368 (0.3125)
+  chi8   20  4: 1.078 8: 0.800 16: 0.634                                -> 0.52 +- 0.02     +0.52            0.383 (0.3125)
+5d. Differences of the fitted index between the families, at equal d and equal kappa (predicted: odd - even = 1, zeta - odd = 3, zeta - even = 4)
+  d= 5 kappa= 4: odd 2.75/2.19/2.35, even 1.52/1.29, zeta 6.90;  odd - even = 1.02, zeta - odd = 4.47, zeta - even = 5.49
+  d= 5 kappa= 8: odd 2.62/2.03/2.24, even 1.39/1.18, zeta 6.63;  odd - even = 1.01, zeta - odd = 4.34, zeta - even = 5.35
+  d= 5 kappa=16: odd 2.37/1.83/2.03, even 1.13/0.96, zeta 6.28;  odd - even = 1.03, zeta - odd = 4.21, zeta - even = 5.24
+  d= 8 kappa= 4: odd 2.15/2.17/2.60, even 1.19/1.00, zeta 6.22;  odd - even = 1.21, zeta - odd = 3.92, zeta - even = 5.13
+  d= 8 kappa= 8: odd 1.91/1.94/2.34, even 0.95/0.79, zeta 5.94;  odd - even = 1.20, zeta - odd = 3.88, zeta - even = 5.07
+  d= 8 kappa=16: odd 1.83/1.83/2.24, even 0.86/0.70, zeta 5.81;  odd - even = 1.19, zeta - odd = 3.84, zeta - even = 5.03
+  d=13 kappa= 4: odd 2.08/2.09/2.25, even 1.24/1.00, zeta 5.40;  odd - even = 1.02, zeta - odd = 3.26, zeta - even = 4.28
+  d=13 kappa= 8: odd 1.84/1.85/2.00, even 0.97/0.74, zeta 5.11;  odd - even = 1.04, zeta - odd = 3.22, zeta - even = 4.26
+  d=13 kappa=16: odd 1.71/1.69/1.85, even 0.83/0.59, zeta 4.95;  odd - even = 1.04, zeta - odd = 3.20, zeta - even = 4.25
+  d=20 kappa= 4: odd 3.26/2.01/2.42, even 1.21/1.08, zeta 5.38;  odd - even = 1.42, zeta - odd = 2.81, zeta - even = 4.23
+  d=20 kappa= 8: odd 3.01/1.77/2.16, even 0.98/0.80, zeta 5.11;  odd - even = 1.42, zeta - odd = 2.80, zeta - even = 4.22
+  d=20 kappa=16: odd 2.86/1.62/1.99, even 0.84/0.63, zeta 4.97;  odd - even = 1.42, zeta - odd = 2.81, zeta - even = 4.23
+  mean and spread over the rows with d >= 8: odd - even = 1.22 +- 0.16, zeta - odd = 3.30 +- 0.44, zeta - even = 4.52 +- 0.39
+5e. Two free parameters per case (largest matrix): ln ratio = D g(t/4 pi D) + f1_nu(t/4 pi D), t <= 0.8 x 4 pi c/q
+  zeta  d= 5 kappa=128: D/(c/q) = 1.01727, n = 8.63, alpha = -, rms 0.0145
+  zeta  d= 8 kappa=64: D/(c/q) = 1.05019, n = 16.81, alpha = -, rms 0.0061
+  zeta  d=13 kappa=32: D/(c/q) = 1.01800, n = 10.81, alpha = -, rms 0.0010
+  zeta  d=20 kappa=16: D/(c/q) = 1.00464, n = 7.24, alpha = -, rms 0.0003
+  chi3  d= 5 kappa=64: D/(c/q) = 1.04845, n = 8.95, alpha = 0.95693, rms 0.0055
+  chi3  d= 8 kappa=64: D/(c/q) = 1.01969, n = 5.71, alpha = 0.98225, rms 0.0007
+  chi3  d=13 kappa=32: D/(c/q) = 1.00571, n = 3.45, alpha = 0.99482, rms 0.0004
+  chi3  d=20 kappa=16: D/(c/q) = 1.01822, n = 11.85, alpha = 0.98356, rms 0.0013
+  chi4  d= 5 kappa=64: D/(c/q) = 1.05054, n = 8.67, alpha = 0.96443, rms 0.0017
+  chi4  d= 8 kappa=32: D/(c/q) = 1.02187, n = 6.19, alpha = 0.98439, rms 0.0009
+  chi4  d=13 kappa=32: D/(c/q) = 1.00632, n = 3.62, alpha = 0.99546, rms 0.0003
+  chi4  d=20 kappa=16: D/(c/q) = 1.00177, n = 2.47, alpha = 0.99873, rms 0.0002
+  chi7  d= 5 kappa=64: D/(c/q) = 1.05395, n = 9.39, alpha = 0.97300, rms 0.0053
+  chi7  d= 8 kappa=32: D/(c/q) = 1.05053, n = 12.88, alpha = 0.97467, rms 0.0014
+  chi7  d=13 kappa=16: D/(c/q) = 1.00743, n = 4.22, alpha = 0.99620, rms 0.0004
+  chi7  d=20 kappa=16: D/(c/q) = 1.00429, n = 4.05, alpha = 0.99780, rms 0.0003
+  chi5  d= 5 kappa=64: D/(c/q) = 1.06008, n = 9.22, alpha = 0.96375, rms 0.0033
+  chi5  d= 8 kappa=32: D/(c/q) = 1.01853, n = 4.47, alpha = 0.98859, rms 0.0009
+  chi5  d=13 kappa=32: D/(c/q) = 1.00588, n = 2.61, alpha = 0.99636, rms 0.0003
+  chi5  d=20 kappa=16: D/(c/q) = 1.00181, n = 1.71, alpha = 0.99887, rms 0.0001
+  chi8  d= 5 kappa=64: D/(c/q) = 1.05894, n = 8.88, alpha = 0.97246, rms 0.0010
+  chi8  d= 8 kappa=32: D/(c/q) = 1.00976, n = 2.53, alpha = 0.99533, rms 0.0005
+  chi8  d=13 kappa=16: D/(c/q) = 1.00268, n = 1.43, alpha = 0.99871, rms 0.0002
+  chi8  d=20 kappa=16: D/(c/q) = 1.00204, n = 1.60, alpha = 0.99902, rms 0.0002
+5f. Fitted index n against d, corrected to the limit of a large matrix (from the largest kappa of each case; error of the correction: 0.07 from kappa 8, 0.02 from 16, 0.01 or less from 32 on); then n(d) = n_inf + s/d by least squares (errors from the scatter)
+  zeta  predicted 4;  d: n  4: 6.41  5: 6.16  6: 5.63  7: 5.31  8: 5.66  9: 5.62  10: 5.40  11: 5.15  12: 5.13  13: 4.83  14: 5.01  15: 5.04  16: 5.00  17: 4.82  18: 5.03  19: 4.73  20: 4.85
+        d>=5  (16 cut-offs): mean 5.21, sd 0.39, from 4.73 to 6.16;  n_inf = 4.44 +- 0.10, s = 8.1 +- 1.0, rms 0.15;  n_inf - predicted = +0.44
+        d>=8  (13 cut-offs): mean 5.10, sd 0.30, from 4.73 to 5.66;  n_inf = 4.21 +- 0.12, s = 11.5 +- 1.5, rms 0.11;  n_inf - predicted = +0.21
+        d>=10 (11 cut-offs): mean 5.00, sd 0.19, from 4.73 to 5.40;  n_inf = 4.35 +- 0.17, s = 9.3 +- 2.3, rms 0.11;  n_inf - predicted = +0.35
+  chi3  predicted 1;  d: n  4: 1.99  5: 2.25  6: 1.65  7: 2.06  8: 1.69  9: 1.69  10: 1.59  11: 1.79  12: 1.55  13: 1.61  14: 1.59  15: 1.56  16: 1.43  17: 1.98  18: 1.59  19: 2.11  20: 2.75
+        d>=5  (16 cut-offs): mean 1.81, sd 0.34, from 1.43 to 2.75;  n_inf = 1.74 +- 0.21, s = 0.7 +- 2.1, rms 0.33;  n_inf - predicted = +0.74
+        d>=8  (13 cut-offs): mean 1.76, sd 0.35, from 1.43 to 2.75;  n_inf = 2.21 +- 0.33, s = -5.8 +- 4.1, rms 0.31;  n_inf - predicted = +1.21
+        d>=10 (11 cut-offs): mean 1.78, sd 0.38, from 1.43 to 2.75;  n_inf = 2.60 +- 0.48, s = -11.7 +- 6.7, rms 0.31;  n_inf - predicted = +1.60
+  chi4  predicted 1;  d: n  4: 2.02  5: 1.73  6: 1.57  7: 1.75  8: 1.70  9: 1.60  10: 1.85  11: 2.20  12: 1.46  13: 1.58  14: 1.61  15: 1.57  16: 1.51  17: 1.45  18: 1.36  19: 1.48  20: 1.51
+        d>=5  (16 cut-offs): mean 1.62, sd 0.20, from 1.36 to 2.20;  n_inf = 1.46 +- 0.12, s = 1.7 +- 1.1, rms 0.18;  n_inf - predicted = +0.46
+        d>=8  (13 cut-offs): mean 1.60, sd 0.22, from 1.36 to 2.20;  n_inf = 1.23 +- 0.19, s = 4.8 +- 2.3, rms 0.18;  n_inf - predicted = +0.23
+        d>=10 (11 cut-offs): mean 1.60, sd 0.23, from 1.36 to 2.20;  n_inf = 0.87 +- 0.23, s = 10.4 +- 3.3, rms 0.15;  n_inf - predicted = -0.13
+  chi7  predicted 1;  d: n  4: 3.35  5: 1.93  6: 1.85  7: 1.99  8: 2.10  9: 1.70  10: 1.73  11: 1.59  12: 1.75  13: 1.74  14: 1.71  15: 1.58  16: 1.73  17: 1.63  18: 1.66  19: 1.64  20: 1.87
+        d>=5  (16 cut-offs): mean 1.76, sd 0.15, from 1.58 to 2.10;  n_inf = 1.56 +- 0.07, s = 2.1 +- 0.7, rms 0.11;  n_inf - predicted = +0.56
+        d>=8  (13 cut-offs): mean 1.73, sd 0.14, from 1.58 to 2.10;  n_inf = 1.52 +- 0.12, s = 2.7 +- 1.5, rms 0.12;  n_inf - predicted = +0.52
+        d>=10 (11 cut-offs): mean 1.69, sd 0.08, from 1.58 to 1.87;  n_inf = 1.73 +- 0.12, s = -0.6 +- 1.7, rms 0.08;  n_inf - predicted = +0.73
+  chi5  predicted 0;  d: n  4: 0.91  5: 1.00  6: 0.93  7: 1.49  8: 0.72  9: 0.48  10: 0.61  11: 0.78  12: 0.66  13: 0.73  14: 0.45  15: 0.50  16: 0.86  17: 0.74  18: 0.47  19: 0.46  20: 0.73
+        d>=5  (16 cut-offs): mean 0.73, sd 0.27, from 0.45 to 1.49;  n_inf = 0.38 +- 0.13, s = 3.6 +- 1.3, rms 0.21;  n_inf - predicted = +0.38
+        d>=8  (13 cut-offs): mean 0.63, sd 0.14, from 0.45 to 0.86;  n_inf = 0.60 +- 0.15, s = 0.4 +- 1.8, rms 0.14;  n_inf - predicted = +0.60
+        d>=10 (11 cut-offs): mean 0.64, sd 0.15, from 0.45 to 0.86;  n_inf = 0.53 +- 0.21, s = 1.5 +- 2.9, rms 0.14;  n_inf - predicted = +0.53
+  chi8  predicted 0;  d: n  4: 0.81  5: 0.85  6: 0.55  7: 0.87  8: 0.57  9: 0.21  10: 0.40  11: 0.45  12: 0.56  13: 0.47  14: 0.75  15: 0.56  16: 0.46  17: 0.43  18: 0.79  19: 0.40  20: 0.52
+        d>=5  (16 cut-offs): mean 0.55, sd 0.18, from 0.21 to 0.87;  n_inf = 0.42 +- 0.11, s = 1.4 +- 1.0, rms 0.16;  n_inf - predicted = +0.42
+        d>=8  (13 cut-offs): mean 0.51, sd 0.15, from 0.21 to 0.79;  n_inf = 0.67 +- 0.15, s = -2.1 +- 1.8, rms 0.14;  n_inf - predicted = +0.67
+        d>=10 (11 cut-offs): mean 0.53, sd 0.13, from 0.40 to 0.79;  n_inf = 0.65 +- 0.19, s = -1.8 +- 2.6, rms 0.12;  n_inf - predicted = +0.65
+  family differences of the limit values, d>=5 (16 cut-offs; mean and sd over d): odd - even = 1.09 +- 0.18 (predicted 1), zeta - odd = 3.48 +- 0.37 (3), zeta - even = 4.57 +- 0.37 (4)
+  family differences of the limit values, d>=10 (11 cut-offs; mean and sd over d): odd - even = 1.11 +- 0.17 (predicted 1), zeta - odd = 3.31 +- 0.26 (3), zeta - even = 4.42 +- 0.20 (4)
+5g. Whole indices on the shape of the lowest state: rms of [R(x) - correction for the matrix size] - f1_n(x) over 0.1 <= x <= 0.8, n = 0 .. 6
+  zeta  (predicted 4): best whole n over the 13 cut-offs d >= 8: n = 5 in 11, n = 6 in 2;   at d = 20: rms for n = 0..6: 0.2290 0.1818 0.1346 0.0874 0.0402 0.0073 0.0543
+  chi3  (predicted 1): best whole n over the 13 cut-offs d >= 8: n = 1 in 1, n = 2 in 11, n = 3 in 1;   at d = 20: rms for n = 0..6: 0.1328 0.0847 0.0368 0.0143 0.0609 0.1090 0.1572
+  chi4  (predicted 1): best whole n over the 13 cut-offs d >= 8: n = 1 in 4, n = 2 in 9;   at d = 20: rms for n = 0..6: 0.0724 0.0244 0.0237 0.0717 0.1198 0.1678 0.2158
+  chi7  (predicted 1): best whole n over the 13 cut-offs d >= 8: n = 2 in 13;   at d = 20: rms for n = 0..6: 0.0899 0.0418 0.0065 0.0543 0.1024 0.1504 0.1984
+  chi5  (predicted 0): best whole n over the 13 cut-offs d >= 8: n = 0 in 5, n = 1 in 8;   at d = 20: rms for n = 0..6: 0.0348 0.0132 0.0611 0.1090 0.1570 0.2049 0.2528
+  chi8  (predicted 0): best whole n over the 13 cut-offs d >= 8: n = 0 in 7, n = 1 in 6;   at d = 20: rms for n = 0..6: 0.0248 0.0231 0.0710 0.1189 0.1668 0.2147 0.2627
+
+6. (b'), (e') zero errors (full runs). K = (z - gamma) gamma G^2 Lambda'^2 / eps, G = exp(d g + f1_n), n predicted (4, 1, 0)
+  zeta  d= 5:  14 zeros < 4 pi d; sign +1 for the first 13 zeros (first flip at x = 0.968); log10|err| -13.6 (first) .. -1.3 (x<0.8); ln K first: g only -1.0483, with f1_4 -0.9643; K/(N2 C_1) = 1.0771; with the norm factor 0.9821; A^2 N2 = 0.9100
+          gamma_1 = 14.1347, C_1 = 1.10695, 1 + <t^2>/gamma_1^2 = 1.06085 (<t^2> = 12.1572), exact J_1 = 1.07595 (series 1.07415); C/(J + sum part) = 1.00033 at k=1 (with the series 1.00196), 0.9788 .. 1.0131 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.107/1.130/1.329/2.043
+  zeta  d= 8:  29 zeros < 4 pi d; sign +1 for the first 27 zeros (first flip at x = 0.954); log10|err| -28.7 (first) .. -3.2 (x<0.8); ln K first: g only -1.0459, with f1_4 -1.0135; K/(N2 C_1) = 1.0491; with the norm factor 0.9932; A^2 N2 = 0.9459
+          gamma_1 = 14.1347, C_1 = 1.08196, 1 + <t^2>/gamma_1^2 = 1.05667 (<t^2> = 11.3215), exact J_1 = 1.06955 (series 1.06815); C/(J + sum part) = 1.00013 at k=1 (with the series 1.00143), 1.0001 .. 1.0024 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.059/1.122/1.334/2.044
+  zeta  d=13:  60 zeros < 4 pi d; sign +1 for the first 57 zeros (first flip at x = 0.972); log10|err| -54.7 (first) .. -5.3 (x<0.8); ln K first: g only -1.0541, with f1_4 -1.0419; K/(N2 C_1) = 1.0313; with the norm factor 0.9981; A^2 N2 = 0.9676
+          gamma_1 = 14.1347, C_1 = 1.06986, 1 + <t^2>/gamma_1^2 = 1.05434 (<t^2> = 10.8561), exact J_1 = 1.06607 (series 1.06486); C/(J + sum part) = 1.00006 at k=1 (with the series 1.00119), 1.0001 .. 1.0035 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.031/1.095/1.257/1.720
+  zeta  d=20: 109 zeros < 4 pi d; sign +1 for the first 107 zeros (first flip at x = 0.993); log10|err| -91.9 (first) .. -9.3 (x<0.8); ln K first: g only -1.0614, with f1_4 -1.0562; K/(N2 C_1) = 1.0202; with the norm factor 0.9991; A^2 N2 = 0.9792
+          gamma_1 = 14.1347, C_1 = 1.06603, 1 + <t^2>/gamma_1^2 = 1.05314 (<t^2> = 10.6172), exact J_1 = 1.06430 (series 1.06319); C/(J + sum part) = 1.00002 at k=1 (with the series 1.00107), 1.0000 .. 1.0031 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.027/1.101/1.279/1.772
+  chi3  d= 5:  24 zeros < 4 pi d; sign +1 for the first 24 zeros (first flip at x = 1.005); log10|err| -19.8 (first) .. -3.0 (x<0.8); ln K first: g only -1.1745, with f1_1 -1.1601; K/(N2 C_1) = 1.0301; with the norm factor 0.9961; A^2 N2 = 0.9663
+          gamma_1 = 8.0397, C_1 = 1.09426, 1 + <t^2>/gamma_1^2 = 1.06636 (<t^2> = 4.2894), exact J_1 = 1.08464 (series 1.08231); C/(J + sum part) = 1.00009 at k=1 (with the series 1.00222), 1.0001 .. 1.0028 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.057/1.115/1.309/1.918
+  chi3  d= 8:  46 zeros < 4 pi d; sign +1 for the first 47 zeros (first flip at x = 1.016); log10|err| -35.8 (first) .. -4.1 (x<0.8); ln K first: g only -1.1841, with f1_1 -1.1785; K/(N2 C_1) = 1.0197; with the norm factor 0.9989; A^2 N2 = 0.9793
+          gamma_1 = 8.0397, C_1 = 1.08531, 1 + <t^2>/gamma_1^2 = 1.06477 (<t^2> = 4.1866), exact J_1 = 1.08211 (series 1.07993); C/(J + sum part) = 1.00005 at k=1 (with the series 1.00207), 1.0000 .. 1.0031 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.031/1.094/1.253/1.699
+  chi3  d=13:  87 zeros < 4 pi d; sign +1 for the first 88 zeros (first flip at x = 1.008); log10|err| -62.6 (first) .. -6.4 (x<0.8); ln K first: g only -1.1912, with f1_1 -1.1891; K/(N2 C_1) = 1.0121; with the norm factor 0.9995; A^2 N2 = 0.9874
+          gamma_1 = 8.0397, C_1 = 1.08186, 1 + <t^2>/gamma_1^2 = 1.06381 (<t^2> = 4.1248), exact J_1 = 1.08060 (series 1.07850); C/(J + sum part) = 1.00002 at k=1 (with the series 1.00196), 1.0000 .. 1.0036 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.026/1.096/1.265/1.727
+  chi3  d=20: 152 zeros < 4 pi d; sign +1 for the first 148 zeros (first flip at x = 0.980); log10|err| -100.6 (first) .. -9.6 (x<0.8); ln K first: g only -1.1958, with f1_1 -1.1949; K/(N2 C_1) = 1.0077; with the norm factor 0.9996; A^2 N2 = 0.9919
+          gamma_1 = 8.0397, C_1 = 1.08033, 1 + <t^2>/gamma_1^2 = 1.06330 (<t^2> = 4.0913), exact J_1 = 1.07978 (series 1.07774); C/(J + sum part) = 1.00001 at k=1 (with the series 1.00191), 1.0000 .. 1.0032 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.024/1.099/1.277/1.808
+  chi4  d= 5:  27 zeros < 4 pi d; sign +1 for the first 30 zeros (first flip at x = 1.088); log10|err| -21.0 (first) .. -2.7 (x<0.8); ln K first: g only -0.5281, with f1_1 -0.5201; K/(N2 C_1) = 1.0222; with the norm factor 0.9987; A^2 N2 = 0.9764
+          gamma_1 = 6.0209, C_1 = 1.11257, 1 + <t^2>/gamma_1^2 = 1.08172 (<t^2> = 2.9625), exact J_1 = 1.10778 (series 1.10977); C/(J + sum part) = 1.00006 at k=1 (with the series 0.99827), 1.0001 .. 1.0027 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.042/1.100/1.266/1.743
+  chi4  d= 8:  51 zeros < 4 pi d; sign +1 for the first 53 zeros (first flip at x = 1.038); log10|err| -36.9 (first) .. -3.6 (x<0.8); ln K first: g only -0.5358, with f1_1 -0.5326; K/(N2 C_1) = 1.0139; with the norm factor 0.9994; A^2 N2 = 0.9855
+          gamma_1 = 6.0209, C_1 = 1.10774, 1 + <t^2>/gamma_1^2 = 1.08030 (<t^2> = 2.9112), exact J_1 = 1.10582 (series 1.10686); C/(J + sum part) = 1.00003 at k=1 (with the series 0.99910), 1.0000 .. 1.0031 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.030/1.099/1.273/1.764
+  chi4  d=13:  95 zeros < 4 pi d; sign +1 for the first 96 zeros (first flip at x = 1.012); log10|err| -63.8 (first) .. -6.5 (x<0.8); ln K first: g only -0.5413, with f1_1 -0.5401; K/(N2 C_1) = 1.0086; with the norm factor 0.9997; A^2 N2 = 0.9912
+          gamma_1 = 6.0209, C_1 = 1.10532, 1 + <t^2>/gamma_1^2 = 1.07944 (<t^2> = 2.8800), exact J_1 = 1.10461 (series 1.10514); C/(J + sum part) = 1.00001 at k=1 (with the series 0.99953), 1.0000 .. 1.0037 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.024/1.096/1.266/1.733
+  chi4  d=20: 163 zeros < 4 pi d; sign +1 for the first 163 zeros (first flip at x = 1.001); log10|err| -101.7 (first) .. -9.3 (x<0.8); ln K first: g only -0.5445, with f1_1 -0.5440; K/(N2 C_1) = 1.0056; with the norm factor 0.9999; A^2 N2 = 0.9943
+          gamma_1 = 6.0209, C_1 = 1.10423, 1 + <t^2>/gamma_1^2 = 1.07898 (<t^2> = 2.8631), exact J_1 = 1.10394 (series 1.10423); C/(J + sum part) = 1.00000 at k=1 (with the series 0.99974), 1.0000 .. 1.0033 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.022/1.093/1.257/1.695
+  chi7  d= 5:  33 zeros < 4 pi d; sign +1 for the first 37 zeros (first flip at x = 1.108); log10|err| -21.8 (first) .. -2.9 (x<0.8); ln K first: g only 0.5760, with f1_1 0.5805; K/(N2 C_1) = 1.0130; with the norm factor 0.9992; A^2 N2 = 0.9859
+          gamma_1 = 4.4757, C_1 = 1.11712, 1 + <t^2>/gamma_1^2 = 1.08711 (<t^2> = 1.7450), exact J_1 = 1.11446 (series 1.13529); C/(J + sum part) = 1.00003 at k=1 (with the series 0.98173), 1.0000 .. 1.0026 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.033/1.100/1.274/1.772
+  chi7  d= 8:  59 zeros < 4 pi d; sign +1 for the first 58 zeros (first flip at x = 0.977); log10|err| -37.7 (first) .. -4.1 (x<0.8); ln K first: g only 0.5715, with f1_1 0.5733; K/(N2 C_1) = 1.0081; with the norm factor 0.9995; A^2 N2 = 0.9913
+          gamma_1 = 4.4757, C_1 = 1.11452, 1 + <t^2>/gamma_1^2 = 1.08605 (<t^2> = 1.7237), exact J_1 = 1.11335 (series 1.12970); C/(J + sum part) = 1.00001 at k=1 (with the series 0.98556), 1.0000 .. 1.0027 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.029/1.110/1.309/1.901
+  chi7  d=13: 109 zeros < 4 pi d; sign +1 for the first 106 zeros (first flip at x = 0.977); log10|err| -64.6 (first) .. -6.2 (x<0.8); ln K first: g only 0.5683, with f1_1 0.5689; K/(N2 C_1) = 1.0051; with the norm factor 0.9998; A^2 N2 = 0.9947
+          gamma_1 = 4.4757, C_1 = 1.11303, 1 + <t^2>/gamma_1^2 = 1.08541 (<t^2> = 1.7110), exact J_1 = 1.11265 (series 1.12665); C/(J + sum part) = 1.00001 at k=1 (with the series 0.98758), 1.0000 .. 1.0039 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.022/1.092/1.253/1.696
+  chi7  d=20: 186 zeros < 4 pi d; sign +1 for the first 191 zeros (first flip at x = 1.026); log10|err| -102.5 (first) .. -10.1 (x<0.8); ln K first: g only 0.5664, with f1_1 0.5666; K/(N2 C_1) = 1.0033; with the norm factor 0.9999; A^2 N2 = 0.9966
+          gamma_1 = 4.4757, C_1 = 1.11244, 1 + <t^2>/gamma_1^2 = 1.08507 (<t^2> = 1.7041), exact J_1 = 1.11227 (series 1.12511); C/(J + sum part) = 1.00000 at k=1 (with the series 0.98859), 1.0000 .. 1.0029 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.024/1.102/1.284/1.786
+  chi5  d= 5:  29 zeros < 4 pi d; sign +1 for the first 30 zeros (first flip at x = 1.029); log10|err| -22.1 (first) .. -3.4 (x<0.8); ln K first: g only -0.3749, with f1_0 -0.3679; K/(N2 C_1) = 1.0215; with the norm factor 0.9975; A^2 N2 = 0.9761
+          gamma_1 = 6.6485, C_1 = 1.09409, 1 + <t^2>/gamma_1^2 = 1.06833 (<t^2> = 3.0203), exact J_1 = 1.08780 (series 1.08534); C/(J + sum part) = 1.00007 at k=1 (with the series 1.00232), 1.0001 .. 1.0027 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.044/1.108/1.291/1.845
+  chi5  d= 8:  54 zeros < 4 pi d; sign +1 for the first 60 zeros (first flip at x = 1.090); log10|err| -38.3 (first) .. -4.0 (x<0.8); ln K first: g only -0.3836, with f1_0 -0.3808; K/(N2 C_1) = 1.0138; with the norm factor 0.9990; A^2 N2 = 0.9853
+          gamma_1 = 6.6485, C_1 = 1.08825, 1 + <t^2>/gamma_1^2 = 1.06719 (<t^2> = 2.9699), exact J_1 = 1.08597 (series 1.08360); C/(J + sum part) = 1.00003 at k=1 (with the series 1.00221), 1.0000 .. 1.0030 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.029/1.097/1.264/1.734
+  chi5  d=13: 100 zeros < 4 pi d; sign +1 for the first 99 zeros (first flip at x = 0.990); log10|err| -65.4 (first) .. -7.0 (x<0.8); ln K first: g only -0.3894, with f1_0 -0.3883; K/(N2 C_1) = 1.0086; with the norm factor 0.9996; A^2 N2 = 0.9910
+          gamma_1 = 6.6485, C_1 = 1.08569, 1 + <t^2>/gamma_1^2 = 1.06649 (<t^2> = 2.9389), exact J_1 = 1.08485 (series 1.08254); C/(J + sum part) = 1.00001 at k=1 (with the series 1.00215), 1.0000 .. 1.0039 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.024/1.093/1.256/1.698
+  chi5  d=20: 172 zeros < 4 pi d; sign +1 for the first 173 zeros (first flip at x = 1.006); log10|err| -103.5 (first) .. -9.3 (x<0.8); ln K first: g only -0.3927, with f1_0 -0.3923; K/(N2 C_1) = 1.0056; with the norm factor 0.9998; A^2 N2 = 0.9942
+          gamma_1 = 6.6485, C_1 = 1.08461, 1 + <t^2>/gamma_1^2 = 1.06611 (<t^2> = 2.9220), exact J_1 = 1.08424 (series 1.08196); C/(J + sum part) = 1.00001 at k=1 (with the series 1.00211), 1.0000 .. 1.0032 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.023/1.095/1.261/1.705
+  chi8  d= 5:  34 zeros < 4 pi d; sign +1 for the first 34 zeros (first flip at x = 1.010); log10|err| -23.2 (first) .. -3.0 (x<0.8); ln K first: g only 0.6111, with f1_0 0.6149; K/(N2 C_1) = 1.0140; with the norm factor 0.9988; A^2 N2 = 0.9847
+          gamma_1 = 4.9000, C_1 = 1.10887, 1 + <t^2>/gamma_1^2 = 1.07969 (<t^2> = 1.9134), exact J_1 = 1.10549 (series 1.10514); C/(J + sum part) = 1.00004 at k=1 (with the series 1.00035), 1.0000 .. 1.0039 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.036/1.105/1.287/1.807
+  chi8  d= 8:  61 zeros < 4 pi d; sign +1 for the first 63 zeros (first flip at x = 1.023); log10|err| -39.3 (first) .. -4.2 (x<0.8); ln K first: g only 0.6054, with f1_0 0.6069; K/(N2 C_1) = 1.0090; with the norm factor 0.9996; A^2 N2 = 0.9906
+          gamma_1 = 4.9000, C_1 = 1.10548, 1 + <t^2>/gamma_1^2 = 1.07883 (<t^2> = 1.8926), exact J_1 = 1.10420 (series 1.10344); C/(J + sum part) = 1.00002 at k=1 (with the series 1.00070), 1.0000 .. 1.0028 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.027/1.100/1.273/1.746
+  chi8  d=13: 113 zeros < 4 pi d; sign +1 for the first 110 zeros (first flip at x = 0.982); log10|err| -66.4 (first) .. -7.1 (x<0.8); ln K first: g only 0.6015, with f1_0 0.6020; K/(N2 C_1) = 1.0056; with the norm factor 0.9998; A^2 N2 = 0.9942
+          gamma_1 = 4.9000, C_1 = 1.10385, 1 + <t^2>/gamma_1^2 = 1.07829 (<t^2> = 1.8798), exact J_1 = 1.10339 (series 1.10242); C/(J + sum part) = 1.00001 at k=1 (with the series 1.00089), 1.0000 .. 1.0037 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.023/1.093/1.255/1.693
+  chi8  d=20: 191 zeros < 4 pi d; sign +1 for the first 196 zeros (first flip at x = 1.024); log10|err| -104.5 (first) .. -9.6 (x<0.8); ln K first: g only 0.5992, with f1_0 0.5995; K/(N2 C_1) = 1.0036; with the norm factor 0.9999; A^2 N2 = 0.9963
+          gamma_1 = 4.9000, C_1 = 1.10315, 1 + <t^2>/gamma_1^2 = 1.07800 (<t^2> = 1.8728), exact J_1 = 1.10295 (series 1.10187); C/(J + sum part) = 1.00000 at k=1 (with the series 1.00098), 1.0000 .. 1.0030 for x<0.8; C at x = 0.2/0.4/0.6/0.8: 1.022/1.096/1.265/1.719
+  K/(N2 C_1) at the first zero = r + b/d (least squares over the d of each function); predicted b from the norm: <t^2>/(8 pi)
+    zeta  1.0771, 1.0491, 1.0313, 1.0202 -> limit 1.0018, b = 0.377 (norm: 0.406); with the norm factor: 0.9821, 0.9932, 0.9981, 0.9991
+    chi3  1.0301, 1.0197, 1.0121, 1.0077 -> limit 1.0006, b = 0.149 (norm: 0.160); with the norm factor: 0.9961, 0.9989, 0.9995, 0.9996
+    chi4  1.0222, 1.0139, 1.0086, 1.0056 -> limit 1.0000, b = 0.111 (norm: 0.113); with the norm factor: 0.9987, 0.9994, 0.9997, 0.9999
+    chi7  1.0130, 1.0081, 1.0051, 1.0033 -> limit 1.0001, b = 0.065 (norm: 0.067); with the norm factor: 0.9992, 0.9995, 0.9998, 0.9999
+    chi5  1.0215, 1.0138, 1.0086, 1.0056 -> limit 1.0004, b = 0.106 (norm: 0.115); with the norm factor: 0.9975, 0.9990, 0.9996, 0.9998
+    chi8  1.0140, 1.0090, 1.0056, 1.0036 -> limit 1.0003, b = 0.069 (norm: 0.074); with the norm factor: 0.9988, 0.9996, 0.9998, 0.9999
+  ln(K/C) - ln(K/C at the first zero) at x = 0.2, 0.4, 0.6, 0.8 (n predicted; full runs, kappa = 4 at d = 13 and 20):
+    zeta  d=13: -0.010, -0.048, -0.130, -0.332
+    zeta  d=20: -0.012, -0.054, -0.140, -0.322
+    chi3  d=13: -0.009, -0.042, -0.109, -0.254
+    chi3  d=20: -0.019, -0.083, -0.221, -0.561
+    chi4  d=13: -0.010, -0.043, -0.111, -0.258
+    chi4  d=20: -0.010, -0.041, -0.104, -0.233
+    chi7  d=13: -0.011, -0.049, -0.126, -0.299
+    chi7  d=20: -0.013, -0.057, -0.145, -0.331
+    chi5  d=13: -0.011, -0.049, -0.126, -0.291
+    chi5  d=20: -0.012, -0.050, -0.125, -0.276
+    chi8  d=13: -0.009, -0.041, -0.103, -0.233
+    chi8  d=20: -0.010, -0.044, -0.111, -0.249
+
+7. (c') where the method ends, in units of 4 pi d: the error first passes half the gap to the next zero; first sign flip; first zero whose nearest zero of F has another index
+  zeta  d= 5: half gap at x = 1.036; first sign flip at x = 0.968; first index mismatch at x = 0.968
+  zeta  d= 8: half gap at x = 1.032; first sign flip at x = 0.954; first index mismatch at x = 0.954
+  zeta  d=13: half gap at x = 1.035; first sign flip at x = 0.972; first index mismatch at x = 0.972
+  zeta  d=20: half gap at x = 0.993; first sign flip at x = 0.993; first index mismatch at x = 0.993
+  chi3  d= 5: half gap at x = 1.039; first sign flip at x = 1.005; first index mismatch at x = 1.005
+  chi3  d= 8: half gap at x = 1.008; first sign flip at x = 1.016; first index mismatch at x = 1.016
+  chi3  d=13: half gap at x = 1.000; first sign flip at x = 1.008; first index mismatch at x = 1.008
+  chi3  d=20: half gap at x = 0.980; first sign flip at x = 0.980; first index mismatch at x = 0.980
+  chi4  d= 5: half gap at x = none; first sign flip at x = 1.088; first index mismatch at x = 1.088
+  chi4  d= 8: half gap at x = 1.027; first sign flip at x = 1.038; first index mismatch at x = 1.038
+  chi4  d=13: half gap at x = 1.120; first sign flip at x = 1.012; first index mismatch at x = 1.012
+  chi4  d=20: half gap at x = 1.027; first sign flip at x = 1.001; first index mismatch at x = 1.001
+  chi7  d= 5: half gap at x = 1.092; first sign flip at x = 1.108; first index mismatch at x = 1.108
+  chi7  d= 8: half gap at x = 0.971; first sign flip at x = 0.977; first index mismatch at x = 0.977
+  chi7  d=13: half gap at x = 1.046; first sign flip at x = 0.977; first index mismatch at x = 0.977
+  chi7  d=20: half gap at x = 1.136; first sign flip at x = 1.026; first index mismatch at x = 1.026
+  chi5  d= 5: half gap at x = 1.014; first sign flip at x = 1.029; first index mismatch at x = 1.029
+  chi5  d= 8: half gap at x = 1.079; first sign flip at x = 1.090; first index mismatch at x = 1.090
+  chi5  d=13: half gap at x = 1.015; first sign flip at x = 0.990; first index mismatch at x = 0.990
+  chi5  d=20: half gap at x = 1.004; first sign flip at x = 1.006; first index mismatch at x = 1.006
+  chi8  d= 5: half gap at x = 1.088; first sign flip at x = 1.010; first index mismatch at x = 1.010
+  chi8  d= 8: half gap at x = 1.040; first sign flip at x = 1.023; first index mismatch at x = 1.023
+  chi8  d=13: half gap at x = 1.050; first sign flip at x = 0.982; first index mismatch at x = 0.982
+  chi8  d=20: half gap at x = 1.044; first sign flip at x = 1.024; first index mismatch at x = 1.024
+  half_gap       zeta      : 4 runs, x from 0.993 to 1.036, mean 1.024 (not reached below 1.15: 0)
+  half_gap       characters: 19 runs, x from 0.971 to 1.136, mean 1.041 (not reached below 1.15: 1)
+  sign_flip      zeta      : 4 runs, x from 0.954 to 0.993, mean 0.972 (not reached below 1.15: 0)
+  sign_flip      characters: 20 runs, x from 0.977 to 1.108, mean 1.020 (not reached below 1.15: 0)
+  index_mismatch zeta      : 4 runs, x from 0.954 to 0.993, mean 0.972 (not reached below 1.15: 0)
+  index_mismatch characters: 20 runs, x from 0.977 to 1.108, mean 1.020 (not reached below 1.15: 0)
+
+8. (d') lowest eigenvalue in the limit of a large matrix: ln eps = -4 pi d + beta ln d + const (plain least squares, errors from the scatter); rho_n = eps / delta_n(d), n predicted
+  zeta  d = 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 (kappa used: 64, 128, 64, 16, 64, 16, 64, 16, 16, 32, 16, 16, 32, 16, 16, 16, 16)
+        eps e^{4 pi d} = 5.08e+09, 1.776e+10, 3.979e+10, 1.059e+11, 1.808e+11, 3.319e+11, 5.41e+11, 9.533e+11, 1.2e+12, 2.124e+12, 2.66e+12, 3.608e+12, 4.927e+12, 6.55e+12, 7.708e+12, 1.227e+13, 1.44e+13
+        rho_4 = 4.198, 5.377, 5.303, 7.056, 6.601, 7.135, 7.238, 8.306, 7.071, 8.727, 7.828, 7.785, 7.953, 8.048, 7.322, 9.137, 8.513
+        local power between neighbours: 5.61, 4.42, 6.35, 4.00, 5.16, 4.64, 5.94, 2.65, 7.13, 3.03, 4.42, 4.83, 4.70, 2.85, 8.60, 3.12
+        fit d>=5  (16 cut-offs): beta = 4.81 +- 0.05 (predicted 4.5), const = 8.256e+06, rms of ln eps 0.079;  rate free: rate/(4 pi) = 1.0034 +- 0.0018 with beta = 5.27 +- 0.26;  power fixed at 4.5: rho_4 = 7.38 (sd of ln rho 0.15)
+        fit d>=8  (13 cut-offs): beta = 4.71 +- 0.07 (predicted 4.5), const = 1.056e+07, rms of ln eps 0.067;  rate free: rate/(4 pi) = 1.0021 +- 0.0035 with beta = 5.05 +- 0.59;  power fixed at 4.5: rho_4 = 7.79 (sd of ln rho 0.09)
+        fit d>=10 (11 cut-offs): beta = 4.65 +- 0.11 (predicted 4.5), const = 1.26e+07, rms of ln eps 0.069;  rate free: rate/(4 pi) = 0.9983 +- 0.0064 with beta = 4.34 +- 1.17;  power fixed at 4.5: rho_4 = 7.97 (sd of ln rho 0.08)
+  chi3  d = 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 (kappa used: 16, 64, 16, 16, 64, 16, 16, 16, 16, 32, 16, 16, 16, 16, 16, 16, 16)
+        eps e^{4 pi d} = 3.8e+04, 6.489e+04, 8.284e+04, 1.203e+05, 1.252e+05, 1.746e+05, 1.843e+05, 2.33e+05, 2.463e+05, 3.11e+05, 3.212e+05, 4.131e+05, 4.048e+05, 4.244e+05, 4.74e+05, 4.088e+05, 3.97e+05
+        rho_1 = 10.635, 12.994, 12.620, 14.537, 12.384, 14.481, 13.045, 14.297, 13.267, 14.856, 13.727, 15.920, 14.163, 13.556, 13.896, 11.051, 9.938
+        local power between neighbours: 2.40, 1.34, 2.42, 0.30, 2.83, 0.51, 2.46, 0.64, 2.91, 0.43, 3.65, -0.31, 0.78, 1.93, -2.74, -0.57
+        fit d>=5  (16 cut-offs): beta = 1.45 +- 0.07 (predicted 1.5), const = 6669, rms of ln eps 0.110;  rate free: rate/(4 pi) = 1.0063 +- 0.0023 with beta = 2.33 +- 0.32;  power fixed at 1.5: rho_1 = 13.34 (sd of ln rho 0.12)
+        fit d>=8  (13 cut-offs): beta = 1.36 +- 0.12 (predicted 1.5), const = 8473, rms of ln eps 0.114;  rate free: rate/(4 pi) = 1.0149 +- 0.0039 with beta = 3.83 +- 0.65;  power fixed at 1.5: rho_1 = 13.34 (sd of ln rho 0.13)
+        fit d>=10 (11 cut-offs): beta = 1.22 +- 0.17 (predicted 1.5), const = 1.254e+04, rms of ln eps 0.111;  rate free: rate/(4 pi) = 1.0243 +- 0.0057 with beta = 5.63 +- 1.04;  power fixed at 1.5: rho_1 = 13.33 (sd of ln rho 0.13)
+  chi4  d = 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 (kappa used: 64, 64, 64, 16, 32, 16, 32, 16, 16, 32, 16, 16, 16, 16, 16, 16, 16)
+        eps e^{4 pi d} = 3.103e+04, 3.819e+04, 5.547e+04, 7.572e+04, 8.877e+04, 1.142e+05, 1.278e+05, 1.196e+05, 1.794e+05, 2.044e+05, 2.223e+05, 2.39e+05, 2.873e+05, 3.007e+05, 3.055e+05, 3.795e+05, 3.746e+05
+        rho_1 = 8.685, 7.649, 8.450, 9.154, 8.783, 9.471, 9.045, 7.337, 9.665, 9.764, 9.500, 9.210, 10.051, 9.604, 8.958, 10.259, 9.378
+        local power between neighbours: 0.93, 2.05, 2.02, 1.19, 2.14, 1.06, -0.70, 4.67, 1.63, 1.13, 1.05, 2.85, 0.75, 0.28, 4.01, -0.25
+        fit d>=5  (16 cut-offs): beta = 1.63 +- 0.05 (predicted 1.5), const = 2971, rms of ln eps 0.070;  rate free: rate/(4 pi) = 1.0009 +- 0.0018 with beta = 1.75 +- 0.25;  power fixed at 1.5: rho_1 = 9.11 (sd of ln rho 0.09)
+        fit d>=8  (13 cut-offs): beta = 1.62 +- 0.08 (predicted 1.5), const = 3070, rms of ln eps 0.073;  rate free: rate/(4 pi) = 0.9997 +- 0.0039 with beta = 1.57 +- 0.65;  power fixed at 1.5: rho_1 = 9.28 (sd of ln rho 0.08)
+        fit d>=10 (11 cut-offs): beta = 1.68 +- 0.11 (predicted 1.5), const = 2539, rms of ln eps 0.075;  rate free: rate/(4 pi) = 1.0054 +- 0.0067 with beta = 2.66 +- 1.22;  power fixed at 1.5: rho_1 = 9.31 (sd of ln rho 0.09)
+  chi7  d = 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 (kappa used: 16, 64, 16, 16, 32, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16)
+        eps e^{4 pi d} = 6701, 1.588e+04, 2.731e+04, 3.098e+04, 4.134e+04, 4.133e+04, 5.965e+04, 6.277e+04, 7.699e+04, 8.096e+04, 9.464e+04, 9.295e+04, 1.147e+05, 1.116e+05, 1.438e+05, 1.522e+05, 1.665e+05
+        rho_1 = 1.875, 3.180, 4.160, 3.745, 4.090, 3.427, 4.223, 3.852, 4.146, 3.867, 4.045, 3.582, 4.014, 3.565, 4.216, 4.114, 4.168
+        local power between neighbours: 3.87, 2.97, 0.82, 2.16, -0.00, 3.48, 0.54, 2.35, 0.63, 2.11, -0.26, 3.26, -0.46, 4.44, 1.05, 1.75
+        fit d>=5  (16 cut-offs): beta = 1.58 +- 0.05 (predicted 1.5), const = 1436, rms of ln eps 0.075;  rate free: rate/(4 pi) = 1.0010 +- 0.0019 with beta = 1.72 +- 0.27;  power fixed at 1.5: rho_1 = 3.89 (sd of ln rho 0.08)
+        fit d>=8  (13 cut-offs): beta = 1.54 +- 0.07 (predicted 1.5), const = 1580, rms of ln eps 0.066;  rate free: rate/(4 pi) = 0.9977 +- 0.0035 with beta = 1.16 +- 0.58;  power fixed at 1.5: rho_1 = 3.94 (sd of ln rho 0.07)
+        fit d>=10 (11 cut-offs): beta = 1.50 +- 0.09 (predicted 1.5), const = 1794, rms of ln eps 0.058;  rate free: rate/(4 pi) = 0.9917 +- 0.0045 with beta = -0.01 +- 0.82;  power fixed at 1.5: rho_1 = 3.97 (sd of ln rho 0.06)
+  chi5  d = 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 (kappa used: 64, 64, 64, 16, 32, 16, 32, 16, 16, 32, 16, 16, 16, 16, 16, 16, 16)
+        eps e^{4 pi d} = 512.1, 672.8, 523.3, 588.6, 784.4, 922.6, 905.6, 1048, 914.4, 1081, 1014, 1181, 1066, 1347, 1236, 1387, 1282
+        rho_0 = 28.815, 33.862, 24.044, 25.037, 31.211, 34.608, 32.228, 35.553, 29.707, 33.739, 30.506, 34.323, 29.987, 36.756, 32.796, 35.807, 32.252
+        local power between neighbours: 1.22, -1.38, 0.76, 2.15, 1.38, -0.18, 1.53, -1.56, 2.09, -0.86, 2.21, -1.59, 3.86, -1.49, 2.12, -1.54
+        fit d>=5  (16 cut-offs): beta = 0.63 +- 0.07 (predicted 0.5), const = 204.2, rms of ln eps 0.102;  rate free: rate/(4 pi) = 1.0003 +- 0.0026 with beta = 0.68 +- 0.37;  power fixed at 0.5: rho_0 = 31.82 (sd of ln rho 0.12)
+        fit d>=8  (13 cut-offs): beta = 0.54 +- 0.07 (predicted 0.5), const = 264.7, rms of ln eps 0.066;  rate free: rate/(4 pi) = 0.9988 +- 0.0035 with beta = 0.34 +- 0.59;  power fixed at 0.5: rho_0 = 32.96 (sd of ln rho 0.07)
+        fit d>=10 (11 cut-offs): beta = 0.56 +- 0.10 (predicted 0.5), const = 249.9, rms of ln eps 0.068;  rate free: rate/(4 pi) = 0.9972 +- 0.0062 with beta = 0.05 +- 1.14;  power fixed at 0.5: rho_0 = 32.98 (sd of ln rho 0.07)
+  chi8  d = 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20 (kappa used: 16, 64, 16, 16, 32, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16)
+        eps e^{4 pi d} = 287.8, 297.6, 357.8, 436.5, 450.1, 476.6, 514.3, 503.9, 486.1, 577.4, 463.9, 553.9, 631.9, 674.4, 610.6, 760.4, 752.6
+        rho_0 = 16.193, 14.978, 16.439, 18.568, 17.907, 17.881, 18.304, 17.098, 15.791, 18.024, 13.953, 16.094, 17.777, 18.409, 16.198, 19.631, 18.939
+        local power between neighbours: 0.15, 1.01, 1.29, 0.23, 0.49, 0.72, -0.22, -0.41, 2.15, -2.95, 2.57, 2.04, 1.08, -1.74, 4.06, -0.20
+        fit d>=5  (16 cut-offs): beta = 0.55 +- 0.06 (predicted 0.5), const = 133.7, rms of ln eps 0.087;  rate free: rate/(4 pi) = 0.9994 +- 0.0022 with beta = 0.47 +- 0.31;  power fixed at 0.5: rho_0 = 17.18 (sd of ln rho 0.09)
+        fit d>=8  (13 cut-offs): beta = 0.53 +- 0.09 (predicted 0.5), const = 143.9, rms of ln eps 0.087;  rate free: rate/(4 pi) = 0.9914 +- 0.0038 with beta = -0.90 +- 0.64;  power fixed at 0.5: rho_0 = 17.32 (sd of ln rho 0.09)
+        fit d>=10 (11 cut-offs): beta = 0.62 +- 0.14 (predicted 0.5), const = 111, rms of ln eps 0.091;  rate free: rate/(4 pi) = 0.9857 +- 0.0067 with beta = -1.97 +- 1.22;  power fixed at 0.5: rho_0 = 17.22 (sd of ln rho 0.10)
+  for comparison, the power from the full runs as they are (kappa from 4 to 20, not corrected): zeta 5.05, chi3 1.54, chi4 1.80, chi7 1.79, chi5 0.62, chi8 0.78
+
+9. The lowest state of the ODD block (the 'odd sector' of rStation paper 80); mu = its eigenvalue; predicted index n + 2 (6, 3, 2)
+  277 odd-block runs for 102 cases; largest relative residual 1.0e-14; against 'lowest_odd' of the both-block eps runs of the same size: 128 cases, largest relative difference 4.0e-20
+  steps of ln mu from kappa to 2 kappa: 4->8: 0.1655 +- 0.0285 (102 cases); 8->16: 0.0611 +- 0.0296 (52 cases); 16->32: 0.0216 +- 0.0087 (21 cases)
+  steps of m_fit from kappa to 2 kappa: 4->8: 0.2792 +- 0.0740 (102 cases); 8->16: 0.1224 +- 0.0615 (52 cases); 16->32: 0.0591 +- 0.0265 (21 cases)
+  mu(kappa)/mu(limit): 4: 1.2910 +- 0.0426, 8: 1.0941 +- 0.0317, 16: 1.0293 +- 0.0113, 32: 1.0072 +- 0.0072;   m_fit(kappa) - m_fit(limit): 4: 0.480 +- 0.102, 8: 0.201 +- 0.070, 16: 0.079 +- 0.033, 32: 0.020 +- 0.020
+9a. Eigenvalue law of the odd state, limit of a large matrix: ln mu = -4 pi d + beta ln d + const (plain least squares, errors from the scatter)
+  zeta  predicted power 6.5 (index 6)
+        fit d>=5  (16 cut-offs): beta = 7.01 +- 0.04, rms of ln mu 0.060;  rate free: rate/(4 pi) = 1.0023 +- 0.0014 with beta = 7.33 +- 0.20;  power fixed at 6.5: mu/delta_6 = 4.71 (sd of ln 0.23)
+        fit d>=8  (13 cut-offs): beta = 7.00 +- 0.06, rms of ln mu 0.055;  rate free: rate/(4 pi) = 1.0045 +- 0.0026 with beta = 7.74 +- 0.43;  power fixed at 6.5: mu/delta_6 = 5.09 (sd of ln 0.16)
+        fit d>=10 (11 cut-offs): beta = 6.92 +- 0.08, rms of ln mu 0.055;  rate free: rate/(4 pi) = 1.0050 +- 0.0048 with beta = 7.83 +- 0.87;  power fixed at 6.5: mu/delta_6 = 5.34 (sd of ln 0.11)
+  chi3  predicted power 3.5 (index 3)
+        fit d>=5  (16 cut-offs): beta = 3.58 +- 0.08, rms of ln mu 0.118;  rate free: rate/(4 pi) = 1.0083 +- 0.0020 with beta = 4.72 +- 0.29;  power fixed at 3.5: mu/delta_3 = 4.72 (sd of ln 0.13)
+        fit d>=8  (13 cut-offs): beta = 3.39 +- 0.12, rms of ln mu 0.108;  rate free: rate/(4 pi) = 1.0134 +- 0.0040 with beta = 5.61 +- 0.66;  power fixed at 3.5: mu/delta_3 = 4.85 (sd of ln 0.12)
+        fit d>=10 (11 cut-offs): beta = 3.25 +- 0.17, rms of ln mu 0.108;  rate free: rate/(4 pi) = 1.0212 +- 0.0066 with beta = 7.11 +- 1.21;  power fixed at 3.5: mu/delta_3 = 4.86 (sd of ln 0.13)
+  chi4  predicted power 3.5 (index 3)
+        fit d>=5  (16 cut-offs): beta = 3.70 +- 0.05, rms of ln mu 0.071;  rate free: rate/(4 pi) = 0.9978 +- 0.0017 with beta = 3.39 +- 0.24;  power fixed at 3.5: mu/delta_3 = 4.62 (sd of ln 0.11)
+        fit d>=8  (13 cut-offs): beta = 3.78 +- 0.07, rms of ln mu 0.070;  rate free: rate/(4 pi) = 0.9991 +- 0.0037 with beta = 3.63 +- 0.62;  power fixed at 3.5: mu/delta_3 = 4.73 (sd of ln 0.11)
+        fit d>=10 (11 cut-offs): beta = 3.89 +- 0.10, rms of ln mu 0.068;  rate free: rate/(4 pi) = 1.0080 +- 0.0056 with beta = 5.33 +- 1.03;  power fixed at 3.5: mu/delta_3 = 4.79 (sd of ln 0.11)
+  chi7  predicted power 3.5 (index 3)
+        fit d>=5  (16 cut-offs): beta = 3.64 +- 0.03, rms of ln mu 0.046;  rate free: rate/(4 pi) = 1.0010 +- 0.0011 with beta = 3.79 +- 0.16;  power fixed at 3.5: mu/delta_3 = 3.34 (sd of ln 0.08)
+        fit d>=8  (13 cut-offs): beta = 3.64 +- 0.05, rms of ln mu 0.045;  rate free: rate/(4 pi) = 1.0052 +- 0.0018 with beta = 4.51 +- 0.29;  power fixed at 3.5: mu/delta_3 = 3.42 (sd of ln 0.06)
+        fit d>=10 (11 cut-offs): beta = 3.54 +- 0.05, rms of ln mu 0.032;  rate free: rate/(4 pi) = 1.0026 +- 0.0028 with beta = 4.01 +- 0.51;  power fixed at 3.5: mu/delta_3 = 3.48 (sd of ln 0.03)
+  chi5  predicted power 2.5 (index 2)
+        fit d>=5  (16 cut-offs): beta = 2.74 +- 0.06, rms of ln mu 0.085;  rate free: rate/(4 pi) = 1.0014 +- 0.0022 with beta = 2.93 +- 0.31;  power fixed at 2.5: mu/delta_2 = 5.39 (sd of ln 0.14)
+        fit d>=8  (13 cut-offs): beta = 2.62 +- 0.06, rms of ln mu 0.054;  rate free: rate/(4 pi) = 0.9992 +- 0.0029 with beta = 2.48 +- 0.48;  power fixed at 2.5: mu/delta_2 = 5.68 (sd of ln 0.07)
+        fit d>=10 (11 cut-offs): beta = 2.66 +- 0.08, rms of ln mu 0.052;  rate free: rate/(4 pi) = 0.9996 +- 0.0048 with beta = 2.59 +- 0.88;  power fixed at 2.5: mu/delta_2 = 5.72 (sd of ln 0.07)
+  chi8  predicted power 2.5 (index 2)
+        fit d>=5  (16 cut-offs): beta = 2.64 +- 0.04, rms of ln mu 0.063;  rate free: rate/(4 pi) = 1.0012 +- 0.0016 with beta = 2.80 +- 0.23;  power fixed at 2.5: mu/delta_2 = 4.61 (sd of ln 0.09)
+        fit d>=8  (13 cut-offs): beta = 2.57 +- 0.07, rms of ln mu 0.063;  rate free: rate/(4 pi) = 0.9969 +- 0.0032 with beta = 2.06 +- 0.53;  power fixed at 2.5: mu/delta_2 = 4.73 (sd of ln 0.07)
+        fit d>=10 (11 cut-offs): beta = 2.61 +- 0.09, rms of ln mu 0.060;  rate free: rate/(4 pi) = 0.9931 +- 0.0050 with beta = 1.36 +- 0.90;  power fixed at 2.5: mu/delta_2 = 4.74 (sd of ln 0.07)
+9b. Ratio mu(odd state)/eps(lowest state) at the same matrix size (kappa = 8): ln ratio = gamma ln d + const; predicted gamma = 2 (indices n and n + 2: delta_(n+2)/delta_n = 64 (2 pi d)^2 / ((n+1)(n+2)))
+  zeta  d>=5: gamma = 2.26 +- 0.03 (rms 0.046), ratio/predicted = 0.611 (sd of ln 0.120);  d>=8: gamma = 2.24 +- 0.04 (rms 0.038), ratio/predicted = 0.636 (sd of ln 0.080);  d>=10: gamma = 2.18 +- 0.06 (rms 0.039), ratio/predicted = 0.652 (sd of ln 0.058)
+  chi3  d>=5: gamma = 2.14 +- 0.06 (rms 0.090), ratio/predicted = 0.341 (sd of ln 0.111);  d>=8: gamma = 1.96 +- 0.06 (rms 0.060), ratio/predicted = 0.354 (sd of ln 0.063);  d>=10: gamma = 1.95 +- 0.10 (rms 0.062), ratio/predicted = 0.354 (sd of ln 0.066)
+  chi4  d>=5: gamma = 2.08 +- 0.03 (rms 0.044), ratio/predicted = 0.488 (sd of ln 0.057);  d>=8: gamma = 2.09 +- 0.05 (rms 0.043), ratio/predicted = 0.494 (sd of ln 0.052);  d>=10: gamma = 2.13 +- 0.07 (rms 0.046), ratio/predicted = 0.496 (sd of ln 0.056)
+  chi7  d>=5: gamma = 2.06 +- 0.06 (rms 0.093), ratio/predicted = 0.825 (sd of ln 0.099);  d>=8: gamma = 2.02 +- 0.10 (rms 0.093), ratio/predicted = 0.838 (sd of ln 0.097);  d>=10: gamma = 2.00 +- 0.12 (rms 0.076), ratio/predicted = 0.839 (sd of ln 0.080)
+  chi5  d>=5: gamma = 2.11 +- 0.06 (rms 0.088), ratio/predicted = 0.163 (sd of ln 0.102);  d>=8: gamma = 2.01 +- 0.07 (rms 0.065), ratio/predicted = 0.167 (sd of ln 0.067);  d>=10: gamma = 2.04 +- 0.11 (rms 0.069), ratio/predicted = 0.167 (sd of ln 0.073)
+  chi8  d>=5: gamma = 2.08 +- 0.04 (rms 0.062), ratio/predicted = 0.258 (sd of ln 0.073);  d>=8: gamma = 1.96 +- 0.05 (rms 0.047), ratio/predicted = 0.264 (sd of ln 0.050);  d>=10: gamma = 1.94 +- 0.06 (rms 0.037), ratio/predicted = 0.263 (sd of ln 0.041)
+9c. The form of rStation paper 80 for real odd characters: C(d) = -ln mu - 4 pi d + (9/2) ln d (they report C = -11.4 +- 0.3, ten runs); and the same with the power 7/2 (index 3)
+  chi3  C with 9/2:  4: -12.06  5: -11.85  6: -11.88  7: -11.65  8: -11.60  9: -11.53  10: -11.46  11: -11.31  12: -11.29  13: -11.23  14: -11.15  15: -11.11  16: -11.10  17: -10.83  18: -10.93  19: -10.63  20: -10.44
+        C with 7/2:  4: -13.45  5: -13.46  6: -13.67  7: -13.60  8: -13.68  9: -13.73  10: -13.76  11: -13.70  12: -13.77  13: -13.79  14: -13.78  15: -13.82  16: -13.87  17: -13.66  18: -13.82  19: -13.57  20: -13.44
+  chi4  C with 9/2:  4: -12.03  5: -11.91  6: -11.85  7: -11.63  8: -11.51  9: -11.45  10: -11.26  11: -11.04  12: -11.28  13: -11.14  14: -11.06  15: -11.02  16: -11.00  17: -10.95  18: -10.93  19: -10.84  20: -10.77
+        C with 7/2:  4: -13.42  5: -13.52  6: -13.64  7: -13.58  8: -13.59  9: -13.65  10: -13.56  11: -13.44  12: -13.76  13: -13.71  14: -13.70  15: -13.73  16: -13.77  17: -13.78  18: -13.83  19: -13.79  20: -13.77
+  chi7  C with 9/2:  4: -11.14  5: -11.63  6: -11.51  7: -11.27  8: -11.12  9: -11.13  10: -11.05  11: -11.01  12: -10.88  13: -10.81  14: -10.75  15: -10.73  16: -10.60  17: -10.59  18: -10.54  19: -10.49  20: -10.34
+        C with 7/2:  4: -12.53  5: -13.24  6: -13.31  7: -13.21  8: -13.20  9: -13.33  10: -13.36  11: -13.41  12: -13.36  13: -13.37  14: -13.38  15: -13.44  16: -13.37  17: -13.42  18: -13.43  19: -13.43  20: -13.34
+  all three odd characters, d 4..20  (51 values): C with 9/2 = -11.16, sd 0.43 (from -12.06 to -10.34);  C with 7/2 = -13.55, sd 0.24
+  all three odd characters, d 4..8   (15 values): C with 9/2 = -11.64, sd 0.30 (from -12.06 to -11.12);  C with 7/2 = -13.41, sd 0.29
+  all three odd characters, d 5..10  (18 values): C with 9/2 = -11.52, sd 0.27 (from -11.91 to -11.05);  C with 7/2 = -13.50, sd 0.18
+  all three odd characters, d 8..13  (18 values): C with 9/2 = -11.23, sd 0.23 (from -11.60 to -10.81);  C with 7/2 = -13.57, sd 0.19
+  all three odd characters, d 10..20 (33 values): C with 9/2 = -10.93, sd 0.28 (from -11.46 to -10.34);  C with 7/2 = -13.61, sd 0.18
+  the same at kappa = 4 (not corrected to a large matrix): d 4..20: C with 9/2 = -11.42, sd 0.42 (51 values);  d 5..10: C with 9/2 = -11.77, sd 0.25 (18 values);  d 8..13: C with 9/2 = -11.50, sd 0.23 (18 values)
+  free fit -ln mu - 4 pi d = alpha ln d + beta ln q + C, d 4..20  (51 values): alpha = -3.72 +- 0.04, beta = 0.47 +- 0.05, C = -13.73 +- 0.13, rms 0.13   (rStation: alpha = -3.8, beta = +0.4)
+  free fit -ln mu - 4 pi d = alpha ln d + beta ln q + C, d 5..10  (18 values): alpha = -3.68 +- 0.07, beta = 0.46 +- 0.05, C = -13.82 +- 0.16, rms 0.06   (rStation: alpha = -3.8, beta = +0.4)
+  free fit -ln mu - 4 pi d = alpha ln d + beta ln q + C, d 8..20  (39 values): alpha = -3.61 +- 0.06, beta = 0.44 +- 0.05, C = -13.97 +- 0.17, rms 0.10   (rStation: alpha = -3.8, beta = +0.4)
+  free fit -ln mu - 4 pi d = alpha ln d + beta ln q + C, d 10..20 (33 values): alpha = -3.56 +- 0.09, beta = 0.42 +- 0.05, C = -14.07 +- 0.25, rms 0.11   (rStation: alpha = -3.8, beta = +0.4)
+9d. Index m of the odd state from its shape (0.1 <= x <= 0.8), corrected to a large matrix; predicted n + 2
+  zeta  predicted 6;  d: m  4: 9.57  5: 9.72  6: 7.73  7: 8.37  8: 8.13  9: 8.32  10: 7.64  11: 7.69  12: 7.40  13: 7.40  14: 7.21  15: 7.61  16: 7.13  17: 7.04  18: 7.11  19: 7.33  20: 6.95
+        d>=8  (13 cut-offs): mean 7.46, sd 0.41;  m(d) = m_inf + s/d: m_inf = 6.24 +- 0.19, s = 15.7 +- 2.3
+        d>=10 (11 cut-offs): mean 7.32, sd 0.25;  m(d) = m_inf + s/d: m_inf = 6.46 +- 0.23, s = 12.3 +- 3.2
+  chi3  predicted 3;  d: m  4: 4.69  5: 4.92  6: 4.22  7: 4.63  8: 3.93  9: 4.04  10: 3.78  11: 4.05  12: 3.61  13: 3.80  14: 3.71  15: 3.80  16: 3.74  17: 4.13  18: 3.84  19: 4.04  20: 5.04
+        d>=8  (13 cut-offs): mean 3.96, sd 0.36;  m(d) = m_inf + s/d: m_inf = 4.30 +- 0.35, s = -4.3 +- 4.4
+        d>=10 (11 cut-offs): mean 3.96, sd 0.39;  m(d) = m_inf + s/d: m_inf = 4.76 +- 0.50, s = -11.4 +- 7.0
+  chi4  predicted 3;  d: m  4: 4.79  5: 4.18  6: 4.30  7: 4.12  8: 3.93  9: 3.85  10: 4.16  11: 4.28  12: 3.96  13: 3.82  14: 3.79  15: 3.80  16: 3.82  17: 3.61  18: 3.60  19: 3.75  20: 3.59
+        d>=8  (13 cut-offs): mean 3.84, sd 0.21;  m(d) = m_inf + s/d: m_inf = 3.40 +- 0.16, s = 5.7 +- 2.0
+        d>=10 (11 cut-offs): mean 3.83, sd 0.22;  m(d) = m_inf + s/d: m_inf = 2.96 +- 0.14, s = 12.4 +- 1.9
+  chi7  predicted 3;  d: m  4: 5.39  5: 4.88  6: 4.63  7: 4.35  8: 4.39  9: 4.02  10: 4.17  11: 3.84  12: 4.05  13: 3.95  14: 3.95  15: 3.67  16: 3.80  17: 3.75  18: 4.02  19: 3.90  20: 3.95
+        d>=8  (13 cut-offs): mean 3.96, sd 0.19;  m(d) = m_inf + s/d: m_inf = 3.54 +- 0.14, s = 5.4 +- 1.7
+        d>=10 (11 cut-offs): mean 3.91, sd 0.14;  m(d) = m_inf + s/d: m_inf = 3.65 +- 0.19, s = 3.7 +- 2.7
+  chi5  predicted 2;  d: m  4: 3.63  5: 3.70  6: 2.94  7: 3.67  8: 2.91  9: 2.83  10: 2.80  11: 2.95  12: 2.57  13: 2.92  14: 2.52  15: 2.83  16: 2.95  17: 3.14  18: 2.53  19: 2.70  20: 2.64
+        d>=8  (13 cut-offs): mean 2.79, sd 0.19;  m(d) = m_inf + s/d: m_inf = 2.65 +- 0.19, s = 1.9 +- 2.3
+        d>=10 (11 cut-offs): mean 2.78, sd 0.20;  m(d) = m_inf + s/d: m_inf = 2.66 +- 0.29, s = 1.6 +- 4.1
+  chi8  predicted 2;  d: m  4: 3.44  5: 3.17  6: 3.02  7: 3.52  8: 2.59  9: 2.50  10: 2.86  11: 2.55  12: 2.74  13: 2.67  14: 2.49  15: 2.78  16: 2.88  17: 2.57  18: 3.04  19: 2.70  20: 2.65
+        d>=8  (13 cut-offs): mean 2.69, sd 0.16;  m(d) = m_inf + s/d: m_inf = 2.88 +- 0.16, s = -2.4 +- 2.0
+        d>=10 (11 cut-offs): mean 2.72, sd 0.16;  m(d) = m_inf + s/d: m_inf = 2.78 +- 0.24, s = -0.9 +- 3.3
+9e. The first four levels in the full runs (even 1, odd 1, even 2, odd 2; kappa as in table 1): each ratio of neighbours over delta_(m+2)/delta_m with m = n, n+2, n+4
+  zeta  d=13: levels 3.123e-59, 2.723e-55, 1.203e-51, 3.84e-48;  ratios over predicted: 0.612, 0.579, 0.673
+  zeta  d=20: levels 1.342e-96, 2.966e-92, 3.95e-88, 3.305e-84;  ratios over predicted: 0.656, 0.738, 0.745
+  chi3  d=13: levels 4.667e-66, 1.141e-61, 1.486e-57, 1.412e-53;  ratios over predicted: 0.344, 0.610, 0.935
+  chi3  d=20: levels 3.821e-104, 2.269e-99, 6.925e-95, 1.55e-90;  ratios over predicted: 0.352, 0.604, 0.930
+  chi4  d=13: levels 3.039e-66, 1.041e-61, 1.918e-57, 1.884e-53;  ratios over predicted: 0.481, 0.863, 0.966
+  chi4  d=20: levels 3.59e-104, 3.184e-99, 1.496e-94, 3.298e-90;  ratios over predicted: 0.527, 0.929, 0.917
+  chi7  d=13: levels 1.262e-66, 7.683e-62, 2.038e-57, 1.252e-53;  ratios over predicted: 0.856, 1.242, 0.604
+  chi7  d=20: levels 1.592e-104, 2.111e-99, 1.449e-94, 2.491e-90;  ratios over predicted: 0.787, 1.358, 0.715
+  chi5  d=13: levels 1.658e-68, 5.509e-64, 1.005e-59, 1.462e-55;  ratios over predicted: 0.156, 0.513, 1.022
+  chi5  d=20: levels 1.225e-106, 1.094e-101, 5.602e-97, 1.763e-92;  ratios over predicted: 0.177, 0.608, 0.934
+  chi8  d=13: levels 8.953e-69, 4.815e-64, 1.388e-59, 2.222e-55;  ratios over predicted: 0.252, 0.810, 1.124
+  chi8  d=20: levels 7.311e-107, 9.327e-102, 6.784e-97, 2.639e-92;  ratios over predicted: 0.252, 0.864, 1.155
+
+figures: results/exp26/fig1_characters.png, results/exp26/fig2_matrix_size.png, results/exp26/fig3_odd_sector.png
+done

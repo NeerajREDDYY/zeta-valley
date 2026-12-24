@@ -1,0 +1,180 @@
+{
+ "a_sum_rule_test_vectors": [
+  {
+   "cutoff": 13,
+   "vector": "V0 - (V1 + V-1)/2  (sum of coefficients 0)",
+   "matrix_value": "8.27262869761569557682363586878e-6",
+   "sum_first_1000_zeros": "8.27262869564957642090878733297e-6",
+   "sum_first_10000_zeros": "8.27262869761553835810212309279e-6",
+   "sum_first_100000_zeros": "8.27262869761569556902633932891e-6",
+   "tail_estimate": 7.797433323314198e-24,
+   "sum_plus_tail": "8.27262869761569557682377265222e-6",
+   "relative_difference": 1.653445899083936e-23,
+   "relative_difference_without_tail": -9.425415819909284e-19
+  },
+  {
+   "cutoff": 13,
+   "vector": "random even vector, sum of coefficients 0",
+   "matrix_value": "0.0387289690563287779860318278480",
+   "sum_first_1000_zeros": "0.0387289690513160057698510477952",
+   "sum_first_10000_zeros": "0.0387289690563283771757003088463",
+   "sum_first_100000_zeros": "0.0387289690563287779661535844696",
+   "tail_estimate": 1.9878591527307784e-20,
+   "sum_plus_tail": "0.0387289690563287779860321759969",
+   "relative_difference": 8.989367599431957e-24,
+   "relative_difference_without_tail": -5.1326549254271585e-19
+  },
+  {
+   "cutoff": 13,
+   "vector": "V0 (constant; its transform falls only like 1/t)",
+   "matrix_value": "0.0453328442159587070934518363426",
+   "sum_first_1000_zeros": "0.0440856136030743834510080299879",
+   "sum_first_10000_zeros": "0.0451049046185521384472538037338",
+   "sum_first_100000_zeros": "0.0452960797558836460668695332878",
+   "tail_estimate": 3.676457985255064e-05,
+   "sum_plus_tail": "0.0453328443357361967082574044932",
+   "relative_difference": 2.6421790136132647e-09,
+   "relative_difference_without_tail": -0.0008109894870024212
+  },
+  {
+   "cutoff": 20,
+   "vector": "V0 - (V1 + V-1)/2  (sum of coefficients 0)",
+   "matrix_value": "3.74765119045327902740942365228e-6",
+   "sum_first_1000_zeros": "3.74765118964931470952279619778e-6",
+   "sum_first_10000_zeros": "3.74765119045321286850827779745e-6",
+   "sum_first_100000_zeros": "3.74765119045327902406898380636e-6",
+   "tail_estimate": 3.3399652432561155e-24,
+   "sum_plus_tail": "3.74765119045327902740894904962e-6",
+   "relative_difference": -1.266400328133409e-22,
+   "relative_difference_without_tail": -8.913422504301476e-19
+  },
+  {
+   "cutoff": 20,
+   "vector": "random even vector, sum of coefficients 0",
+   "matrix_value": "0.0467895547029789769059758770219",
+   "sum_first_1000_zeros": "0.0467895547009292511562389479251",
+   "sum_first_10000_zeros": "0.0467895547029788082418415697004",
+   "sum_first_100000_zeros": "0.0467895547029789768974598387508",
+   "tail_estimate": 8.514828153461362e-21,
+   "sum_plus_tail": "0.0467895547029789769059746669042",
+   "relative_difference": -2.5862988228670975e-23,
+   "relative_difference_without_tail": -1.8200725194381203e-19
+  },
+  {
+   "cutoff": 20,
+   "vector": "V0 (constant; its transform falls only like 1/t)",
+   "matrix_value": "0.0271940235466243956670268206722",
+   "sum_first_1000_zeros": "0.0262323936738434186925997728233",
+   "sum_first_10000_zeros": "0.0270141462594952371603200385568",
+   "sum_first_100000_zeros": "0.0271645627044702375865397994304",
+   "tail_estimate": 2.946006899359616e-05,
+   "sum_plus_tail": "0.0271940227734638337476783506342",
+   "relative_difference": -2.8431267649443554e-08,
+   "relative_difference_without_tail": -0.0010833572348588727
+  }
+ ],
+ "b_test_function_in_span": [
+  {
+   "k": 1,
+   "worst_relative_difference_at_4_points": 1.9957445499420862e-260
+  },
+  {
+   "k": 10,
+   "worst_relative_difference_at_4_points": 1.1088747176162566e-262
+  },
+  {
+   "k": 30,
+   "worst_relative_difference_at_4_points": 8.09213345128335e-264
+  },
+  {
+   "k": 50,
+   "worst_relative_difference_at_4_points": 5.96885480244401e-265
+  }
+ ],
+ "c_I_closed_form": {
+  "norm": 1.0,
+  "rows": [
+   {
+    "k": 1,
+    "I_closed_form": 1.0660664052069002,
+    "I_by_integration": 1.0660664052069002,
+    "difference": 0.0
+   },
+   {
+    "k": 10,
+    "I_closed_form": 1.0044378951071122,
+    "I_by_integration": 1.0044378951071125,
+    "difference": 2.220446049250313e-16
+   },
+   {
+    "k": 30,
+    "I_closed_form": 1.0010607348943719,
+    "I_by_integration": 1.0010607348943719,
+    "difference": 0.0
+   }
+  ]
+ },
+ "d_double_precision": [
+  {
+   "cutoff": 13,
+   "N": 240,
+   "bits": [
+    1024,
+    2048
+   ],
+   "zeros_compared": 60,
+   "worst_relative_difference": {
+    "delta": 0.0,
+    "C_meas": 0.0,
+    "C_exact": 0.0,
+    "I": 0.0,
+    "F1": 0.0,
+    "F2": 0.0
+   },
+   "eps_relative_difference": 0.0,
+   "weights_worst_abs_difference_of_ln": 0.0
+  },
+  {
+   "cutoff": 30,
+   "N": 280,
+   "bits": [
+    2304,
+    4608
+   ],
+   "zeros_compared": 187,
+   "worst_relative_difference": {
+    "delta": 0.0,
+    "C_meas": 0.0,
+    "C_exact": 0.0,
+    "I": 0.0,
+    "F1": 0.0,
+    "F2": 0.0
+   },
+   "eps_relative_difference": 0.0,
+   "weights_worst_abs_difference_of_ln": 0.0
+  }
+ ],
+ "e_scan_against_library": [
+  {
+   "cutoff": 13,
+   "N": 240,
+   "zeros_found_by_scan": 240,
+   "zeros_compared": 71,
+   "worst_relative_difference": 9.500577831875456e-269
+  },
+  {
+   "cutoff": 40,
+   "N": 150,
+   "zeros_found_by_scan": 150,
+   "zeros_compared": 139,
+   "worst_relative_difference": 0.0
+  },
+  {
+   "cutoff": 50,
+   "N": 200,
+   "zeros_found_by_scan": 200,
+   "zeros_compared": 186,
+   "worst_relative_difference": 0.0
+  }
+ ]
+}

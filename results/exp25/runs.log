@@ -4,3 +4,4 @@ c=20 N=480 prec=1024: done in 28 s
 c=30 N=560 prec=2048: done in 105 s
 c=30 N=960 prec=2048: done in 351 s
 c=20 N=1920 prec=1024: done in 1157 s
+c=30 N=1440 prec=2048: done in 3809 s

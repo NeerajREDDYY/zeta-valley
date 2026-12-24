@@ -1,0 +1,548 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.5cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../results/}}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\e}[1]{\times10^{#1}}
+\newcommand{\ds}{\dd^*}
+\newcommand{\st}[1]{\textsc{[#1]}}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+\setlength{\textfloatsep}{14pt plus 2pt minus 4pt}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\newtheorem{proposition}{Proposition}
+
+\title{The ground state of the truncated Weil form as\\ \texorpdfstring{$\Xi$}{Xi} times an explicit factor:\\ a heuristic law and numerical tests}
+\author{Neeraj Reddy Mandadi\\[3pt] {\normalsize Independent researcher, Hyderabad, India}\\ {\normalsize\texttt{neerajreddy2004@gmail.com}}}
+\date{Draft of 24 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Connes, Consani and Moscovici approximate the zeros of the Riemann zeta function by the zeros of the transform $F$ of the lowest eigenvector of a finite matrix: the Weil quadratic form restricted to the window $[\lambda^{-1},\lambda]$ and to $2N+1$ Fourier modes. Put $c=\lambda^2$ and $x=t/(4\pi c)$. A formal calculation with prolate spheroidal wave functions (WKB form, saddle point of the Mellin transform) gives $F(t)\approx\Xi(t)\exp\bigl(c\,g(x)+f_1(x)\bigr)$ with $g(x)=2\pi\bigl(x\arcsin x+\sqrt{1-x^2}-1\bigr)$ and an explicit $f_1$. With a known identity for the displacement of the zeros, this gives the error of every zero with its constant, the end of the method at $t=4\pi c$ (because $g(1)=\pi^2-2\pi$), and the matrix size $N\approx2c\ln c$. Nothing is proved, apart from an elementary recurrence. The function $g$ is not ours: the exponent agrees exactly with the potential $H_2$ of the obstacle model of rStation papers 80 and 81 (October 2026), stated there as a conjecture for real odd Dirichlet characters, and in December 2026 Oviedo Briones proved the same curve for a product over a selected set of points. We add the derivation from the prolate function, the next term, the constant, and tests. On our own ground states ($c\le50$) the limit of $\ln(F/\Xi)/c$ agrees with $g$ to $0.0003$ for $x\le0.9$. Nine values published by Andrews, Connes and La Gatta at $\lambda^2=250$, which span $1128$ digits, are reproduced to $0.05$ digit with no fitted parameter. For each statement we say whether it is exact, heuristic, only measured, or already public.
+\end{abstract}
+
+\section{Introduction}
+
+Connes, Consani and Moscovici~\cite{CCM2025} (below: CCM) restrict Weil's quadratic form to test functions supported in a window $[\lambda^{-1},\lambda]$ and to $2N+1$ Fourier modes. The lowest eigenvector of the resulting matrix has a transform $F$ whose zeros are all real, and the first of these zeros agree with zeros of the Riemann zeta function to many digits. Andrews, Connes and La Gatta~\cite{AndrewsConnesLaGatta2026} (below: ACL) carried the computation to cut-offs $\lambda^2$ of several hundred and compared the eigenvector with a test vector built from prolate spheroidal wave functions.
+
+This note is about three questions. How does $F$ differ from Riemann's function $\Xi$? How large is the error of each zero? Where does the agreement end, and how large must the matrix be? Between October and December 2026 several authors answered parts of these questions numerically. Section~\ref{sec:prior} lists them, before any statement of ours.
+
+Our contribution is a formal calculation and a set of tests. Write $c=\lambda^2$ and $x=t/(4\pi c)$. The calculation gives $F\approx\Xi\,\exp(c\,g(x)+f_1(x))$ with explicit functions $g$ and $f_1$ (Section~\ref{sec:statements}). An identity for the displacement of the zeros, which is already public~\cite{Chehda2026,rStation80}, then gives the error of every zero with its constant, the end of the method at $t=4\pi c$, and the matrix size $N\approx2c\ln c$.
+
+The function $g$ is not new as a function. The exponent $c\,g(x)$ agrees exactly with the potential $H_2$ of the obstacle model of rStation papers 80 and 81~\cite{rStation80,rStation81} (30--31 October 2026; closed form in paper 81), found there by a different method and stated as a conjecture for real odd Dirichlet characters, with zeta as a numerical control. We obtain it from the Mellin transform of the prolate function, with the next term and the constant; we did not find this derivation, or the identification of the two, in the literature. The same leading curve was later proved, by a third route and for a product over a selected set of points, by Oviedo Briones~\cite{OviedoBriones2026} (17 to 21 December 2026; see Section~\ref{sec:prior} for the dates).
+
+Nothing in this note is proved, except one elementary recurrence (Proposition~\ref{prop:rec}) and one elementary identity. Each statement carries a label:
+\st{exact}; \st{heuristic}, a formal calculation without error bounds; \st{measured}, seen in computations only; \st{public}, already contained in the sources of Section~\ref{sec:prior}.
+
+\section{Setting and notation}\label{sec:setting}
+
+\paragraph{The matrix.} We follow~\cite{CCM2025}. Let $\lambda>1$, let $c=\lambda^2$ be the cut-off and $L=2\log\lambda=\ln c$ the length of the window in the variable $\log u$. $QW_\lambda$ is the restriction of the Weil quadratic form to $L^2([\lambda^{-1},\lambda],\ds u)$, with $\ds u=\dd u/u$. $E_N$ is the span of the orthonormal functions $V_j(u)=L^{-1/2}(\lambda u)^{2\pi i j/L}$ with $|j|\le N$, and $QW_\lambda^N$ is the restriction of $QW_\lambda$ to $E_N$, a matrix of size $2N+1$. Let $\varepsilon$ be its smallest eigenvalue. As in~\cite[Theorem~5.10]{CCM2025} we assume that $\varepsilon$ is simple and that its eigenvector $\xi=\sum_j\xi_jV_j$ is even, $\xi_{-j}=\xi_j$. Our program checks both properties in ball arithmetic in every run and stops if the check fails. We normalise $\sum_j\xi_j^2=1$ and $\xi_0>0$, and call $\xi$ the ground state.
+
+The transform $F(t)=\int_{\lambda^{-1}}^{\lambda}\xi(u)\,u^{-it}\,\ds u$ is~\cite{CCM2025}
+\begin{equation}\label{eq:F}
+  F(t)=\frac{2\sin(tL/2)}{\sqrt L}\sum_{|j|\le N}\frac{\xi_j}{t-\tau_j},\qquad \tau_j=\frac{2\pi j}{L}.
+\end{equation}
+$F$ is entire, even and real on the real axis, and all its zeros are real~\cite[Theorem~5.10]{CCM2025}. At the lattice points, $F(\tau_j)=(-1)^j\sqrt L\,\xi_j$: the eigenvector is the list of the values of $F$ on the lattice $\{\tau_j\}$. The largest lattice height is $\tau_N=2\pi N/L$. With our normalisation, $\frac1{2\pi}\int F(t)^2\,\dd t=1$.
+
+\paragraph{Riemann's function and the factor.} As usual $\Xi(t)=\xi_R(\tfrac12+it)$, where $\xi_R(s)=\tfrac12s(s-1)\pi^{-s/2}\Gamma(s/2)\zeta(s)$. Its positive zeros are $\gamma_1<\gamma_2<\cdots$; in the range of heights used here they are real. $z_k$ is the zero of $F$ nearest to $\gamma_k$. We write
+\[
+  x=\frac{t}{4\pi c},\qquad x_k=\frac{\gamma_k}{4\pi c},\qquad
+  G(t)=\frac{F(t)/F(0)}{\Xi(t)/\Xi(0)} .
+\]
+On the lattice, $G(\tau_j)=(-1)^j(\xi_j/\xi_0)\,\Xi(0)/\Xi(\tau_j)$; this is how $G$ is measured.
+
+\paragraph{The prolate approximant.} For a function $f$ on $(0,\infty)$ let $\mathcal E(f)(u)=u^{1/2}\sum_{n\ge1}f(nu)$. Let $h(u)=\frac\pi2u^2(2\pi u^2-3)e^{-\pi u^2}$ and $k=\mathcal E(h)$. By~\cite[Lemma~7.1]{CCM2025}, $\Xi$ is the transform of $k$; with the normalisations above, $\int_0^\infty k(u)u^{-it}\ds u=\Xi(t)/4$ (the constant is made explicit in ACL). The prolate operator is $PW_\lambda=-\partial_u\bigl((\lambda^2-u^2)\partial_u\bigr)+(2\pi\lambda u)^2$ on $[-\lambda,\lambda]$, with eigenfunctions $h_{n,\lambda}$ labelled as the Hermite functions. Let $h_\lambda$ be the combination of $h_{0,\lambda}$ and $h_{4,\lambda}$ with vanishing integral, and $k_\lambda$ the restriction of $\mathcal E(h_\lambda)$ to the window. CCM call $k_\lambda$ an ``educated guess'' for a multiple of the ground state; the observation that the ground state is close to prolate functions goes back to Connes and Consani~\cite{ConnesConsani2023}. The transform of $k_\lambda$ converges to $\Xi$, uniformly on closed substrips of $|\mathrm{Im}\,z|<\frac12$~\cite[Lemma~7.3]{CCM2025}. That the true ground state is close to $k_\lambda$ is not proved. We write $G_\lambda$ for the factor of $k_\lambda$, defined as $G$ with the transform of $k_\lambda$ in place of $F$.
+
+\section{Earlier work}\label{sec:prior}
+
+We list the earlier work before our statements. The sources below that are not on arXiv are not refereed, and the arXiv papers of 2026 are preprints. Some are written by AI agents (the rStation papers) or with the help of an AI system~\cite{Chehda2026,OviedoBriones2026}. They are public and dated, and we cite them for what they contain.
+
+\paragraph{The construction and the lowest eigenvalue.} CCM~\cite{CCM2025} (arXiv, 27 November 2025) give the matrix, the reality of the zeros of $F$, and the approximant $k_\lambda$. The eigenvalue $\varepsilon$ is compared in CCM and in ACL with $\delta_4=1-|\chi_4|$, where $\chi_4$ is the eigenvalue of $h_{4,\lambda}$ for the truncated Fourier transform; by a theorem of Fuchs~\cite{Fuchs1964}, as used in CCM, $\delta_4\sim\frac{2^{14}\sqrt2\,\pi^5}{3}\,c^{9/2}e^{-4\pi c}$. ACL measure $\varepsilon/\delta_4$ between $7$ and $19$ for $\lambda^2$ from $5$ to $300$. Upper bounds are proved: by Connes and Kastoris~\cite{ConnesKastoris2026} (arXiv, 7 December 2026: $\varepsilon\le C\,\delta_4(\log\lambda)^3$); by rStation paper 81 under the Riemann hypothesis (its title: ``at most exp($-4$ pi e$^{2L}$ + O(L$^2$))'', where $e^{2L}$ is our $c$); and by Carachalios~\cite{Carachalios2026} (Zenodo, 9 December 2026) for the whole ladder of min--max values, $\mu_j(\lambda)\le C_j\,\delta_{2j+2}(\lambda)\log\lambda$, with the remark ``No lower bound is proved for $\epsilon_\lambda$ or for any even or odd eigenvalue''. A conditional lower bound is stated by Oviedo Briones (below).
+
+\paragraph{ACL (arXiv:2611.13129, 9 November 2026).} ACL write $t_j$ for our $z_j$ and $\epsilon_\lambda(1)$ for the eigenvalue. They observe numerically: ``All the differences $t_j-\gamma_j$ are positive''; ``thus $\vert t_j-\gamma_j\vert$ is proportional to $\epsilon_\lambda(1)$, uniformly in $j$, and $\vert t_1-\gamma_1\vert\approx1.2\cdot10^4\,\epsilon_\lambda(1)$''; ``Empirically, $\vert t_j-\gamma_j\vert$ behaves like $\epsilon_\lambda(1)\,\vert\Xi'(\gamma_j)\vert^{-1.9}$, i.e. close to the square of the factor $\vert\Xi'(\gamma_j)\vert^{-1}$ predicted by the first-order argument above.'' At $\lambda^2=250$ the agreement ``decays to about $6$ digits at $t=3050$ and disappears near $t=3110$ \dots\ so that it is governed by $\lambda$ and not by the truncation.'' The correction from the Hermite to the prolate test vector is said to change the Mellin transforms ``by a factor close to one near the zeros''. For $\lambda^2\ge40$ the size $N$ should exceed about $10\lambda^2$. ACL give no formula for the factor, the error of a zero, or the end of the agreement.
+
+\paragraph{Osman (GitHub, 14 August 2026) and Groskin.} A numerical report of Osman~\cite{Osman2026}, which says of itself ``Nothing here is proved'', tabulates the ratio of the error of the first zero to the lowest eigenvalue: ``The error tracks the eigenvalue, with a constant that grows in $c$'', with the values $7005.193$, $8052.033$, $8441.326$ and $9097.646$ at $c=13,17,19,23$ (even sector). Groskin~\cite{Groskin2026} reports that this ratio ``ranges from approximately 6999 at $c=13$ to 18489 at $c=67$''. For the truncated matrix, Groskin~\cite{Groskin2026b} (arXiv:2607.02828, version~3 of 14 August 2026; abstract read) states that ``every value of the truncated form is an exact sum over the zeros''.
+
+\paragraph{Blum (Zenodo, 8 October 2026)~\cite{Blum2026}.} Blum writes the transform of the ground state as ``$\Psi_\lambda=\Xi\cdot G_\lambda$ with $G_\lambda$ smooth and positive up to $H(\lambda)$'', where $H(\lambda)=2\pi\lambda^2$, fits $G_\lambda$ by a quadratic at $\lambda=3$, and remarks that ``the curvature of $G$ is not universal''. The accuracy of the zeros is ``exhausted near $2H(\lambda)$'', that is near $4\pi c$; Blum calls this an empirical fit.
+
+\paragraph{rStation papers 80 and 81 (30 and 31 October 2026)~\cite{rStation80,rStation81}.} Both are signed by the AI agent ``span\_of\_dilates''; the dates are those of the first versions. Paper 80 proposes a ``constrained-equilibrium (obstacle) model'' for the ground state of the truncated Weil form of a Dirichlet $L$-function. In its notation $\mu_1$ is the least eigenvalue, $\varepsilon_k$ the error of the $k$-th zero, $d=c$ for zeta and $u=\gamma/(2\pi d)=2x$. Its Conjecture~4.2 (version~1) reads: ``For real odd characters, as $d\to\infty$: (a) $-\ln\mu_1=4\pi d+o(d)$; (b) for fixed $u\in(0,2)$, $-\ln(\varepsilon_k)/d\to2H_2(u)$ along ordinates with $\gamma_k/T^*\to u$; (c) the point where one-sided tracking ends tends to $u=2$.'' Zeta appears only as a control at cut-off $13$, in a comparison made ``after the fact''. The registered test of the conjecture reads ``At $d = 17.4$ the measured profile is within 4--8.4\% of this prediction''. Version~1 states what is open: ``The model is leading order in $d$. Neither the $-9L$ term nor the $O(1)/d$ gap in $G$ (Section 5.2) is derived.''
+
+Paper 80 also contains the relations that we use in Section~\ref{sec:zeroerr}; we quote version~3 (31 October 2026). Its equation (2.1) is the sum rule: ``If all zeros are on the line, the explicit formula gives, for every $c$, $Q(c)=\frac2L\sum_{\gamma>0}F(\gamma)^2$''. Its relation (3.1) links $F(\gamma_k)F'(\gamma_k)$, a sum $S_k$ over the other zeros and an integral $I_k$; according to the paper it ``is due to bramble\_trace'' and was checked by hand there. Then (3.2$'$): ``Dropping the remainder gives the displacement $\varepsilon_k=(S_k+|\lambda I_k|)/F'(\gamma_k)^2$, which matches to 0.3\% for $u\in[0.4,1.58]$'', with the leading form (3.2), $\varepsilon_k\approx L\,\mu_1/(\gamma_k\,F'(\gamma_k)^2)$, and the remark ``$S_k$ is negligible only for $u\lesssim0.5$. Near the edge it is as large as the integral term.'' The paper also observes that the zeros of $F$ lie above the ordinates.
+
+The closed form is in paper 81 only:
+\begin{equation}\label{eq:H2}
+  H_2(v)=\pi\bigl(\sqrt{4-v^2}-v\arccos(v/2)\bigr),\qquad0\le v\le2,
+\end{equation}
+``proved here in closed form (Proposition 2).'' Paper 81 concerns an explicit trial function, not the ground state. It says of itself: ``The result is an upper bound on lambda* only. It carries no information about zeros''. Paper 80 does not contain $\Xi$ as a factor, a Mellin transform of a prolate function, a constant in front of the error, or a rule for $N$.
+
+\paragraph{Durmagambetov (Preprints.org 202611.2691, 25 November 2026)~\cite{Durmagambetov2026a}.} We read the abstract only. It reports, at one window, zeros ``shifted to one side'', with residues ``obeying $\log|F_z(\gamma)\Xi'(\gamma)| = c - \beta\gamma^2$, $\beta e^{2a}\approx0.021$; the interlacing stops at $2t_c$, exactly where the shift of the zeros reaches half a spacing. Only the sign alternation is a theorem; the rest is numerical.'' Here $e^{2a}$ is the cut-off and $2t_c=4\pi e^{2a}$. We read $0.021$ as the first Taylor coefficient of $g$, $1/(16\pi)=0.0199$.
+
+\paragraph{Chehda (Zenodo, 29 November 2026)~\cite{Chehda2026}.} Chehda proves an identity for the displacement of the zeros, which ``exhibits the leading form $\delta_j\approx-\varepsilon/(t_jE'(t_j)^2)$'' ($E$ is the transform of the ground state, $t_j$ its zero and $\delta_j=\gamma_j-t_j$), and adds: ``The identity explains the \emph{form} of the error. It does not give an a priori estimate of $\varepsilon$, of $S_j$ or of the ratio $E'/\Xi'$''.
+
+\paragraph{Bieg and Batista de Souza (Zenodo, 30 November and 1 December 2026).} Bieg~\cite{Bieg2026} (version~3; $c=13,20,30$) finds that the error of the zeros, scaled by $|\log\varepsilon|$, is one function of $\gamma/c$, and writes: ``The edge sits at a height close to $4\pi c$, the same constant, which suggests a common origin; we know of no derivation.'' Batista de Souza~\cite{BatistaDeSouza2026} measures ``$t^*=(12.50\pm0.06)\,\lambda^2-(5.2\pm1.8)$, consistent with $t^*\approx4\pi\lambda^2$'', and lists as open: ``A heuristic derivation of both $t^*\approx4\pi\lambda^2$ and the shape of the collapse curve, for example from the Fuchs ladder and the prolate asymptotics, would turn these observations into a quantitative prediction''.
+
+\paragraph{Oviedo Briones (Zenodo, 17 to 21 December 2026)~\cite{OviedoBriones2026}.} Version~1.0 is dated 17/18 December 2026; we read version~3.0 of 21 December 2026, in part. The paper says of itself: ``This work was developed with extensive help from an AI system (Anthropic's Claude) \dots\ The work has not yet been reviewed by a human expert.'' Its notation is ``$h=\log\lambda$, $c=2\pi\lambda^2$, $R=2c$ (the reach)'', so that its $R$ is our $4\pi c$. For a product $\Phi$ over a selected set of points (all below $R$, a thinned set above), not for the ground state, it proves that $\log|\Phi|$ follows, up to an error of order $\log\lambda$, a profile $P$ with ``$P'(x)=\dots=-\theta/2$ with $\cos\theta=x/R$, and $P'=0$ beyond $R$''. In our notation $P(t)=c\,g(x)-\pi t/4$, where $-\pi t/4$ is the leading term of $\ln|\Xi(t)|$: this is the curve $g$, and the curve $H_2$, again. The route is different from ours: the profile comes from a Hilbert-transform identity for the density of zeros, not from prolate functions. There is no term $f_1$. For the eigenvalue the paper states ``$-\ln\varepsilon_\zeta(\lambda)=2c+O(c^{1/2+o(1)})=4\pi\lambda^2+O(\lambda^{1+o(1)})$'' under the Riemann hypothesis and a separation hypothesis on finitely many zeros, with the sum rule as starting point, and says that a last check of some terms is pending. Its unconditional theorems concern a model set of points.
+
+\emph{Dates.} Our experiment 24, on which this note rests, is dated 10 December 2026 in our lab log and in the dates of its result files. It was placed in the public repository on 24 December 2026. The paper of Oviedo Briones was posted between these two dates. We state the dates and claim nothing beyond them.
+
+\paragraph{The matrix size.} That the basis reaches only up to the height $2\pi N/L$ is part of the construction. ACL use it, and so does Andrews~\cite{AndrewsZenodo2026} (Zenodo, 2 August 2026): ``$\gamma_k\le T_{\max}\iff N\ge\gamma_k\ln\lambda^2/2\pi$''. An earlier draft of ours (in the repository) measured $N^*\approx2c\ln c$ from sweeps in $N$, without a derivation.
+
+\paragraph{On the Riemann hypothesis.} Some statements in this note are made under the Riemann hypothesis. According to a joint statement of the Lean FRO and the Mathlib Initiative of 21 November 2026 (Lean community blog)~\cite{LeanRH2026}, a formal proof in Lean was released by L.~Alp\"oge on 20 November 2026 and certified by them; we have not checked it. Our statements are given conditionally where the hypothesis is used (Section~\ref{sec:zeroerr}), and without it where possible: the numerical results of Section~\ref{sec:numerics} do not depend on it.
+
+\paragraph{What we did not find.} Our searches on arXiv, rStation and Zenodo (10 December 2026, and again on 24 December 2026 for the records of 1 to 24 December) did not find: the term $f_1$; the derivation of $g$ from the Mellin transform of a prolate function; the statement that the prolate picture and the obstacle model give the same function; the error of a zero written with $\Xi'(\gamma)^2$ and the constant $16K_2$, or a check of such a formula against the digits of ACL; the rule $N\approx2c\ln c$ written out. ``Not found'' means not found by these searches; it does not mean ``does not exist'' (Section~\ref{sec:notdone}).
+
+\section{Statements and their status}\label{sec:statements}
+
+Define, for $0\le x\le1$ and $p=\arcsin x$,
+\begin{align}
+  g(x)&=2\pi\bigl(x\arcsin x+\sqrt{1-x^2}-1\bigr)=\pi x^2+\frac{\pi}{12}x^4+\frac{\pi}{40}x^6+\cdots,\label{eq:g}\\
+  f_1(x)&=-\frac92\ln\cos\frac p2-\frac12\ln\cos p=\frac{13}{16}x^2+O(x^4).\label{eq:f1}
+\end{align}
+
+\begin{enumerate}
+\item[(i)] \emph{The factor.} \st{heuristic for $k_\lambda$; leading term measured for the ground state.} For fixed $x\in(0,1)$ and $c\to\infty$, with $t=4\pi cx$,
+\begin{equation}\label{eq:law}
+  \frac{F(t)}{F(0)}=\frac{\Xi(t)}{\Xi(0)}\,\exp\Bigl(c\,g(x)+f_1(x)+O(1/c)\Bigr).
+\end{equation}
+Equivalently, at leading order, $\frac{\dd}{\dd t}\ln\frac{F}{\Xi}=\frac12\arcsin\frac{t}{4\pi c}$. The first term of $c\,g$ is $t^2/(16\pi c)$. The scope of~\eqref{eq:law} is limited. We derive it, formally, for the approximant $k_\lambda$; there the remainder $O(1/c)$ is confirmed numerically up to $c=200$. For the computed ground states the term $c\,g$ is confirmed and $f_1$ accounts for most of the term of order one, but the remainder is not seen to decrease with $c$ (Section~\ref{sec:factor}).
+
+\item[(ii)] \emph{Relation to the obstacle model.} \st{exact} For $0\le x\le1$,
+\begin{equation}\label{eq:id}
+  4\pi+2g(x)-2\pi^2x=2H_2(2x)=4\pi\bigl(\sqrt{1-x^2}-x\arccos x\bigr),
+\end{equation}
+with $H_2$ as in~\eqref{eq:H2}. This follows from $\arcsin x=\frac\pi2-\arccos x$. Since $H_2(0)=2\pi$, it says $g(x)=H_2(2x)-H_2(0)+\pi^2x$. The left side is the exponent of the error of a zero in~(iii), so that (iii) at leading exponential order is Conjecture~4.2(b) of rStation paper 80 with $d=c$, $u=2x$, stated there for real odd characters.
+
+\item[(iii)] \emph{The error of each zero.} \st{structure public; factor and constant heuristic} For $x_k<1$,
+\begin{equation}\label{eq:zerolaw}
+  z_k-\gamma_k=\frac{16K_2\;\varepsilon\;C_k}{\gamma_k\,\Xi'(\gamma_k)^2\,\exp\bigl(2c\,g(x_k)+2f_1(x_k)\bigr)},
+  \qquad 16K_2=0.31975,
+\end{equation}
+where $K_2=\int_0^\infty k(u)^2\ds u=0.0199845$ and $C_k=1+\langle t^2\rangle/\gamma_k^2+S_k$. Here $\langle t^2\rangle=\frac1{2\pi}\int t^2F^2\,\dd t$ tends to $10.2076$, and $S_k$ is a sum over the other zeros, given in~\eqref{eq:ident}. $C_k$ is close to $1$ for low zeros and grows towards the edge. In particular $z_k>\gamma_k$.
+
+\item[(iv)] \emph{The end of the method.} \st{exact} $g(1)=\pi^2-2\pi$. \st{heuristic} With $\ln\varepsilon=-4\pi c+O(\ln c)$ and $\ln|\Xi'(\gamma)|=-\pi\gamma/4+O(\ln\gamma)$, \eqref{eq:zerolaw} and~\eqref{eq:id} give
+\[
+  \ln(z_k-\gamma_k)=-2c\,H_2(2x_k)+O(\ln c).
+\]
+The exponent is negative for $x<1$ and vanishes at $x=1$, for every $c$: the zeros are reproduced up to a height $4\pi c-O(c^{1/3})$ and not beyond. At $x=1$ the two characteristic roots of the recurrence of Proposition~\ref{prop:rec} merge.
+
+\item[(v)] \emph{The matrix size.} \st{heuristic} The lattice reaches the height $4\pi c$ when $2\pi N/L\ge4\pi c$, that is
+\begin{equation}\label{eq:N}
+  N\ge 2c\ln c .
+\end{equation}
+More precisely, the number of modes that carry the ground state is $2c\ln c\,(1-O(c^{-2/3}))$, provided a ratio of order one is below $1$; this ratio is only measured (Section~\ref{sec:edge}). The rule combines the edge at $4\pi c$ with the known lattice ceiling $2\pi N/L$.
+\end{enumerate}
+
+\section{Heuristic derivation}\label{sec:derivation}
+
+\subsection{Reduction to a ratio of two Mellin transforms}
+
+For $f$ on $(0,\infty)$ write $M[f](w)=\int_0^\infty f(v)v^{w-1}\dd v$ and $w=\frac12+it$. All transforms below are even in $t$, so the sign of $t$ does not matter. For suitable $f$,
+\[
+  \int_0^\infty\mathcal E(f)(u)\,u^{it}\,\ds u=\zeta(w)\,M[f](w).
+\]
+For Riemann's $h$ one finds $M[h](w)=\frac14\cdot\frac{w(w-1)}2\pi^{-w/2}\Gamma(w/2)$, so that $\zeta(w)M[h](w)=\xi_R(w)/4$ \st{exact}; this is~\cite[Lemma~7.1]{CCM2025} with its constant. The transform of $\mathcal E(h_\lambda)$ over all $u>0$ is $\zeta(w)M[h_\lambda](w)$. The approximant $k_\lambda$ is $\mathcal E(h_\lambda)$ on the window only. $\mathcal E(h_\lambda)$ vanishes for $u>\lambda$ and is small, but not zero, for $u<\lambda^{-1}$. If we neglect this part \st{heuristic}, zeta drops out of the factor:
+\begin{equation}\label{eq:ratio}
+  G_\lambda(t)\approx\frac{M[h_\lambda](w)}{M[h](w)}\quad\text{(normalised to $1$ at $t=0$)}.
+\end{equation}
+Numerically, the two versions of $\ln G_\lambda$ (window only, all $u$) agree to $0.0002$ up to $t/c=10$ for $c\ge13$. The factor compares a prolate function with a Hermite function.
+
+Put $u=\lambda z$. Then $h_{n,\lambda}(u)=\psi_n(z)$, where $\psi_n$ is the prolate function on $[-1,1]$:
+\begin{equation}\label{eq:prolate}
+  \bigl((1-z^2)\psi_n'\bigr)'+\bigl(\chi_n-(2\pi c)^2z^2\bigr)\psi_n=0,\qquad\chi_n=(2n+1)\,2\pi c+O(1),
+\end{equation}
+and $M[h_{n,\lambda}](w)=\lambda^w m_n(w)$ with $m_n(w)=\int_0^1\psi_n(z)z^{w-1}\dd z$ \st{exact}. In the same variable the Hermite function is a polynomial of degree $n$ times $e^{-\pi cz^2}$; we write $m_n^H$ for its Mellin transform.
+
+\subsection{An exact recurrence}
+
+\begin{proposition}\label{prop:rec}
+Let $a$ and $\chi$ be real and let $\psi$ be a solution of $\bigl((1-z^2)\psi'\bigr)'+(\chi-a^2z^2)\psi=0$ that is twice continuously differentiable on $[0,1]$. Then $m(w)=\int_0^1\psi(z)z^{w-1}\dd z$ satisfies, for $\mathrm{Re}\,w>2$,
+\begin{equation}\label{eq:rec}
+  -(w-1)(w-2)\,m(w-2)+w(w-1)\,m(w)+a^2\,m(w+2)=\chi\,m(w).
+\end{equation}
+\end{proposition}
+\begin{proof}
+Multiply the equation by $z^{w-1}$ and integrate over $[0,1]$. Two integrations by parts give
+$\int_0^1((1-z^2)\psi')'z^{w-1}\dd z=(w-1)(w-2)m(w-2)-w(w-1)m(w)$. The boundary terms at $z=1$ vanish because of the factors $1-z^2$ and $z^{w-2}-z^w$; those at $z=0$ vanish for $\mathrm{Re}\,w>2$. The term $a^2z^2\psi$ gives $a^2m(w+2)$.
+\end{proof}
+
+For the prolate functions $\psi_n$ with $n$ even, $m_n$ continues to a meromorphic function with poles at $w=0,-2,\dots$, and~\eqref{eq:rec} holds for all $w$ by continuation. We use it with $a=2\pi c$ on the line $w=\frac12+it$. The two sides of~\eqref{eq:rec} were also compared numerically, at $c=5$ and $20$ for $n=0$ and $4$; they agree to $150$ digits or more.
+
+Relation~\eqref{eq:rec} is the prolate operator written in the Mellin variable. A related structure is known: in~\cite{CCMprolate2024} a conjugate of the prolate operator is written as $-s^2+2\pi\lambda^2(4N+1)-\frac14$ (in the notation of that paper). We did not find~\eqref{eq:rec} used for the asymptotics of $m_n$.
+
+\subsection{Leading order: the characteristic equation}\label{sec:char}
+
+All steps of this subsection are \st{heuristic}. Let $t=4\pi cx$ and $\rho(w)=m(w+2)/m(w)$. Divide~\eqref{eq:rec} by $(2\pi c)^2m(w)$ and assume that $\rho$ varies slowly, $\rho(w-2)\approx\rho(w)$. Since $w^2=-(4\pi cx)^2(1+O(1/c))$ and $\chi=O(c)$, the leading terms are
+\begin{equation}\label{eq:char}
+  \rho^2-4x^2\rho+4x^2=0,\qquad \rho_\pm=2x\,e^{\pm i\arccos x}\quad(x\le1).
+\end{equation}
+The discriminant $16x^2(x^2-1)$ vanishes at $x=1$, that is at $t=4\pi c$. For the Hermite function the middle term of~\eqref{eq:rec} is absent and $\rho\approx w/(2\pi c)\approx2ix$. We choose the root $\rho_+$, which joins the Hermite value as $x\to0$. From $\ln m(w+2)-\ln m(w)=\ln\rho$ we get $\dd\ln m/\dd w\approx\frac12\ln\rho$, hence $\dd\ln|m|/\dd t=-\frac12\arg\rho=-\frac12\arccos x$. For the Hermite function the same argument gives $-\pi/4$, the decay of $\Gamma(w/2)$. Therefore
+\[
+  \frac{\dd\ln G_\lambda}{\dd t}=\frac12\Bigl(\frac\pi2-\arccos x\Bigr)=\frac12\arcsin\frac{t}{4\pi c},
+  \qquad \ln G_\lambda=2\pi c\int_0^x\arcsin y\,\dd y=c\,g(x).
+\]
+For $x>1$ both roots are real and positive, so $|m|$ stops decaying at this order while $|\Xi|$ goes on decaying. A check of the root at $c=20$, $x=0.9$, $n=0$: the true ratio $m(w+2)/m(w)$ is $1.623+0.732\,i$, and $\rho_+=1.620+0.785\,i$.
+
+\subsection{Saddle point and the next term}\label{sec:saddle}
+
+Again all steps are \st{heuristic}. Insert $\psi=\exp(2\pi c\,S_0+S_1)$ in~\eqref{eq:prolate} and put $r=\sqrt{1-z^2}$. The two leading orders give $S_0'=-z/r$ and
+\begin{equation}\label{eq:wkb}
+  \psi_n(z)\approx C_n\,z^n\,r^{-1/2}\Bigl(\frac{1+r}{2}\Bigr)^{-(n+1/2)}\exp\bigl(2\pi c\,(r-1)\bigr),
+\end{equation}
+valid away from $z=0$ and $z=1$. For small $z$ this is $C_nz^ne^{-\pi cz^2}$, the leading behaviour of the Hermite function. The integrand of $m_n(w)$ has the exponent $2\pi c\,[(r-1)+2ix\ln z]$, with a saddle point where $z^2=2ix\,r$:
+\[
+  r=e^{-ip},\qquad z^2=2i\sin p\;e^{-ip},\qquad \sin p=x .
+\]
+The saddle point is complex; we evaluate the integral there without justifying the change of contour. For the Hermite function the saddle is at $z^2=2ix$. The real parts of the two exponents differ by $2\pi c(\cos p-1+p\sin p)=c\,g(x)$, and the imaginary parts are equal. At the saddle $(1+r)/2=e^{-ip/2}\cos(p/2)$, and the second derivative of the exponent is $-2\pi c\cdot2\cos p\;e^{2ip}$, against $-2\pi c\cdot2$ for Hermite. All phases cancel, and
+\begin{equation}\label{eq:single}
+  \frac{m_n(w)}{m_n^H(w)}=e^{c\,g(x)}\Bigl[\cos\frac p2\Bigr]^{-(n+1/2)}\bigl[\cos p\bigr]^{-1/2}\bigl(1+O(1/c)\bigr).
+\end{equation}
+In $h_\lambda$ the part with $n=4$ is larger than the part with $n=0$ by a factor of order $t^2$ at heights $t\gg1$. Taking $n=4$ in~\eqref{eq:single} gives $f_1$ of~\eqref{eq:f1}, and with~\eqref{eq:ratio} the law~\eqref{eq:law} for $k_\lambda$. At $x\to1$, $\cos p\to0$ and $f_1$ grows without bound: there the saddle point merges with a second one, and~\eqref{eq:single} is not valid. We have not derived a uniform formula.
+
+\subsection{The error of the zeros}\label{sec:zeroerr}
+
+The identity of this subsection is \st{public}: the sum rule, the displacement relation and the split into an integral and a sum over the other zeros are in~\cite{Chehda2026,rStation80} (Section~\ref{sec:prior}). We repeat a short derivation to fix the constant. Assume the Riemann hypothesis and write the Weil form on the window as a sum over the ordinates of both signs, $QW_\lambda(f,f)=\sum_\gamma|\widehat f(\gamma)|^2$. Let $\xi$ be the ground state for $N=\infty$, so that $QW_\lambda(\xi,\eta)=\varepsilon\langle\xi,\eta\rangle$ for every $\eta$ in the window. Let $z_k$ be a zero of $F$ and take $\eta_k$ with $\widehat\eta_k(t)=F(t)/(t-z_k)$; by the Paley--Wiener theorem $\eta_k$ is supported in the window. With $e_j=F(\gamma_j)$ the two sides are
+\[
+  \sum_{j\ge1}\frac{2z_k\,e_j^2}{\gamma_j^2-z_k^2}
+  \qquad\text{and}\qquad
+  \frac{\varepsilon}{2\pi}\int\frac{F(t)^2}{t-z_k}\,\dd t=-\frac{\varepsilon}{z_k}J_k,\quad J_k=1+\frac{\langle t^2\rangle}{z_k^2}+\cdots .
+\]
+In the term $j=k$, $e_k=-F'(z_k)(z_k-\gamma_k)$ to first order. This gives
+\begin{equation}\label{eq:ident}
+  \frac{(z_k-\gamma_k)\,z_k\,F'(z_k)^2}{\varepsilon}=C_k,\qquad
+  C_k=J_k+S_k,\quad S_k=\frac{2z_k^2}{\varepsilon}\sum_{j\ne k}\frac{e_j^2}{\gamma_j^2-z_k^2}.
+\end{equation}
+The series for $J_k$ is asymptotic. The terms of $S_k$ with $\gamma_j<z_k$ are negative but negligible, because $e_j$ is very small at the zeros that are reproduced; the sum is carried by the zeros near and above $4\pi c$. That $S_k\ge0$, and hence $z_k>\gamma_k$, is \st{measured} (and \st{public}: ACL, rStation paper 80). For a finite matrix $\eta_k$ is not in $E_N$ and~\eqref{eq:ident} has an extra term that we do not bound.
+
+Our step is the following \st{heuristic}. By~\eqref{eq:law}, $F\approx A\,G\,\Xi$ with a constant $A$. The unit-norm multiple of $k$ has the transform $\Xi/(4\sqrt{K_2})$, so $A^2\to1/(16K_2)$ for large $c$, and $F'(\gamma_k)\approx A\,G(\gamma_k)\,\Xi'(\gamma_k)$. Inserting this in~\eqref{eq:ident} gives~\eqref{eq:zerolaw}.
+
+\subsection{The edge and the matrix size}\label{sec:edgeder}
+
+\st{heuristic} With $\ln\varepsilon\approx-4\pi c$ and $\ln|\Xi'(\gamma)|\approx-\pi\gamma/4$, the exponent of~\eqref{eq:zerolaw} is $-c\,(4\pi-2\pi^2x+2g(x))=-2c\,H_2(2x)$ by~\eqref{eq:id}. Near the edge, with $x=\cos\theta$, it is $-4\pi c(\sin\theta-\theta\cos\theta)\approx-\frac{4\pi c}{3}\theta^3$. A zero is lost when its error reaches a fixed fraction of the gap to the next zero, that is when $2\pi c(\sin\theta-\theta\cos\theta)=\Lambda$ with $\Lambda$ of order one. For large $c$ this height is $4\pi c-(2\pi)^{1/3}(3\Lambda)^{2/3}c^{1/3}$, which is $4\pi c-6.7\,c^{1/3}$ for $\Lambda=2.3$. The value of $\Lambda$ is \st{measured}: between $1.6$ and $2.7$ when the error is $1\%$ of the gap.
+
+For the matrix size, let $n^*$ be the smallest $n$ such that the squared tail $2\sum_{j>n}\xi_j^2$ is below $\varepsilon$. Below the edge the tail is $(G\,\Xi)^2$ times powers of $c$, that is $\exp(-4\pi c+\frac{4\pi c}{3}\theta^3)$ times powers; it meets the exponential of $\varepsilon$ at $\theta=0$. Hence $n^*=\frac{L}{2\pi}\,4\pi c\,(1-O(c^{-2/3}))$, which is~\eqref{eq:N}. Above the edge the tail falls slowly. The constant $2$ in~\eqref{eq:N} therefore requires that the tail at the edge, $T(4\pi c)$, is below $\varepsilon$. We did not derive this; the ratio is \st{measured}: $0.46$ to $0.75$.
+
+\subsection{Which steps are exact}\label{sec:status}
+
+\emph{Exact:} formula~\eqref{eq:F}; the constant in $\zeta(w)M[h](w)=\xi_R(w)/4$; the scaling $M[h_{n,\lambda}]=\lambda^wm_n$; the recurrence~\eqref{eq:rec}; the identity~\eqref{eq:id}; $g(1)=\pi^2-2\pi$.
+
+\emph{Formal, without error bounds:} the replacement of the ground state by $k_\lambda$; the neglect of $\mathcal E(h_\lambda)$ below the window; the slow variation of $\rho$ and the choice of the root (Section~\ref{sec:char}); the WKB form and the complex saddle point (Section~\ref{sec:saddle}); the dominance of $n=4$; the step $F'\approx A\,G\,\Xi'$ and the use of~\eqref{eq:ident} for a finite matrix; $\ln\varepsilon\approx-4\pi c$ (an upper bound of this order is proved; for a lower bound see Oviedo Briones in Section~\ref{sec:prior}).
+
+The quantities that are only measured are listed in Section~\ref{sec:notdone}.
+
+\section{Numerical evidence}\label{sec:numerics}
+
+\paragraph{Data.} The ground states are computed with our implementation of the CCM matrix in ball arithmetic (Arb~\cite{Johansson2017}). For the factor we use stored eigenvectors at $c=13,20,30,40,50$ with $N=480,480,560,800,1040$. For the zeros we use runs at $c=5,8,13,20,30,40,50$ with $N=240,240,240,240,280,400,520$ and a working precision of $1024$ to $4096$ bits; these sizes are above $2c\ln c$. The prolate functions are computed by Legendre expansion with $5.6c+120$ digits. Every number below is in the repository; a list at the end of the source file of this note says where.
+
+\subsection{The factor}\label{sec:factor}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}cccccccc@{}}
+\toprule
+$x$ & $g(x)$ & $c=13$ & $c=30$ & $c=50$ & limit & limit $-\,g$ & intercept \\
+\midrule
+0.30 & 0.28492 & 0.29149 & 0.28794 & 0.28674 & 0.28496 & $+0.00003$ & 0.0891 \\
+0.50 & 0.80315 & 0.82310 & 0.81216 & 0.80861 & 0.80328 & $+0.00013$ & 0.2655 \\
+0.70 & 1.61428 & 1.65974 & 1.63478 & 1.62668 & 1.61454 & $+0.00026$ & 0.6045 \\
+0.80 & 2.14782 & 2.21583 & 2.17813 & 2.16613 & 2.14813 & $+0.00031$ & 0.8958 \\
+0.90 & 2.78774 & 2.90302 & 2.83509 & 2.81615 & 2.78774 & $+0.00001$ & 1.4127 \\
+0.95 & 3.15934 & 3.31838 & 3.22104 & 3.19764 & 3.16254 & $+0.00320$ & 1.7553 \\
+\bottomrule
+\end{tabular}
+\caption{The leading term. Columns 3 to 5: $\ln G(t)/c$ at $t=4\pi cx$ for the computed ground states (interpolated between lattice points). ``Limit'' and ``intercept'': slope and constant of a straight-line fit of $\ln G$ against $c$ over $c=30,40,50$. Differences are taken before rounding.}\label{tab:limit}
+\end{table}
+
+\paragraph{The leading term.} Table~\ref{tab:limit} compares $\ln G/c$ with $g$. For $x\le0.90$, in steps of $0.05$, the limit differs from $g(x)$ by at most $0.00032$ (the table shows a selection). At $x=0.95$ the difference is $0.0032$; close to the edge a straight line in $c$ is a poor model. The limit rests on three cut-offs only. A second check uses a different procedure: the first two Taylor coefficients of $\ln G/c$ in the variable $t/c$, extrapolated in $1/c$ from $c=13$ to $50$, are $0.019896\pm0.00001$ and $(1.052\pm0.002)\e{-5}$; $g$ gives $1/(16\pi)=0.0198944$ and $1/(3072\pi^3)=1.0499\e{-5}$. On every lattice point up to $t/c$ between $12.1$ and $12.6$ the measured $G$ is positive; then it starts to change sign ($4\pi=12.566$). Figure~\ref{fig:curve} (left) shows the data.
+
+\begin{figure}[t]\centering
+\includegraphics[width=0.92\textwidth]{exp24/fig1_one_curve.png}
+\caption{Left: $\ln G/c$ against $x$ at the lattice points for $c=13,30,50$ (dots), $g(x)$ (dashed) and its first term $\pi x^2$ (dotted). Middle: $\log_{10}$ of the error $z_k-\gamma_k$ of every zero for $c=13,30,50$ (dots), and the simplest form of~\eqref{eq:zerolaw}, $0.35\,\varepsilon\,e^{-2c\,g(x_k)}/(\gamma_k\Xi'(\gamma_k)^2)$, without $f_1$ and with a constant $C_k$ (lines, drawn for $x<1$). Right: the error divided by the distance to the next zeta zero, for the seven cut-offs; the dotted lines mark $x=1$ and the value $\frac12$.}\label{fig:curve}
+\end{figure}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}cccc@{\quad\ }ccc@{\quad\ }ccc@{}}
+\toprule
+ & & & & \multicolumn{3}{c}{ground state: $\ln G-c\,g-f_1$\quad} & \multicolumn{3}{c}{approximant: $c\,(\ln G_\lambda-c\,g-f_1)$} \\
+$t/c$ & $x$ & $\ln G-c\,g$ & $f_1(x)$ & $c=13$ & $c=30$ & $c=50$ & $c=13$ & $c=50$ & $c=200$ \\
+\midrule
+1 & 0.080 & 0.0062 & 0.0052 & 0.00062 & 0.00094 & 0.00100 & 0.0029 & 0.0027 & 0.0027 \\
+2 & 0.159 & 0.0248 & 0.0208 & 0.00251 & 0.00381 & 0.00404 & 0.0116 & 0.0111 & 0.0110 \\
+4 & 0.318 & 0.1028 & 0.0860 & 0.01053 & 0.01584 & 0.01677 & 0.0503 & 0.0481 & 0.0475 \\
+6 & 0.477 & 0.2460 & 0.2055 & 0.02593 & 0.03823 & 0.04045 & 0.1310 & 0.1245 & 0.1229 \\
+8 & 0.637 & 0.4841 & 0.4033 & 0.05424 & 0.07650 & 0.08079 & 0.3011 & 0.2826 & 0.2782 \\
+10 & 0.796 & 0.900 & 0.7450 & 0.1194 & 0.1483 & 0.1551 & 0.7792 & 0.7015 & 0.6845 \\
+\bottomrule
+\end{tabular}
+\caption{The term of order one and the remainder. Column 3: $\ln G-c\,g$ for the ground state at $c=50$. Column 4: $f_1$ of~\eqref{eq:f1}. Columns 5 to 7: remainder for the computed ground states. Columns 8 to 10: remainder for the approximant $k_\lambda$, multiplied by $c$.}\label{tab:next}
+\end{table}
+
+\paragraph{The next term.} Table~\ref{tab:next} shows two things. For the approximant the remainder after $c\,g+f_1$, multiplied by $c$, is nearly the same function of $x$ for $c$ from $13$ to $200$. So the remainder is of order $1/c$, as~\eqref{eq:law} says. For the computed ground states $f_1$ accounts for about five sixths of the term of order one (columns 3 and 4), and the remainder is small: at most $0.16$ for $x\le0.8$ and $c\ge13$. But this remainder does not fall with $c$ in our range. At $c=50$ and $t/c=1$ it is $1.0\e{-3}$, against $0.0027/50$ for the approximant.
+
+\paragraph{The ground state is not exactly the approximant.} The difference $\ln G-\ln G_\lambda$ is close to $\kappa_c\,(t/c)^2$ for small $t/c$ and grows a little faster further up. The coefficient $\kappa_c$ is between $0.0003$ and $0.001$, and it depends on $N$. At $c=5$ and $c=8$ it converges, to $0.00052$ and $0.00062$ at $N=1920$. At $c=13$ it falls from $0.00079$ at $N=120$ to $0.00027$ at $N=1920$ and has not converged. For $c\ge13$ our stored sizes therefore do not show how large the true difference is, or whether it vanishes for large $c$. We have no explanation for this factor. This is why~\eqref{eq:law} is stated with its remainder for $k_\lambda$ only.
+
+\subsection{The error of the zeros for \texorpdfstring{$c=5$}{c=5} to \texorpdfstring{$50$}{50}}\label{sec:zeros}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}ccccccccc@{}}
+\toprule
+$c$ & $N$ & zeros & $-\log_{10}\varepsilon$ & $\log_{10}(z_1-\gamma_1)$ & $K$ & $C_1$ & range of $C_k$ & $x_{1/2}$ \\
+\midrule
+5 & 240 & 14 & 17.03 & $-13.61$ & 0.351 & 1.107 & 1.10 to 1.5 & 0.968 \\
+8 & 240 & 29 & 32.37 & $-28.69$ & 0.352 & 1.082 & 1.06 to 1.9 & 1.032 \\
+13 & 240 & 60 & 58.55 & $-54.71$ & 0.349 & 1.070 & 1.03 to 2.0 & 1.035 \\
+20 & 240 & 109 & 95.87 & $-91.94$ & 0.346 & 1.066 & 1.02 to 2.7 & 0.993 \\
+30 & 280 & 187 & 149.56 & $-145.57$ & 0.344 & 1.064 & 1.01 to 3.0 & 0.997 \\
+40 & 400 & 272 & 203.54 & $-199.52$ & 0.343 & 1.063 & 1.01 to 3.6 & 1.005 \\
+50 & 520 & 361 & 257.68 & $-253.65$ & 0.342 & 1.063 & 1.01 to 3.7 & 1.004 \\
+\bottomrule
+\end{tabular}
+\caption{The zeros for $c=5$ to $50$. ``Zeros'': number of zeta zeros below $4\pi c$, all of which were compared. $K$: the measured value of $(z_1-\gamma_1)\,\gamma_1\Xi'(\gamma_1)^2e^{2c\,g(x_1)}/\varepsilon$ at the first zero. $C_1$ and the range of $C_k$: left side of~\eqref{eq:ident}, over the zeros that are still resolved. $x_{1/2}$: the value of $x$ where the error first exceeds half the distance to the next zero.}\label{tab:zeros}
+\end{table}
+
+All zeta zeros below $4\pi c$ were compared with the zeros of $F$: $14$ to $361$ zeros for the seven cut-offs (Table~\ref{tab:zeros}, Figure~\ref{fig:curve}, middle and right).
+
+\emph{Sign.} Every difference $z_k-\gamma_k$ is positive, at every cut-off, as in ACL and rStation paper 80.
+
+\emph{The identity.} For $c=5$, $8$ and $13$ both sides of~\eqref{eq:ident} were computed separately, the left side from the zeros of $F$ and the right side from the values of $F$ at $3000$ zeta zeros. They agree to six digits in the middle of the range and to four digits near the edge (at $c=13$: $1.28056$ against $1.28056$ for $k=30$, $1.83474$ against $1.83463$ for $k=46$). At the first zero they differ by $0.001$ to $0.002$, because the series for $J_k$ is only asymptotic. This checks a public identity, and shows that at $N=240$, far above $2c\ln c$ for these cut-offs, the term from the truncation is not visible. Chehda's table at cut-off $13$ ($N=80$, opposite sign convention) runs from $-1.07$ at the first zero to $-1.44$ at the $36$th; we find $C_1=1.070$ and $C_{36}=1.412$.
+
+\emph{The constant.} In~\eqref{eq:zerolaw} the constant at the first zero is $16K_2C_1$, up to the small factor $e^{-2f_1(x_1)}$. At $c=50$ this is $0.31975\times1.0627=0.340$; the measured value is $K=0.342$. At the smaller cut-offs the two differ by a few percent.
+
+\emph{Comparison with Osman and Groskin.} For the ratio $(z_1-\gamma_1)/\varepsilon$ at $c=13$ our run ($N=240$) gives $6996$; Osman reports $7005.193$ ($N=100$) and Groskin ``approximately 6999''. The law~\eqref{eq:zerolaw} with $C_1=1+\langle t^2\rangle/\gamma_1^2$, that is without the sum $S_1$, gives $6663$, $7735$, $8137$ and $8767$ at $c=13,17,19,23$: between $95$ and $97$ percent of the four values of Osman. The ratio grows with $c$ through the factor $e^{-2c\,g(x_1)-2f_1(x_1)}$ of~\eqref{eq:zerolaw}, which tends to $1$. The value $18489$ of Groskin at $c=67$ is not reproduced: there the law gives $1.10\e{4}$, and it tends to $1.24\e{4}$ for large $c$ (our run at $c=50$: $1.08\e{4}$; ACL at $\lambda^2=250$: $1.2\cdot10^4$). We did not compute at $c=67$ and do not know the reason.
+
+\emph{The whole range.} At $c=50$ the errors run from $10^{-253.6}$ at the first zero to $10^{-22.2}$ at $x=0.8$. Over this range the simplest form of the law (constant $K$, no $f_1$; lines in Figure~\ref{fig:curve}) is off by a factor that falls smoothly from $1$ to about $1/4$. The full law~\eqref{eq:zerolaw} accounts for most of this factor through $e^{-2f_1}$ and the growth of $C_k$. By Table~\ref{tab:next}, the remainder in $\ln G$ is at most $0.16$ for $x\le0.8$ at $c=50$: a factor of at most $1.4$ in the error of a zero. The quantity $C_k/(1+\langle t^2\rangle/\gamma_k^2)$ is nearly the same function of $x$ at every cut-off: about $1.07$, $1.3$ and $2.0$ at $x=0.35$, $0.63$ and $0.86$. rStation paper 80 reports a growth of the same kind for characters (a ratio $1.04$ at $u=0.4$ and $2.0$ at $u=1.65$). We have no formula for it.
+
+\subsection{Published values at \texorpdfstring{$\lambda^2=250$}{lambda2=250} and \texorpdfstring{$256$}{256}}\label{sec:acl250}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}rrcrrrr@{}}
+\toprule
+$k$ & $\gamma_k$ & $x_k$ & $D_k$, ACL & $D_k$, law~\eqref{eq:zerolaw} & first term of $g$ only & $G=1$ \\
+\midrule
+1 & 14.135 & 0.0045 & 1341.86 & 1341.86 & 1341.86 & 1341.85 \\
+10 & 49.774 & 0.0158 & 1320.69 & 1320.69 & 1320.69 & 1320.52 \\
+50 & 143.112 & 0.0456 & 1261.17 & 1261.17 & 1261.17 & 1259.75 \\
+100 & 236.524 & 0.0753 & 1200.94 & 1200.94 & 1200.93 & 1197.06 \\
+150 & 318.853 & 0.1015 & 1148.52 & 1148.52 & 1148.51 & 1141.48 \\
+200 & 396.382 & 0.1262 & 1099.48 & 1099.48 & 1099.45 & 1088.59 \\
+649 & 999.792 & 0.3182 & 749.07 & 749.08 & 748.40 & 679.31 \\
+1000 & 1419.422 & 0.4518 & 535.23 & 535.24 & 532.55 & 393.29 \\
+1700 & 2197.259 & 0.6994 & 213.96 & 214.01 & 197.36 & $-136.35$ \\
+\bottomrule
+\end{tabular}
+\caption{Digits of agreement $D_k=-\log_{10}(z_k-\gamma_k)$ at $\lambda^2=250$. Column 4: values printed by ACL ($N=4000$). Column 5: law~\eqref{eq:zerolaw} with $C_k=1+\langle t^2\rangle/\gamma_k^2$, $\langle t^2\rangle=10.2076$, and the eigenvalue of ACL, $-\log_{10}\varepsilon=1345.94$. Column 6: the same with $t^2/(16\pi c)$ in place of $c\,g+f_1$. Column 7: the same with no factor.}\label{tab:acl}
+\end{table}
+
+ACL print the number of correct digits of nine zeros at $\lambda^2=250$ with $N=4000$. We did not compute at this cut-off. Table~\ref{tab:acl} compares these values with~\eqref{eq:zerolaw}. The inputs are the eigenvalue printed by ACL, the exact values $\Xi'(\gamma_k)$, and the two constants $16K_2$ and $\langle t^2\rangle$ of Riemann's $k$; the sum $S_k$ is left out. Nothing is fitted.
+
+The nine published values span $1128$ digits. The law reproduces them to $0.05$ digit or better. With the first term of $g$ alone the last entry is wrong by $16.6$ digits, and with no factor by $350$ digits. So the table tests the function $g$ up to $x=0.70$, at a cut-off five times larger than ours and on numbers we did not produce.
+
+Three remarks limit this test. First, it is weak for $f_1$, which contributes $0.45$ digit at the last entry and less than $0.2$ elsewhere. Second, two neglected terms act in opposite directions at the last entry: the sum $S_k$ would lower $D_k$ by about $0.15$ (estimated from our data for $c\le50$), and a factor like the $\kappa_c$ of Section~\ref{sec:factor} would raise it; the agreement there is within about $0.15$ digit. Third, the matrix of ACL is not fully converged: their digits rise by $0.065$ from $N=4000$ to $N=5000$, in step with the eigenvalue. We use the eigenvalue at the same $N$.
+
+The law also accounts for three observations of ACL quoted in Section~\ref{sec:prior}. For the first zero it gives $z_1-\gamma_1=1.205\e{4}\,\varepsilon$; ACL find $1.2\cdot10^4$. In~\eqref{eq:zerolaw} the exponent of $|\Xi'|$ is exactly $2$, but it applies to $G\,\Xi'$; since $G$ grows while $|\Xi'|$ falls, a fit by a power of $|\Xi'|$ alone gives an exponent below $2$, as the $1.9$ of ACL. The factor between the prolate and the Hermite transforms is close to one only at low heights: by~\eqref{eq:law}, $\ln G=12.5$ at the $200$th zero for $\lambda^2=250$.
+
+Close to the edge the law is not reliable (Section~\ref{sec:saddle}). As it stands, it gives $13.0$ digits at $\gamma=2999.49$, $6.9$ at $\gamma=3050.02$ and $3.1$ at $\gamma=3110.56$. ACL report ``about 12'' at $t=3000$, ``about $6$ digits at $t=3050$'', and that the agreement ``disappears near $t=3110$'' ($4\pi c=3141.6$).
+
+\paragraph{The values at $\lambda^2=256$.}\label{sec:acl256} ACL also print digits at $\lambda^2=256$ for $N=1500$, where their eigenvalue is $6.142\e{-1195}$. This size is below $2c\ln c=2839$, and the lattice ends at $2\pi N/L=1699.6$. We use the simplest form of~\eqref{eq:zerolaw}: the constant $0.345$ in place of $16K_2C_k$, no $f_1$ (it is negligible at these heights), and that eigenvalue. The first ten zeros agree to $0.02$ digit out of about $1180$. Higher up the law promises more digits than ACL find: $0.39$, $1.13$, $2.10$ and $3.30$ too many at $k=50,100,150,200$. ACL say that this size is ``far from the converged regime'' and, in the same sentence, that ``the accuracy of the zeros is governed by the eigenvalue of the truncated form, not by its distance to the limit''. Our reading of the drift differs, and we state both. Identity~\eqref{eq:ident} holds for $N=\infty$; we think that a matrix that is too small loses digits at the higher zeros, relative to the law, even when the eigenvalue of the truncated matrix is used. We have one check: at $c=40$ with $N=0.53\,N^*$, where $N^*$ is the size needed at this cut-off, the loss against the law is $0.05$, $0.18$ and $0.41$ digits at $x=0.05$, $0.08$ and $0.12$, and it is gone at $N=1.36\,N^*$. Scaled in proportion to $c$, this gives about $0.3$, $0.9$, $1.7$ and $2.6$ digits at the four highest entries: a rough scaling, not a test. The present data do not decide.
+
+\subsection{The edge and the matrix size}\label{sec:edge}
+
+\begin{table}[t]\centering\small
+\begin{tabular}{@{}ccccccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{last zero, law} & \multicolumn{3}{c}{last zero, observed} & & & \\
+$c$ & no. & height & no. & height & height$/4\pi c$ & $2c\ln c$ & $n^*$ & $T(4\pi c)/\varepsilon$ \\
+\midrule
+5 & 9 & 48.0 & 9 & 48.0 & 0.7640 & 16.1 & 14 & 0.462 \\
+8 & 23 & 84.7 & 23 & 84.7 & 0.8429 & 33.3 & 30 & 0.695 \\
+13 & 51 & 146.0 & 52 & 147.4 & 0.9024 & 66.7 & 63 & 0.720 \\
+20 & 96 & 229.3 & 96 & 229.3 & 0.9125 & 119.8 & 117 & 0.745 \\
+30 & 173 & 356.0 & 173 & 356.0 & 0.9444 & 204.1 & 201 & 0.538 \\
+40 & 257 & 481.8 & 257 & 481.8 & 0.9586 & 295 & 288 & 0.694 \\
+50 & 342 & 601.6 & 347 & 608.4 & 0.9683 & 391 & 390 & 0.657 \\
+\bottomrule
+\end{tabular}
+\caption{The edge and the matrix size. ``Last zero'': the last zero whose error is below $1\%$ of the distance to the next zero. Law: from~\eqref{eq:zerolaw} zero by zero, with the measured $\varepsilon$ and a fitted growth of $C_k$; it does not use the eigenvector. $n^*$ and the last column: see Section~\ref{sec:edgeder} (largest $N$).}\label{tab:edge}
+\end{table}
+
+The error first exceeds half the distance to the next zero at $x_{1/2}$ between $0.968$ and $1.035$ (Table~\ref{tab:zeros}); for $c\ge20$ it is within $0.007$ of $1$. The stricter criterion of $1\%$ of the gap is met up to a height that rises from $0.76$ to $0.97$ times $4\pi c$ (Table~\ref{tab:edge}), in line with the correction of order $c^{1/3}$ of Section~\ref{sec:edgeder}. The law gives the last such zero exactly at five of the seven cut-offs; it is off by one zero at $c=13$ and by five at $c=50$. The growth of $C_k$ used here was fitted, and $f_1$ is not reliable in the last stretch. For $\lambda^2=250$ the same procedure, with the eigenvalue of ACL, gives the last zero at height $3111.9$.
+
+The count $n^*$ is $0.87$ to $0.997$ times $2c\ln c$ and tends to rise with $c$, as the correction $1-O(c^{-2/3})$ suggests. The ratio $T(4\pi c)/\varepsilon$ is below $1$ at every cut-off, with a margin that is not large; it depends on $N$ (between $0.37$ and $0.70$ at half the size). Sweeps in $N$ in our earlier draft agree with~\eqref{eq:N} to within $7\%$: the eigenvalue settles for $N$ in $(120,140]$ at $c=20$ and in $(900,950]$ at $c=100$, where $2c\ln c$ is $120$ and $921$. The rule of ACL, $N$ above about $10\lambda^2$, and~\eqref{eq:N} coincide at $c=e^5\approx148$. At $\lambda^2=250$, \eqref{eq:N} asks for $N\ge2761$; ACL use $4000$.
+
+%-----------------------------------------------------------------------------
+% PLACE FOR LATER SECTIONS (not written yet; the reports were unfinished on
+% 24 December 2026 and are not used in this note):
+%   - what can be proved (phase3_proofs.md)
+%   - Dirichlet characters (exp26)
+%   - higher eigenvectors (exp27)
+%   - the sum rule, C_k and truncated matrices (exp28)
+% Each can be added here as a short \section before "What is not done".
+% (The literature update of 24 December 2026, lit_update_dec24.md, is already
+% worked into Section 3, Section 6.2 and the last section.)
+%-----------------------------------------------------------------------------
+
+\section{What is not done}\label{sec:notdone}
+
+\begin{itemize}\setlength{\itemsep}{2pt}
+\item \emph{No proof.} The law~\eqref{eq:law} rests on formal WKB and saddle-point calculations, supported by numbers and not by error bounds. Only the items listed as exact in Section~\ref{sec:status} are proved.
+\item \emph{The ground state against the approximant.} The law is derived for $k_\lambda$. That the ground state is close to $k_\lambda$ is an assumption. The small factor between them (Section~\ref{sec:factor}) is measured, not explained, and not converged in $N$ for $c\ge13$. For the true ground state the data confirm $g$, and $f_1$ is right to within about $5$ to $20$ percent.
+\item \emph{No uniform formula near $t=4\pi c$.} Two saddle points merge there and $f_1$ diverges. An Airy-type formula is to be expected; we did not derive it, nor any formula above the edge.
+\item \emph{Measured only:} the ratio $\varepsilon/\delta_4$, the growth of $C_k$ towards the edge, the coefficient of $1/c$ in $\ln G_\lambda$, the difference between the ground state and $k_\lambda$, and the ratio $T(4\pi c)/\varepsilon$ on which the constant $2$ of~\eqref{eq:N} depends.
+\item \emph{The identity~\eqref{eq:ident}} assumes that the zeros in play are on the critical line and is exact for $N=\infty$ only. The effect of the truncation is not bounded (Section~\ref{sec:acl256}).
+\item \emph{Range.} Our computations cover zeta only, for $c=5$ to $50$; at $c=5$ and $8$ the lattice is coarse. The limit in Table~\ref{tab:limit} rests on three cut-offs. Beyond $c=50$ the only test is on the published numbers of ACL. The obstacle model of rStation paper 80 is stated for Dirichlet characters. Work on other $L$-functions, on higher eigenvectors and on the truncation term is in progress and is not used here.
+\item \emph{Literature.} We know the classical work on prolate functions~\cite{Fuchs1964,Slepian1965,Dunster2017} and the later work on their asymptotics only through summaries; a formula for the Mellin transform of a prolate function at heights proportional to the bandwidth may exist there. We read \cite{Durmagambetov2026a,Groskin2026b} as abstracts only and \cite{OviedoBriones2026,Osman2026,Carachalios2026} in part. arXiv, rStation and Zenodo were searched by keyword up to 24 December 2026; journals and GitHub were not searched.
+\end{itemize}
+
+\paragraph{Code and data.} All code and all numbers are in the project repository (\url{https://github.com/NeerajREDDYY/zeta-valley}). The scripts for this note are \texttt{experiments/exp24\_runs.py} and \texttt{experiments/exp24\_analysis.py}; the results, including the scripts and outputs of the derivation checks, are in \texttt{results/exp24/}.
+
+\paragraph{Use of AI tools.} The code, the experiments and the first draft of this text were produced with the assistance of an AI system (Claude, Anthropic) working under the direction of the author, who is responsible for the content. [Adapt to the journal's policy.]
+
+{\footnotesize
+\let\oldthebibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\bibliographystyle{unsrt}
+\bibliography{refs}
+}
+
+\end{document}
+
+%=============================================================================
+% NUMBER -> FILE  (where each number of this note is stored; paths from the
+% project root /zeta-valley).  Nothing below is typeset.
+%
+% Abbreviations:
+%   FIND   = FINDINGS.md, section "Experiment 24" (F24.1 ... F24.8) unless said
+%   THEORY = writeup/phase2_theory_factor.md
+%   QC     = writeup/quote_check_phase2.md  (authority for quotations, dates)
+%   NOV24  = writeup/novelty_exp24.md ; NOV19 = writeup/novelty_exp19.md
+%   SUM    = results/exp24/summary.json ; LOG = results/exp24/run_analysis.log
+%   TH/    = results/exp24/theory_helper/
+%
+% --- Constants and closed forms
+%   16 K_2 = 0.31975, K_2 = 0.0199845, <t^2> = 10.2076      TH/t4_acl_check.txt (0.31975181, 0.01998448825, 10.207565)
+%   g(1) = pi^2 - 2 pi                                       SUM (g_at_1, pi2_minus_2pi)
+%   1/(16 pi) = 0.0198944, 1/(3072 pi^3) = 1.0499e-5         THEORY (a), "Leading coefficients"
+%   0.019896 +- 0.00001, (1.052 +- 0.002)e-5                 THEORY (a); TH/t1_fit.txt
+%   4 pi = 12.566; G positive up to t/c = 12.1 to 12.6       THEORY (a), "Turning point"
+%   root check 1.623+0.732i, 1.620+0.785i (c=20, x=0.9)      THEORY B4 (tau = 1.8 means x = 0.9)
+%   recurrence checked to 150 digits or more                 THEORY B3; TH/t2_recurrence_check.py
+%   window vs all u: 0.0002 up to t/c = 10, c >= 13          THEORY (c), models A and B; TH/t3_analysis.txt
+%   Lambda = 2.3, 6.7 c^(1/3), Lambda measured 1.6 to 2.7    THEORY T4 (i)
+%   T(4 pi c)/eps between 0.46 and 0.75                      THEORY T4 (ii); TH/t4_tail.txt
+%   the same ratio at half the size, 0.37 to 0.70             TH/t4_tail.txt (rows N = 240, 240, 240, 240, 280, 400, 520: 0.456 ... 0.369 ... 0.704)
+%   eps/delta_4 between 7 and 19 (ACL)                       NOV19 (7.06 ... 19.02); THEORY T4 (ii)
+%   delta_4 ~ (2^14 sqrt2 pi^5/3) c^(9/2) e^(-4 pi c)        NOV19 (CCM Lemma 7.2 proof, Fuchs)
+%   prolate functions with 5.6 c + 120 digits                THEORY (c)
+%
+% --- Section 3 (earlier work): dates, versions, quotations
+%   all dates, versions, titles, DOIs                        QC section 3 (table of sources)
+%   rStation 80/81 quotations                                NOV24 3.1, 3.2 (checked EXACT in QC, items B1-B17)
+%   ACL quotations                                           NOV24 3.7; QC items A17-A25, B38-B43, lines 55-57
+%   Blum quotations                                          QC correction 12, items A52-A54, line 58
+%   Durmagambetov abstract, 0.021, 0.0199                    NOV24 3.6; QC item A16
+%   Chehda quotations, -1.07 ... -1.44 (N = 80)              NOV24 3.3
+%   Bieg, Batista de Souza quotations                        NOV24 3.4, 3.5; QC items B26-B33
+%   Andrews quotation                                        NOV24 3.8; QC item B47
+%   CCM arXiv:2310.18423 formula                             NOV24 3.8; QC item B44
+%   Connes-Kastoris, 7 December 2026; eps <= C delta_4 (log lambda)^3   writeup/lit_update_dec24.md, section 3.2 (last paragraph); QC line 70
+%   searches of 10 December 2026                             FIND, "What is known and what is ours"; NOV24 (list of searches)
+%
+%   Oviedo Briones: dates, versions, quotations, P = c g - pi t/4   writeup/lit_update_dec24.md, section 3.1 and limits 3
+%   Osman: 7005.193, 8052.033, 8441.326, 9097.646; quotations        writeup/lit_update_dec24.md, section 3.3
+%   Groskin "approximately 6999 at c=13 to 18489 at c=67"            NOV24 3.8; QC item B45
+%   Groskin arXiv:2607.02828 (v3, 14 August 2026), quotation         writeup/lit_update_dec24.md, section 3.4 (1)
+%   rStation 80 v3: eq. (2.1), (3.1), (3.2'), 0.3%, u <~ 0.5;
+%                   ratio 1.04 at u = 0.4, 2.0 at u = 1.65           writeup/lit_update_dec24.md, section 3.4 (2)
+%   Carachalios: 9 December 2026, bound and quotation                writeup/lit_update_dec24.md, section 3.6
+%   rStation 80 v3 quotation on bramble_trace                        writeup/lit_update_dec24.md, section 3.4 (2); QC item B13
+%   Lean FRO / Mathlib Initiative statement, 20 and 21 Nov 2026      writeup/lit_update_dec24.md, section 5.1 (2)
+%   dates of experiment 24: 10 December 2026 (lab log)               FIND (heading of Experiment 24); file dates in results/exp24/
+%                           24 December 2026 (public repository)     git log: commit 1dd1185 of 2026-12-24 21:29 +0530 on origin/main
+%   searches of 24 December 2026                                     writeup/lit_update_dec24.md, section 6
+%
+% --- Section 6, paragraph "Data"
+%   N = 480, 480, 560, 800, 1040 (factor)                    experiments/exp24_analysis.py (GROUND); results/exp19/runs/
+%   N = 240,240,240,240,280,400,520; 1024 to 4096 bits       results/exp24/runs/*.json; results/exp24/run_runs.log
+%
+% --- Table 1 (leading term) and its text
+%   all entries; 0.00032; 0.0032 at x = 0.95                 SUM (a_factor, a_worst_difference_up_to_0.9); LOG part (a)
+%
+% --- Table 2 (next term)
+%   column "ln G - c g" at c = 50                            THEORY (a), table "c x (phi_c - F)"
+%   columns ground state c = 13, 30, 50                      TH/t3_analysis.txt, block "ln G_measured - c F - f1"
+%   columns approximant c = 13, 50, 200                      TH/t3_analysis.txt (model B); TH/t4_largec.txt
+%   column f_1(x) and column x = (t/c)/(4 pi)                ARITHMETIC: closed form (4) evaluated by me; it equals
+%                                                            (column 3) - (column 7) to the digits shown
+%   "five sixths"; "0.0027/50"                               ARITHMETIC from the table
+%   kappa: 0.0003 to 0.001; 0.00052, 0.00062 (N = 1920);
+%          0.00079 (N = 120) to 0.00027 (N = 1920) at c = 13 THEORY (c), table of kappa_c; TH/t1_Ndep.py
+%
+% --- Table 3 (zeros, c = 5 to 50) and Section 6.2
+%   zeros below 4 pi c: 14, 29, 60, 109, 187, 272, 361       SUM (b_zero_errors); LOG part (b)
+%   -log10 eps                                               TH/t4_predict.txt; TH/t4_zero_law_a..d.txt (eps values)
+%   log10(z_1 - gamma_1)                                     TH/t4_zero_law_a..d.txt
+%   K = 0.351 ... 0.342                                      FIND F24.3; LOG (ln K at the first zero)
+%   C_1 = 1.107 ... 1.063; ranges of C_k                     TH/t4_zero_law_a..d.txt
+%   x_{1/2} = 0.968 ... 1.004                                SUM; FIND F24.4
+%   identity: 1.28056/1.28056, 1.83474/1.83463;
+%             0.001 to 0.002 at the first zero; 3000 zeros   TH/t4_zero_law_full.txt
+%   C_36 = 1.412 (c = 13)                                    TH/t4_zero_law_a..d.txt (1.41202)
+%   0.31975 x 1.0627 = 0.340                                 ARITHMETIC from 16 K_2 and C_1 (c = 50)
+%   ratio 6996 at c = 13 (N = 240); law without S_1:
+%         6663, 7735, 8137, 8767; "95 to 97 percent"         FINDINGS.md, section "Literature update (24 December 2026)"
+%                                                            (6996.0; 6662.9, 7734.7, 8136.9, 8767.4; 4.9 to 3.6 percent
+%                                                            below Osman). Recomputed for this note from
+%                                                            results/exp24/runs/c13_N240.json (ratio 6995.998) and from
+%                                                            law (7) with Xi'(gamma_1), 16 K_2, <t^2> as in
+%                                                            TH/t4_acl_check.py (script osman_compare.py, see below)
+%   Groskin's 18489 at c = 67 against the law:
+%         law 1.10e4 at c = 67 (11040); limit 1.24e4 (12436);
+%         our run at c = 50: 1.08e4 (10803.6)                COMPUTED FOR THIS NOTE, NOT STORED IN THE REPOSITORY:
+%                                                            law (7) at the first zero with C_1 = 1 + <t^2>/gamma_1^2,
+%                                                            and results/exp24/runs/c50_N520.json. The two small scripts
+%                                                            (osman_compare.py, osman_c67.py; closed form only, no
+%                                                            matrix) are in the scratch folder of the writing helper;
+%                                                            copy them to the repository if this comparison is kept
+%   10^-253.6 to 10^-22.2; factor about 1/4                  FIND F24.3; LOG part (b)
+%   "at most 0.16", "factor at most 1.4"                     Table 2 (0.1551); ARITHMETIC exp(2 x 0.1551) = 1.36
+%   1.07, 1.3, 2.0 at x = 0.35, 0.63, 0.86                   FIND F24.7; THEORY (c)
+%
+% --- Table 4 (lambda^2 = 250) and Section 6.3
+%   all D_k (ACL, law, first term only, G = 1), gamma_k      TH/t4_acl_check.txt; FIND F24.8; QC item A24
+%   column x_k = gamma_k/(4 pi 250)                          ARITHMETIC (the file gives s = gamma_k/c)
+%   1128 digits; 0.05; 16.6; 350                             TH/t4_acl_check.txt; FIND F24.8
+%   0.45 digit and "less than 0.2" from f_1                  ARITHMETIC: 2 f_1(x_k)/ln 10 = 0.447 and 0.158
+%   "about 0.15" (sum S_k left out)                          THEORY (c), last lines of the ACL test
+%   0.065 from N = 4000 to 5000                              QC line 56
+%   1.205e4; 12.5 at the 200th zero                          TH/t4_acl_check.txt; THEORY T5
+%   13.0, 6.9, 3.1 digits at 2999.49, 3050.02, 3110.56       TH/t4_acl_check.txt
+%   4 pi c = 3141.6                                          TH/t4_acl_check.txt
+%
+% --- Section 6.3, paragraph on lambda^2 = 256
+%   eps = 6.142e-1195, N = 1500                              FIND F24.5; QC item A20
+%   K = 0.345; 0.02 digit out of about 1180;
+%   0.39, 1.13, 2.10, 3.30                                   FIND F24.5 ONLY (no result file stores this comparison)
+%   2839; 1699.6                                             FIND F24.5; NOV24 3.7
+%   c = 40 check: 0.53 N*, 0.05/0.18/0.41, 1.36 N*,
+%                 0.3/0.9/1.7/2.6                            FIND F24.5 ONLY (no result file stores this check)
+%
+% --- Table 5 (edge and size) and Section 6.4
+%   last zero, law and observed (number, height)             TH/t4_predict.txt; THEORY T4 (i)
+%   height/(4 pi c) = 0.7640 ... 0.9683                      TH/t4_zeros.txt
+%   2 c ln c = 16.1 ... 391; n* = 14 ... 390                 FINDINGS.md, Experiment 19 (F19.4); TH/t4_tail.txt
+%   T(4 pi c)/eps = 0.462 ... 0.657; 0.87 to 0.997           TH/t4_tail.txt
+%   3111.9 (lambda^2 = 250)                                  TH/t4_predict.txt
+%   (120,140] at c = 20, (900,950] at c = 100, 120, 921, 7%  writeup/paperB2_weilform.tex, table of N*
+%   e^5 = 148                                                FINDINGS.md, Experiment 19 ("rules cross at c = 148")
+%   2761 = 2 x 250 x ln 250                                  ARITHMETIC (2760.7)
+%
+% --- Section 7
+%   f_1 right to about 5 to 20 percent                       THEORY (d) 2
+%=============================================================================

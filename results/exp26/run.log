@@ -1,0 +1,61 @@
+exp26 runs: 27 jobs, 8 workers, 2026-12-17 22:01
+  chi8_d20_c160_N407_p1600
+  chi7_d20_c140_N396_p1600
+  chi5_d20_c100_N369_p1600
+  chi4_d20_c80_N351_p1600
+  chi3_d20_c60_N328_p1600
+  chi4_d13_c52_N309_p1152
+  zeta_d20_c20_N240_p1600
+  chi3_d13_c39_N191_p2304
+  chi8_d13_c104_N242_p1152
+  chi7_d13_c91_N235_p1152
+  chi5_d13_c65_N218_p1152
+  chi4_d13_c52_N206_p1152
+  chi5_d8_c40_N160_p1664
+  chi3_d13_c39_N191_p1152
+  zeta_d13_c13_N160_p1152
+  zeta_d8_c8_N160_p832
+  chi3_d8_c24_N160_p832
+  chi4_d8_c32_N160_p832
+  chi5_d8_c40_N160_p832
+  chi7_d8_c56_N160_p832
+  chi8_d8_c64_N160_p832
+  zeta_d5_c5_N160_p640
+  chi3_d5_c15_N160_p640
+  chi4_d5_c20_N160_p640
+  chi5_d5_c25_N160_p640
+  chi7_d5_c35_N160_p640
+  chi8_d5_c40_N160_p640
+22:04  zeta_d20_c20_N240_p1600          done (N = 240, 1600 bits, 131 zeros)  187 s
+22:05  chi3_d13_c39_N191_p2304          done (N = 191, 2304 bits, 104 zeros)  245 s
+22:05  chi4_d13_c52_N309_p1152          done (N = 309, 1152 bits, 113 zeros)  263 s
+22:07  chi8_d13_c104_N242_p1152         done (N = 242, 1152 bits, 134 zeros)  173 s
+22:08  chi5_d13_c65_N218_p1152          done (N = 218, 1152 bits, 119 zeros)  144 s
+22:08  chi7_d13_c91_N235_p1152          done (N = 235, 1152 bits, 130 zeros)  198 s
+22:09  chi4_d13_c52_N206_p1152          done (N = 206, 1152 bits, 113 zeros)  96 s
+22:09  zeta_d13_c13_N160_p1152          done (N = 160, 1152 bits, 73 zeros)  38 s
+22:10  chi5_d8_c40_N160_p1664           done (N = 160, 1664 bits, 65 zeros)  105 s
+22:10  zeta_d8_c8_N160_p832             done (N = 160, 832 bits, 36 zeros)  24 s
+22:10  chi3_d13_c39_N191_p1152          done (N = 191, 1152 bits, 104 zeros)  82 s
+22:10  chi4_d8_c32_N160_p832            done (N = 160, 832 bits, 61 zeros)  29 s
+22:10  chi3_d8_c24_N160_p832            done (N = 160, 832 bits, 55 zeros)  36 s
+22:10  chi5_d8_c40_N160_p832            done (N = 160, 832 bits, 65 zeros)  40 s
+22:10  chi3_d20_c60_N328_p1600          done (N = 328, 1600 bits, 181 zeros)  567 s
+22:10  chi3_d5_c15_N160_p640            kept  0 s
+22:11  zeta_d5_c5_N160_p640             done (N = 160, 640 bits, 18 zeros)  17 s
+22:11  chi4_d5_c20_N160_p640            done (N = 160, 640 bits, 33 zeros)  20 s
+22:11  chi8_d8_c64_N160_p832            done (N = 160, 832 bits, 74 zeros)  42 s
+22:11  chi7_d8_c56_N160_p832            done (N = 160, 832 bits, 71 zeros)  51 s
+22:11  chi5_d5_c25_N160_p640            done (N = 160, 640 bits, 35 zeros)  24 s
+22:11  chi8_d5_c40_N160_p640            done (N = 160, 640 bits, 40 zeros)  25 s
+22:11  chi7_d5_c35_N160_p640            done (N = 160, 640 bits, 39 zeros)  29 s
+22:12  chi4_d20_c80_N351_p1600          done (N = 351, 1600 bits, 194 zeros)  661 s
+22:14  chi5_d20_c100_N369_p1600         done (N = 369, 1600 bits, 204 zeros)  788 s
+
+---- 24 December 2026: the two missing d = 20 runs (2 workers, memory budget 1.6 GB) ----
+exp26 runs: 2 jobs, at most 2 workers and 1.6 GB (estimated) at a time, 2026-12-24 22:33
+  chi8_d20_c160_N407_p1600           estimate 0.78 GB
+  chi7_d20_c140_N396_p1600           estimate 0.75 GB
+22:51  chi7_d20_c140_N396_p1600                 done (N = 396, 1600 bits, 220 zeros, peak 0.62 GB)  1073 s
+22:51  chi8_d20_c160_N407_p1600                 done (N = 407, 1600 bits, 226 zeros, peak 0.66 GB)  1084 s
+runs finished 2026-12-24 22:51

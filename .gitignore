@@ -21,3 +21,4 @@ writeup/*.blg
 
 # Log of the memory guard (machine-specific)
 results/memguard.log
+results/memreserve.json

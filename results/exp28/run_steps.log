@@ -1,0 +1,168 @@
+===== run_ground.log =====
+c=13 N=120 prec=1024: eps=3.48398819933127749919e-59 rel.radius=5.9e-235  xi radius=2.6e-206  1 s (this call 0 s)  peak memory 0.03 GB
+c=20 N=240 prec=1536: eps=1.34248053840366219504e-96 rel.radius=0.0e+00  xi radius=1.2e-292  6 s (this call 6 s)  peak memory 0.39 GB
+c=30 N=100 prec=2304: eps=2.46872326153643818894e-126 rel.radius=0.0e+00  xi radius=0.0e+00  2 s (this call 2 s)  peak memory 0.39 GB
+c=30 N=150 prec=2304: eps=1.58296805087122315428e-144 rel.radius=0.0e+00  xi radius=0.0e+00  4 s (this call 4 s)  peak memory 0.42 GB
+c=30 N=204 prec=2304: eps=4.53745112212500674972e-150 rel.radius=0.0e+00  xi radius=0.0e+00  8 s (this call 8 s)  peak memory 0.55 GB
+c=30 N=280 prec=2304: eps=2.76241912961433600094e-150 rel.radius=0.0e+00  xi radius=0.0e+00  17 s (this call 17 s)  peak memory 0.82 GB
+c=13 N=240 prec=2048: eps=2.81878633199508243828e-59 rel.radius=0.0e+00  xi radius=0.0e+00  10 s (this call 10 s)  peak memory 0.82 GB
+c=13 N=480 prec=1024: eps=2.54293788529459753630e-59 rel.radius=8.5e-235  xi radius=1.8e-205  24 s (this call 24 s)  peak memory 1.33 GB
+===== run_ground_c40.log =====
+c=40 N=150 prec=3072: eps=2.61683453877452205783e-174 rel.radius=0.0e+00  xi radius=0.0e+00  6 s (this call 6 s)  peak memory 0.25 GB
+c=40 N=220 prec=3072: eps=3.77976636312606868681e-197 rel.radius=0.0e+00  xi radius=0.0e+00  15 s (this call 15 s)  peak memory 0.62 GB
+c=40 N=295 prec=3072: eps=5.05739802545161428403e-204 rel.radius=0.0e+00  xi radius=0.0e+00  30 s (this call 30 s)  peak memory 1.09 GB
+===== run_ground_c40b.log =====
+c=40 N=400 prec=3072: eps=2.89764581747877429100e-204 rel.radius=0.0e+00  xi radius=0.0e+00  63 s (this call 63 s)  peak memory 1.71 GB
+c=50 N=200 prec=3584: eps=5.69794654870644294354e-221 rel.radius=0.0e+00  xi radius=0.0e+00  16 s (this call 16 s)  peak memory 1.71 GB
+c=50 N=300 prec=3584: eps=8.44692540561624321779e-251 rel.radius=0.0e+00  xi radius=0.0e+00  39 s (this call 39 s)  peak memory 1.77 GB
+===== run_ground_c50.log =====
+c=50 N=391 prec=3584: eps=4.02303371531716902767e-258 rel.radius=0.0e+00  xi radius=0.0e+00  70 s (this call 70 s)  peak memory 2.05 GB
+c=50 N=520 prec=3584: eps=2.08384806463812348677e-258 rel.radius=0.0e+00  xi radius=0.0e+00  151 s (this call 151 s)  peak memory 3.65 GB
+===== run_acl_sizes.log =====
+c=20 N=63 prec=1536: eps=1.63906626516991574073e-83 rel.radius=0.0e+00  xi radius=3.8e-317  0 s (this call 0 s)  peak memory 0.04 GB
+c=30 N=108 prec=2304: eps=3.15526636549064551701e-130 rel.radius=0.0e+00  xi radius=0.0e+00  2 s (this call 2 s)  peak memory 0.12 GB
+c=40 N=156 prec=3072: eps=5.27052009546933873513e-177 rel.radius=0.0e+00  xi radius=0.0e+00  7 s (this call 7 s)  peak memory 0.32 GB
+c=50 N=207 prec=3584: eps=4.48486306842470098542e-224 rel.radius=0.0e+00  xi radius=0.0e+00  16 s (this call 16 s)  peak memory 0.65 GB
+c20_N63: prec 1536 (rule asks 1262), 63 zeros of F, 63 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-08; 28 s; peak 0.05 GB
+c30_N108: prec 2304 (rule asks 1805), 108 zeros of F, 108 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-09; 36 s; peak 0.06 GB
+c40_N156: prec 3072 (rule asks 2349), 156 zeros of F, 156 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 2.0e-09; 53 s; peak 0.08 GB
+c50_N207: prec 3584 (rule asks 2896), 207 zeros of F, 193 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 6.1e-10; 67 s; peak 0.08 GB
+===== run_double_c30.log =====
+c=30 N=280 prec=4608: eps=2.76241912961433600094e-150 rel.radius=0.0e+00  xi radius=0.0e+00  53 s (this call 53 s)  peak memory 1.36 GB
+c30_N280_p4608: prec 4608 (rule asks 2038), 280 zeros of F, 224 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-09; 82 s; peak 0.09 GB
+===== run_zeros_a.log =====
+c13_N240: prec 1024 (rule asks 980), 240 zeros of F, 73 compared; worst radius of delta 2.0e-227; double-zero check above the edge: 1.8e-09; 48 s; peak 0.07 GB
+c13_N40: prec 1024 (rule asks 916), 40 zeros of F, 40 compared; worst radius of delta 1.6e-235; double-zero check above the edge: 1.8e-09; 25 s; peak 0.07 GB
+c13_N90: prec 1024 (rule asks 978), 90 zeros of F, 73 compared; worst radius of delta 1.4e-227; double-zero check above the edge: 1.8e-09; 28 s; peak 0.08 GB
+c5_N240: prec 1024 (rule asks 498), 240 zeros of F, 18 compared; worst radius of delta 6.6e-289; double-zero check above the edge: 9.3e-10; 48 s; peak 0.10 GB
+c8_N240: prec 1024 (rule asks 676), 240 zeros of F, 36 compared; worst radius of delta 3.0e-266; double-zero check above the edge: 1.5e-09; 48 s; peak 0.12 GB
+===== run_zeros_b.log =====
+c13_N120: prec 1024 (rule asks 979), 120 zeros of F, 73 compared; worst radius of delta 1.6e-227; double-zero check above the edge: 1.8e-09; 31 s; peak 0.06 GB
+c13_N480: prec 1024 (rule asks 981), 480 zeros of F, 73 compared; worst radius of delta 3.6e-227; double-zero check above the edge: 1.8e-09; 174 s; peak 0.16 GB
+c20_N240: prec 1536 (rule asks 1414), 240 zeros of F, 131 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-08; 54 s; peak 0.16 GB
+===== run_zeros_c.log =====
+c30_N280: prec 2304 (rule asks 2038), 280 zeros of F, 224 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-09; 67 s; peak 0.08 GB
+c30_N204: prec 2304 (rule asks 2036), 204 zeros of F, 204 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-09; 49 s; peak 0.09 GB
+c30_N150: prec 2304 (rule asks 1971), 150 zeros of F, 150 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-09; 40 s; peak 0.10 GB
+c30_N100: prec 2304 (rule asks 1760), 100 zeros of F, 100 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-09; 36 s; peak 0.10 GB
+===== run_zeros_d.log =====
+c13_N240_p2048: prec 2048 (rule asks 980), 240 zeros of F, 73 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.8e-09; 50 s; peak 0.07 GB
+===== run_zeros_e.log =====
+c40_N295: prec 3072 (rule asks 2663), 295 zeros of F, 295 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 2.0e-09; 87 s; peak 0.09 GB
+c40_N220: prec 3072 (rule asks 2583), 220 zeros of F, 220 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 2.0e-09; 61 s; peak 0.10 GB
+c40_N150: prec 3072 (rule asks 2318), 150 zeros of F, 150 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 2.0e-09; 48 s; peak 0.10 GB
+===== run_zeros_f.log =====
+c40_N400: prec 3072 (rule asks 2666), 400 zeros of F, 325 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 2.0e-09; 1069 s; peak 0.12 GB
+c50_N200: prec 3584 (rule asks 2860), 200 zeros of F, 200 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 6.1e-10; 1910 s; peak 0.12 GB
+===== run_zeros_h.log =====
+c50_N520: prec 3584 (rule asks 3295), 520 zeros of F, 430 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 6.1e-10; 127 s; peak 0.08 GB
+===== run_zeros_i.log =====
+c50_N391: prec 3584 (rule asks 3292), 391 zeros of F, 367 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 6.1e-10; 100 s; peak 0.07 GB
+c50_N300: prec 3584 (rule asks 3207), 300 zeros of F, 279 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 6.1e-10; 83 s; peak 0.08 GB
+===== run_grid.log =====
+c=13 N=240: 33281 grid points from 65.3 to 1763.8, step 0.0510, precision 394 bits, worst radius 8.9e-87, 3 s
+c=30 N=280: 94037 grid points from 150.8 to 3769.9, step 0.0385, precision 696 bits, worst radius 3.1e-131, 13 s
+c=40 N=400: 135987 grid points from 201.1 to 5026.5, step 0.0355, precision 876 bits, worst radius 2.5e-159, 34 s
+===== run_grid_b.log =====
+c=50 N=520: 180267 grid points from 251.3 to 6283.2, step 0.0335, precision 1055 bits, worst radius 1.0e-185, 52 s
+===== run_second.log =====
+c=13 N=240: 60 zeros; e2/predicted at the first, middle, last zero: 1.000000, 1.000000, 1.433570; digits before -> after: 54.7 -> 109.4; 13.3 -> 26.4; 0.4 -> 0.9
+c=30 N=280: 187 zeros; e2/predicted at the first, middle, last zero: 1.000000, 1.000000, -0.345325; digits before -> after: 145.6 -> 291.1; 38.6 -> 77.3; -0.3 -> -0.3
+c=40 N=400: 272 zeros; e2/predicted at the first, middle, last zero: 1.000000, 1.000000, -6.014427; digits before -> after: 199.5 -> 399.0; 53.4 -> 106.8; -0.0 -> 0.0
+===== run_second_b.log =====
+c=50 N=520: 361 zeros; e2/predicted at the first, middle, last zero: 1.000000, 1.000000, 0.323522; digits before -> after: 253.6 -> 507.2; 68.1 -> 135.8; 1.0 -> 3.1
+===== run_checks.log =====
+(a) c=13  V0 - (V1 + V-1)/2  (sum of coefficients 0)
+      matrix value 8.27262869761569557682363586878e-6
+      sum + tail   8.27262869761569557682377265222e-6   relative difference 1.65e-23 (without the tail estimate -9.43e-19)
+(a) c=13  random even vector, sum of coefficients 0
+      matrix value 0.0387289690563287779860318278480
+      sum + tail   0.0387289690563287779860321759969   relative difference 8.99e-24 (without the tail estimate -5.13e-19)
+(a) c=13  V0 (constant; its transform falls only like 1/t)
+      matrix value 0.0453328442159587070934518363426
+      sum + tail   0.0453328443357361967082574044932   relative difference 2.64e-09 (without the tail estimate -8.11e-04)
+(a) c=20  V0 - (V1 + V-1)/2  (sum of coefficients 0)
+      matrix value 3.74765119045327902740942365228e-6
+      sum + tail   3.74765119045327902740894904962e-6   relative difference -1.27e-22 (without the tail estimate -8.91e-19)
+(a) c=20  random even vector, sum of coefficients 0
+      matrix value 0.0467895547029789769059758770219
+      sum + tail   0.0467895547029789769059746669042   relative difference -2.59e-23 (without the tail estimate -1.82e-19)
+(a) c=20  V0 (constant; its transform falls only like 1/t)
+      matrix value 0.0271940235466243956670268206722
+      sum + tail   0.0271940227734638337476783506342   relative difference -2.84e-08 (without the tail estimate -1.08e-03)
+(b) c=13 N=240 zero 1: F(t)/(t^2-z^2) against the transform of eta, worst relative difference 2.0e-260
+(b) c=13 N=240 zero 10: F(t)/(t^2-z^2) against the transform of eta, worst relative difference 1.1e-262
+(b) c=13 N=240 zero 30: F(t)/(t^2-z^2) against the transform of eta, worst relative difference 8.1e-264
+(b) c=13 N=240 zero 50: F(t)/(t^2-z^2) against the transform of eta, worst relative difference 6.0e-265
+(c) c=13 N=240: (1/2pi) integral of F^2 = 1.000000000000000 (should be 1)
+    zero 1: I closed form 1.066066405206900, by integration 1.066066405206900, difference 0.0e+00
+    zero 10: I closed form 1.004437895107112, by integration 1.004437895107112, difference 2.2e-16
+    zero 30: I closed form 1.001060734894372, by integration 1.001060734894372, difference 0.0e+00
+(d) c=13 N=240, 1024 against 2048 bits, 60 zeros below 4 pi c: worst relative differences {'delta': '0.0e+00', 'C_meas': '0.0e+00', 'C_exact': '0.0e+00', 'I': '0.0e+00', 'F1': '0.0e+00', 'F2': '0.0e+00'}; eps 0.0e+00; ln(weight) of the 100,000 zeros 0.0e+00
+(d) c=30 N=280, 2304 against 4608 bits, 187 zeros below 4 pi c: worst relative differences {'delta': '0.0e+00', 'C_meas': '0.0e+00', 'C_exact': '0.0e+00', 'I': '0.0e+00', 'F1': '0.0e+00', 'F2': '0.0e+00'}; eps 0.0e+00; ln(weight) of the 100,000 zeros 0.0e+00
+(e) c=13 N=240: the scan finds 240 zeros of S (N = 240); 71 compared with the library zeros, worst relative difference 9.5e-269
+(e) c=40 N=150: the scan finds 150 zeros of S (N = 150); 139 compared with the library zeros, worst relative difference 0.0e+00
+(e) c=50 N=200: the scan finds 200 zeros of S (N = 200); 186 compared with the library zeros, worst relative difference 0.0e+00
+done
+===== run_public_ground.log (ground states for the comparison with Osman's table) =====
+c=13 N=100 prec=1024: eps=3.72089974166712393579e-59 rel.radius=5.6e-235  xi radius=2.0e-206  0 s (this call 0 s)  peak memory 0.05 GB
+c=17 N=100 prec=1536: eps=2.84623472759797759222e-80 rel.radius=0.0e+00  xi radius=1.7e-317  1 s (this call 1 s)  peak memory 0.09 GB
+c=19 N=120 prec=1536: eps=5.77488757633284090847e-91 rel.radius=0.0e+00  xi radius=2.0e-301  1 s (this call 1 s)  peak memory 0.12 GB
+c=23 N=120 prec=2048: eps=7.83592323727552206925e-111 rel.radius=0.0e+00  xi radius=0.0e+00  2 s (this call 2 s)  peak memory 0.15 GB
+===== run_public_zeros.log =====
+c13_N100: prec 1024 (rule asks 979), 100 zeros of F, 73 compared; worst radius of delta 2.1e-227; double-zero check above the edge: 1.8e-09; 29 s; peak 0.05 GB
+c19_N120: prec 1536 (rule asks 1349), 120 zeros of F, 120 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 2.2e-08; 32 s; peak 0.06 GB
+c17_N100: prec 1536 (rule asks 1224), 100 zeros of F, 100 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 1.1e-09; 30 s; peak 0.05 GB
+c23_N120: prec 2048 (rule asks 1580), 120 zeros of F, 120 compared; worst radius of delta 0.0e+00; double-zero check above the edge: 3.5e-09; 33 s; peak 0.07 GB
+===== run_public.log (exp28_public.py) =====
+====================================================================================================
+PUBLIC 1. Osman's table: C = |error of the first zero| / lowest eigenvalue (even state)
+====================================================================================================
+   c     N     eps (ours)       z1 - gamma1 (ours)   ratio (ours)     Osman        ours/Osman - 1
+   13   100    3.720900e-59     2.601792e-55         6992.3738      7005.193     -1.83e-03
+   17   100    2.846235e-80     2.288849e-76         8041.6749      8052.033     -1.29e-03
+   19   120    5.774888e-91     4.869127e-87         8431.5531      8441.326     -1.16e-03
+   23   120    7.835923e-111     7.121233e-107         9087.9310      9097.646     -1.07e-03
+   The same ratio at c = 13 for other matrix sizes (it is C_1 / (z_1 F'(z_1)^2); C_1 is our constant):
+     N     ratio (ours)    C_1            z_1 F'(z_1)^2
+     40    7595.9707      1.075302810    1.415623e-04
+     60    7012.4280      1.070439379    1.526489e-04
+     90    6992.2120      1.070103351    1.530422e-04
+    100    6992.3738      1.069929469    1.530138e-04
+    120    6992.8275      1.069879147    1.529966e-04
+    240    6995.9980      1.069839524    1.529216e-04
+    480    6998.2624      1.069794078    1.528657e-04
+   The same ratio at the converged sizes of the other cut-offs:
+    c =  5  N = 240   ratio 2628.8965    C_1 1.107021552
+    c =  8  N = 240   ratio 4807.4584    C_1 1.081852746
+    c = 20  N = 240   ratio 8602.4765    C_1 1.066033965
+    c = 30  N = 280   ratio 9765.9549    C_1 1.063978691
+    c = 40  N = 400   ratio 10403.0974    C_1 1.063175890
+    c = 50  N = 520   ratio 10803.6026    C_1 1.062723972
+
+====================================================================================================
+PUBLIC 2. rStation paper 80, table 'actual / (3.2)' at u = 2x; in our letters this is C_k = I_k + T_k
+          (paper 80: real odd Dirichlet characters, effective cut-off d; ours: zeta, cut-off c)
+====================================================================================================
+    u      x       paper 80   c=5        c=8        c=13       c=20       c=30       c=40       c=50         (our C_k, interpolated in the zeros)
+   0.40   0.200    1.04       nan        1.0591     1.0312     1.0268     1.0227     1.0226     1.0216     
+   1.00   0.500    1.18       1.2044     1.2022     1.1579     1.1717     1.1577     1.1632     1.1580     
+   1.40   0.700    1.47       1.5643     1.5552     1.4125     1.4519     1.4126     1.4300     1.4113     
+   1.58   0.790    1.77       1.9616     1.9547     1.6691     1.7281     1.6602     1.6912     1.6536     
+   1.65   0.825    2.00       2.2370     2.2410     1.8355     1.9010     1.8137     1.8534     1.8013     
+   our integral part I_k at the same places (paper 80 takes this part as 1 'to within 0.5%'):
+   0.40   0.200               nan        1.033303   1.010500   1.004260   1.001854   1.001033   1.000658   
+   1.00   0.500               1.012834   1.004546   1.001637   1.000674   1.000295   1.000165   1.000105   
+   1.40   0.700               1.006424   1.002303   1.000832   1.000343   1.000150   1.000084   1.000054   
+   1.58   0.790               1.005006   1.001804   1.000653   1.000270   1.000118   1.000066   1.000042   
+   1.65   0.825               1.004596   1.001654   1.000599   1.000247   1.000108   1.000061   1.000039   
+   our C_exact / C_meas - 1 at the same places (paper 80: its formula (3.2') 'matches to 0.3%' for u in [0.4, 1.58]):
+   0.40   0.200               +nan       +0.0e+00   +0.0e+00   +0.0e+00   +0.0e+00   +0.0e+00   +0.0e+00   
+   1.00   0.500               +1.3e-07   +2.8e-13   +0.0e+00   +0.0e+00   +0.0e+00   +0.0e+00   +0.0e+00   
+   1.40   0.700               +3.4e-03   +1.2e-06   +1.2e-10   +1.5e-16   +0.0e+00   +0.0e+00   +0.0e+00   
+   1.58   0.790               -6.8e-03   +1.6e-05   +4.4e-06   +6.3e-10   +3.1e-16   +0.0e+00   +0.0e+00   
+   1.65   0.825               -4.4e-04   +4.5e-03   -5.0e-05   +4.9e-08   +2.8e-11   +5.5e-14   +0.0e+00   
+written results/exp28/public_compare.json
+===== note on a lost log line =====
+c13_N60 (zeros step): its log line was lost when the step logs were merged into this file. From runs/zeros_c13_N60.json: prec 1024 (rule asks 974), 60 zeros of F, 60 compared; 26 s; peak 0.05 GB. Ground state c=13 N=40, 60, 90, 240 and c=5, 8 N=240 (1024 bits): first test runs, log lines not kept; the numbers are in runs/gs_*.json.
+One job was stopped by this helper itself: the first zeros run for c=50 N=300 with the library zero finder (too slow); it was run again with the scan finder (see c50_N300 above).

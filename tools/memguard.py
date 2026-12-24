@@ -6,9 +6,14 @@ project's own Python jobs: Python processes whose working directory is inside th
 (or inside an extra folder named in GUARD_EXTRA_ROOTS, separated by colons). It never touches any other program.
 
 Rules (any one is enough):
-  1. the project's jobs together use more than CAP_GB            -> kill the largest project job
-  2. swap in use is above SWAP_LIMIT_GB                           -> kill all project jobs
-  3. the system's free-memory level is below MIN_LEVEL percent    -> kill all project jobs
+  1. the project's jobs together use more than CAP_GB            -> kill one project job
+  2. really free memory is below MIN_AVAIL_GB, or the system
+     reports memory pressure "warning"                            -> kill one project job, wait, look again
+  3. really free memory is below HARD_AVAIL_GB, or the pressure is
+     "critical", or swap in use is above SWAP_LIMIT_GB            -> kill all project jobs
+"Really free" = free + speculative + purgeable pages + half of the file cache (vm_stat).
+"One job" is the largest job that is not protected; a job whose command line contains the text in
+GUARD_PROTECT (for example a long run that should survive) is killed only when nothing else is left.
 
 Run (from any folder, with the system Python so that it is not a project job itself):
     nohup /usr/bin/python3 tools/memguard.py > /dev/null 2>&1 &
@@ -25,8 +30,10 @@ ROOTS = (PROJECT,) + tuple(r for r in os.environ.get("GUARD_EXTRA_ROOTS", "").sp
 LOG = os.path.join(PROJECT, "results", "memguard.log")
 CAP_GB = float(os.environ.get("GUARD_CAP_GB", "7"))
 SWAP_LIMIT_GB = float(os.environ.get("GUARD_SWAP_GB", "13"))
-MIN_LEVEL = int(os.environ.get("GUARD_MIN_LEVEL", "9"))
-PERIOD = 4.0
+MIN_AVAIL = float(os.environ.get("GUARD_MIN_AVAIL_GB", "4"))
+HARD_AVAIL = float(os.environ.get("GUARD_HARD_AVAIL_GB", "1.5"))
+PROTECT = os.environ.get("GUARD_PROTECT", "")
+PERIOD = 2.0
 ME = os.getpid()
 _cwd = {}
 
@@ -108,11 +115,32 @@ def swap_gb():
         return 0.0
 
 
-def level():
+def avail_gb():
+    """Memory that a new job can really get: free + speculative + purgeable + half of the file cache.
+    (The system's own "free percentage" also counts idle memory of running programs, which cannot be
+    given away without swapping, so it is not used: on 24 December 2026 it showed 75% while 5 GB were unused.)"""
+    out = subprocess.run(["vm_stat"], capture_output=True, text=True).stdout
+    page = 16384
+    val = {}
+    for line in out.splitlines():
+        if "page size of" in line:
+            page = int(line.split("page size of")[1].split()[0])
+        elif ":" in line:
+            k, v = line.split(":", 1)
+            try:
+                val[k.strip().strip('"')] = int(v.strip().rstrip("."))
+            except ValueError:
+                pass
+    pages = val.get("Pages free", 0) + val.get("Pages speculative", 0) + val.get("Pages purgeable", 0) + val.get("File-backed pages", 0) // 2
+    return pages * page / 1073741824.0
+
+
+def pressure():
+    """1 = normal, 2 = warning, 4 = critical (the kernel's own signal)."""
     try:
-        return int(sh(["sysctl", "-n", "kern.memorystatus_level"]).strip())
+        return int(sh(["sysctl", "-n", "kern.memorystatus_vm_pressure_level"]).strip())
     except Exception:
-        return 100
+        return 1
 
 
 def kill(pid, why, jobs):
@@ -123,29 +151,45 @@ def kill(pid, why, jobs):
         log("could not kill %d: %s" % (pid, exc))
 
 
+def victim(jobs):
+    """The job to stop first: the largest unprotected one; a protected one only if nothing else is left."""
+    big = {p: v for p, v in jobs.items() if v[0] > 0.15}
+    free = {p: v for p, v in big.items() if not (PROTECT and PROTECT in v[1])}
+    pool = free or big or jobs
+    return max(pool, key=lambda p: pool[p][0])
+
+
 def main():
     os.makedirs(os.path.dirname(LOG), exist_ok=True)
-    log("guard started, pid %d; cap %.1f GB for project jobs, swap limit %.1f GB, minimum free level %d%%; "
-        "now: swap %.1f GB, free level %d%%" % (ME, CAP_GB, SWAP_LIMIT_GB, MIN_LEVEL, swap_gb(), level()))
+    log("guard started, pid %d; cap %.1f GB for project jobs, swap limit %.1f GB, really free memory: act below %.1f GB, "
+        "stop everything below %.1f GB; protected: %r; now: swap %.1f GB, really free %.1f GB, pressure %d"
+        % (ME, CAP_GB, SWAP_LIMIT_GB, MIN_AVAIL, HARD_AVAIL, PROTECT, swap_gb(), avail_gb(), pressure()))
     last = 0.0
     peak = 0.0
+    low = 99.0
     while True:
         jobs = project_jobs()
         total = sum(v[0] for v in jobs.values())
         peak = max(peak, total)
-        sw, lv = swap_gb(), level()
-        if jobs and (sw > SWAP_LIMIT_GB or lv < MIN_LEVEL):
-            why = "swap %.1f GB > %.1f" % (sw, SWAP_LIMIT_GB) if sw > SWAP_LIMIT_GB else "free level %d%% < %d%%" % (lv, MIN_LEVEL)
+        sw, av, pr = swap_gb(), avail_gb(), pressure()
+        low = min(low, av)
+        state = "swap %.1f GB, really free %.1f GB, pressure %d" % (sw, av, pr)
+        if jobs and total > 0.3 and (sw > SWAP_LIMIT_GB or av < HARD_AVAIL or pr >= 4):
             for pid in sorted(jobs, key=lambda p: -jobs[p][0]):
                 if jobs[pid][0] > 0.15:
-                    kill(pid, why, jobs)
+                    kill(pid, "emergency: " + state, jobs)
+            time.sleep(6)
+        elif jobs and total > 1.0 and (av < MIN_AVAIL or pr >= 2):
+            kill(victim(jobs), "memory is short: " + state, jobs)
+            time.sleep(8)                      # give the system time to take the memory back
         elif total > CAP_GB:
-            pid = max(jobs, key=lambda p: jobs[p][0])
-            kill(pid, "project jobs use %.2f GB > cap %.1f GB" % (total, CAP_GB), jobs)
+            kill(victim(jobs), "project jobs use %.2f GB > cap %.1f GB" % (total, CAP_GB), jobs)
+            time.sleep(4)
         if time.time() - last > 60:
-            log("ok: %d project jobs, %.2f GB (peak %.2f); swap %.1f GB; free level %d%%" % (len(jobs), total, peak, sw, lv))
+            log("ok: %d project jobs, %.2f GB (peak %.2f); %s (lowest %.1f GB)" % (len(jobs), total, peak, state, low))
             last = time.time()
             peak = 0.0
+            low = 99.0
         time.sleep(PERIOD)
 
 
