@@ -1,0 +1,52 @@
+c = 13, N = 1920, F(0)^2/Xi(0)^2 = 3.0262, predicted B^2 = 4.3166e-61, edge scale A/4 pi c = 18.2
+  x  1.08- 1.20: main wave^2 / predicted = 0.982 ; side waves together 77.653 ; phase 0.271 turns ; unexplained 0.0%
+  x  1.20- 1.40: main wave^2 / predicted = 1.049 ; side waves together 1.537 ; phase 0.275 turns ; unexplained 0.0%
+  x  1.40- 1.70: main wave^2 / predicted = 1.621 ; side waves together 0.478 ; phase 0.291 turns ; unexplained 2.2%
+  x  1.70- 2.10: main wave^2 / predicted = 0.943 ; side waves together 0.249 ; phase 0.247 turns ; unexplained 3.0%
+  x  2.10- 2.60: main wave^2 / predicted = 0.525 ; side waves together 0.373 ; phase 0.304 turns ; unexplained 2.3%
+  x  2.60- 3.30: main wave^2 / predicted = 1.058 ; side waves together 0.151 ; phase 0.281 turns ; unexplained 5.2%
+  x  3.30- 4.20: main wave^2 / predicted = 0.559 ; side waves together 0.201 ; phase 0.288 turns ; unexplained 2.6%
+  x  4.20- 5.50: main wave^2 / predicted = 0.787 ; side waves together 0.201 ; phase 0.249 turns ; unexplained 1.9%
+  x  5.50- 7.50: main wave^2 / predicted = 0.865 ; side waves together 0.122 ; phase 0.278 turns ; unexplained 2.2%
+  x  7.50-10.50: main wave^2 / predicted = 0.523 ; side waves together 0.086 ; phase 0.299 turns ; unexplained 0.9%
+  x 10.50-15.00: main wave^2 / predicted = 0.319 ; side waves together 0.119 ; phase 0.271 turns ; unexplained 0.7%
+  x 15.00-22.00: main wave^2 / predicted = 0.272 ; side waves together 0.249 ; phase 0.198 turns ; unexplained 0.4%
+c = 5, N = 1920, F(0)^2/Xi(0)^2 = 2.8461, predicted B^2 = 6.5485e-19, edge scale A/4 pi c = 5.6
+  x  1.08- 1.20: main wave^2 / predicted = 1.015 ; side waves together 1.490 ; phase 0.301 turns ; unexplained 0.0%
+  x  1.20- 1.40: main wave^2 / predicted = 0.678 ; side waves together 0.201 ; phase 0.295 turns ; unexplained 0.0%
+  x  1.40- 1.70: main wave^2 / predicted = 0.662 ; side waves together 0.247 ; phase 0.258 turns ; unexplained 0.0%
+  x  1.70- 2.10: main wave^2 / predicted = 0.817 ; side waves together 0.252 ; phase 0.259 turns ; unexplained 0.0%
+  x  2.10- 2.60: main wave^2 / predicted = 0.812 ; side waves together 0.114 ; phase 0.289 turns ; unexplained 0.0%
+  x  2.60- 3.30: main wave^2 / predicted = 0.348 ; side waves together 0.186 ; phase 0.329 turns ; unexplained 0.1%
+  x  3.30- 4.20: main wave^2 / predicted = 0.297 ; side waves together 0.138 ; phase 0.278 turns ; unexplained 0.0%
+  x  4.20- 5.50: main wave^2 / predicted = 0.439 ; side waves together 0.117 ; phase 0.242 turns ; unexplained 0.1%
+  x  5.50- 7.50: main wave^2 / predicted = 0.515 ; side waves together 0.132 ; phase 0.233 turns ; unexplained 0.1%
+  x  7.50-10.50: main wave^2 / predicted = 0.550 ; side waves together 0.160 ; phase 0.222 turns ; unexplained 0.1%
+  x 10.50-15.00: main wave^2 / predicted = 0.661 ; side waves together 0.171 ; phase 0.228 turns ; unexplained 0.0%
+  x 15.00-22.00: main wave^2 / predicted = 0.657 ; side waves together 0.181 ; phase 0.222 turns ; unexplained 0.0%
+  x 22.00-32.00: main wave^2 / predicted = 0.642 ; side waves together 0.186 ; phase 0.215 turns ; unexplained 0.0%
+c = 8, N = 1920, F(0)^2/Xi(0)^2 = 2.9585, predicted B^2 = 1.4958e-34, edge scale A/4 pi c = 10.3
+  x  1.08- 1.20: main wave^2 / predicted = 0.972 ; side waves together 1.695 ; phase 0.296 turns ; unexplained 0.0%
+  x  1.20- 1.40: main wave^2 / predicted = 0.885 ; side waves together 0.279 ; phase 0.303 turns ; unexplained 0.0%
+  x  1.40- 1.70: main wave^2 / predicted = 0.476 ; side waves together 0.392 ; phase 0.353 turns ; unexplained 1.3%
+  x  1.70- 2.10: main wave^2 / predicted = 1.264 ; side waves together 0.401 ; phase 0.260 turns ; unexplained 9.3%
+  x  2.10- 2.60: main wave^2 / predicted = 0.672 ; side waves together 0.095 ; phase 0.282 turns ; unexplained 0.7%
+  x  2.60- 3.30: main wave^2 / predicted = 0.539 ; side waves together 0.118 ; phase 0.259 turns ; unexplained 1.9%
+  x  3.30- 4.20: main wave^2 / predicted = 0.671 ; side waves together 0.076 ; phase 0.280 turns ; unexplained 1.3%
+  x  4.20- 5.50: main wave^2 / predicted = 0.474 ; side waves together 0.050 ; phase 0.294 turns ; unexplained 0.8%
+  x  5.50- 7.50: main wave^2 / predicted = 0.367 ; side waves together 0.054 ; phase 0.275 turns ; unexplained 0.6%
+  x  7.50-10.50: main wave^2 / predicted = 0.377 ; side waves together 0.047 ; phase 0.263 turns ; unexplained 0.5%
+  x 10.50-15.00: main wave^2 / predicted = 0.438 ; side waves together 0.061 ; phase 0.243 turns ; unexplained 0.4%
+  x 15.00-22.00: main wave^2 / predicted = 0.335 ; side waves together 0.068 ; phase 0.226 turns ; unexplained 0.2%
+  x 22.00-32.00: main wave^2 / predicted = 0.353 ; side waves together 0.070 ; phase 0.220 turns ; unexplained 0.1%
+c = 20, N = 1920, F(0)^2/Xi(0)^2 = 3.0624, predicted B^2 = 1.2376e-98, edge scale A/4 pi c = 29.2
+  x  1.08- 1.20: main wave^2 / predicted = 1.508 ; side waves together 541.520 ; phase 0.280 turns ; unexplained 0.0%
+  x  1.20- 1.40: main wave^2 / predicted = 1.114 ; side waves together 0.975 ; phase 0.323 turns ; unexplained 5.4%
+  x  1.40- 1.70: main wave^2 / predicted = 1.164 ; side waves together 0.574 ; phase 0.299 turns ; unexplained 11.5%
+  x  1.70- 2.10: main wave^2 / predicted = 0.751 ; side waves together 0.109 ; phase 0.304 turns ; unexplained 14.1%
+  x  2.10- 2.60: main wave^2 / predicted = 0.669 ; side waves together 0.101 ; phase 0.292 turns ; unexplained 15.2%
+  x  2.60- 3.30: main wave^2 / predicted = 0.762 ; side waves together 0.093 ; phase 0.297 turns ; unexplained 9.2%
+  x  3.30- 4.20: main wave^2 / predicted = 0.665 ; side waves together 0.126 ; phase 0.289 turns ; unexplained 4.5%
+  x  4.20- 5.50: main wave^2 / predicted = 0.571 ; side waves together 0.087 ; phase 0.302 turns ; unexplained 7.1%
+  x  5.50- 7.50: main wave^2 / predicted = 0.577 ; side waves together 0.099 ; phase 0.302 turns ; unexplained 3.2%
+  x  7.50-10.50: main wave^2 / predicted = 0.501 ; side waves together 0.061 ; phase 0.316 turns ; unexplained 2.6%

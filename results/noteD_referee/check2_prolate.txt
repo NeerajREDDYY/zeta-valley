@@ -1,0 +1,43 @@
+== (a) Proposition 1: -(w-1)(w-2) m(w-2) + w(w-1) m(w) + a^2 m(w+2) - chi m(w)
+c = 2 n = 0 w = (3.3 + 1.7j): chi = 11.7996850003 (leading (2n+1) 2 pi c = 12.566371)  |residual| / |chi m(w)| = 5.84e-60
+c = 2 n = 0 w = (0.5 + 5.0j): chi = 11.7996850003 (leading (2n+1) 2 pi c = 12.566371)  |residual| / |chi m(w)| = 7.0e-60
+c = 2 n = 4 w = (3.3 + 1.7j): chi = 100.854131017 (leading (2n+1) 2 pi c = 113.09734)  |residual| / |chi m(w)| = 1.45e-61
+c = 2 n = 4 w = (0.5 + 5.0j): chi = 100.854131017 (leading (2n+1) 2 pi c = 113.09734)  |residual| / |chi m(w)| = 6.07e-61
+c = 5 n = 0 w = (3.3 + 1.7j): chi = 30.65970526 (leading (2n+1) 2 pi c = 31.415927)  |residual| / |chi m(w)| = 3.67e-59
+c = 5 n = 0 w = (0.5 + 5.0j): chi = 30.65970526 (leading (2n+1) 2 pi c = 31.415927)  |residual| / |chi m(w)| = 8.39e-60
+c = 5 n = 4 w = (3.3 + 1.7j): chi = 271.530954227 (leading (2n+1) 2 pi c = 282.74334)  |residual| / |chi m(w)| = 4.68e-61
+c = 5 n = 4 w = (0.5 + 5.0j): chi = 271.530954227 (leading (2n+1) 2 pi c = 282.74334)  |residual| / |chi m(w)| = 5.41e-61
+quadrature against closed form of m(w), c = 2, n = 4, w = 3.3+1.7i: relative difference 1.9e-26
+
+== (b) saddle-point formula: c * ( ln|R_n(t)/R_n(0)| - c g(x) - f1_n(x) ),  R_n = m_n/m_n^H,  s = t/c
+   (project file results/exp24/theory_helper/t3_analysis.txt, first two blocks, gives for c = 5: n=0: 8.120e-03 (s=4), 5.707e-02 (s=8); n=4: -7.180e-02, 2.293e-01;
+    c = 8: n=0: 7.893e-03, 5.419e-02; n=4: -7.207e-02, 1.952e-01;  c = 20: n=0: 7.683e-03, 5.170e-02; n=4: -7.211e-02, 1.706e-01)
+c = 5 n = 0: s = 4: ln|R/R0| = 1.640334656, c g + f1 = 1.638710697, c x remainder = 0.00812, phase = -1.12e-15 | s = 8: ln|R/R0| = 6.785210546, c g + f1 = 6.773775486, c x remainder = 0.05718, phase = -1.46e-6
+c = 5 n = 4: s = 4: ln|R/R0| = 1.677053131, c g + f1 = 1.691412285, c x remainder = -0.0718, phase = -1.35e-12 | s = 8: ln|R/R0| = 7.062666146, c g + f1 = 7.016780301, c x remainder = 0.2294, phase = -7.0e-5
+c = 8 n = 0: s = 4: ln|R/R0| = 2.602946691, c g + f1 = 2.601960059, c x remainder = 0.007893, phase = -1.07e-24 | s = 8: ln|R/R0| = 10.74863865, c g + f1 = 10.74186454, c x remainder = 0.05419, phase = -5.29e-10
+c = 8 n = 4: s = 4: ln|R/R0| = 2.645652411, c g + f1 = 2.654661647, c x remainder = -0.07207, phase = -1.36e-21 | s = 8: ln|R/R0| = 11.00927009, c g + f1 = 10.98486935, c x remainder = 0.1952, phase = -2.77e-8
+c = 20 n = 0: s = 4: ln|R/R0| = 6.455341652, c g + f1 = 6.454957509, c x remainder = 0.007683, phase = -8.67e-61 | s = 8: ln|R/R0| = 26.61680597, c g + f1 = 26.61422074, c x remainder = 0.0517, phase = -8.73e-24
+   (c) c = 20, n = 0, x = 0.9: m(w+2)/m(w) = (1.6235 + 0.73173j) ; rho_+ = 2x e^{i acos x} = (1.62 + 0.7846j)  (note: 1.623+0.732i and 1.620+0.785i)
+c = 20 n = 4: s = 4: ln|R/R0| = 6.504053737, c g + f1 = 6.507659097, c x remainder = -0.07211, phase = -1.17e-57 | s = 8: ln|R/R0| = 26.86575714, c g + f1 = 26.85722555, c x remainder = 0.1706, phase = -4.96e-22
+
+== (d) delta_4 = 1 - |chi_4| against (2^14 sqrt2 pi^5 / 3) c^(9/2) e^(-4 pi c)
+c = 13: delta_4 = 2.485468e-60 ; Fuchs leading term = 2.7462352e-60 ; ratio = 0.90505 ; last Legendre coefficient 3.08e-232 (project: 2.485468e-60, ratio 0.9050 at c = 13; 1.8921355e-151, 0.9583 at c = 30)
+c = 30: delta_4 = 1.8921355e-151 ; Fuchs leading term = 1.9744504e-151 ; ratio = 0.95831 ; last Legendre coefficient 1.87e-342 (project: 2.485468e-60, ratio 0.9050 at c = 13; 1.8921355e-151, 0.9583 at c = 30)
+        4.56 real         4.55 user         0.01 sys
+            22347776  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2358  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 153  involuntary context switches
+         71684259260  instructions retired
+         15020649146  cycles elapsed
+            15450616  peak memory footprint

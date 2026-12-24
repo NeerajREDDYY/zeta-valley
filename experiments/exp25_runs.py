@@ -30,11 +30,13 @@ from zv import ccm
 OUT = RESULTS / "exp25" / "runs"
 DIGITS = int(os.environ.get("EXP25_DIGITS", "80"))      # digits stored for each number
 MAX_GB = float(os.environ.get("EXP25_MAX_GB", "3"))
+EST_FACTOR = float(os.environ.get("EXP25_EST_FACTOR", "1"))   # measured peak / estimate was about 0.64 at c = 80 (8.3 GB against 12.9)
+STEP = float(os.environ.get("EXP25_STEP", "2"))        # factor for the precision after a failed check
 
 
 def estimate_gb(N, prec):
     """Peak memory of one run, from the measured 0.8 GB at N = 480 and 1024 bits."""
-    return 0.8 * (N / 480.0) ** 2 * (prec / 1024.0)
+    return EST_FACTOR * 0.8 * (N / 480.0) ** 2 * (prec / 1024.0)
 
 
 def avail_gb():
@@ -89,8 +91,8 @@ def one(job):
                 }
             break
         except (ValueError, ZeroDivisionError) as exc:
-            print("  c=%d N=%d: %d bits not enough (%s), doubling" % (c, N, prec, exc), flush=True)
-            prec *= 2
+            print("  c=%d N=%d: %d bits not enough (%s), raising" % (c, N, prec, exc), flush=True)
+            prec = int(prec * STEP)
             if prec > 16384 or estimate_gb(N, prec) > MAX_GB:
                 print("  c=%d N=%d: %d bits would need %.1f GB, above the limit; giving up" % (c, N, prec, estimate_gb(N, prec)), flush=True)
                 raise

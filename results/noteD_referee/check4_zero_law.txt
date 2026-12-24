@@ -1,0 +1,61 @@
+== (a) lambda^2 = 250, -log10 eps = 1345.94 (ACL, N = 4000); law (7) with C_k = 1 + <t^2>/gamma_k^2
+k =    1 gamma =    14.135 x = 0.0045  ACL  1341.86  law  1341.86 (diff -0.001)  first term only  1341.86  G = 1:  1341.85  [2 f1/ln10 = 0.000]
+k =   10 gamma =    49.774 x = 0.0158  ACL  1320.69  law  1320.69 (diff -0.002)  first term only  1320.69  G = 1:  1320.52  [2 f1/ln10 = 0.000]
+k =   50 gamma =   143.112 x = 0.0456  ACL  1261.17  law  1261.17 (diff -0.000)  first term only  1261.17  G = 1:  1259.75  [2 f1/ln10 = 0.001]
+k =  100 gamma =   236.524 x = 0.0753  ACL  1200.94  law  1200.94 (diff -0.003)  first term only  1200.93  G = 1:  1197.06  [2 f1/ln10 = 0.004]
+k =  150 gamma =   318.853 x = 0.1015  ACL  1148.52  law  1148.52 (diff +0.004)  first term only  1148.51  G = 1:  1141.48  [2 f1/ln10 = 0.007]
+k =  200 gamma =   396.382 x = 0.1262  ACL  1099.48  law  1099.48 (diff -0.001)  first term only  1099.45  G = 1:  1088.59  [2 f1/ln10 = 0.011]
+k =  649 gamma =   999.792 x = 0.3182  ACL   749.07  law   749.08 (diff +0.008)  first term only   748.40  G = 1:   679.31  [2 f1/ln10 = 0.075]
+k = 1000 gamma =  1419.422 x = 0.4518  ACL   535.23  law   535.24 (diff +0.011)  first term only   532.55  G = 1:   393.29  [2 f1/ln10 = 0.158]
+k = 1700 gamma =  2197.259 x = 0.6994  ACL   213.96  law   214.01 (diff +0.051)  first term only   197.36  G = 1:  -136.35  [2 f1/ln10 = 0.447]
+span of the ACL values: 1127.90 digits
+
+== (b) lambda^2 = 256, eps = 6.142e-1195 (ACL, N = 1500): simplest form, K = 0.345, no f1
+k =   1 x = 0.0044  ACL  1190.12  simplest form  1190.12 (FINDINGS F24.5:  1190.12)  excess over ACL -0.00   full law (7):  1190.13 (+0.01)
+k =   2 x = 0.0065  ACL  1186.54  simplest form  1186.52 (FINDINGS F24.5:  1186.52)  excess over ACL -0.02   full law (7):  1186.55 (+0.01)
+k =  10 x = 0.0155  ACL  1168.90  simplest form  1168.92 (FINDINGS F24.5:  1168.92)  excess over ACL +0.02   full law (7):  1168.96 (+0.06)
+k =  50 x = 0.0445  ACL  1108.98  simplest form  1109.37 (FINDINGS F24.5:  1109.37)  excess over ACL +0.39   full law (7):  1109.41 (+0.43)
+k = 100 x = 0.0735  ACL  1047.95  simplest form  1049.08 (FINDINGS F24.5:  1049.08)  excess over ACL +1.13   full law (7):  1049.12 (+1.17)
+k = 150 x = 0.0991  ACL   994.49  simplest form   996.59 (FINDINGS F24.5:   996.59)  excess over ACL +2.10   full law (7):   996.63 (+2.14)
+k = 200 x = 0.1232  ACL   944.15  simplest form   947.45 (FINDINGS F24.5:   947.45)  excess over ACL +3.30   full law (7):   947.49 (+3.34)
+2 c ln c = 2839.1 ; 2 pi N / L at N = 1500: 1699.6 ; N/N* = 0.528
+
+== (c) limit of J_1 for c -> infinity (F -> Xi/(4 sqrt K_2)):  J_1 = int Xi^2 g1^2/(g1^2 - t^2) dt / int Xi^2
+J_1(limit) = 1.0613126 ; two-term series 1 + <t^2>/g1^2 = 1.0510914
+limit of (z_1 - gamma_1)/eps: with J_1(limit): 12557.44 ; with the two-term series (note: 1.24e4): 12436.5
+
+== (d) first-zero ratio of the stored runs against the law
+c =  5 N = 240: measured 2628.897 ; law as in the note (C = 1 + <t^2>/g1^2): 2316.21 (0.881) ; with measured C_1 and norm factor: 2637.61 (1.0033)
+c =  8 N = 240: measured 4807.458 ; law as in the note (C = 1 + <t^2>/g1^2): 4450.08 (0.926) ; with measured C_1 and norm factor: 4812.84 (1.0011)
+c = 13 N = 240: measured 6995.998 ; law as in the note (C = 1 + <t^2>/g1^2): 6662.92 (0.952) ; with measured C_1 and norm factor: 6993.64 (0.9997)
+c = 20 N = 240: measured 8602.476 ; law as in the note (C = 1 + <t^2>/g1^2): 8313.78 (0.966) ; with measured C_1 and norm factor: 8603.16 (1.0001)
+c = 30 N = 280: measured 9765.955 ; law as in the note (C = 1 + <t^2>/g1^2): 9519.47 (0.975) ; with measured C_1 and norm factor: 9766.65 (1.0001)
+c = 40 N = 400: measured 10403.1 ; law as in the note (C = 1 + <t^2>/g1^2): 10181.8 (0.979) ; with measured C_1 and norm factor: 10403.5 (1.0000)
+c = 50 N = 520: measured 10803.6 ; law as in the note (C = 1 + <t^2>/g1^2): 10599.6 (0.981) ; with measured C_1 and norm factor: 10803.9 (1.0000)
+c = 67: law as in the note: 11040.0 ; with C_1 = 1.0627 (value at c = 50) and norm factor: 11229.6 ; with J_1(limit) and norm factor: 11215.0 ; stored run N = 560: 11226.0 ; N = 100: 18469.9 ; Groskin (N = 100): 18489
+
+== (e) c = 50 (N = 520): measured error against the full law (7) with the measured C_k (file t4_zero_law_d.txt)
+k =   1 x = 0.022 log10 error =  -253.65  measured/law(7 with C_k) = 1.008  (ln = +0.0081)   measured/simplest form (K = 0.342, no f1) = 1.001
+k = 100 x = 0.376 log10 error =  -128.47  measured/law(7 with C_k) = 0.954  (ln = -0.0474)   measured/simplest form (K = 0.342, no f1) = 0.754
+k = 200 x = 0.631 log10 error =   -57.01  measured/law(7 with C_k) = 0.835  (ln = -0.1801)   measured/simplest form (K = 0.342, no f1) = 0.460
+k = 250 x = 0.749 log10 error =   -32.13  measured/law(7 with C_k) = 0.739  (ln = -0.3019)   measured/simplest form (K = 0.342, no f1) = 0.304
+k = 271 x = 0.798 log10 error =   -22.27  measured/law(7 with C_k) = 0.686  (ln = -0.3765)   measured/simplest form (K = 0.342, no f1) = 0.240
+k = 300 x = 0.862 log10 error =   -13.00  measured/law(7 with C_k) = 0.597  (ln = -0.5155)   measured/simplest form (K = 0.342, no f1) = 0.160
+        2.26 real         2.24 user         0.01 sys
+            23445504  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2432  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                 119  involuntary context switches
+         33918503377  instructions retired
+          7455022692  cycles elapsed
+            16417416  peak memory footprint

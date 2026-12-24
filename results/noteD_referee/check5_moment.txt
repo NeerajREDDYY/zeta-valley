@@ -1,0 +1,32 @@
+c5_N240.json     key=xi           sum_j xi_j =     1.47041e-8   sum xi_j^2 tau_j^2 = 12.15653442   J_1(exact, z=gamma_1) = 1.07594301   1+<t^2>/gamma_1^2 = 1.05109135
+c5_N480.json     key=xi           sum_j xi_j =     1.24154e-8   sum xi_j^2 tau_j^2 = 12.15617711   J_1(exact, z=gamma_1) = 1.07594024   1+<t^2>/gamma_1^2 = 1.05109135
+c8_N240.json     key=xi           sum_j xi_j =    5.01628e-16   sum xi_j^2 tau_j^2 = 11.32088253   J_1(exact, z=gamma_1) = 1.06954727   1+<t^2>/gamma_1^2 = 1.05109135
+c8_N480.json     key=xi           sum_j xi_j =    4.72024e-16   sum xi_j^2 tau_j^2 = 11.32006794   J_1(exact, z=gamma_1) = 1.06954113   1+<t^2>/gamma_1^2 = 1.05109135
+c13_N240.json    key=xi           sum_j xi_j =    5.29302e-29   sum xi_j^2 tau_j^2 = 10.8557803   J_1(exact, z=gamma_1) = 1.06606641   1+<t^2>/gamma_1^2 = 1.05109135
+c13_N480.json    key=xi           sum_j xi_j =    4.86956e-29   sum xi_j^2 tau_j^2 = 10.85535654   J_1(exact, z=gamma_1) = 1.06606326   1+<t^2>/gamma_1^2 = 1.05109135
+c20_N240.json    key=xi           sum_j xi_j =    1.47782e-47   sum xi_j^2 tau_j^2 = 10.61723565   J_1(exact, z=gamma_1) = 1.06430369   1+<t^2>/gamma_1^2 = 1.05109135
+c20_N480.json    key=xi           sum_j xi_j =    1.42493e-47   sum xi_j^2 tau_j^2 = 10.61701753   J_1(exact, z=gamma_1) = 1.06430209   1+<t^2>/gamma_1^2 = 1.05109135
+c30_N280.json    key=xi           sum_j xi_j =   -3.32069e-60   sum xi_j^2 tau_j^2 = 10.47594358   J_1(exact, z=gamma_1) = 1.06326691   1+<t^2>/gamma_1^2 = 1.05109135
+c30_N560.json    key=xi           sum_j xi_j =    2.01788e-61   sum xi_j^2 tau_j^2 = 10.47587936   J_1(exact, z=gamma_1) = 1.06326644   1+<t^2>/gamma_1^2 = 1.05109135
+c40_N400.json    key=xi           sum_j xi_j =   -1.61584e-60   sum xi_j^2 tau_j^2 = 10.40708872   J_1(exact, z=gamma_1) = 1.06276363   1+<t^2>/gamma_1^2 = 1.05109135
+c40_N800.json    key=xi           sum_j xi_j =   -1.62189e-60   sum xi_j^2 tau_j^2 = 10.40704942   J_1(exact, z=gamma_1) = 1.06276334   1+<t^2>/gamma_1^2 = 1.05109135
+c50_N520.json    key=xi           sum_j xi_j =   -1.06448e-61   sum xi_j^2 tau_j^2 = 10.36636994   J_1(exact, z=gamma_1) = 1.06246662   1+<t^2>/gamma_1^2 = 1.05109135
+c50_N1040.json   key=xi           sum_j xi_j =    4.12604e-61   sum xi_j^2 tau_j^2 = 10.36634651   J_1(exact, z=gamma_1) = 1.06246644   1+<t^2>/gamma_1^2 = 1.05109135
+        0.18 real         0.17 user         0.00 sys
+            20725760  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                2411  page reclaims
+                   1  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   0  voluntary context switches
+                  23  involuntary context switches
+          2897972856  instructions retired
+           613481094  cycles elapsed
+            13582816  peak memory footprint

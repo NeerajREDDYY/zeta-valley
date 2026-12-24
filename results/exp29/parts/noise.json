@@ -1,0 +1,1267 @@
+{
+ "c": 13,
+ "matrix_size": 80,
+ "energy_range_compared": [
+  15.0,
+  147.02653618800232
+ ],
+ "what_p_means": "0 = zeta valley (Wu-Sprung formula), 1 = ring parabola",
+ "systems": {
+  "true_zeros_alone": {
+   "p": -0.0063416220536767565,
+   "rms_x_to_zeta_valley": 0.018424450586854216,
+   "rms_x_to_ring_parabola": 1.75078356316069,
+   "levels": 77,
+   "levels_below_0.9_join": 51
+  },
+  "ring_ladder_alone": {
+   "p": 0.9958369735340823,
+   "rms_x_to_zeta_valley": 1.7324479648599929,
+   "rms_x_to_ring_parabola": 0.0075718413420143476,
+   "levels": 80,
+   "levels_below_0.9_join": 60
+  },
+  "exact": {
+   "p": -0.005834807786314227,
+   "rms_x_to_zeta_valley": 0.0179181941356948,
+   "rms_x_to_ring_parabola": 1.749901974903734,
+   "levels": 74,
+   "levels_below_0.9_join": 51
+  },
+  "no_primes": {
+   "p": 0.9150259636686606,
+   "rms_x_to_zeta_valley": 1.5924204857486446,
+   "rms_x_to_ring_parabola": 0.1537409075217465,
+   "levels": 78,
+   "levels_below_0.9_join": 58,
+   "lowest_even_energy": -0.8483769858451997
+  },
+  "weights_with_errors": {
+   "1e-40": {
+    "p_mean": 0.11979052038221796,
+    "p_std": 0.039355477317112315,
+    "p_min": 0.07526975205656508,
+    "p_max": 0.1599298756102055,
+    "levels_below_0.9_join_mean": 52.75,
+    "draws": [
+     {
+      "p": 0.15765231383162467,
+      "rms_x_to_zeta_valley": 0.2877594893744532,
+      "rms_x_to_ring_parabola": 1.46800820631827,
+      "levels": 75,
+      "levels_below_0.9_join": 53,
+      "seed": 1,
+      "lowest_even_energy": -1.895848340935618e-41
+     },
+     {
+      "p": 0.15966587601668245,
+      "rms_x_to_zeta_valley": 0.29181088283764595,
+      "rms_x_to_ring_parabola": 1.464652859485233,
+      "levels": 75,
+      "levels_below_0.9_join": 53,
+      "seed": 2,
+      "lowest_even_energy": -2.078280121262681e-41
+     },
+     {
+      "p": 0.15907760003720495,
+      "rms_x_to_zeta_valley": 0.29010430181279667,
+      "rms_x_to_ring_parabola": 1.4655291769713552,
+      "levels": 75,
+      "levels_below_0.9_join": 53,
+      "seed": 3,
+      "lowest_even_energy": -3.437095699095043e-42
+     },
+     {
+      "p": 0.08268658994123415,
+      "rms_x_to_zeta_valley": 0.15420268025210956,
+      "rms_x_to_ring_parabola": 1.5968065620901506,
+      "levels": 74,
+      "levels_below_0.9_join": 52,
+      "seed": 4,
+      "lowest_even_energy": -2.0100972962299355e-41
+     },
+     {
+      "p": 0.07526975205656508,
+      "rms_x_to_zeta_valley": 0.13903233059047032,
+      "rms_x_to_ring_parabola": 1.6094213554365733,
+      "levels": 74,
+      "levels_below_0.9_join": 52,
+      "seed": 5,
+      "lowest_even_energy": -1.0845668617763348e-41
+     },
+     {
+      "p": 0.1599298756102055,
+      "rms_x_to_zeta_valley": 0.3091833057426076,
+      "rms_x_to_ring_parabola": 1.4676684656939891,
+      "levels": 75,
+      "levels_below_0.9_join": 54,
+      "seed": 6,
+      "lowest_even_energy": -4.236183754326976e-41
+     },
+     {
+      "p": 0.0814026735354762,
+      "rms_x_to_zeta_valley": 0.2173262742856694,
+      "rms_x_to_ring_parabola": 1.6065537746171346,
+      "levels": 74,
+      "levels_below_0.9_join": 53,
+      "seed": 7,
+      "lowest_even_energy": -7.829411111375058e-42
+     },
+     {
+      "p": 0.08263948202875071,
+      "rms_x_to_zeta_valley": 0.15409360989520907,
+      "rms_x_to_ring_parabola": 1.5968853172963924,
+      "levels": 74,
+      "levels_below_0.9_join": 52,
+      "seed": 8,
+      "lowest_even_energy": -2.2818820512833067e-41
+     }
+    ]
+   },
+   "1e-30": {
+    "p_mean": 0.29967540472784965,
+    "p_std": 0.05749333633087269,
+    "p_min": 0.18729998707643655,
+    "p_max": 0.3556566844766083,
+    "levels_below_0.9_join_mean": 54.375,
+    "draws": [
+     {
+      "p": 0.3453220601897249,
+      "rms_x_to_zeta_valley": 0.6243263261528703,
+      "rms_x_to_ring_parabola": 1.1515443389648645,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 1,
+      "lowest_even_energy": -2.3164257199029934e-31
+     },
+     {
+      "p": 0.2571050781666661,
+      "rms_x_to_zeta_valley": 0.4692514531248359,
+      "rms_x_to_ring_parabola": 1.300172457920634,
+      "levels": 75,
+      "levels_below_0.9_join": 54,
+      "seed": 2,
+      "lowest_even_energy": -4.1274474125680274e-31
+     },
+     {
+      "p": 0.3556566844766083,
+      "rms_x_to_zeta_valley": 0.6438884666812889,
+      "rms_x_to_ring_parabola": 1.1350363504155938,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 3,
+      "lowest_even_energy": -4.286373369406446e-32
+     },
+     {
+      "p": 0.18729998707643655,
+      "rms_x_to_zeta_valley": 0.34709792309636855,
+      "rms_x_to_ring_parabola": 1.418894333881126,
+      "levels": 74,
+      "levels_below_0.9_join": 53,
+      "seed": 4,
+      "lowest_even_energy": -2.1418664122223337e-31
+     },
+     {
+      "p": 0.35035351183968966,
+      "rms_x_to_zeta_valley": 0.6350988266025117,
+      "rms_x_to_ring_parabola": 1.1441879081026551,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 5,
+      "lowest_even_energy": -2.0534603550960034e-31
+     },
+     {
+      "p": 0.35356293047374576,
+      "rms_x_to_zeta_valley": 0.6429792996205945,
+      "rms_x_to_ring_parabola": 1.140092586374985,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 6,
+      "lowest_even_energy": -6.231350620737017e-31
+     },
+     {
+      "p": 0.2735148131051824,
+      "rms_x_to_zeta_valley": 0.4988810718666697,
+      "rms_x_to_ring_parabola": 1.2727156461407916,
+      "levels": 75,
+      "levels_below_0.9_join": 54,
+      "seed": 7,
+      "lowest_even_energy": -3.6253990603452636e-31
+     },
+     {
+      "p": 0.27458817249474365,
+      "rms_x_to_zeta_valley": 0.5004583455912736,
+      "rms_x_to_ring_parabola": 1.2707809668261347,
+      "levels": 75,
+      "levels_below_0.9_join": 54,
+      "seed": 8,
+      "lowest_even_energy": -2.642374764222815e-31
+     }
+    ]
+   },
+   "1e-20": {
+    "p_mean": 0.47283578611690447,
+    "p_std": 0.03433291280247736,
+    "p_min": 0.4425081139240664,
+    "p_max": 0.5361826764096702,
+    "levels_below_0.9_join_mean": 55.25,
+    "draws": [
+     {
+      "p": 0.5235377757065349,
+      "rms_x_to_zeta_valley": 0.9281995449503636,
+      "rms_x_to_ring_parabola": 0.8479855022807032,
+      "levels": 77,
+      "levels_below_0.9_join": 56,
+      "seed": 1,
+      "lowest_even_energy": -2.5744827555631275e-21
+     },
+     {
+      "p": 0.4425081139240664,
+      "rms_x_to_zeta_valley": 0.7904975781364744,
+      "rms_x_to_ring_parabola": 0.9863502557338468,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 2,
+      "lowest_even_energy": -5.108213840683497e-21
+     },
+     {
+      "p": 0.4429385716609655,
+      "rms_x_to_zeta_valley": 0.7852151496401889,
+      "rms_x_to_ring_parabola": 0.9807944032103937,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 3,
+      "lowest_even_energy": -5.070442935391094e-22
+     },
+     {
+      "p": 0.459223274238885,
+      "rms_x_to_zeta_valley": 0.8179802846528017,
+      "rms_x_to_ring_parabola": 0.9570343251341088,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 4,
+      "lowest_even_energy": -4.009591073611474e-21
+     },
+     {
+      "p": 0.44549739370342245,
+      "rms_x_to_zeta_valley": 0.795453367955318,
+      "rms_x_to_ring_parabola": 0.981148434758259,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 5,
+      "lowest_even_energy": -2.2279563481818657e-21
+     },
+     {
+      "p": 0.5361826764096702,
+      "rms_x_to_zeta_valley": 0.9622354137496739,
+      "rms_x_to_ring_parabola": 0.8407627371441775,
+      "levels": 77,
+      "levels_below_0.9_join": 56,
+      "seed": 6,
+      "lowest_even_energy": -7.257752103451107e-21
+     },
+     {
+      "p": 0.46345701186129595,
+      "rms_x_to_zeta_valley": 0.8267098583591601,
+      "rms_x_to_ring_parabola": 0.9511283723896804,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 7,
+      "lowest_even_energy": -4.046988688154508e-21
+     },
+     {
+      "p": 0.46934147143039534,
+      "rms_x_to_zeta_valley": 0.8380055025342984,
+      "rms_x_to_ring_parabola": 0.9422475113566691,
+      "levels": 76,
+      "levels_below_0.9_join": 55,
+      "seed": 8,
+      "lowest_even_energy": -2.7518402322998467e-21
+     }
+    ]
+   },
+   "1e-12": {
+    "p_mean": 0.6535044703131985,
+    "p_std": 0.025243219120809207,
+    "p_min": 0.6068031728451272,
+    "p_max": 0.6887202675082608,
+    "levels_below_0.9_join_mean": 57.375,
+    "draws": [
+     {
+      "p": 0.6068031728451272,
+      "rms_x_to_zeta_valley": 1.0613529875493963,
+      "rms_x_to_ring_parabola": 0.692810801916429,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 1,
+      "lowest_even_energy": -2.6795097695131517e-13
+     },
+     {
+      "p": 0.6542694093329385,
+      "rms_x_to_zeta_valley": 1.1500380674304367,
+      "rms_x_to_ring_parabola": 0.6235297930287675,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 2,
+      "lowest_even_energy": -6.901204722946618e-13
+     },
+     {
+      "p": 0.6887202675082608,
+      "rms_x_to_zeta_valley": 1.213600224630862,
+      "rms_x_to_ring_parabola": 0.5748870295823677,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 3,
+      "lowest_even_energy": -6.675275796937494e-14
+     },
+     {
+      "p": 0.6489309053931173,
+      "rms_x_to_zeta_valley": 1.1393854669348118,
+      "rms_x_to_ring_parabola": 0.6298533483216979,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 4,
+      "lowest_even_energy": -5.604354351573461e-13
+     },
+     {
+      "p": 0.6885164483528949,
+      "rms_x_to_zeta_valley": 1.2082505154860486,
+      "rms_x_to_ring_parabola": 0.5645995255376045,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 5,
+      "lowest_even_energy": -2.499499552873675e-13
+     },
+     {
+      "p": 0.6547957601285526,
+      "rms_x_to_zeta_valley": 1.1771853093578462,
+      "rms_x_to_ring_parabola": 0.6699112470829317,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 6,
+      "lowest_even_energy": -8.184265144323031e-13
+     },
+     {
+      "p": 0.6328289443834189,
+      "rms_x_to_zeta_valley": 1.1134618019618663,
+      "rms_x_to_ring_parabola": 0.6601355301500346,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 7,
+      "lowest_even_energy": -4.748573459774893e-13
+     },
+     {
+      "p": 0.6531708545612774,
+      "rms_x_to_zeta_valley": 1.1473033346662547,
+      "rms_x_to_ring_parabola": 0.6238239965035719,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 8,
+      "lowest_even_energy": -2.8032544750741186e-13
+     }
+    ]
+   },
+   "1e-08": {
+    "p_mean": 0.7239284205364167,
+    "p_std": 0.041328515379130466,
+    "p_min": 0.6674455987899789,
+    "p_max": 0.8062209998464194,
+    "levels_below_0.9_join_mean": 57.25,
+    "draws": [
+     {
+      "p": 0.6747074024781943,
+      "rms_x_to_zeta_valley": 1.1829638413488175,
+      "rms_x_to_ring_parabola": 0.5847165174308081,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 1,
+      "lowest_even_energy": -2.7388930317803564e-09
+     },
+     {
+      "p": 0.6674455987899789,
+      "rms_x_to_zeta_valley": 1.1793900079311819,
+      "rms_x_to_ring_parabola": 0.6143343547590122,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 2,
+      "lowest_even_energy": -7.04138428045419e-09
+     },
+     {
+      "p": 0.7502643850993047,
+      "rms_x_to_zeta_valley": 1.3270837237809785,
+      "rms_x_to_ring_parabola": 0.4962782443662487,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 3,
+      "lowest_even_energy": -7.585887997201845e-10
+     },
+     {
+      "p": 0.7199244900841645,
+      "rms_x_to_zeta_valley": 1.2613660515354654,
+      "rms_x_to_ring_parabola": 0.509738807778283,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 4,
+      "lowest_even_energy": -5.945866484512399e-09
+     },
+     {
+      "p": 0.8062209998464194,
+      "rms_x_to_zeta_valley": 1.4090476199250357,
+      "rms_x_to_ring_parabola": 0.36310979945437416,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 5,
+      "lowest_even_energy": -2.6472334047652643e-09
+     },
+     {
+      "p": 0.7050915650010382,
+      "rms_x_to_zeta_valley": 1.2347074727830138,
+      "rms_x_to_ring_parabola": 0.5320489602494837,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 6,
+      "lowest_even_energy": -8.201034358701697e-09
+     },
+     {
+      "p": 0.7367601622832867,
+      "rms_x_to_zeta_valley": 1.2883045106451176,
+      "rms_x_to_ring_parabola": 0.47603669304613816,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 7,
+      "lowest_even_energy": -4.879413889407905e-09
+     },
+     {
+      "p": 0.7310127607089474,
+      "rms_x_to_zeta_valley": 1.275660097468236,
+      "rms_x_to_ring_parabola": 0.47851889081834065,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 8,
+      "lowest_even_energy": -2.823947814245504e-09
+     }
+    ]
+   },
+   "1e-06": {
+    "p_mean": 0.753616986395353,
+    "p_std": 0.04083381666294102,
+    "p_min": 0.69545430151977,
+    "p_max": 0.8208896669849779,
+    "levels_below_0.9_join_mean": 57.625,
+    "draws": [
+     {
+      "p": 0.69545430151977,
+      "rms_x_to_zeta_valley": 1.2238230181243785,
+      "rms_x_to_ring_parabola": 0.5609376318536673,
+      "levels": 78,
+      "levels_below_0.9_join": 57,
+      "seed": 1,
+      "lowest_even_energy": -2.7528788477458614e-07
+     },
+     {
+      "p": 0.7062841666497258,
+      "rms_x_to_zeta_valley": 1.2391917820456078,
+      "rms_x_to_ring_parabola": 0.5356780430197297,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 2,
+      "lowest_even_energy": -7.049669786126093e-07
+     },
+     {
+      "p": 0.788267371440887,
+      "rms_x_to_zeta_valley": 1.3743816880177342,
+      "rms_x_to_ring_parabola": 0.3795161379984297,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 3,
+      "lowest_even_energy": -7.657429964441109e-08
+     },
+     {
+      "p": 0.77216060751447,
+      "rms_x_to_zeta_valley": 1.3627481272143929,
+      "rms_x_to_ring_parabola": 0.45791346420608586,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 4,
+      "lowest_even_energy": -6.014706108742801e-07
+     },
+     {
+      "p": 0.8208896669849779,
+      "rms_x_to_zeta_valley": 1.4423580494140205,
+      "rms_x_to_ring_parabola": 0.37153777263410115,
+      "levels": 79,
+      "levels_below_0.9_join": 58,
+      "seed": 5,
+      "lowest_even_energy": -3.0033774482193396e-07
+     },
+     {
+      "p": 0.7191331734164464,
+      "rms_x_to_zeta_valley": 1.2596609221794108,
+      "rms_x_to_ring_parabola": 0.5102203863443475,
+      "levels": 78,
+      "levels_below_0.9_join": 57,
+      "seed": 6,
+      "lowest_even_energy": -8.251887872795077e-07
+     },
+     {
+      "p": 0.77491187990526,
+      "rms_x_to_zeta_valley": 1.3617838481248787,
+      "rms_x_to_ring_parabola": 0.43635304864609376,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 7,
+      "lowest_even_energy": -4.907183641036158e-07
+     },
+     {
+      "p": 0.7518347237312868,
+      "rms_x_to_zeta_valley": 1.3255685738362666,
+      "rms_x_to_ring_parabola": 0.4824599620156942,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 8,
+      "lowest_even_energy": -2.827354854473425e-07
+     }
+    ]
+   },
+   "0.0001": {
+    "p_mean": 0.8210776016329666,
+    "p_std": 0.047482978222952534,
+    "p_min": 0.7240580006216008,
+    "p_max": 0.8759545106110502,
+    "levels_below_0.9_join_mean": 58.25,
+    "draws": [
+     {
+      "p": 0.8717195258124669,
+      "rms_x_to_zeta_valley": 1.5196092391813263,
+      "rms_x_to_ring_parabola": 0.24327123257044833,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 1,
+      "lowest_even_energy": -3.035990500242749e-05
+     },
+     {
+      "p": 0.7240580006216008,
+      "rms_x_to_zeta_valley": 1.2678673231037296,
+      "rms_x_to_ring_parabola": 0.5012550256122322,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 2,
+      "lowest_even_energy": -7.184042311585076e-05
+     },
+     {
+      "p": 0.7851433552491869,
+      "rms_x_to_zeta_valley": 1.3697884222272056,
+      "rms_x_to_ring_parabola": 0.38773389851387163,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 3,
+      "lowest_even_energy": -7.684460806875213e-06
+     },
+     {
+      "p": 0.8182692395483495,
+      "rms_x_to_zeta_valley": 1.4269872300389097,
+      "rms_x_to_ring_parabola": 0.3313573113736919,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 4,
+      "lowest_even_energy": -6.246198622818775e-05
+     },
+     {
+      "p": 0.8759545106110502,
+      "rms_x_to_zeta_valley": 1.5267670805736662,
+      "rms_x_to_ring_parabola": 0.23526975871443756,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 5,
+      "lowest_even_energy": -4.5576539431093305e-05
+     },
+     {
+      "p": 0.8621422979918099,
+      "rms_x_to_zeta_valley": 1.5017435179518852,
+      "rms_x_to_ring_parabola": 0.2513434759870085,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 6,
+      "lowest_even_energy": -8.317922558383437e-05
+     },
+     {
+      "p": 0.8171102766233679,
+      "rms_x_to_zeta_valley": 1.4246013905891972,
+      "rms_x_to_ring_parabola": 0.33167676806100294,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 7,
+      "lowest_even_energy": -4.999534695174277e-05
+     },
+     {
+      "p": 0.8142236066059011,
+      "rms_x_to_zeta_valley": 1.423903262141428,
+      "rms_x_to_ring_parabola": 0.3542512827867796,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 8,
+      "lowest_even_energy": -2.8348853511142476e-05
+     }
+    ]
+   },
+   "0.001": {
+    "p_mean": 0.835097756928532,
+    "p_std": 0.04035195433212185,
+    "p_min": 0.7557291494420082,
+    "p_max": 0.8801861026891985,
+    "levels_below_0.9_join_mean": 58.25,
+    "draws": [
+     {
+      "p": 0.8781159798687461,
+      "rms_x_to_zeta_valley": 1.5314707362992526,
+      "rms_x_to_ring_parabola": 0.2380195534822603,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 1,
+      "lowest_even_energy": -0.00033374431680698713
+     },
+     {
+      "p": 0.7557291494420082,
+      "rms_x_to_zeta_valley": 1.3232245083838774,
+      "rms_x_to_ring_parabola": 0.450539204694063,
+      "levels": 77,
+      "levels_below_0.9_join": 57,
+      "seed": 2,
+      "lowest_even_energy": -0.0007245584232923586
+     },
+     {
+      "p": 0.7908336847986798,
+      "rms_x_to_zeta_valley": 1.380453272918623,
+      "rms_x_to_ring_parabola": 0.3810836239624888,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 3,
+      "lowest_even_energy": -7.714011673265652e-05
+     },
+     {
+      "p": 0.8458669499725151,
+      "rms_x_to_zeta_valley": 1.4767476499558276,
+      "rms_x_to_ring_parabola": 0.29536219143448234,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 4,
+      "lowest_even_energy": -0.000628651434447286
+     },
+     {
+      "p": 0.8801861026891985,
+      "rms_x_to_zeta_valley": 1.5346933960400755,
+      "rms_x_to_ring_parabola": 0.23238757582564895,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 5,
+      "lowest_even_energy": -0.00048858884578605
+     },
+     {
+      "p": 0.8625861405014393,
+      "rms_x_to_zeta_valley": 1.5063121245613933,
+      "rms_x_to_ring_parabola": 0.2724510442440172,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 6,
+      "lowest_even_energy": -0.0008334916048104565
+     },
+     {
+      "p": 0.8358193884962285,
+      "rms_x_to_zeta_valley": 1.4581842270380454,
+      "rms_x_to_ring_parabola": 0.30589979571768783,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 7,
+      "lowest_even_energy": -0.0005015415619951247
+     },
+     {
+      "p": 0.8316446596594406,
+      "rms_x_to_zeta_valley": 1.4514285131625264,
+      "rms_x_to_ring_parabola": 0.3149411915808647,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 8,
+      "lowest_even_energy": -0.0002836738088368601
+     }
+    ]
+   },
+   "0.01": {
+    "p_mean": 0.8763885355117639,
+    "p_std": 0.024867263196656216,
+    "p_min": 0.8229261439610862,
+    "p_max": 0.9087718155014303,
+    "levels_below_0.9_join_mean": 58.375,
+    "draws": [
+     {
+      "p": 0.9087718155014303,
+      "rms_x_to_zeta_valley": 1.5864468777888223,
+      "rms_x_to_ring_parabola": 0.20616386154348548,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 1,
+      "lowest_even_energy": -0.003476915100116257
+     },
+     {
+      "p": 0.869471926201645,
+      "rms_x_to_zeta_valley": 1.515920496099392,
+      "rms_x_to_ring_parabola": 0.248170108356158,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 2,
+      "lowest_even_energy": -0.0075129009244199055
+     },
+     {
+      "p": 0.8229261439610862,
+      "rms_x_to_zeta_valley": 1.4389416676679372,
+      "rms_x_to_ring_parabola": 0.34039657763167813,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 3,
+      "lowest_even_energy": -0.0007747502253602571
+     },
+     {
+      "p": 0.8799539184850831,
+      "rms_x_to_zeta_valley": 1.5368151274383561,
+      "rms_x_to_ring_parabola": 0.2488499962145182,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 4,
+      "lowest_even_energy": -0.006362067621445476
+     },
+     {
+      "p": 0.9057058144877721,
+      "rms_x_to_zeta_valley": 1.58100138691296,
+      "rms_x_to_ring_parabola": 0.20931755544393665,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 5,
+      "lowest_even_energy": -0.004960351017782184
+     },
+     {
+      "p": 0.8819681495547534,
+      "rms_x_to_zeta_valley": 1.5407156014392567,
+      "rms_x_to_ring_parabola": 0.24847120113186422,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 6,
+      "lowest_even_energy": -0.008340594953305481
+     },
+     {
+      "p": 0.8752893437239614,
+      "rms_x_to_zeta_valley": 1.5246763225947477,
+      "rms_x_to_ring_parabola": 0.2302136144022671,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 7,
+      "lowest_even_energy": -0.005037306643897159
+     },
+     {
+      "p": 0.8670211721783796,
+      "rms_x_to_zeta_valley": 1.511750450751893,
+      "rms_x_to_ring_parabola": 0.25258142791342436,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 8,
+      "lowest_even_energy": -0.0028390985511731297
+     }
+    ]
+   },
+   "0.1": {
+    "p_mean": 0.89636307962694,
+    "p_std": 0.026435833358972177,
+    "p_min": 0.8503121899736533,
+    "p_max": 0.9392552992195086,
+    "levels_below_0.9_join_mean": 58.375,
+    "draws": [
+     {
+      "p": 0.9272687765597151,
+      "rms_x_to_zeta_valley": 1.6147394315147399,
+      "rms_x_to_ring_parabola": 0.145294591836445,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 1,
+      "lowest_even_energy": -0.03631522912822094
+     },
+     {
+      "p": 0.877489400324618,
+      "rms_x_to_zeta_valley": 1.528724338282792,
+      "rms_x_to_ring_parabola": 0.22812606634856686,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 2,
+      "lowest_even_energy": -0.07929510130171266
+     },
+     {
+      "p": 0.8503121899736533,
+      "rms_x_to_zeta_valley": 1.4823276172453002,
+      "rms_x_to_ring_parabola": 0.27720601265363354,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 3,
+      "lowest_even_energy": -0.007890994528278718
+     },
+     {
+      "p": 0.8942422541617236,
+      "rms_x_to_zeta_valley": 1.5572175783966324,
+      "rms_x_to_ring_parabola": 0.19637813880404073,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 4,
+      "lowest_even_energy": -0.06415810959470966
+     },
+     {
+      "p": 0.9392552992195086,
+      "rms_x_to_zeta_valley": 1.6355393338699766,
+      "rms_x_to_ring_parabola": 0.12712653795142614,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 5,
+      "lowest_even_energy": -0.050974410113873075
+     },
+     {
+      "p": 0.9080018186375586,
+      "rms_x_to_zeta_valley": 1.5841350233750526,
+      "rms_x_to_ring_parabola": 0.1995856510597565,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 6,
+      "lowest_even_energy": -0.08369542539179513
+     },
+     {
+      "p": 0.8893972563714985,
+      "rms_x_to_zeta_valley": 1.5486705720473928,
+      "rms_x_to_ring_parabola": 0.20333536208368638,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 7,
+      "lowest_even_energy": -0.050545357014671194
+     },
+     {
+      "p": 0.8849376417672444,
+      "rms_x_to_zeta_valley": 1.5410193215852612,
+      "rms_x_to_ring_parabola": 0.21142252032488573,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 8,
+      "lowest_even_energy": -0.02841448463396688
+     }
+    ]
+   },
+   "1": {
+    "p_mean": 0.9133091203045918,
+    "p_std": 0.0358965883805751,
+    "p_min": 0.8625146333438248,
+    "p_max": 0.978569465753191,
+    "levels_below_0.9_join_mean": 58.5,
+    "draws": [
+     {
+      "p": 0.931099167115613,
+      "rms_x_to_zeta_valley": 1.621128134081799,
+      "rms_x_to_ring_parabola": 0.13637457700819758,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 1,
+      "lowest_even_energy": -0.36986729339650337
+     },
+     {
+      "p": 0.887229166446906,
+      "rms_x_to_zeta_valley": 1.5449646146055727,
+      "rms_x_to_ring_parabola": 0.2073738498556136,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 2,
+      "lowest_even_energy": -0.919336999067324
+     },
+     {
+      "p": 0.8625146333438248,
+      "rms_x_to_zeta_valley": 1.503441836527401,
+      "rms_x_to_ring_parabola": 0.2569504739570793,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 3,
+      "lowest_even_energy": -0.08077062999912007
+     },
+     {
+      "p": 0.908340175092606,
+      "rms_x_to_zeta_valley": 1.5811748913742727,
+      "rms_x_to_ring_parabola": 0.16857227954202686,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 4,
+      "lowest_even_energy": -0.6499712289441137
+     },
+     {
+      "p": 0.9511950215200575,
+      "rms_x_to_zeta_valley": 1.656674918122909,
+      "rms_x_to_ring_parabola": 0.11607096906196224,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 5,
+      "lowest_even_energy": -0.5260752344791128
+     },
+     {
+      "p": 0.8826110193314243,
+      "rms_x_to_zeta_valley": 1.5378437564315066,
+      "rms_x_to_ring_parabola": 0.2213718119556896,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 6,
+      "lowest_even_energy": -0.8561768974564966
+     },
+     {
+      "p": 0.978569465753191,
+      "rms_x_to_zeta_valley": 1.7027180357784149,
+      "rms_x_to_ring_parabola": 0.04950679100699887,
+      "levels": 79,
+      "levels_below_0.9_join": 59,
+      "seed": 7,
+      "lowest_even_energy": -0.5068543533394795
+     },
+     {
+      "p": 0.904914313833112,
+      "rms_x_to_zeta_valley": 1.5752507897763852,
+      "rms_x_to_ring_parabola": 0.1745121358338881,
+      "levels": 78,
+      "levels_below_0.9_join": 58,
+      "seed": 8,
+      "lowest_even_energy": -0.28427912200315414
+     }
+    ]
+   }
+  },
+  "random_primes": {
+   "draws_used": 40,
+   "p_mean": 0.9414378669540419,
+   "p_std": 0.039342260769934065,
+   "p_min": 0.814485299931336,
+   "p_max": 0.9844132318845381,
+   "levels_below_0.9_join_mean": 58.75,
+   "draws": [
+    {
+     "p": 0.959946822049693,
+     "rms_x_to_zeta_valley": 1.6714690583620304,
+     "rms_x_to_ring_parabola": 0.09866378540761421,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 1
+    },
+    {
+     "p": 0.9022658567448493,
+     "rms_x_to_zeta_valley": 1.5718705424600756,
+     "rms_x_to_ring_parabola": 0.18933473242923446,
+     "levels": 78,
+     "levels_below_0.9_join": 58,
+     "seed": 2
+    },
+    {
+     "p": 0.9682112140127753,
+     "rms_x_to_zeta_valley": 1.6860552661467325,
+     "rms_x_to_ring_parabola": 0.09318495121504232,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 3
+    },
+    {
+     "p": 0.9519446266561198,
+     "rms_x_to_zeta_valley": 1.6577362282833723,
+     "rms_x_to_ring_parabola": 0.11159167470963878,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 4
+    },
+    {
+     "p": 0.814485299931336,
+     "rms_x_to_zeta_valley": 1.4203592314328515,
+     "rms_x_to_ring_parabola": 0.33738669037795155,
+     "levels": 77,
+     "levels_below_0.9_join": 57,
+     "seed": 5
+    },
+    {
+     "p": 0.9716134984456384,
+     "rms_x_to_zeta_valley": 1.6913831248859557,
+     "rms_x_to_ring_parabola": 0.07799873457919458,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 6
+    },
+    {
+     "p": 0.9555806775957807,
+     "rms_x_to_zeta_valley": 1.6631450869354645,
+     "rms_x_to_ring_parabola": 0.09168279793308974,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 7
+    },
+    {
+     "p": 0.953064235041351,
+     "rms_x_to_zeta_valley": 1.6599760867415763,
+     "rms_x_to_ring_parabola": 0.11448527840158143,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 8
+    },
+    {
+     "p": 0.9464722839783747,
+     "rms_x_to_zeta_valley": 1.6481498862651605,
+     "rms_x_to_ring_parabola": 0.11783730034945639,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 9
+    },
+    {
+     "p": 0.9563135741555966,
+     "rms_x_to_zeta_valley": 1.6652455924150444,
+     "rms_x_to_ring_parabola": 0.10469379005379936,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 10
+    },
+    {
+     "p": 0.9419303668886326,
+     "rms_x_to_zeta_valley": 1.6403528334587294,
+     "rms_x_to_ring_parabola": 0.12544872929968612,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 11
+    },
+    {
+     "p": 0.9376674332681231,
+     "rms_x_to_zeta_valley": 1.634173722035788,
+     "rms_x_to_ring_parabola": 0.14597056617342588,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 12
+    },
+    {
+     "p": 0.9777692673796934,
+     "rms_x_to_zeta_valley": 1.7022597106097799,
+     "rms_x_to_ring_parabola": 0.07572294381168748,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 13
+    },
+    {
+     "p": 0.8845301564667032,
+     "rms_x_to_zeta_valley": 1.5408473937000502,
+     "rms_x_to_ring_parabola": 0.21595403703487356,
+     "levels": 78,
+     "levels_below_0.9_join": 58,
+     "seed": 14
+    },
+    {
+     "p": 0.8830112985006907,
+     "rms_x_to_zeta_valley": 1.5383519927273415,
+     "rms_x_to_ring_parabola": 0.21942198975741867,
+     "levels": 78,
+     "levels_below_0.9_join": 58,
+     "seed": 15
+    },
+    {
+     "p": 0.964111784434182,
+     "rms_x_to_zeta_valley": 1.6785604516365702,
+     "rms_x_to_ring_parabola": 0.09099591018773458,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 16
+    },
+    {
+     "p": 0.9706945649091314,
+     "rms_x_to_zeta_valley": 1.689613356667164,
+     "rms_x_to_ring_parabola": 0.0752499797415044,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 17
+    },
+    {
+     "p": 0.960231777813883,
+     "rms_x_to_zeta_valley": 1.6717223278950297,
+     "rms_x_to_ring_parabola": 0.0941085746451596,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 18
+    },
+    {
+     "p": 0.9779273091341328,
+     "rms_x_to_zeta_valley": 1.7023339480624178,
+     "rms_x_to_ring_parabola": 0.07092305893578202,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 19
+    },
+    {
+     "p": 0.8846773998782687,
+     "rms_x_to_zeta_valley": 1.5401164215414853,
+     "rms_x_to_ring_parabola": 0.20854922152508082,
+     "levels": 78,
+     "levels_below_0.9_join": 58,
+     "seed": 20
+    },
+    {
+     "p": 0.9532982902159534,
+     "rms_x_to_zeta_valley": 1.659347349313362,
+     "rms_x_to_ring_parabola": 0.09799567284588986,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 21
+    },
+    {
+     "p": 0.8888864145124264,
+     "rms_x_to_zeta_valley": 1.5482849886355476,
+     "rms_x_to_ring_parabola": 0.20795018273540955,
+     "levels": 78,
+     "levels_below_0.9_join": 58,
+     "seed": 22
+    },
+    {
+     "p": 0.9743882382845632,
+     "rms_x_to_zeta_valley": 1.6959475966579987,
+     "rms_x_to_ring_parabola": 0.06891719918253833,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 23
+    },
+    {
+     "p": 0.9703137674404221,
+     "rms_x_to_zeta_valley": 1.6893178012956696,
+     "rms_x_to_ring_parabola": 0.08347980984583203,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 24
+    },
+    {
+     "p": 0.9595596984326583,
+     "rms_x_to_zeta_valley": 1.670103937768288,
+     "rms_x_to_ring_parabola": 0.08669582049284963,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 25
+    },
+    {
+     "p": 0.9464722839783747,
+     "rms_x_to_zeta_valley": 1.6481498862651605,
+     "rms_x_to_ring_parabola": 0.11783730034945639,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 26
+    },
+    {
+     "p": 0.9404020291316315,
+     "rms_x_to_zeta_valley": 1.6380387435258918,
+     "rms_x_to_ring_parabola": 0.13191653750785007,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 27
+    },
+    {
+     "p": 0.9844132318845381,
+     "rms_x_to_zeta_valley": 1.7130399129996114,
+     "rms_x_to_ring_parabola": 0.04832633704554414,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 28
+    },
+    {
+     "p": 0.9526437622291855,
+     "rms_x_to_zeta_valley": 1.6603425009366484,
+     "rms_x_to_ring_parabola": 0.12987928062413553,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 29
+    },
+    {
+     "p": 0.9089190114892877,
+     "rms_x_to_zeta_valley": 1.5828480816651531,
+     "rms_x_to_ring_parabola": 0.17380134897804903,
+     "levels": 78,
+     "levels_below_0.9_join": 59,
+     "seed": 30
+    },
+    {
+     "p": 0.983611474055687,
+     "rms_x_to_zeta_valley": 1.7116346262083615,
+     "rms_x_to_ring_parabola": 0.048742725195698146,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 31
+    },
+    {
+     "p": 0.8584005543129196,
+     "rms_x_to_zeta_valley": 1.4955114678955184,
+     "rms_x_to_ring_parabola": 0.25912044640096643,
+     "levels": 78,
+     "levels_below_0.9_join": 58,
+     "seed": 32
+    },
+    {
+     "p": 0.9578162111711503,
+     "rms_x_to_zeta_valley": 1.6668938108998634,
+     "rms_x_to_ring_parabola": 0.08577510592118047,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 33
+    },
+    {
+     "p": 0.9731571880722996,
+     "rms_x_to_zeta_valley": 1.6936783453605415,
+     "rms_x_to_ring_parabola": 0.06715100486607604,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 34
+    },
+    {
+     "p": 0.8956745484525525,
+     "rms_x_to_zeta_valley": 1.559002332154472,
+     "rms_x_to_ring_parabola": 0.18829851550364,
+     "levels": 78,
+     "levels_below_0.9_join": 58,
+     "seed": 35
+    },
+    {
+     "p": 0.9802868124765574,
+     "rms_x_to_zeta_valley": 1.7058357440916678,
+     "rms_x_to_ring_parabola": 0.051794196290348184,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 36
+    },
+    {
+     "p": 0.9735194403022657,
+     "rms_x_to_zeta_valley": 1.6954033857215023,
+     "rms_x_to_ring_parabola": 0.09034840759163157,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 37
+    },
+    {
+     "p": 0.9574726275006481,
+     "rms_x_to_zeta_valley": 1.666773561042938,
+     "rms_x_to_ring_parabola": 0.09505903322650541,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 38
+    },
+    {
+     "p": 0.9578181795113767,
+     "rms_x_to_zeta_valley": 1.6721044766532167,
+     "rms_x_to_ring_parabola": 0.1573018066988237,
+     "levels": 79,
+     "levels_below_0.9_join": 59,
+     "seed": 39
+    },
+    {
+     "p": 0.8780114674222192,
+     "rms_x_to_zeta_valley": 1.5294680581427187,
+     "rms_x_to_ring_parabola": 0.22617659049475608,
+     "levels": 78,
+     "levels_below_0.9_join": 58,
+     "seed": 40
+    }
+   ]
+  }
+ },
+ "reference_counts": {
+  "zeta_zeros_below_0.9_join": 51,
+  "ring_levels_below_0.9_join": 60.019814964599966
+ }
+}

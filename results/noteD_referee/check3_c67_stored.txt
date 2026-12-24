@@ -1,0 +1,27 @@
+2 c ln c at c = 67: 563.4
+c67_N100_fast.json     N =  100 (0.18 N*)  eps = 1.1378e-172  |z1-gamma1| = 2.1014e-168  ratio = 18469.9  bits 2048
+c67_N120_fast.json     N =  120 (0.21 N*)  eps = 2.004e-192  |z1-gamma1| = 3.2034e-188  ratio = 15984.9  bits 2048
+c67_N120_full.json     N =  120 (0.21 N*)  eps = 2.004e-192  |z1-gamma1| = 3.2034e-188  ratio = 15984.9  bits 2048
+c67_N150_fast.json     N =  150 (0.27 N*)  eps = 8.9246e-219  |z1-gamma1| = 1.2514e-214  ratio = 14021.5  bits 4096
+c67_N160_fast.json     N =  160 (0.28 N*)  eps = 2.3648e-226  |z1-gamma1| = 3.2219e-222  ratio = 13624.3  bits 4096
+c67_N200_fast.json     N =  200 (0.35 N*)  eps = 2.705e-254  |z1-gamma1| = 3.4001e-250  ratio = 12569.4  bits 4096
+c67_N280_fast.json     N =  280 (0.50 N*)  eps = 2.0272e-296  |z1-gamma1| = 2.3714e-292  ratio = 11697.9  bits 4096
+c67_N360_fast.json     N =  360 (0.64 N*)  eps = 2.2331e-324  |z1-gamma1| = 2.5429e-320  ratio = 11387.5  bits 8192
+c67_N440_fast.json     N =  440 (0.78 N*)  eps = 2.2772e-341  |z1-gamma1| = 2.566e-337  ratio = 11268.4  bits 8192
+c67_N540_fast.json     N =  540 (0.96 N*)  eps = 5.0875e-350  |z1-gamma1| = 5.7116e-346  ratio = 11226.8  bits 8192
+c67_N560_fast.json     N =  560 (0.99 N*)  eps = 2.9785e-350  |z1-gamma1| = 3.3437e-346  ratio = 11226.0  bits 8192
+sweep_zeta_c67_N200.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N300.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N360.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N400.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N440.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N480.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N500.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N520.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N540.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N560.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N600.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N640.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N720.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N800.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
+sweep_zeta_c67_N960.json     keys: mode,spec,cutoff,cutoff_float,N,matrix_size,prec_bits,attempts,even,odd,certified,seconds  eps = None
