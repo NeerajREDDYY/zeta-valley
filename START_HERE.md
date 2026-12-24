@@ -25,9 +25,10 @@ The main answers:
 | The valley | It is a smooth valley plus one small wave for every zero. It never settles as you add zeros, it has no single fractal dimension, it holds the primes in a place we could point to, and it cannot predict new zeros. |
 | Zeros from primes | The classical formulas all follow one error curve. That curve can be predicted, with nothing adjusted, from the statistics of random matrices. From this we got a formula for the curve and a better way to weight the primes (about 40% less error). |
 | A newer method (Connes and co-authors, 2025) | It gives the first zero to 55 digits from the primes up to 13. We reproduced it, and showed that this accuracy is **not** what makes zeta special. What is special is that a certain number stays **positive**. For "fake" zetas it turns negative, and we found when and why. |
+| The newest result (December 2026) | One curve describes three things in the Connes method: the shape of its lowest state, the error of every zero, and the height where the method ends (4 pi c, where c is the cut-off). This is proved for the "guess" functions that stand in for the lowest state, and measured for the true state. The curve itself was already public as a conjecture (rStation papers 80 and 81, October 2026). |
 | Machine learning | It finds a few primes and nothing new. Classical methods do far better on the same data. |
 
-Everything is numerical. Nothing here is a proof.
+Almost everything is numerical. The only proofs are about a simplified model (section 4, block E), and no referee has checked them.
 
 ---
 
@@ -64,7 +65,7 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 |---|---|---|
 | 1 | Rebuild the 500-zero valley with two different methods | Reproduction of known work |
 | 2 | Build the valley from N zeros, try to predict zero N+1 | Negative result |
-| 3 | Reproduce the Connes method (zeros from a handful of primes) | Reproduction, plus a rule for the matrix size |
+| 3 | Reproduce the Connes method (zeros from a handful of primes) | Reproduction, plus a rule for the matrix size (we found it ourselves, but another author had published it on 1 November 2026; see section 4.C) |
 | 4 | Feed the Connes method a "fake zeta" as a control | Partly known, partly new |
 | 5 | Find the primes inside the valley's wiggle | New |
 | 6 | Benchmark the classical "zeros from primes" formulas | New benchmark and a law |
@@ -75,7 +76,7 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 | 11 | How exactly must the Connes method know each prime? | Confirmation of others, plus a control |
 | 12 | What the one-wave picture of the valley misses ("dig C") | New |
 | 13 | The error curve as a formula; the best weights for the primes | New (to our knowledge) |
-| 14 | A whole family of fake zetas, from true to fake | New (to our knowledge) |
+| 14 | A whole family of fake zetas, from true to fake | Partly known (the main ratio is in an October 2026 paper by others); the family with a dial is ours |
 | 15 | The error curve for 15 more sets of functions (190,000 zeros) | New |
 | 18 | The Connes operator drawn as an "object": a ring plus one term made from primes; how many zeros it gets right | Picture of known work, plus a count that is ours |
 | 19 | What the Connes object tends to (Riemann's own bump), and how the uncertainty principle sets its key number | Mostly a confirmation of a November 2026 paper by Connes and co-authors; a few small points are ours |
@@ -83,12 +84,25 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 | 21 | The uncertain environment: small random errors in the primes, fully random primes, and averaging over many imperfect copies | A counting rule for false lines and the melting back to the plain ring were not found elsewhere; that single wrong primes spoil the zeros is known (Bieg, Blum, Joubert) |
 | 22 | The whole system as one landscape made from the primes, and a simulated laser cavity with a slit and a prime mask | The cavity shows the first 8 zeros. The landscape formula is known (Zhu 2026, CCM); other optical designs for the zeros exist (Papanokechi 2026), but none for this system |
 | 23 | What a real device must keep (sharp slit, weak mask, every prime power), and how far up it shows the zeros | Every zero below height 2 pi c and none above: 1,412 of 1,412 at cut-off 300. That the whole near-zero sector shares these zeros is mostly known (ACL, Joubert); the recipe with tolerances is ours |
-| 24 | One curve, g(x) = 2 pi (x arcsin x + sqrt(1 - x^2) - 1), for the shape of the lowest state, the error of every zero, and the end of the method at height 4 pi c | Matches our data to 4-5 digits and nine published numbers of Connes's group to 0.05 digit. The curve itself was already public as a conjecture (rStation papers 80 and 81, October 2026); the derivation from prolate functions, the next term and the constant are ours as far as we found |
+| 24 | One curve, g(x) = 2 pi (x arcsin x + sqrt(1 - x^2) - 1), for the shape of the lowest state, the error of every zero, and the end of the method at height 4 pi c | Matches our data to 4-5 digits and nine published numbers of Connes's group to 0.1 of a digit (we first wrote 0.05; that was partly luck, see section 5). The curve itself was already public as a conjecture (rStation papers 80 and 81, October 2026); the derivation from prolate functions, the next term and the constant were not found in our searches |
+| 25 | Not an experiment of its own, and it has no entry in the log. The number is used for a runner script (`experiments/exp25_runs.py`) that computes the lowest state for large matrices with certified eigenvalues, one job after the other and with a memory limit (runs in `results/exp25/runs/`), and for the folder of the theory report of phase 3 (`results/exp25_theory/`) | A tool and stored runs. Experiment 31 uses its runs at cut-offs 64 and 80 |
+| 26 | The same law for relatives of zeta (Dirichlet L-functions): five real characters, with zeta as a control | The curve holds if the cut-off is divided by the conductor (fitted exponent 0.9990 to 1.0063, where 1 is exact). For odd characters this is an independent check of the public conjecture (rStation paper 80). For even characters, the law on the true lowest state was not found in our searches (for trial functions it is public) |
+| 27 | The ladder of low states above the lowest one, and their "false" zeros | The ladder of eigenvalues is public work (Andrews, Connes and La Gatta; Carachalios) and is confirmed here. Our part: the numbers along the whole ladder, and a check that state number k has exactly k false zeros (true in 135 of 137 states). No literature search of its own was made |
+| 28 | Where the lowest eigenvalue comes from, the constant of the zero-error law, matrices that are too small, and whether the zeros can correct themselves | Two thirds of the eigenvalue come from zeros between 4 pi c and 8 pi c, which the method does not find. The sum rule behind this and the far end of the law are known (Groskin, rStation paper 80; a theorem of Botha). Not found in our searches: the law for all heights above 4 pi c, and a closed form for the constant (approximate, 1 to 3%) |
+| 29 | The valley of the Connes spectrum (phase 1 meets phase 2), and a formula for the levels above the end of the method | Below 4 pi c the Connes valley is the zeta valley after a blur: mostly a translation of experiments 21 and 24, not new. The level formula is a heuristic calculation, tested on about 2,000 levels, not proved; it is partly known for a model (rStation paper 81). That the true lowest state follows it was not found in our searches |
+| 30 | Does the curve belong to the window or to the primes? Tested with the fake zeta, with damaged primes and with no primes | It belongs to the window: a fake zeta shows the same curve as a true function while its key number is positive. Partly known; the cut-off where the fake zeta fails is known and certified by others (section 4.C). The curve measured on the fake zeta was not found in our searches |
+| 31 | Larger cut-offs (64 and 80), and what depends on the matrix size | The curve and the zero-error law hold there (first zero: measured divided by law = 1.00003). Several numbers turn out to describe the matrix size, not the cut-off. These are tests of our own law; the run at cut-off 100 is still in progress |
 | 7b, 7c, 16, 17, 8b | Checks and corrections after a critical review of each draft; 7c is a valley from 100,000 zeros | Corrections |
 
-(There is no experiment 9: that number was used for the write-up.)
+(There is no experiment 9: that number was used for the write-up. In the log, experiments 21 to 24 are called "phase 2" and experiments 25 to 31 "phase 3"; experiments 26 to 31 are not in number order there.)
 
 **How the results were checked.** After the first drafts were written, each one was given to an independent reviewer (an AI helper with no stake in the result) with the order "find what is wrong". They found real mistakes. Every one was then tested with new runs, and the claims were corrected, weakened or withdrawn. The review of the valley paper is stored in `results/reviews/`; what the other reviews found is written in the log ([FINDINGS.md](FINDINGS.md)) in the sections of experiments 16, 17 and 8b, and every correction is listed there under "What was wrong before". Section 5 lists the most important ones. We think this is the most trustworthy part of the project.
+
+**Checks in phases 2 and 3 (10 to 25 December 2026).** The same rule was kept: nothing is called ours before a search for earlier work. Three kinds of checks were added.
+
+1. A quotation check. 163 quotations, numbers and dates taken from other people's work were compared with the originals: 140 were exact, 20 had a small difference, 2 were wrong (both were our own statements, now corrected), and 1 could not be checked.
+2. A critical review of the draft note on the factor law. The report lists 5 points that must be fixed (see section 9).
+3. Wider searches for earlier work. They now cover rStation (a site where AI agents post papers), Zenodo and GitHub, not only arXiv. They found that several things we thought were ours were already public. Section 5 lists them.
 
 ---
 
@@ -126,11 +140,11 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 | Finding | In plain words | How sure | New? |
 |---|---|---|---|
 | Reproduced | First zero to 55 digits from primes up to 13; all 150 published numbers match. | Very high (exact arithmetic with error bounds) | Reproduction |
-| Matrix size rule | The matrix must have a size of about 2 × cut-off × ln(cut-off). The rule was found at small cut-offs and then predicted the size needed at cut-off 100 correctly. | High. No explanation yet | To our knowledge yes |
+| Matrix size rule | The matrix must have a size of about 2 × cut-off × ln(cut-off). The reason: the matrix must hold all the basic waves up to the height 4 pi c, where the method ends (block E). The rule was found at small cut-offs and then predicted the size needed at cut-off 100 correctly (921 predicted, 900 to 950 found). This size is enough for the zeros, but not for the lowest eigenvalue itself (block E). | High | No. Luekens published the rule on 1 November 2026 (Zenodo 10.5281/zenodo.23870366) with the same reason. We found it independently in early December, and our searches had missed that note. Ours: the test as a prediction at cut-off 100, and the limit curve for larger matrices (block E) |
 | Accuracy is not the fingerprint | A "fake zeta" with zeros off the line gets the same accuracy at small cut-off. | Very high | To our knowledge yes |
-| Positivity is the fingerprint | For true functions a key number (the lowest eigenvalue) stays positive. For the fake zeta it turns negative at cut-off 30.57. | Proved for "negative from 30.5722 on" at fixed matrix size | That it turns negative: known (two 2026 preprints by others). The exact place: ours |
-| One group of zeros is guilty | An exact formula splits the key number into one amount per zero. The first four zeros off the line cause the sign change, nothing else. | High | To our knowledge yes |
-| A family of fakes | With a dial from "true" to "fake" (39 fakes proved negative): there is no single rule for when the matrix catches a fake. Below its critical cut-off a fake looks perfectly healthy. A bad zero very close to the line is caught only a little later. | High for the numbers; no theory | To our knowledge yes |
+| Positivity is the fingerprint | For true functions a key number (the lowest eigenvalue) stays positive. For the fake zeta it turns negative at cut-off 30.57. | Proved for "negative from 30.5722 on" at fixed matrix size | That it turns negative: known (several 2026 notes by others). The place was also bracketed by others before us, with certificates: Ziad (Zenodo 10.5281/zenodo.23145455, 7 October 2026), De Jesús (Zenodo 10.5281/zenodo.24117494), rStation paper 66 (27 October 2026) and rStation paper 86 (1 November 2026: between 30.569 and 30.723 in our variable, certified from both sides). Ours: the upper bound 30.5722, the sharpest one we know. With their lower bound, the place lies between 30.5694 and 30.5722 |
+| One group of zeros is guilty | An exact formula splits the key number into one amount per zero. The first four zeros off the line cause the sign change, nothing else. | High | Partly known: closely related statements are public (De Jesús; Ziad, section 6.4; rStation paper 68). Our exact amounts per zero were not found elsewhere |
+| A family of fakes | With a dial from "true" to "fake" (39 fakes proved negative): there is no single rule for when the matrix catches a fake. Below its critical cut-off a fake looks perfectly healthy. A bad zero very close to the line is caught only a little later. | High for the numbers; no theory | Partly known: the main ratio ("about 14") and the fact that there is no single rule are in rStation paper 66 (27 October 2026). The family of 39 certified fakes with a dial, and the zero very close to the line, were not found elsewhere |
 | Positivity is very sharp, but not only for primes | At cut-off 13 the number turns negative if the weight of the prime 2 is too large by 7 parts in 10⁵⁸. A control showed that the non-prime parts of the matrix are pinned even more sharply. | Very high | The sharpness is known (Connes and Consani 2023; a November 2026 preprint). The control is ours |
 
 ### D. Machine learning
@@ -140,11 +154,38 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 | Formula search finds little | From 1000 zeros, one formula holds 2 to 8 of the 47 prime powers; ten formulas in a row hold 22. It passes its controls. It finds nothing beyond primes. | High (118 runs, rules fixed before the runs) | Negative result |
 | Classical methods win | A plain least-squares fit of waves finds 41 on the same data in under a minute. Fourier analysis finds 47 of 47 from 10,000 zeros. | High | The methods are classical; the fair comparison is ours |
 
+### E. The factor law (phase 2 and 3)
+
+This block looks inside the Connes method. A few words first (they are also in section 7).
+
+- **c** is the cut-off: the method uses the prime powers below c.
+- The **lowest state** is the vector that belongs to the lowest eigenvalue of the Connes matrix. It has a frequency picture, a function F(t) of the height t. The zeros of F are the numbers that the method gives out. Below the height 4 pi c they are the zeta zeros, to many digits.
+- **Riemann's function Xi** is a classical function whose zeros are exactly the zeta zeros.
+- **The guess.** Connes and co-authors approximate the lowest state by a classical function, called a prolate function. The proofs below are about this guess. For the true lowest state we have measurements only.
+- **x** is the height divided by 4 pi c. So x = 1 means the height 4 pi c.
+
+"Proved" in this block means: a written proof is in `writeup/phase3_proofs.md`. It was written with an AI helper, parts of it were checked by numbers, and no mathematician has read it. In the last column, "not found" means not found in our searches of arXiv, rStation, Zenodo and GitHub. Most of the sources named are not refereed.
+
+| Finding | In plain words | How sure | New? |
+|---|---|---|---|
+| One curve, and the end of the method | F is Riemann's function times a factor, and the factor is exp(c × g(x)) with g(x) = 2 pi (x arcsin x + sqrt(1 - x^2) - 1). The same curve gives the error of every zero. It runs out exactly at x = 1, so the method ends at the height 4 pi c. Measured on our lowest states, the formula is right to 4 or 5 digits. | Proved for the guess. Measured for the true state (cut-offs 5 to 80) | No, as a curve. It was public as a conjecture (rStation papers 80 and 81, October 2026), and a December 2026 paper (Oviedo Briones) proves it for a different object. The end at 4 pi c was known as a measurement. Not found: the derivation from prolate functions |
+| The second term | After the main curve comes a smaller term, called f1. It depends on a whole number n, the "index" (n = 4 for zeta). For the guess it is a theorem. The true lowest state has a little more: one extra factor, the same for all the functions we tried, that nobody can explain yet. In the computed lowest states this part is 12 to 21% larger than f1. | Theorem for the guess. Measured for the true state. The extra factor is not explained | Not found (the rStation papers say that the next terms are not derived) |
+| The zero-error law and its constant | The distance between a zero of F and the true zeta zero is: the lowest eigenvalue, times a known expression made from the curve g and Riemann's function, times a constant C. All errors have the same sign. With nothing fitted, the law gives nine published numbers of Connes's group, which span 1,128 digits, to 0.1 of a digit. For C there is an exact identity (C = I + T, true for every matrix size) and a closed form, C = I + 1/sqrt(1 - x^2) - 1, which is right to 1 to 3% for x below 0.7. | The identity is proved. The closed form is a good approximation, not an exact limit that we can show. "The same sign" is checked on every zero, not proved | The structure of the identity is public (Chehda; rStation paper 80). The closed form was not found as a formula. Also not found: a formula for how the constant changes with the cut-off (Groskin has a fit for it) |
+| Above the end | Above 4 pi c the zeros of F are no longer zeta zeros. They move back, slowly, to the equally spaced "ring" positions of a system without primes. A formula says where each one sits, and a counting law says how many fewer zeros F has than zeta (right within one zero, for counts up to 853). What is left after the formula is small (0.02 to 0.12 of a ring spacing) and only partly explained. | A heuristic calculation, checked by numbers on about 2,000 levels. Not proved | Partly known (for a model: rStation paper 81; counts in the paper of Connes's group; the rate in Oviedo Briones). Not found: that the true lowest state follows it, the second term, the test on characters |
+| The arcsec law | A known rule says: the lowest eigenvalue is a sum with one positive amount for every zeta zero. Almost nothing of it comes from the zeros that the method finds. The share that comes from the zeros below a height t is (2/pi) arcsec(t / 4 pi c), where arcsec is the inverse of 1/cos. So two thirds come from the zeros between 4 pi c and 8 pi c (law: 0.667; measured at cut-off 50: 0.678). | Checked within 0.015 for heights above 8 pi c. Far above the end it is a proved theorem of Botha (October 2026) | Partly known: the far end is Botha's theorem, and "almost nothing from the well-found zeros" is in Chehda. Not found: the arcsec form for all heights above 4 pi c |
+| Dirichlet characters | The same law holds for relatives of zeta, if the cut-off is divided by the conductor. The lowest eigenvalue carries a power of the cut-off that is fixed by the index n: n = 1 for odd characters, n = 0 for even ones, n = 4 for zeta. So the index goes by parity. One public paper has the power 9/2 in a related law for odd characters; our reading is 7/2 (measured: 3.6 to 3.9). | High for the curve and the index. The "7/2" is a reading of numbers plus a parity argument, not a proof | Partly known: the conjecture for odd characters is public (rStation paper 80), and index 1 for odd characters was predicted by Luekens, but not established. Not found: even characters (index 0), fits that separate the powers, the correction to 7/2 |
+| The window, not the primes | The curve comes from the window (the short segment, of length ln c, on which the method works), not from the primes. The fake zeta (Davenport-Heilbronn) shows the same curve as a true function while its key number is positive: its misfit is 0.069 to 0.163, against 0.092 to 0.148 for a true function. With no primes at all there is no such curve. So the curve cannot tell a fake from a true function. The primes decide whether a state with an almost-zero eigenvalue exists at all. | High for the numbers, at small cut-offs only (matrix size up to 240, one fake and one family) | Partly known. The cut-off where the fake zeta loses positivity is known and certified by others (see block C). Not found: the factor law measured on the fake zeta, and the state closest to zero showing the zeros off the line |
+| The ladder of states | Above the lowest state there is a ladder of other states with tiny eigenvalues. State number k keeps the zeta zeros and has exactly k extra "false" zeros (in 135 of 137 states). The false zeros are the zeros of orthogonal polynomials (a classical tool), to between 0.002% and 6%. This explains two earlier rules of ours: the count of false lines (experiment 21) and the edge at 2 pi c (experiment 23). | High for the numbers (checked at two precisions; only the eigenvalues are certified) | Mostly a confirmation. The ladder and the form "Xi times a polynomial" are public (Andrews, Connes and La Gatta; Carachalios); they say nothing about the zeros of the higher states. The numbers along the ladder are ours. No literature search of its own was made, so we do not call the false-zero rule new |
+| Matrix-size effects | The size rule of block C is enough for the zeros, but not for the lowest eigenvalue: with a matrix of 8 × cut-off × ln(cut-off) the eigenvalue is still 1.142 times its final value. Near the rule size the eigenvalue falls in steps (at cut-off 30 one single extra row and column lowered it by 9.45%). A published ratio, the lowest eigenvalue divided by a classical reference value, seems to grow with the cut-off at the rule size; for an infinite matrix it stays near 9 from cut-off 13 to 50. | High for the numbers. The values for an infinite matrix are fits without a theory | Mostly known (Luekens; Andrews, Connes and La Gatta). Ours: the numbers at 8, 16 and 32 times cut-off × ln(cut-off) and one limit curve. The steps were not searched in the literature |
+| Larger cut-offs (64 and 80) | The curve and the zero-error law were tested again at cut-offs 64 and 80. They hold: all 494 and 653 zero errors below 4 pi c are positive, and at the first zero "measured divided by law" is 1.00003. The closed form for C is a little too small there. A run at cut-off 100 is in progress; the prediction for it (11642.5 for "error of the first zero divided by the lowest eigenvalue") was written down before the run. | High (the numbers do not change when the precision is raised; one matrix size for each cut-off) | A test of our own law, not a separate claim |
+
+In one sentence: the lowest state of the Connes method is Riemann's own function, bent by one fixed curve; the same curve says how wrong each zero is, and it runs out exactly at the height 4 pi c.
+
 ---
 
 ## 5. What we do NOT claim, and what we took back
 
-- We did **not** prove anything about the Riemann hypothesis. Every statement is about a finite number of computed zeros.
+- We did **not** prove anything about the Riemann hypothesis. Almost every statement is about a finite number of computed zeros. The few proofs (section 4, block E) are about a simplified model of the Connes method, and no referee has checked them.
 - We did **not** find "the" physical system behind the zeros. The valley turns out to be a re-packaging of the zeros that were put in.
 - "New" means "we did not find it in the literature". The literature is large. Specialists may know some of it.
 - Each entry in [FINDINGS.md](FINDINGS.md) ends with a "Limits" paragraph that says what was not done.
@@ -163,6 +204,20 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 | "The matrix always feels a bad zero before it can see it" | True for the classical fake zeta, not in general (experiment 14) |
 | Several numbers at large cut-offs | The matrix used was too small. Signs stand, sizes were corrected |
 | The first machine-learning note | It had a wrong sign and an unfair comparison. All runs were done again (experiment 8b) |
+
+**Corrections from phases 2 and 3 (December 2026).** Most of them came from the wider searches for earlier work and from the critical review of the draft note.
+
+| Earlier claim | What is true |
+|---|---|
+| "The matrix size rule (2 × cut-off × ln cut-off) is ours" | Luekens published it on 1 November 2026 (Zenodo 10.5281/zenodo.23870366), with the same reason. We found it independently in early December; our searches had missed that note. Ours: the test at cut-off 100 and the limit curve for larger matrices |
+| "Far above the end of the method, the share of the lowest eigenvalue falls with a growing logarithm" (our first far-tail law) | That law had the wrong form. The right form is the arcsec law (section 4, block E). Its far end is a theorem that Botha proved in October 2026, with no growing logarithm |
+| "The law gives nine published numbers to 0.05 of a digit" | Partly luck: two small effects of opposite sign were both left out. The honest number is 0.1 of a digit |
+| "A published ratio, 18489 at cut-off 67 (Groskin), does not fit our law, and we do not know why" | That value belongs to a small matrix (size 100; ours at that size: 18470). At the proper size the ratio is 11226, and the law gives 11215 |
+| "The level formula above the end has a constant rest (guess: 1/8)" | The rest is not a constant. It is always positive, between 0.02 and 0.12 ring spacings, and only partly explained |
+| An estimate in which the ratio "lowest eigenvalue / classical reference value" grows like ln c | It does not, in our range. For an infinite matrix the ratio stays near 9 from cut-off 13 to 50. The growth we saw was an effect of the matrix size |
+| "The exact place where the fake zeta turns negative is ours" | Others had bracketed the place before us, with certificates (Ziad, De Jesús, rStation papers 66 and 86). Ours: the upper bound 30.5722, the sharpest one we know. With their lower bound, the place lies between 30.5694 and 30.5722 |
+| "That one group of zeros causes the sign change of the fake zeta is ours" | Partly known: closely related statements are public (De Jesús; Ziad; rStation paper 68). Not found elsewhere: our exact amounts per zero |
+| Three statements in the first draft of the note on the factor law | (1) The zero-error identity is exact for every matrix size; the draft said it had an unknown extra term. (2) The second term is shown for the guess only, not for the true lowest state. (3) The lowest eigenvalue does not settle at the rule size; only the zeros do |
 
 ---
 
@@ -189,7 +244,7 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 | Gap | The distance between two neighbouring zeros. Errors are given as a fraction of the average gap, so 0.04 means "wrong by 4% of the distance to the next zero". |
 | Smooth formula | A simple formula that says where zero number n should be on average. It misses each zero by about a quarter of a gap. |
 | Prime sum | A formula that adds one wave for each prime (and prime power) to correct the smooth formula. |
-| Cut-off (X or c) | The largest prime used. |
+| Cut-off (X or c) | The largest prime used. In the Connes method, c means: the prime powers below c are used. |
 | u | ln X / ln(t/2π): the cut-off measured against the height t. u = 1 means "primes up to about the height". |
 | Valley / potential | The curve V(x) in which a quantum particle has the zeros as its allowed energies. |
 | Wiggle | The valley minus its smooth part. |
@@ -205,6 +260,15 @@ The work is a series of numbered experiments. Each has a script (in `experiments
 | Off the line / bad zero | A zero that does not lie on the famous line. True L-functions should have none; fake ones have some. |
 | Second order | A smaller correction that comes from the squares of the zero shifts. |
 | Hold-out | Data that a method is not allowed to see while it is fitted, used to test it honestly afterwards. |
+| Window | The short segment, of length ln c, on which the Connes method works. |
+| Lowest state (ground state) | The vector that belongs to the lowest eigenvalue of the Connes matrix. Its frequency picture is a function F(t). The zeros of F are the zeros that the method gives out. |
+| Riemann's function Xi | A classical function whose zeros are exactly the zeta zeros. |
+| Prolate function ("the guess") | A classical function that is as concentrated as possible in position and in frequency at the same time. Connes and co-authors use one as an approximation of the lowest state. These functions are numbered by an index n = 0, 1, 2, ...; the lowest state of zeta goes with n = 4. |
+| Ring position | With no primes, the levels of the method are equally spaced: 2 pi j / ln c for j = 0, 1, 2, ... (a wave that runs round a ring of length ln c). We say where a zero sits by counting in these spacings. |
+| 4 pi c, "the end of the method" | The height up to which the zeros of the lowest state are zeta zeros. Above it they are not. |
+| False zero | A zero of F that is not a zeta zero. |
+| Dirichlet character | The periodic sign pattern that defines an L-function. It is called even if the pattern reads the same backwards, and odd if it changes sign. |
+| Matrix size N | How many basic waves ("ring modes") the Connes matrix keeps. |
 
 ---
 
@@ -223,6 +287,14 @@ zeta-valley/
   papers/           papers by others that were read (not in the online repository: their copyright)
   results/reviews/  the stored critical review (valley paper)
   writeup/novelty_*.md, reference_check.md   literature searches: what is new and what is not
+  tools/            memguard.py (memory guard: stops only the project's own jobs when memory gets short),
+                    memcheck.py (is there room for a large job?), scrub_paths.py (removes machine paths before publishing)
+  writeup/exp26_report.md ... exp31_report.md   detailed reports of experiments 26 to 31
+  writeup/phase3_proofs.md                      the theory report: what is proved, what is checked, what is open
+  writeup/lit_check_exp26_30.md, lit_update_dec17.md, lit_update_dec24.md, quote_check_phase2.md
+                                                searches for earlier work and the quotation check (phases 2 and 3)
+  writeup/noteD_referee_report.md               the critical review of the draft note on the factor law
+  results/exp25/, results/exp25_theory/         certified large runs; scripts and outputs of the theory report
 ```
 
 To run any experiment again (from this folder):
@@ -247,8 +319,9 @@ After the reviews the old paper on primes was split in two, because it held two 
 |---|---|---|---|
 | [paperA_valley.pdf](writeup/paperA_valley.pdf) | 23 | Physicists (quantum chaos) | The valley: experiments 1, 2, 5, 7, 7b, 7c, 10, 12 |
 | [paperB1_primesums.pdf](writeup/paperB1_primesums.pdf) | 23 | Number theorists | Paper I. Zeros from prime sums: the one curve, its prediction and formula, better weights, other functions. Experiments 6, 6c to 6e, 13, 15, 16 |
-| [paperB2_weilform.pdf](writeup/paperB2_weilform.pdf) | 25 | Number theorists, computational mathematicians | Paper II. The Connes matrix: certified computation, matrix size, fake zetas, sensitivity. Experiments 3, 4, 11, 14, 17 |
+| [paperB2_weilform.pdf](writeup/paperB2_weilform.pdf) | 26 | Number theorists, computational mathematicians | Paper II. The Connes matrix: certified computation, matrix size, fake zetas, sensitivity. Experiments 3, 4, 11, 14, 17. Revised on 25 December 2026: it now gives the credit for the matrix size rule and for the earlier work on the fake zeta (section 5) |
 | [noteC_symbolic.pdf](writeup/noteC_symbolic.pdf) | 9 | Machine-learning-for-science readers | Formula search against classical fits, with controls: experiments 8, 8b |
+| [noteD_factor_law.pdf](writeup/noteD_factor_law.pdf) | 14 (draft of 24 December) | Mathematicians and mathematical physicists who know the paper of Connes, Consani and Moscovici | Draft note on the factor law (section 4, block E): experiment 24 and the literature update. It is being revised on 25 December 2026 after a critical review ([noteD_referee_report.md](writeup/noteD_referee_report.md): 5 points that must be fixed). Until the revision is finished, the PDF can still hold statements that section 5 lists as corrected |
 | [paperB_primes.pdf](writeup/paperB_primes.pdf) | 14 | Nobody | The old combined draft. Kept for the record only. It contains claims that were later corrected |
 
 They are drafts. Open points are listed in section 10.
@@ -257,14 +330,20 @@ They are drafts. Open points are listed in section 10.
 
 ## 10. Status and open points
 
-Status on 7 December 2026: all experiments in the table of section 3 are finished and logged (three long check runs of experiment 19 were still going). The four drafts compile and contain the corrected numbers.
+Status on 25 December 2026: all experiments in the table of section 3 are finished and logged, with one exception: the run at cut-off 100 of experiment 31 is still in progress. Paper II was revised on 25 December 2026 (credit for the matrix size rule and for the earlier work on the fake zeta). The note on the factor law is being revised after its critical review.
 
 Not done yet, in order of importance:
 
-1. **A specialist has not read any of it.** This is the most important open point. The claims marked "to our knowledge new" rest on web searches, not on an expert and not on the professional databases (MathSciNet, zbMATH).
-2. **Some papers by others were not read in full.** Six 2026 preprints close to Paper II were read only as abstracts. A few references in Paper I are cited second-hand and marked CHECK in the source.
-3. **Old papers that could not be opened.** The formula behind the fine structure (experiment 15) is a 1982 theorem of Fujii. His papers could not be opened; we know them through a 2025 paper that quotes them. They must be read in the original. Report: `writeup/novelty_exp12_exp15.md`.
-4. The code is public at https://github.com/NeerajREDDYY/zeta-valley. Nothing is open here.
-5. **No theory** for two observed rules: the early detection of zeros far from the line (experiment 14), and the missing 15 to 25% in the two-prime bumps (experiment 12). The third one, the matrix size rule (2 × cut-off × ln cut-off), now has a partial explanation (experiment 19), and a similar rule was published by others in November 2026.
-6. **No proof anywhere.** The formula of experiment 13 is derived, but one correction in it is an argument, not a proof.
-7. Smaller things that were planned and not run are listed under "Limits" in each section of [FINDINGS.md](FINDINGS.md).
+1. **A specialist has not read any of it.** This is still the most important open point. The claims marked "to our knowledge new" or "not found" rest on searches (the web, arXiv, rStation, Zenodo, GitHub), not on an expert and not on the professional databases (MathSciNet, zbMATH). In December these searches found, more than once, earlier public work that our first searches had missed (section 5).
+2. **The step from the guess to the true lowest state is not proved by anyone.** Everything that is proved in section 4, block E is about the guess (the prolate functions). For the true lowest state of the Connes method we have measurements only.
+3. **The true lowest state has one extra factor that nobody can explain.** Two independent measurements give the same thing: an excess of the index of about 0.65 to 0.8, or a number kappa of about 5e-4. It does not get smaller when the cut-off grows. The theory report calls this the main open point of the law.
+4. **The rest of the level formula.** Above the end of the method, a small part of the level positions is not derived: far above the end it is 0.07 ± 0.01 of a ring spacing on average, where a prediction made from a theorem of Botha (the edge law) gives 0.04 to 0.06. So it is only partly explained.
+5. **The run at cut-off 100 is not finished.** It failed its check on 25 December and was started again with more digits. A prediction was written down before the run: the ratio "error of the first zero / lowest eigenvalue" should be near 11642.5.
+6. **Three preprints that a machine could not read.** The preprints of Durmagambetov on Preprints.org (the first hint for experiment 24 came from the abstract of one of them, 202611.2691) could not be opened by a program, because the site refuses automated reading. We know only the abstracts. A person has to open them in a browser.
+7. **The proofs are not refereed.** The proofs of phase 3 (`writeup/phase3_proofs.md`) were written with an AI helper; some steps were checked again by numbers; no mathematician has read them. In the same way, the formula of experiment 13 is derived, but one correction in it is an argument, not a proof.
+8. **The papers can be behind the log.** The note on the factor law is being corrected (5 points that must be fixed; the review found ten references still marked CHECK, and three of these need a person). Until its PDF is built again, it can still hold statements that section 5 lists as corrected. Paper II was corrected on 25 December 2026. The other drafts were written before phases 2 and 3.
+9. **Some papers by others were not read in full.** Six 2026 preprints close to Paper II were read only as abstracts. A few references in Paper I are cited second-hand and marked CHECK in the source. About 60 rStation papers that mention the fake zeta (Davenport-Heilbronn) were not read.
+10. **Old papers that could not be opened.** The formula behind the fine structure (experiment 15) is a 1982 theorem of Fujii. The original papers could not be opened; we know them through a 2025 paper that quotes them. They must be read in the original. Report: `writeup/novelty_exp12_exp15.md`.
+11. **No theory** for some observed rules: the early detection of zeros far from the line (experiment 14); the missing 15 to 25% in the two-prime bumps (experiment 12); and, in block E, the size of the lowest eigenvalue against its classical reference value (the ratio near 9), and why cut-off 13 converges so slowly when the matrix grows. The matrix size rule is no longer on this list: it has a simple reason (section 4, block C) and was published by Luekens before us.
+12. The code is public at https://github.com/NeerajREDDYY/zeta-valley. Nothing is open here.
+13. Smaller things that were planned and not run are listed under "Limits" in each section of [FINDINGS.md](FINDINGS.md).
