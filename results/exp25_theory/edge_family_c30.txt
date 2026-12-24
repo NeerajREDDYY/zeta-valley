@@ -1,0 +1,113 @@
+c = 30, gamma = 188.4956, edge R = 4 pi c = 376.991, digits 319, series length 720, family: psi_4 ... psi_16 (and psi_0, psi_2 for the zero integral)
+delta_n = 1 - sqrt(c) (integral of psi_n)/psi_n(0):  n=0: 9.1428514e-163,  n=2: 2.0000000,  n=4: 1.8921355e-151,  n=6: 2.0000000,  n=8: 5.2386316e-142,  n=10: 2.0000000,  n=12: 1.9171679e-133,  n=14: 2.0000000,  n=16: 1.7801571e-125
+kappa_n = chi_n/gamma: 0.9960, 4.9800, 8.9426, 12.8836, 16.8027, 20.6999, 24.5749, 28.4275, 32.2576
+check: Mellin transform from the series at 0 against the series at the edge (pm.py), largest relative difference: 1.6e-182
+values at t = 0, B_j(1/2), relative to j = 1: 1.000e+00, 1.339e-78, 2.087e-05, 2.106e-79, 1.112e-09, -2.517e-79, 1.155e-13
+M_n/M_0 or M_n/M_2 (edge-normalised integrals): 1.348e-06, 6.850e-06, 2.190e-11, 2.038e-10, 1.041e-15, 1.424e-14, 1.010e-19   [3/(64 gamma^2) = 1.319e-06]
+true state: results/exp25/runs/c30_N1440.json, N = 1440, ring top at 7.06 R, eps = 1.7531603e-150, F(0)^2/Xi(0)^2 = 3.0844
+zeros used: 7230, from 0.53 R (x_min) to 20.00 R
+norm: F(0)^2/Xi(0)^2 = 1/(N2 x 1.01392) = 3.0845
+values at the zeros computed in 23.8 s
+the CCM guess is not an even function at the size of the edge waves: median of |Im B_1|/|Re B_1| at the zeros above the edge: 0.62
+tail beyond the last zero used: (energy matrix of the band x > 10.0) x 1.3483
+
+  energy matrix of the members psi_4, psi_8, psi_12, ... (edge-normalised, divided by its first entry), and the simple model
+  'symbol = density of zeros on the arcsec circle':  1 on the diagonal, 1/(2 |j-k| ln(4c)) = 0.1044/|j-k| off it
+     +1.0000  +0.2664  +0.1003  +0.0275
+     +0.2664  +1.0323  +0.2147  +0.1029
+     +0.1003  +0.2147  +1.0393  +0.2767
+     +0.0275  +0.1029  +0.2767  +0.9934
+
+ENERGIES (rho = eps/delta_4; nothing is fitted to the true state)
+  the CCM guess as it is (psi_0, psi_4; not made even):        rho =  19.3882
+  the same, made even (u -> 1/u):                               rho =  12.6310     [3.317 ln(4c) = 15.881]
+  TRUE lowest state at N = 1440:                               rho =   9.2655
+  best states of the family.  'A k' = psi_4 ... psi_4k;  'AQ k' = the first k of psi_4, psi_6, psi_8, psi_10, ...
+  A2    members 4,8                          rho =  11.7625 (no tail  11.1946)  kappa_eff = 3.546   weights: +1.0000 -0.2581
+  A3    members 4,8,12                       rho =  11.7369 (no tail  11.1946)  kappa_eff = 3.538   weights: +1.0000 -0.2487 -0.0451
+  A4    members 4,8,12,16                    rho =  11.7354 (no tail  11.1642)  kappa_eff = 3.538   weights: +1.0000 -0.2492 -0.0481 +0.0115
+  AQ2   members 4,6                          rho =  12.0361 (no tail  11.1856)  kappa_eff = 3.628   weights: +1.0000 -0.2987
+  AQ3   members 4,6,8                        rho =  11.3678 (no tail  10.8278)  kappa_eff = 3.427   weights: +1.0000 -0.2466 -0.2294
+  AQ4   members 4,6,8,10                     rho =  11.3670 (no tail  10.8270)  kappa_eff = 3.427   weights: +1.0000 -0.2482 -0.2307 +0.0111
+  AQ5   members 4,6,8,10,12                  rho =  11.3481 (no tail  10.8267)  kappa_eff = 3.421   weights: +1.0000 -0.2470 -0.2238 +0.0200 -0.0394
+  AQ6   members 4,6,8,10,12,14               rho =  11.3409 (no tail  10.8213)  kappa_eff = 3.419   weights: +1.0000 -0.2488 -0.2248 +0.0160 -0.0430 +0.0325
+  AQ7   members 4,6,8,10,12,14,16            rho =  11.3391 (no tail  10.7901)  kappa_eff = 3.418   weights: +1.0000 -0.2490 -0.2252 +0.0157 -0.0459 +0.0307 +0.0125
+
+ring points computed in 4.1 s (1296 points up to 6.4 R)
+BELOW THE EDGE: extra factor D = ln(state / even guess) at ring points, divided by -ln cos(p/2)  (this is 'delta')
+     x       -ln cos(p/2)   true state   A2          A3          A4          AQ3         AQ5         AQ7      
+   0.098    0.00120        0.8230        0.5382      0.5184      0.5195      0.4785      0.4666      0.4695    
+   0.152    0.00291        0.8238        0.5390      0.5189      0.5199      0.4792      0.4670      0.4699    
+   0.201    0.00512        0.8249        0.5401      0.5195      0.5205      0.4803      0.4676      0.4705    
+   0.299    0.01156        0.8281        0.5434      0.5213      0.5223      0.4832      0.4694      0.4720    
+   0.402    0.02153        0.8332        0.5485      0.5242      0.5250      0.4879      0.4722      0.4745    
+   0.500    0.03464        0.8402        0.5555      0.5280      0.5285      0.4943      0.4759      0.4777    
+   0.598    0.05223        0.8502        0.5652      0.5333      0.5333      0.5033      0.4810      0.4820    
+   0.701    0.07733        0.8658        0.5802      0.5413      0.5404      0.5170      0.4887      0.4882    
+   0.799    0.11105        0.8907        0.6030      0.5532      0.5504      0.5381      0.5002      0.4970    
+   0.848    0.13381        0.9112        0.6214      0.5628      0.5581      0.5549      0.5094      0.5035    
+   0.902    0.16687        0.9573        0.6594      0.5845      0.5759      0.5960      0.5365      0.5250    
+   0.951    0.21145        0.7151        0.6717      0.5918      0.5866      0.5579      0.4849      0.4989    
+
+ABOVE THE EDGE, ring coefficients mode by mode: true state against the models.
+  per band of x and model: share of modes with the same sign / sum true^2 over sum model^2 / rms of ln|true/model| (modes where the model is not tiny)
+   band of x    modes   even guess         A2                 A3                 A4                 AQ3                AQ5                AQ7             
+   1.02- 1.10    16    1.00 1.444 0.53     0.94 0.954 0.31     0.94 0.993 0.29     0.94 0.986 0.29     0.94 0.964 0.31     0.94 1.005 0.29     0.94 0.976 0.28     
+   1.10- 1.30    41    0.80 1.793 0.79     0.88 1.349 0.70     0.88 1.307 0.75     0.88 1.279 0.65     0.88 1.403 0.61     0.88 1.390 0.71     0.88 1.328 0.69     
+   1.30- 1.60    61    0.90 0.858 0.82     0.89 0.865 0.57     0.89 0.797 0.59     0.89 0.795 0.59     0.89 0.975 0.53     0.89 0.918 0.54     0.89 0.918 0.53     
+   1.60- 2.00    82    0.90 0.809 0.67     0.93 0.918 0.52     0.91 0.848 0.53     0.91 0.859 0.53     0.95 1.069 0.55     0.94 1.001 0.55     0.94 1.038 0.55     
+   2.00- 3.00   204    0.84 0.620 0.94     0.91 0.799 0.64     0.91 0.755 0.58     0.91 0.771 0.58     0.91 0.919 0.64     0.92 0.875 0.63     0.92 0.917 0.63     
+   3.00- 5.00   408    0.85 0.465 0.68     0.89 0.750 0.49     0.90 0.763 0.48     0.90 0.771 0.48     0.91 0.896 0.43     0.92 0.905 0.41     0.91 0.925 0.41     
+   5.00- 8.00   276    0.96 0.324 0.88     0.97 0.580 0.67     0.96 0.626 0.64     0.96 0.620 0.64     0.96 0.686 0.64     0.97 0.729 0.61     0.96 0.719 0.62     
+
+UNIT-NORM FORM of the weights (to compare with Luekens: true state = k + (0.013/c^2) w8 + (5e-4/c^4) w12 + (3e-5/c^6) w16)
+  norm of the member psi_n (edge-normalised) / norm of psi_4, times gamma^((n-4)/2):  n=8: 0.9344,  n=12: 2.0481,  n=16: 7.2778    [large gamma, n = 8: 1/1.561 = 0.641]
+  overlap of the members with psi_4 (cosine of the angle): n=8: 6.4e-02, n=12: 2.7e-01, n=16: 2.7e-01
+  (the quadrature members psi_6, psi_10, ... have only the norm of their edge wave: at most 5e-76 of the norm of psi_4)
+  family A2 (from the energy)         a8 c^2 = -0.00611
+  family A3 (from the energy)         a8 c^2 = -0.00589  a12 c^4 = -0.00006
+  family A4 (from the energy)         a8 c^2 = -0.00590  a12 c^4 = -0.00006  a16 c^6 = +0.00000
+  family AQ3 (from the energy)        a8 c^2 = -0.00543
+  family AQ5 (from the energy)        a8 c^2 = -0.00530  a12 c^4 = -0.00005
+  family AQ7 (from the energy)        a8 c^2 = -0.00533  a12 c^4 = -0.00006  a16 c^6 = +0.00000
+  TRUE state projected on A2          a8 c^2 = -0.00934
+  TRUE state projected on A3          a8 c^2 = -0.00934  a12 c^4 = -0.00005
+  TRUE state projected on A4          a8 c^2 = -0.00934  a12 c^4 = -0.00005  a16 c^6 = -0.00000
+  sin^2 of the angle between the true state and the even guess (ring modes below 1.3 R): 1.0736e-10  = 8.696e-05 / c^4    [Luekens: 10^-3.8 / c^4 = 1.6e-4 / c^4]
+
+AT THE ZETA ZEROS: 2 sum F(gamma)^2 by bands of x, divided by delta_4 (the column sums are rho without the tail)
+     band of x     zeros   true        even guess   A2           A3           A4           AQ3          AQ5          AQ7         arcsec share   mean |H_c(rho)|^2
+     0.53-  0.90      83      0.0000      0.0009       0.0010       0.0010       0.0010       0.0009       0.0009       0.0009       0.0000          1.030
+     0.90-  1.00      25      1.2986      0.4431       0.8081       0.7064       0.6792       0.7768       0.7025       0.6593       0.0000          1.013
+     1.00-  1.10      24      1.3260      2.0281       2.9738       2.8586       2.8707       2.8892       2.8054       2.8178       0.2736          1.292
+     1.10-  1.30      52      1.6508      1.4989       1.6832       1.7650       1.7953       1.5810       1.6479       1.6873       0.1677          1.399
+     1.30-  1.60      80      1.0334      1.3149       1.4038       1.5151       1.5257       1.3598       1.4501       1.4758       0.1289          1.384
+     1.60-  2.00     112      0.8769      1.0226       0.9350       1.0178       1.0067       0.9382       1.0018       0.9946       0.0965          1.549
+     2.00-  3.00     301      1.0507      1.7553       1.2913       1.3555       1.3256       1.2733       1.3202       1.2826       0.1170          1.689
+     3.00-  5.00     656      0.8389      1.5500       0.9725       0.9565       0.9472       0.9381       0.9210       0.9045       0.0882          1.896
+     5.00-  8.00    1072       -          0.9609       0.5520       0.5167       0.5208       0.5315       0.5007       0.5018       0.0484          2.062
+     8.00- 14.00    2333       -          0.8044       0.4523       0.4160       0.4226       0.4194       0.3897       0.3961       0.0343          2.220
+    14.00- 30.00    2492       -          0.2994       0.1619       0.1465       0.1497       0.1567       0.1436       0.1465       0.0137          2.326
+   sum over the zeros used:     8.0753     11.6785      11.2350      11.2550      11.2445      10.8648      10.8837      10.8672
+
+ZERO BY ZERO above 1.05 R: true F(gamma) against the models
+   (1685 zeros, up to 6.3 R)
+   even guess  correlation 0.8222   best scale true/model 0.7145   sum (true - model)^2 / sum true^2 = 0.4320
+   A2          correlation 0.8721   best scale true/model 0.7983   sum (true - model)^2 / sum true^2 = 0.2880
+   A3          correlation 0.8732   best scale true/model 0.7846   sum (true - model)^2 / sum true^2 = 0.2950
+   A4          correlation 0.8731   best scale true/model 0.7844   sum (true - model)^2 / sum true^2 = 0.2953
+   AQ3         correlation 0.8868   best scale true/model 0.8260   sum (true - model)^2 / sum true^2 = 0.2484
+   AQ5         correlation 0.8890   best scale true/model 0.8155   sum (true - model)^2 / sum true^2 = 0.2502
+   AQ7         correlation 0.8896   best scale true/model 0.8155   sum (true - model)^2 / sum true^2 = 0.2491
+   least-squares weights that describe the TRUE state at the zeros above 1.05 R (to compare with the weights found from the energy):
+     guess weights: +1.0000   (overall factor 0.7145)   residual 0.3241
+     A2    weights: +1.0000 -0.3383   (overall factor 0.8025)   residual 0.2339
+     A3    weights: +1.0000 -0.3269 -0.0477   (overall factor 0.7875)   residual 0.2323
+     A4    weights: +1.0000 -0.3449 -0.0245 -0.0457   (overall factor 0.7929)   residual 0.2312
+     AQ2   weights: +1.0000 -0.3116   (overall factor 0.7526)   residual 0.2878
+     AQ3   weights: +1.0000 -0.2417 -0.3098   (overall factor 0.8305)   residual 0.2075
+     AQ4   weights: +1.0000 -0.2709 -0.3202 +0.1248   (overall factor 0.8369)   residual 0.2003
+     AQ5   weights: +1.0000 -0.2781 -0.3069 +0.1426 -0.0604   (overall factor 0.8176)   residual 0.1978
+     AQ6   weights: +1.0000 -0.2643 -0.3084 +0.1299 -0.0625 +0.0335   (overall factor 0.8175)   residual 0.1974
+     AQ7   weights: +1.0000 -0.2573 -0.3234 +0.1251 -0.0444 +0.0415 -0.0363   (overall factor 0.8216)   residual 0.1966
+total time 68.7 s

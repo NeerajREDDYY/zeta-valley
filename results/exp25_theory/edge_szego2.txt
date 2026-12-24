@@ -1,0 +1,72 @@
+SECOND CLOSED MODEL: free side waves (Landau-Gonek) + Szego problem for the main wave. No fitted number.
+
+1. SIDE WAVES of the true state far above the edge: measured (edge_sidewaves.txt) against the minimiser b_n/sqrt(n).
+   (first order b_n = Lambda(n)/ln(t/2 pi): Botha's kink law.)  Classes with two values of n (n n' = c) are left out.
+   c =  5, x = 4-10    ln(t/2pi) = 4.15:  measured/predicted, mean (smallest .. largest):  primes 1.00 (0.99 .. 1.00);  higher prime powers 1.05 (1.05 .. 1.05)
+   c =  5, x = 10-25   ln(t/2pi) = 5.06:  measured/predicted, mean (smallest .. largest):  primes 0.99 (0.99 .. 1.00);  higher prime powers 1.00 (1.00 .. 1.00)
+   c =  5, x = 25-60   ln(t/2pi) = 5.96:  measured/predicted, mean (smallest .. largest):  primes 1.00 (0.99 .. 1.00);  higher prime powers 1.00 (1.00 .. 1.00)
+   c =  8, x = 4-10    ln(t/2pi) = 4.62:  measured/predicted, mean (smallest .. largest):  primes 1.04 (1.02 .. 1.07);  other n 1.33 (1.33 .. 1.33)
+   c =  8, x = 10-20   ln(t/2pi) = 5.42:  measured/predicted, mean (smallest .. largest):  primes 1.02 (1.01 .. 1.04);  other n 1.27 (1.27 .. 1.27)
+   c =  8, x = 20-40   ln(t/2pi) = 6.11:  measured/predicted, mean (smallest .. largest):  primes 1.02 (1.00 .. 1.03);  other n 0.94 (0.94 .. 0.94)
+   c = 13, x = 3-6     ln(t/2pi) = 4.70:  measured/predicted, mean (smallest .. largest):  primes 1.04 (0.97 .. 1.09);  higher prime powers 1.03 (0.97 .. 1.10);  other n 1.14 (1.07 .. 1.24)
+   c = 13, x = 6-12    ln(t/2pi) = 5.40:  measured/predicted, mean (smallest .. largest):  primes 1.03 (1.00 .. 1.07);  higher prime powers 1.04 (1.02 .. 1.06);  other n 1.10 (1.08 .. 1.14)
+   c = 13, x = 12-20   ln(t/2pi) = 6.00:  measured/predicted, mean (smallest .. largest):  primes 1.03 (1.01 .. 1.06);  higher prime powers 1.05 (1.03 .. 1.07);  other n 1.12 (1.10 .. 1.17)
+   c = 20, x = 3-5     ln(t/2pi) = 5.04:  measured/predicted, mean (smallest .. largest):  primes 1.08 (1.01 .. 1.19);  higher prime powers 1.21 (1.12 .. 1.26);  other n 1.54 (1.15 .. 2.02)
+   c = 20, x = 5-8     ln(t/2pi) = 5.53:  measured/predicted, mean (smallest .. largest):  primes 1.09 (1.04 .. 1.13);  higher prime powers 1.17 (1.09 .. 1.25);  other n 1.29 (0.78 .. 1.72)
+   c = 20, x = 8-12    ln(t/2pi) = 5.97:  measured/predicted, mean (smallest .. largest):  primes 1.04 (1.00 .. 1.14);  higher prime powers 0.96 (0.89 .. 1.07);  other n 0.99 (0.52 .. 1.66)
+   c = 30, x = 2.5-4   ln(t/2pi) = 5.25:  measured/predicted, mean (smallest .. largest):  primes 1.17 (1.09 .. 1.24);  higher prime powers 1.16 (0.82 .. 1.42);  other n 1.21 (0.16 .. 1.75)
+   c = 30, x = 4-6.3   ln(t/2pi) = 5.71:  measured/predicted, mean (smallest .. largest):  primes 1.18 (1.07 .. 1.25);  higher prime powers 1.15 (0.94 .. 1.37);  other n 1.67 (1.25 .. 2.13)
+   Example, c = 20, x = 8 to 12 (n: measured / predicted):  3: 0.120 / 0.121,  6: 0.021 / 0.024,  7: 0.131 / 0.125,  8: 0.050 / 0.057,  9: 0.081 / 0.075,  11: 0.129 / 0.121,  12: 0.009 / 0.017,  13: 0.119 / 0.119,  14: 0.024 / 0.023,  15: 0.024 / 0.028,  16: 0.039 / 0.042,  17: 0.117 / 0.115,  18: 0.025 / 0.015,  19: 0.129 / 0.113
+
+2. THE MAIN WAVE and the valley.  sigma_true = Omega mu(Omega);  mu at the edge and far out; Szego numbers.
+     c    mu(edge)  mu(x=10)   G_true    mean sigma_even   energy true/even: model   measured (N)       delta(x=0.1): model   measured
+      5   0.839     0.962     2.570      2.834              0.907                  0.858 (1920)        0.371               0.655
+      8   0.745     0.927     2.748      3.124              0.880                  0.798 (1920)        0.368               0.781
+     13   0.720     0.912     3.062      3.514              0.871                  0.817 (1920)        0.345               0.337
+     20   0.661     0.882     3.190      3.766              0.847                  0.771 (1920)        0.346               0.652
+     30   0.644     0.869     3.415      4.089              0.835                  0.734 (1440)        0.334               0.823
+     40   0.636     0.861     3.584      4.330              0.828                  0.867 ( 800)        0.324               1.044
+     50   0.614     0.846     3.638      4.456              0.817                  0.750 (1040)        0.325               1.191
+   (the true states at c = 30, 40, 50 are stored at small N: their delta and energy are not the limits; see the report)
+
+   The same Szego calculation with the symbol of the EVEN GUESS (sigma_even = a Omega - b; members psi_8, psi_12, ... only):
+     c     weight of psi_8, psi_12: model     exact family (edge_family)        energy/even guess: model   exact family A
+      5      -0.2039  -0.0533                -0.2323  -0.0526  (A4)             0.9419                   0.9318
+      8      -0.2036  -0.0532                -0.2934  -0.0487  (A4)             0.9421                   0.9017
+     13      -0.1976  -0.0530                -0.1623  -0.0413  (A4)             0.9452                   0.9579
+     20      -0.1978  -0.0530                -0.2497  -0.0513  (A10)             0.9451                   0.9215
+     30      -0.1937  -0.0528                -0.2492  -0.0481  (A4)             0.9471                   0.9291
+     40      -0.1907  -0.0526                -0.2770  +0.0115  (A4)             0.9486                   0.9236
+     50      -0.1910  -0.0527                -0.2614  -0.0451  (A4)             0.9485                   0.9225
+
+3. THE MAIN WAVE above the edge: (amplitude of the main wave, true state / even guess)^2, measured by the fit of
+   edge_sidewaves.py, against |A|^2 = G_true/sigma_true; and the shift of the zeros of F (ring spacings).
+     c    band of x    ln(t/2pi)   |A|^2 measured   model    kappa/ln(t/2pi)*  |  shift measured**   model
+      5   4-10          4.15        0.597          0.650      0.513           |    +0.044        +0.060
+      5   10-25         5.06        0.523          0.524      0.420           |    +0.041        +0.052
+      5   25-60         5.96        0.447          0.441      0.357           |    +0.041        +0.045
+      8   4-10          4.62        0.438          0.653      0.508           |    +0.066        +0.059
+      8   10-20         5.42        0.421          0.541      0.433           |    +0.030        +0.052
+      8   20-40         6.11        0.405          0.473      0.384           |    +0.031        +0.046
+     13   3-6           4.70        0.759          0.744      0.608           |    +0.070        +0.058
+     13   6-12          5.40        0.552          0.626      0.530           |    +0.066        +0.053
+     13   12-20         6.00        0.518          0.552      0.477           |    +0.069        +0.048
+     20   3-5           5.04        0.715          0.762      0.564           |    +0.089        +0.058
+     20   5-8           5.53        0.558          0.670      0.514           |    +0.098        +0.055
+     20   8-12          5.97        0.617          0.607      0.476           |    +0.147        +0.052
+     30   2.5-4         5.25        0.670          0.816      0.532           |    +0.101        +0.056
+     30   4-6.3         5.71        0.593          0.719      0.489           |    +0.118        +0.055
+   * kappa = rho/3.317 of the same true state (one measured number per c; the form found in phase 3, T11)
+   ** mean over the level bands of edge_levels_c{c}.txt that overlap this band (true zero minus zero of the even guess)
+
+4. BOTHA'S HADAMARD FORMULA + TAIL LAW against the stored energies of the true states.
+   Hadamard: d eps/d L_B = -2 A^2 (L_B = (ln c)/2);  tail law: the part of eps above height T is 2 A^2/(pi T) for large T.
+   With eps = rho delta_4 and delta_4 ~ c^4.5 e^(-4 pi c):  part of rho above x = T/(4 pi c)  =  rho (2/(pi x)) f,
+   f = 1 - (4.5 + d ln rho/d ln c)/(4 pi c)   (the far end of the arcsec law (2/pi) arcsin(1/x), times f).
+   Measured f per band = (energy of the true state at the zeros of the band)/(rho (2/pi)(1/x1 - 1/x2)); d ln rho/d ln c = 0.2 is used.
+     c     f predicted    measured f per band (band of x: value)
+      5      0.925        5-8: 1.04,  8-14: 0.89,  14-30: 0.82,  30-60: 0.78     mean 0.88
+      8      0.953        5-8: 0.91,  8-14: 0.90,  14-30: 0.84     mean 0.88
+     13      0.971        5-8: 0.91,  8-14: 1.05     mean 0.98
+     20      0.981        5-8: 1.00,  8-14: 1.01     mean 1.00
+   (the scatter from band to band, about 0.1, is the ripple of the side waves; Botha's own error term is of relative size 1/ln T)

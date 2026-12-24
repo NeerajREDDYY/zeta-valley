@@ -1,0 +1,28 @@
+c = 30: zeros of F above the edge ('levels'), true state (N = 1440) against the even guess and the best states of the family
+grid: 10 points per ring spacing from x = 1.15 to 6.30 (10510 points, 40.0 s); zeros by linear interpolation
+
+(1) REST of the level formula: (position of the zero of F, in ring spacings) minus the uniform formula (T10.4) with kappa = 9
+    and r0 = 0. Shown: mean +- error of the mean (scatter of one level). 'edge phase' = (1/2 pi) arctan(pi/(2 ln(t/2 pi))).
+   band of x     levels   true state          even guess           A2                   AQ3                  AQ7                 edge phase
+    1.15-  1.50      75   +0.088+-0.022(0.19)   -0.023+-0.021(0.18)   +0.045+-0.021(0.18)   +0.035+-0.019(0.17)   +0.031+-0.019(0.16)     0.055
+    1.50-  2.00     105   +0.078+-0.016(0.16)   -0.004+-0.017(0.18)   +0.060+-0.018(0.18)   +0.071+-0.014(0.15)   +0.080+-0.014(0.14)     0.052
+    2.00-  3.00     207   +0.106+-0.010(0.14)   -0.003+-0.012(0.17)   +0.059+-0.012(0.18)   +0.048+-0.010(0.14)   +0.061+-0.010(0.14)     0.049
+    3.00-  5.00     410   +0.110+-0.006(0.11)   -0.005+-0.008(0.17)   +0.040+-0.008(0.17)   +0.038+-0.006(0.13)   +0.048+-0.006(0.13)     0.045
+    5.00-  8.00     266   +0.137+-0.006(0.11)   -0.012+-0.011(0.17)   +0.015+-0.011(0.17)   +0.010+-0.008(0.13)   +0.018+-0.008(0.13)     0.042
+
+(2) LEVEL BY LEVEL: zero of the true F minus the nearest zero of the model, in ring spacings: mean +- error (scatter)
+   band of x     levels   even guess           A2                   AQ3                  AQ7               
+    1.15-  1.50      75   +0.082+-0.015(0.12)   +0.042+-0.011(0.10)   +0.058+-0.011(0.10)   +0.061+-0.011(0.10)   
+    1.50-  2.00     105   +0.089+-0.011(0.12)   +0.018+-0.010(0.10)   +0.025+-0.009(0.09)   +0.017+-0.009(0.09)   
+    2.00-  3.00     207   +0.102+-0.009(0.12)   +0.036+-0.007(0.10)   +0.048+-0.006(0.09)   +0.036+-0.006(0.09)   
+    3.00-  5.00     410   +0.099+-0.006(0.12)   +0.054+-0.006(0.11)   +0.068+-0.004(0.08)   +0.057+-0.004(0.08)   
+    5.00-  8.00     266   +0.137+-0.007(0.11)   +0.116+-0.007(0.11)   +0.122+-0.005(0.08)   +0.114+-0.005(0.08)   
+
+(3) SIZE OF THE WAVE on the same grid: (sum of F_true^2) / (sum of F_model^2) per band; both with F(0) = 1.
+    Last columns: ln(t/2 pi) at the middle of the band, and (first column) x ln(t/2 pi).
+   band of x     even guess   A2           AQ3          AQ7          ln(t/2pi)   ratio x ln
+    1.15-  1.50      1.4877       1.2037       1.3044       1.2251       4.367       6.497
+    1.50-  2.00      0.8333       0.9786       1.1436       1.1036       4.644       3.869
+    2.00-  3.00      0.6196       0.8182       0.9258       0.9287       4.990       3.092
+    3.00-  5.00      0.4855       0.7830       0.9301       0.9609       5.448       2.645
+    5.00-  8.00      0.3849       0.6787       0.8423       0.8730       5.819       2.240

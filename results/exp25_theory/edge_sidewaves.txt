@@ -1,0 +1,237 @@
+SIDE WAVES far above the edge: amplitude of the wave with phase (main phase - t ln n), relative to the main wave (n = 1)
+
+---- c = 5 (true state N = 1920; family AQ7).  Classes n (a star marks a prime power; 'n&m' = two values with the same frequency)
+  band x = 4 to 10 (966 grid points, ln(t/2 pi) = 4.15); share of the signal explained by the fit: guess 0.993, family 0.994, true 0.988
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+        2*    0.707     0.338     0.246     0.130     0.384         0.118
+        3*    0.577     0.276     0.200     0.152     0.551         0.153
+        4*    0.500     0.239     0.174     0.104     0.435         0.084
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.497, family 0.362, true 0.225
+     mean of true/guess: prime powers 0.457
+     main wave: amplitude true/guess = 0.773, family/guess = 0.758   (squared: 0.597, 0.574)
+  band x = 10 to 25 (2414 grid points, ln(t/2 pi) = 5.06); share of the signal explained by the fit: guess 0.998, family 0.998, true 0.995
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+        2*    0.707     0.419     0.288     0.103     0.247         0.097
+        3*    0.577     0.342     0.236     0.125     0.367         0.125
+        4*    0.500     0.296     0.204     0.079     0.266         0.068
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.616, family 0.425, true 0.181
+     mean of true/guess: prime powers 0.293
+     main wave: amplitude true/guess = 0.723, family/guess = 0.767   (squared: 0.523, 0.588)
+  band x = 25 to 60 (5633 grid points, ln(t/2 pi) = 5.96); share of the signal explained by the fit: guess 1.000, family 1.000, true 0.998
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+        2*    0.707     0.447     0.305     0.087     0.194         0.082
+        3*    0.577     0.365     0.249     0.106     0.291         0.106
+        4*    0.500     0.316     0.216     0.066     0.207         0.058
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.658, family 0.449, true 0.152
+     mean of true/guess: prime powers 0.231
+     main wave: amplitude true/guess = 0.669, family/guess = 0.769   (squared: 0.447, 0.592)
+
+---- c = 8 (true state N = 1920; family AQ7).  Classes n (a star marks a prime power; 'n&m' = two values with the same frequency)
+  band x = 4 to 10 (1996 grid points, ln(t/2 pi) = 4.62); share of the signal explained by the fit: guess 0.972, family 0.986, true 0.991
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+      2&4*    0.707     0.469     0.329     0.178     0.380         0.106
+        3*    0.577     0.256     0.188     0.143     0.559         0.137
+        5*    0.447     0.196     0.144     0.159     0.814         0.156
+        6     0.408     0.183     0.135     0.042     0.228         0.000
+        7*    0.378     0.174     0.127     0.170     0.981         0.159
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.622, family 0.446, true 0.329
+     mean of true/guess: prime powers 0.683, other n 0.228
+     main wave: amplitude true/guess = 0.661, family/guess = 0.670   (squared: 0.438, 0.449)
+  band x = 10 to 20 (3327 grid points, ln(t/2 pi) = 5.42); share of the signal explained by the fit: guess 0.995, family 0.997, true 0.996
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+      2&4*    0.707     0.397     0.298     0.141     0.355         0.090
+        3*    0.577     0.286     0.192     0.120     0.419         0.117
+        5*    0.447     0.222     0.149     0.135     0.608         0.133
+        6     0.408     0.203     0.136     0.028     0.140         0.000
+        7*    0.378     0.188     0.126     0.141     0.752         0.136
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.604, family 0.427, true 0.271
+     mean of true/guess: prime powers 0.534, other n 0.140
+     main wave: amplitude true/guess = 0.649, family/guess = 0.694   (squared: 0.421, 0.482)
+  band x = 20 to 40 (6654 grid points, ln(t/2 pi) = 6.11); share of the signal explained by the fit: guess 0.998, family 0.999, true 0.997
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+      2&4*    0.707     0.260     0.190     0.085     0.326         0.080
+        3*    0.577     0.321     0.208     0.105     0.327         0.104
+        5*    0.447     0.249     0.161     0.120     0.481         0.118
+        6     0.408     0.227     0.147     0.016     0.072         0.000
+        7*    0.378     0.211     0.136     0.124     0.590         0.120
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.574, family 0.381, true 0.220
+     mean of true/guess: prime powers 0.431, other n 0.072
+     main wave: amplitude true/guess = 0.637, family/guess = 0.711   (squared: 0.405, 0.505)
+
+---- c = 13 (true state N = 1920; family AQ7).  Classes n (a star marks a prime power; 'n&m' = two values with the same frequency)
+  band x = 3 to 6 (2001 grid points, ln(t/2 pi) = 4.70); share of the signal explained by the fit: guess 0.988, family 0.991, true 0.959
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+        2*    0.707     0.354     0.257     0.127     0.358         0.104
+        3*    0.577     0.289     0.211     0.156     0.541         0.135
+        4*    0.500     0.251     0.183     0.100     0.398         0.074
+        5*    0.447     0.224     0.163     0.165     0.734         0.153
+        6     0.408     0.204     0.149     0.039     0.193         0.000
+        7*    0.378     0.189     0.136     0.165     0.877         0.156
+        8*    0.354     0.177     0.128     0.070     0.395         0.052
+        9*    0.333     0.169     0.122     0.108     0.643         0.078
+       10     0.316     0.158     0.114     0.041     0.259         0.000
+       11*    0.302     0.151     0.110     0.168     1.109         0.154
+       12     0.289     0.141     0.104     0.035     0.249         0.000
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.726, family 0.528, true 0.393
+     mean of true/guess: prime powers 0.632, other n 0.233
+     main wave: amplitude true/guess = 0.871, family/guess = 0.865   (squared: 0.759, 0.749)
+  band x = 6 to 12 (4001 grid points, ln(t/2 pi) = 5.40); share of the signal explained by the fit: guess 0.994, family 0.998, true 0.989
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+        2*    0.707     0.335     0.240     0.109     0.326         0.091
+        3*    0.577     0.273     0.197     0.132     0.483         0.118
+        4*    0.500     0.237     0.170     0.083     0.352         0.064
+        5*    0.447     0.211     0.152     0.139     0.657         0.133
+        6     0.408     0.193     0.139     0.029     0.149         0.000
+        7*    0.378     0.179     0.128     0.141     0.790         0.136
+        8*    0.354     0.168     0.121     0.064     0.380         0.045
+        9*    0.333     0.157     0.113     0.086     0.549         0.068
+       10     0.316     0.149     0.107     0.029     0.197         0.000
+       11*    0.302     0.142     0.102     0.144     1.014         0.134
+       12     0.289     0.136     0.099     0.023     0.171         0.000
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.686, family 0.493, true 0.332
+     mean of true/guess: prime powers 0.569, other n 0.172
+     main wave: amplitude true/guess = 0.743, family/guess = 0.756   (squared: 0.552, 0.571)
+  band x = 12 to 20 (5335 grid points, ln(t/2 pi) = 6.00); share of the signal explained by the fit: guess 0.999, family 0.999, true 0.991
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+        2*    0.707     0.326     0.229     0.096     0.295         0.082
+        3*    0.577     0.266     0.187     0.118     0.444         0.106
+        4*    0.500     0.230     0.162     0.074     0.320         0.058
+        5*    0.447     0.206     0.145     0.125     0.607         0.120
+        6     0.408     0.188     0.132     0.023     0.123         0.000
+        7*    0.378     0.174     0.122     0.127     0.732         0.123
+        8*    0.354     0.163     0.114     0.056     0.344         0.041
+        9*    0.333     0.154     0.108     0.078     0.504         0.061
+       10     0.316     0.146     0.103     0.023     0.161         0.000
+       11*    0.302     0.138     0.097     0.127     0.921         0.121
+       12     0.289     0.133     0.094     0.019     0.141         0.000
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.668, family 0.469, true 0.295
+     mean of true/guess: prime powers 0.521, other n 0.142
+     main wave: amplitude true/guess = 0.720, family/guess = 0.739   (squared: 0.518, 0.547)
+
+---- c = 20 (true state N = 1920; family AQ19).  Classes n (a star marks a prime power; 'n&m' = two values with the same frequency)
+  band x = 3 to 5 (2397 grid points, ln(t/2 pi) = 5.04); share of the signal explained by the fit: guess 0.946, family 0.957, true 0.955
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+     2&10*    0.707     0.329     0.280     0.133     0.404         0.097
+        3*    0.577     0.300     0.243     0.156     0.520         0.126
+      4&5*    0.500     0.208     0.188     0.087     0.421         0.069
+        6     0.408     0.212     0.173     0.060     0.282         0.000
+        7*    0.378     0.198     0.160     0.161     0.814         0.146
+        8*    0.354     0.183     0.149     0.081     0.441         0.049
+        9*    0.333     0.174     0.141     0.118     0.675         0.073
+       11*    0.302     0.155     0.126     0.145     0.936         0.143
+       12     0.289     0.151     0.123     0.036     0.238         0.000
+       13*    0.277     0.144     0.117     0.145     1.007         0.141
+       14     0.267     0.139     0.113     0.050     0.362         0.000
+       15     0.258     0.134     0.109     0.046     0.347         0.000
+       16*    0.250     0.128     0.104     0.068     0.534         0.034
+       17*    0.243     0.126     0.102     0.150     1.191         0.136
+       18     0.236     0.123     0.101     0.047     0.377         0.000
+       19*    0.229     0.120     0.099     0.160     1.331         0.134
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.745, family 0.617, true 0.450
+     mean of true/guess: prime powers 0.752, other n 0.321
+     main wave: amplitude true/guess = 0.845, family/guess = 0.862   (squared: 0.715, 0.743)
+  band x = 5 to 8 (3595 grid points, ln(t/2 pi) = 5.53); share of the signal explained by the fit: guess 0.960, family 0.971, true 0.972
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+     2&10*    0.707     0.393     0.311     0.127     0.324         0.089
+        3*    0.577     0.276     0.219     0.138     0.499         0.115
+      4&5*    0.500     0.321     0.254     0.147     0.458         0.063
+        6     0.408     0.197     0.156     0.035     0.179         0.000
+        7*    0.378     0.178     0.139     0.140     0.789         0.133
+        8*    0.354     0.172     0.135     0.075     0.434         0.044
+        9*    0.333     0.158     0.125     0.090     0.574         0.066
+       11*    0.302     0.145     0.113     0.144     0.995         0.131
+       12     0.289     0.138     0.110     0.035     0.254         0.000
+       13*    0.277     0.131     0.104     0.146     1.115         0.129
+       14     0.267     0.127     0.100     0.036     0.282         0.000
+       15     0.258     0.124     0.097     0.046     0.370         0.000
+       16*    0.250     0.122     0.097     0.059     0.482         0.031
+       17*    0.243     0.116     0.090     0.135     1.169         0.124
+       18     0.236     0.110     0.087     0.014     0.129         0.000
+       19*    0.229     0.108     0.087     0.135     1.246         0.122
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.774, family 0.612, true 0.422
+     mean of true/guess: prime powers 0.735, other n 0.243
+     main wave: amplitude true/guess = 0.747, family/guess = 0.793   (squared: 0.558, 0.629)
+  band x = 8 to 12 (4793 grid points, ln(t/2 pi) = 5.97); share of the signal explained by the fit: guess 0.975, family 0.981, true 0.986
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+     2&10*    0.707     0.261     0.186     0.087     0.333         0.082
+        3*    0.577     0.308     0.220     0.120     0.390         0.106
+      4&5*    0.500     0.118     0.080     0.051     0.430         0.058
+        6     0.408     0.216     0.154     0.021     0.096         0.000
+        7*    0.378     0.202     0.144     0.131     0.646         0.123
+        8*    0.354     0.188     0.135     0.050     0.266         0.041
+        9*    0.333     0.181     0.129     0.081     0.445         0.061
+       11*    0.302     0.158     0.113     0.129     0.818         0.121
+       12     0.289     0.153     0.109     0.009     0.058         0.000
+       13*    0.277     0.150     0.107     0.119     0.793         0.119
+       14     0.267     0.143     0.102     0.024     0.165         0.000
+       15     0.258     0.138     0.098     0.024     0.171         0.000
+       16*    0.250     0.133     0.095     0.039     0.295         0.029
+       17*    0.243     0.129     0.092     0.117     0.905         0.115
+       18     0.236     0.128     0.091     0.025     0.194         0.000
+       19*    0.229     0.123     0.088     0.129     1.043         0.113
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.714, family 0.508, true 0.340
+     mean of true/guess: prime powers 0.579, other n 0.137
+     main wave: amplitude true/guess = 0.786, family/guess = 0.756   (squared: 0.617, 0.571)
+
+---- c = 30 (true state N = 1440; family AQ7).  Classes n (a star marks a prime power; 'n&m' = two values with the same frequency)
+  band x = 2.5 to 4 (3062 grid points, ln(t/2 pi) = 5.25); share of the signal explained by the fit: guess 0.949, family 0.962, true 0.960
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+     2&15*    0.707     0.350     0.253     0.137     0.391         0.093
+     3&10*    0.577     0.285     0.204     0.159     0.559         0.121
+        4*    0.500     0.250     0.187     0.092     0.368         0.066
+      5&6*    0.447     0.217     0.151     0.169     0.780         0.137
+        7*    0.378     0.186     0.139     0.169     0.910         0.140
+        8*    0.354     0.175     0.130     0.059     0.340         0.047
+        9*    0.333     0.173     0.128     0.130     0.754         0.070
+       11*    0.302     0.147     0.109     0.154     1.046         0.138
+       12     0.289     0.142     0.106     0.004     0.031         0.000
+       13*    0.277     0.138     0.103     0.171     1.233         0.136
+       14     0.267     0.129     0.097     0.042     0.324         0.000
+       16*    0.250     0.126     0.093     0.075     0.594         0.033
+       17*    0.243     0.123     0.092     0.163     1.324         0.131
+       18     0.236     0.115     0.085     0.030     0.258         0.000
+       19*    0.229     0.113     0.084     0.146     1.299         0.129
+       20     0.224     0.112     0.083     0.038     0.339         0.000
+       21     0.218     0.108     0.080     0.056     0.516         0.000
+       22     0.213     0.106     0.079     0.045     0.420         0.000
+       23*    0.209     0.103     0.077     0.135     1.309         0.125
+       24     0.204     0.101     0.074     0.013     0.131         0.000
+       25*    0.200     0.098     0.074     0.104     1.061         0.061
+       26     0.196     0.098     0.073     0.055     0.556         0.000
+       27*    0.192     0.098     0.072     0.077     0.782         0.040
+       28     0.189     0.093     0.069     0.048     0.516         0.000
+       29*    0.186     0.094     0.070     0.148     1.576         0.119
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.803, family 0.590, true 0.555
+     mean of true/guess: prime powers 0.895, other n 0.343
+     main wave: amplitude true/guess = 0.819, family/guess = 0.815   (squared: 0.670, 0.665)
+  band x = 4 to 6.3 (4693 grid points, ln(t/2 pi) = 5.71); share of the signal explained by the fit: guess 0.951, family 0.965, true 0.970
+     n        n^-1/2    guess     family    true      true/guess    Lambda(n)/(sqrt(n) ln(t/2pi))
+     2&15*    0.707     0.379     0.279     0.133     0.351         0.086
+     3&10*    0.577     0.321     0.237     0.153     0.476         0.111
+        4*    0.500     0.246     0.181     0.095     0.385         0.061
+      5&6*    0.447     0.268     0.198     0.160     0.599         0.126
+        7*    0.378     0.189     0.139     0.160     0.845         0.129
+        8*    0.354     0.176     0.129     0.059     0.338         0.043
+        9*    0.333     0.162     0.119     0.100     0.619         0.064
+       11*    0.302     0.151     0.111     0.150     0.990         0.127
+       12     0.289     0.144     0.106     0.035     0.246         0.000
+       13*    0.277     0.138     0.101     0.154     1.112         0.125
+       14     0.267     0.135     0.099     0.043     0.317         0.000
+       16*    0.250     0.124     0.091     0.051     0.410         0.030
+       17*    0.243     0.120     0.088     0.150     1.246         0.120
+       18     0.236     0.118     0.086     0.039     0.332         0.000
+       19*    0.229     0.114     0.084     0.127     1.112         0.118
+       20     0.224     0.110     0.081     0.028     0.251         0.000
+       21     0.218     0.109     0.080     0.047     0.433         0.000
+       22     0.213     0.106     0.078     0.042     0.393         0.000
+       23*    0.209     0.103     0.076     0.143     1.390         0.115
+       24     0.204     0.101     0.074     0.034     0.335         0.000
+       25*    0.200     0.100     0.074     0.102     1.018         0.056
+       26     0.196     0.097     0.071     0.039     0.404         0.000
+       27*    0.192     0.094     0.069     0.071     0.754         0.037
+       28     0.189     0.095     0.069     0.043     0.452         0.000
+       29*    0.186     0.088     0.067     0.127     1.445         0.110
+     all side waves together (root of the sum of squares, relative to the main wave): guess 0.843, family 0.621, true 0.518
+     mean of true/guess: prime powers 0.818, other n 0.352
+     main wave: amplitude true/guess = 0.770, family/guess = 0.766   (squared: 0.593, 0.587)
+
