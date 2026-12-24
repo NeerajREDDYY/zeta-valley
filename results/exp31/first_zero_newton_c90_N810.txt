@@ -1,0 +1,5 @@
+c = 90  N = 810  stored precision 9216 bits, certified flag: True
+log10 eps = -474.493047019
+ln eps    = -1092.56061679
+(z_1 - gamma_1)/eps = 11552.8164312
+last Newton step / eps = -3.6923e-80
