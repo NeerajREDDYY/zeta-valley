@@ -125,5 +125,54 @@ if p13.exists():
     pr("PART 4. Outcome at c = 13, matrix 2400: ln eps = %.6f, fall from 1920 = %.5f" % (v, E[1920] - v))
     pr("   common curve said %.6f to %.6f; power law said %.6f" % (max(preds), min(preds), e24p))
     res["c13"]["measured_ln_eps_2400"] = v
+
+# PART 5 (added 25 December 2026, 06:45, before the runs at matrix 960): the curve used as a tool at c = 6 and c = 7,
+# where only small matrices are stored (up to 300 and 390).
+pr("")
+pr("PART 5. c = 6 and c = 7: limit and the value at matrix 960, from the stored small sizes and the common curve")
+for c, sizes in ((6, (100, 150, 200, 250, 300)), (7, (140, 180, 230, 300, 390))):
+    pts = {}
+    for fpath in sorted(glob.glob(str(ROOT / ("exp32/scan/c%d_N*.json" % c)))):
+        n, v = lneps(fpath)
+        pts[n] = v
+    n1 = pred[str(c)]["1"]
+    ns = np.array(sorted(pts))
+    vs = np.array([pts[n] for n in ns])
+
+    def Ec(N):
+        return float(np.interp(N, ns, vs))
+    lims, e960 = [], []
+    for ref in (5, 8):
+        pairs = list(zip(sizes[:-1], sizes[1:])) + [(sizes[0], sizes[-1])]
+        for a_, b_ in pairs:
+            fa, fb = f(ref, a_ / n1), f(ref, b_ / n1)
+            X = (Ec(a_) - Ec(b_)) / (fa - fb)
+            lim = Ec(a_) - X * fa
+            lims.append(lim)
+            e960.append(lim + X * f(ref, 960 / n1))
+    lims_s, e_s = sorted(lims), sorted(e960)
+    # the usual way: power law through the three largest stored sizes
+    a3, b3, d3 = sizes[-3], sizes[-2], sizes[-1]
+    ea, eb, ed = Ec(a3), Ec(b3), Ec(d3)
+    lo, hi = 0.3, 6.0
+    for _ in range(200):
+        pw = 0.5 * (lo + hi)
+        g = (ea - eb) / (eb - ed) - (a3 ** -pw - b3 ** -pw) / (b3 ** -pw - d3 ** -pw)
+        if g > 0:
+            lo = pw
+        else:
+            hi = pw
+    bb = (eb - ed) / (b3 ** -pw - d3 ** -pw)
+    limp = ed - bb * d3 ** -pw
+    pr("   c = %d (N_1 = %.1f; sizes %s, z = %.2f to %.2f; ln eps at %d = %.6f):" % (c, n1, sizes, sizes[0] / n1, sizes[-1] / n1, d3, ed))
+    pr("      common curve, 10 pairs: limit %.5f to %.5f (middle 8: %.5f to %.5f);  ln eps(960) = %.5f to %.5f (middle 8: %.5f to %.5f)"
+       % (lims_s[0], lims_s[-1], lims_s[1], lims_s[-2], e_s[0], e_s[-1], e_s[1], e_s[-2]))
+    pr("      power law through %d, %d, %d: power %.2f, limit %.5f, ln eps(960) = %.5f" % (a3, b3, d3, pw, limp, limp + bb * 960.0 ** -pw))
+    res["c%d" % c] = {"limits": lims, "ln_eps_960_curve": e960, "power": pw, "power_law_limit": limp, "ln_eps_960_power_law": limp + bb * 960.0 ** -pw}
+    p960 = ROOT / "exp25" / "runs" / ("c%d_N960.json" % c)
+    if p960.exists():
+        n, v = lneps(p960)
+        pr("      OUTCOME: ln eps(960) = %.6f" % v)
+        res["c%d" % c]["measured_ln_eps_960"] = v
 (ROOT / "exp32" / "common_curve.json").write_text(json.dumps(res, indent=1))
 (ROOT / "exp32" / "common_curve.txt").write_text("\n".join(out) + "\n")
