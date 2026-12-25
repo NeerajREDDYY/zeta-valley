@@ -526,7 +526,7 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 > - The curve measured on the fake zeta.
 > - From experiments 21 to 23: the counting rule for false lines, the melting back to the ring, and the cavity recipe with its tolerance numbers.
 > - The test of the size rule as a prediction at cut-off 100.
-> - From experiment 32: the false plateaus of the lowest eigenvalue and their places from the level formula (also for characters), the common curve after the last plateau, the waves of the prime powers in the matrix size, and a calculation with nothing fitted that reaches the true state.
+> - From experiment 32: the false plateaus of the lowest eigenvalue and their places from the level formula (also for characters), the common curve after the last plateau, the waves of the prime powers in the matrix size, and a calculation with nothing fitted that reaches the true state. (The last two are partly known: Echt, November 2026, described the corners of the state at the prime-power positions; Connes and Kastoris, December 2026, proved an upper bound with a trial state made of two prolate functions.)
 >
 > **What is open**
 > - No specialist has read any of it.

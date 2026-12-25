@@ -6,13 +6,16 @@ common curve of F32.21.
     PYTHONPATH=src:experiments ./.venv/bin/python experiments/exp33_runs.py run 9:430 9:620 10:550 [max_gb]
 
 "plan c ...": prints N_1 and the sizes at z = N/N_1 = 2.4, 3.5, 4.7 with the memory each needs.
+"scan first last step [max_gb]": cut-offs first, first+step, ..., last (exact fractions such as 7.25), three sizes each.
 "run c:N ...": certified lowest state (1024 bits, program of experiment 25), one job after the other, written to
 results/exp33/runs/c<c>_N<N>.json.  A job is refused if its memory (measured rule: N^2 x (2050 + 1.1 bits) bytes)
 is above max_gb (last argument, default 3) or if less than that plus 6 GB is really free.
 """
+import json
 import math
 import sys
 import time
+from fractions import Fraction
 
 import exp25_runs as r
 from zv import RESULTS
@@ -47,6 +50,32 @@ def need_gb(N, bits=BITS):
     return N * N * (2050 + 1.1 * bits) / 1073741824.0
 
 
+def label(cq):
+    return str(cq.numerator) if cq.denominator == 1 else ("%g" % float(cq)).replace(".", "p")
+
+
+def one_frac(cq, N):
+    """Certified lowest state for a cut-off given as an exact fraction; same file layout as exp25_runs.one."""
+    from zv import ccm
+    path = OUT / ("c%s_N%d.json" % (label(cq), N))
+    if path.exists():
+        return 0.0, "kept"
+    t0 = time.time()
+    try:
+        with ccm.working_precision(BITS):
+            tab = ccm.weil_tables(cq, N)
+            gs = ccm.ground_state_fast(cq, N, tab)
+            s = lambda x: x.mid().str(r.DIGITS, radius=False)
+            out = {"cutoff": str(cq), "N": N, "prec_bits": BITS, "L": s(tab["L"]),
+                   "smallest_eigenvalue": s(gs["even_eigs"][0]), "eigenvalue_radius": float(gs["even_eigs"][0].rad()),
+                   "xi": [s(x) for x in gs["xi"]], "xi_max_radius": max(float(x.rad()) for x in gs["xi"]),
+                   "simple_even": bool(gs["simple_even"]), "seconds": time.time() - t0}
+    except (ValueError, ZeroDivisionError) as exc:
+        return time.time() - t0, "FAILED the certificate at %d bits (%s)" % (BITS, exc)
+    path.write_text(json.dumps(out))
+    return time.time() - t0, "done"
+
+
 def main():
     a = sys.argv[1:]
     if a[0] == "plan":
@@ -54,6 +83,26 @@ def main():
             N1 = n1(c)
             sizes = [int(round(z * N1 / 10.0)) * 10 for z in (2.4, 3.5, 4.7)]
             print("c = %2d: N_1 = %6.1f   sizes %s   memory %s GB" % (c, N1, sizes, ["%.1f" % need_gb(N) for N in sizes]))
+        return
+    if a[0] == "scan":           # scan first last step [max_gb]: cut-offs in equal steps, sizes at z = 2.4, 3.5, 4.7
+        first, last, step = Fraction(a[1]), Fraction(a[2]), Fraction(a[3])
+        max_gb = float(a[4]) if len(a) > 4 else 2.0
+        OUT.mkdir(parents=True, exist_ok=True)
+        cq = first
+        while cq <= last:
+            N1 = n1(float(cq))
+            for z in (2.4, 3.5, 4.7):
+                N = int(round(z * N1 / 10.0)) * 10
+                if need_gb(N) > max_gb:
+                    print("c=%s N=%d: not run (needs %.1f GB, limit %.1f)" % (cq, N, need_gb(N), max_gb), flush=True)
+                    continue
+                waited = 0
+                while r.avail_gb() < need_gb(N) + 6.0 and waited < 3600:
+                    time.sleep(30)
+                    waited += 30
+                sec, what = one_frac(cq, N)
+                print("c=%s N=%d (z = %.1f): %s in %.0f s" % (cq, N, z, what, sec), flush=True)
+            cq += step
         return
     jobs = [x for x in a[1:] if ":" in x]
     max_gb = float(a[-1]) if ":" not in a[-1] else 3.0
