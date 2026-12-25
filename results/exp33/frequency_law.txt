@@ -1,0 +1,26 @@
+Cut-offs 4 to 10: 97 values (step 1/16).  Quadratic trend removed.
+
+rho (rms of the wave 0.5773):
+   fixed pair 1.5 and 0.8333:                 66.0%
+   one wave 1.5: 47.4%;  one wave 0.8333: 19.5%
+   pair + 2.667 (r = 3):                      72.5%
+   + 2.1 (r = 5/2):                           75.0%
+   + 0.583 (4/3) and 3.75 (4):                78.4%
+   + 1.067 (5/3) and 4.8 (5):                 82.1%
+   old guess 2 ln 2, 2 ln 3, 2 ln 4:          6.4%
+   two random frequencies (2000 tries):       median 3.9%, 95th percentile 40.9%, 99th 49.5%, best 68.9%
+   peaks of the periodogram (frequency: share one wave explains): 1.51: 48%, 0.78: 30%, 2.09: 6%, 2.64: 6%, 0.50: 6%, 1.04: 5%, 1.90: 3%
+
+delta (rms of the wave 0.1809):
+   fixed pair 1.5 and 0.8333:                 75.0%
+   one wave 1.5: 53.9%;  one wave 0.8333: 22.0%
+   pair + 2.667 (r = 3):                      80.3%
+   + 2.1 (r = 5/2):                           82.0%
+   + 0.583 (4/3) and 3.75 (4):                84.2%
+   + 1.067 (5/3) and 4.8 (5):                 87.1%
+   old guess 2 ln 2, 2 ln 3, 2 ln 4:          6.3%
+   two random frequencies (2000 tries):       median 3.5%, 95th percentile 45.2%, 99th 55.5%, best 74.8%
+   peaks of the periodogram (frequency: share one wave explains): 1.51: 54%, 0.79: 30%, 1.04: 5%, 2.65: 5%, 2.09: 5%, 1.90: 4%, 1.72: 3%
+
+Registered test: fixed pair explains 66.0% (rho) and 75.0% (delta); strongest peak of rho at 1.51; a peak in 0.77..0.89: yes
+VERDICT: HELD

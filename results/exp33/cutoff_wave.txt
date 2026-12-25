@@ -1,41 +1,41 @@
-cut-offs: 57 values from 4 to 7.5, step 0.0625
+cut-offs: 97 values from 4 to 10, step 0.0625
 
-rho_inf: mean 7.4056, smallest 5.9504, largest 8.5724; rms about the trend 0.5659; median amplitude of the periodogram 0.0372
+rho_inf: mean 7.6362, smallest 5.9447, largest 9.1921; rms about the trend 0.5773; median amplitude of the periodogram 0.0258
    predicted places:    n   kind                  f = 2 ln n   largest amplitude within 0.15   / median
-                        2   prime power            1.386        0.6291                           16.9
-                        3   prime power            2.197        0.1805                            4.9
-                        4   prime power            2.773        0.2105                            5.7
-                        5   prime power (c > 5)    3.219        0.0799                            2.1
-                        6   control                3.584        0.1160                            3.1
-                        7   prime power (c > 7)    3.892        0.1139                            3.1
+                        2   prime power            1.386        0.5626                           21.8
+                        3   prime power            2.197        0.2013                            7.8
+                        4   prime power            2.773        0.2002                            7.8
+                        5   prime power (c > 5)    3.219        0.0613                            2.4
+                        6   control                3.584        0.1002                            3.9
+                        7   prime power (c > 7)    3.892        0.1011                            3.9
    the eight highest peaks:
-      f = 1.51   amplitude 0.6291 (16.9 x median)   nearest: n = 2 at 1.386  (off by +0.12)
-      f = 0.80   amplitude 0.4098 (11.0 x median)   nearest: n = 2 at 1.386  (off by -0.59)   NOT at a predicted place
-      f = 2.59   amplitude 0.2192 ( 5.9 x median)   nearest: n = 4 at 2.773  (off by -0.18)   NOT at a predicted place
-      f = 1.96   amplitude 0.2159 ( 5.8 x median)   nearest: n = 3 at 2.197  (off by -0.24)   NOT at a predicted place
-      f = 2.16   amplitude 0.1783 ( 4.8 x median)   nearest: n = 3 at 2.197  (off by -0.04)
-      f = 3.72   amplitude 0.1160 ( 3.1 x median)   nearest: n = 6 at 3.584  (off by +0.14)
-      f = 1.15   amplitude 0.0956 ( 2.6 x median)   nearest: n = 2 at 1.386  (off by -0.24)   NOT at a predicted place
-      f = 3.32   amplitude 0.0799 ( 2.1 x median)   nearest: n = 5 at 3.219  (off by +0.10)
+      f = 1.51   amplitude 0.5626 (21.8 x median)   nearest: n = 2 at 1.386  (off by +0.12)
+      f = 0.78   amplitude 0.4468 (17.3 x median)   nearest: n = 2 at 1.386  (off by -0.61)   NOT at a predicted place
+      f = 2.09   amplitude 0.2013 ( 7.8 x median)   nearest: n = 3 at 2.197  (off by -0.11)
+      f = 2.64   amplitude 0.2002 ( 7.8 x median)   nearest: n = 4 at 2.773  (off by -0.13)
+      f = 0.50   amplitude 0.1914 ( 7.4 x median)   nearest: n = 2 at 1.386  (off by -0.89)   NOT at a predicted place
+      f = 1.04   amplitude 0.1767 ( 6.8 x median)   nearest: n = 2 at 1.386  (off by -0.35)   NOT at a predicted place
+      f = 1.90   amplitude 0.1490 ( 5.8 x median)   nearest: n = 3 at 2.197  (off by -0.30)   NOT at a predicted place
+      f = 1.73   amplitude 0.1469 ( 5.7 x median)   nearest: n = 2 at 1.386  (off by +0.34)   NOT at a predicted place
    three highest peaks at prime-power places: NO;  control below half of the smallest prime-power peak: NO
 
-delta_inf: mean 0.6471, smallest 0.3146, largest 1.0792; rms about the trend 0.1896; median amplitude of the periodogram 0.0130
+delta_inf: mean 0.6362, smallest 0.2849, largest 1.0792; rms about the trend 0.1809; median amplitude of the periodogram 0.0077
    predicted places:    n   kind                  f = 2 ln n   largest amplitude within 0.15   / median
-                        2   prime power            1.386        0.2130                           16.4
-                        3   prime power            2.197        0.0597                            4.6
-                        4   prime power            2.773        0.0667                            5.1
-                        5   prime power (c > 5)    3.219        0.0288                            2.2
-                        6   control                3.584        0.0329                            2.5
-                        7   prime power (c > 7)    3.892        0.0326                            2.5
+                        2   prime power            1.386        0.1887                           24.4
+                        3   prime power            2.197        0.0564                            7.3
+                        4   prime power            2.773        0.0597                            7.7
+                        5   prime power (c > 5)    3.219        0.0197                            2.5
+                        6   control                3.584        0.0264                            3.4
+                        7   prime power (c > 7)    3.892        0.0266                            3.4
    the eight highest peaks:
-      f = 1.54   amplitude 0.2131 (16.4 x median)   nearest: n = 2 at 1.386  (off by +0.15)   NOT at a predicted place
-      f = 0.80   amplitude 0.1423 (11.0 x median)   nearest: n = 2 at 1.386  (off by -0.59)   NOT at a predicted place
-      f = 1.94   amplitude 0.0757 ( 5.8 x median)   nearest: n = 3 at 2.197  (off by -0.26)   NOT at a predicted place
-      f = 2.60   amplitude 0.0680 ( 5.2 x median)   nearest: n = 4 at 2.773  (off by -0.17)   NOT at a predicted place
-      f = 2.18   amplitude 0.0540 ( 4.2 x median)   nearest: n = 3 at 2.197  (off by -0.02)
-      f = 1.14   amplitude 0.0406 ( 3.1 x median)   nearest: n = 2 at 1.386  (off by -0.25)   NOT at a predicted place
-      f = 3.73   amplitude 0.0329 ( 2.5 x median)   nearest: n = 6 at 3.584  (off by +0.15)
-      f = 0.41   amplitude 0.0299 ( 2.3 x median)   nearest: n = 2 at 1.386  (off by -0.98)   NOT at a predicted place
+      f = 1.51   amplitude 0.1887 (24.4 x median)   nearest: n = 2 at 1.386  (off by +0.12)
+      f = 0.79   amplitude 0.1413 (18.2 x median)   nearest: n = 2 at 1.386  (off by -0.60)   NOT at a predicted place
+      f = 2.65   amplitude 0.0597 ( 7.7 x median)   nearest: n = 4 at 2.773  (off by -0.12)
+      f = 1.04   amplitude 0.0589 ( 7.6 x median)   nearest: n = 2 at 1.386  (off by -0.35)   NOT at a predicted place
+      f = 2.09   amplitude 0.0564 ( 7.3 x median)   nearest: n = 3 at 2.197  (off by -0.11)
+      f = 1.90   amplitude 0.0503 ( 6.5 x median)   nearest: n = 3 at 2.197  (off by -0.30)   NOT at a predicted place
+      f = 1.72   amplitude 0.0472 ( 6.1 x median)   nearest: n = 2 at 1.386  (off by +0.33)   NOT at a predicted place
+      f = 0.57   amplitude 0.0460 ( 5.9 x median)   nearest: n = 2 at 1.386  (off by -0.82)   NOT at a predicted place
    three highest peaks at prime-power places: NO;  control below half of the smallest prime-power peak: NO
 
 VERDICT of the registered guess: FAILED

@@ -1,0 +1,63 @@
+
+====================================================================================================
+Direct check of the limits (exp33d).
+
+c = 4 (N_1 = 16.5); largest size 1350 (z = 82.1)
+    sizes    60    80   120 (z =   3.6 to   7.3): local power 2.05, limit -27.918752
+    sizes    80   120   180 (z =   4.9 to  10.9): local power 2.27, limit -27.915979
+    sizes   120   180   270 (z =   7.3 to  16.4): local power 2.28, limit -27.915933
+    sizes   180   270   400 (z =  10.9 to  24.3): local power 2.22, limit -27.916055
+    sizes   270   400   600 (z =  16.4 to  36.5): local power 2.10, limit -27.916153
+    sizes   400   600   900 (z =  24.3 to  54.7): local power 1.95, limit -27.916214
+    sizes   600   900  1350 (z =  36.5 to  82.1): local power 1.83, limit -27.916238
+    DIRECT limit (sizes 900, 1350; power 2.1, range 1.95 to 2.25): -27.916213  (-27.916226 to -27.916202)
+    common curve from sizes [40, 60, 80] (z = 2.4, 3.6, 4.9): limit -27.914734 (pairs -27.915608 to -27.912500); left at the largest of them 0.04058
+    common curve minus direct: +0.001479 = +3.5% of what was left  (range +3.5% to +3.5%);  in rho: +0.15%
+    Echt's upper value: -27.916213;  our direct limit minus his: -0.000000
+
+c = 5 (N_1 = 32.0); largest size 1920 (z = 60.0)
+    sizes   103   135   176 (z =   3.2 to   5.5): local power 1.91, limit -39.238823
+    sizes   135   176   230 (z =   4.2 to   7.2): local power 2.28, limit -39.231737
+    sizes   176   230   300 (z =   5.5 to   9.4): local power 2.32, limit -39.231446
+    sizes   230   300   480 (z =   7.2 to  15.0): local power 2.36, limit -39.231275
+    sizes   300   480   960 (z =   9.4 to  30.0): local power 2.27, limit -39.231426
+    sizes   480   960  1920 (z =  15.0 to  60.0): local power 2.09, limit -39.231525
+    DIRECT limit (sizes 960, 1920; power 2.1, range 1.95 to 2.25): -39.231523  (-39.231545 to -39.231504)
+    common curve from sizes [77, 112, 150] (z = 2.4, 3.5, 4.7): limit -39.231488 (pairs -39.231716 to -39.231093); left at the largest of them 0.03848
+    common curve minus direct: +0.000034 = +0.1% of what was left  (range +0.0% to +0.1%);  in rho: +0.00%
+
+c = 6 (N_1 = 53.7); largest size 960 (z = 17.9)
+    sizes   168   228   300 (z =   3.1 to   5.6): local power 1.96, limit -50.994560
+    sizes   228   300   960 (z =   4.2 to  17.9): local power 2.22, limit -50.991600
+    DIRECT limit (sizes 300, 960; power 2.1, range 1.95 to 2.25): -50.991808  (-50.992129 to -50.991547)
+    common curve from sizes [130, 190, 252] (z = 2.4, 3.5, 4.7): limit -50.990854 (pairs -50.991032 to -50.990453); left at the largest of them 0.02467
+    common curve minus direct: +0.000954 = +3.7% of what was left  (range +2.7% to +4.9%);  in rho: +0.10%
+
+c = 6.25 (N_1 = 60.2); largest size 930 (z = 15.5)
+    sizes   210   280   420 (z =   3.5 to   7.0): local power 2.07, limit -53.706749
+    sizes   280   420   630 (z =   4.7 to  10.5): local power 2.18, limit -53.705943
+    sizes   420   630   930 (z =   7.0 to  15.5): local power 2.18, limit -53.705941
+    DIRECT limit (sizes 630, 930; power 2.1, range 1.95 to 2.25): -53.706039  (-53.706236 to -53.705869)
+    common curve from sizes [140, 210, 280] (z = 2.3, 3.5, 4.7): limit -53.705151 (pairs -53.705364 to -53.704840); left at the largest of them 0.02192
+    common curve minus direct: +0.000888 = +3.9% of what was left  (range +3.2% to +4.7%);  in rho: +0.09%
+    Echt's upper value: -53.705710;  our direct limit minus his: -0.000329
+
+c = 7 (N_1 = 82.0); largest size 960 (z = 11.7)
+    sizes   300   390   960 (z =   3.7 to  11.7): local power 2.21, limit -62.605617
+    DIRECT limit (sizes 390, 960; power 2.1, range 1.95 to 2.25): -62.606049  (-62.606728 to -62.605483)
+    common curve from sizes [197, 287, 390] (z = 2.4, 3.5, 4.8): limit -62.605755 (pairs -62.606167 to -62.605433); left at the largest of them 0.02546
+    common curve minus direct: +0.000294 = +1.1% of what was left  (range -1.1% to +3.7%);  in rho: +0.03%
+
+c = 8 (N_1 = 117.2); largest size 1920 (z = 16.4)
+    sizes   460   600   960 (z =   3.9 to   8.2): local power 2.17, limit -74.612412
+    sizes   600   960  1920 (z =   5.1 to  16.4): local power 2.28, limit -74.612034
+    DIRECT limit (sizes 960, 1920; power 2.1, range 1.95 to 2.25): -74.612204  (-74.612377 to -74.612057)
+    common curve from sizes [281, 410, 550] (z = 2.4, 3.5, 4.7): limit -74.612144 (pairs -74.612445 to -74.611973); left at the largest of them 0.01728
+    common curve minus direct: +0.000060 = +0.3% of what was left  (range -0.5% to +1.3%);  in rho: +0.01%
+
+c = 9 (N_1 = 159.7); largest size 750 (z = 4.7)
+    common curve from sizes [380, 560, 750] (z = 2.4, 3.5, 4.7): limit -86.596534 (pairs -86.596651 to -86.595661); left at the largest of them 0.01675
+    Echt's upper value: -86.594015;  our common-curve limit minus his: -0.002518
+
+c = 13 (N_1 = 406.4); largest size 2400 (z = 5.9)
+    common curve from sizes [960, 1440, 1920] (z = 2.4, 3.5, 4.7): limit -135.006586 (pairs -135.006820 to -135.006461); left at the largest of them 0.01249

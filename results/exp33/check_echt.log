@@ -1,0 +1,10 @@
+c=4 N=120 (z = 7.3): done in 1 s
+c=4 N=180 (z = 11.0): done in 2 s
+c=4 N=270 (z = 16.4): done in 5 s
+c=4 N=400 (z = 24.3): done in 15 s
+c=4 N=600 (z = 36.5): done in 43 s
+c=25/4 N=420 (z = 7.0): done in 17 s
+c=25/4 N=630 (z = 10.5): done in 48 s
+c=25/4 N=930 (z = 15.5): done in 143 s
+c=4 N=900 (z = 54.7): done in 131 s
+c=4 N=1350 (z = 82.0): done in 397 s

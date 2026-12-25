@@ -5,3 +5,7 @@ c=11 N=640 prec=1024: done in 49 s
 c=9 N=750 prec=1024: done in 77 s
 c=10 N=730 prec=1024: done in 71 s
 c=12 N=800 prec=1024: done in 92 s
+c=11 N=940 prec=1024: done in 147 s
+c=10 N=990 prec=1024: done in 166 s
+c=12 N=1160 prec=1024: done in 258 s
+c=11 N=1260 prec=1024: done in 329 s
