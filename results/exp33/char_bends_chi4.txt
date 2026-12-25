@@ -1,0 +1,19 @@
+chi4 near whole-number values m of the true cut-off: curvature of the measured ln eps against the curvature of the summed law (numbers 2 to 600)
+   m = 5 (chi = +1): below m: correlation -0.885; rms of the measured curvature (line removed) 0.1, of the law 4.3
+        measured     +3     +4     +4     +4     +5     +5     +5     +6     +6     +6     +6     +7    -27     -8     -4     -1     -3     -1     -1
+        law sum      +7     +8     +9    +10    +12    +14    +16    +18    +21    +24    +31    +42   -148    -20     -5     -3     -3     -2     -2
+   m = 6 (chi = +0): below m: correlation +0.417; rms of the measured curvature (line removed) 0.1, of the law 0.0
+        measured     -0     -0     -0     -0     -0     -0     -0     -0     -0     -0     -0     +0     -0     +0     +0     +0     +0     +0     +0
+        law sum      -1     -1     -1     -1     -1     -0     -0     -0     -0     -0     -0     -0     -0     -0     +0     +0     +0     +0     +0
+   m = 7 (chi = -1): below m: correlation +0.988; rms of the measured curvature (line removed) 1.8, of the law 4.9
+        measured     -2     -3     -3     -4     -5     -6     -7     -9    -10    -13    -15    -19    +47     -2     +8     +3     -1     -2     +1
+        law sum      -4     -5     -6     -8    -10    -12    -15    -18    -22    -26    -34    -45   +118    +14     +3     +1     +1     +0     +0
+   m = 13 (chi = +1): below m: correlation +0.955; rms of the measured curvature (line removed) 3.3, of the law 8.5
+        measured     -4     -4     -4     -3     -2     +0     +2     +5     +7    +11    +14    +17    -42    +14     +7     +1     -2     -4     -4
+        law sum      -7     -6     -5     -4     -2     +0     +4     +8    +14    +21    +32    +48    -75     -9     -2     -1     -1     -1     -1
+   m = 14 (chi = +0): below m: correlation +0.106; rms of the measured curvature (line removed) 0.2, of the law 0.1
+        measured     +0     +0     +0     +1     +1     +1     +1     +1     +1     +0     +0     +0     +0     +0     +0     +0     +0     +1     +1
+        law sum      +2     +2     +2     +2     +2     +2     +2     +2     +2     +2     +2     +2     +2     +2     +1     +1     +1     +1     +1
+   m = 15 (chi = -1): below m: correlation +0.547; rms of the measured curvature (line removed) 0.3, of the law 9.7
+        measured     +1     +1     +1     +1     +0     +0     -0     -0     -1     -1     -1     -1     -1     -1     -0     +0     +0     +1     +1
+        law sum      +7     +7     +7     +6     +4     +2     -1     -6    -11    -20    -31    -49    +65     +8     +1     +1     +1     +0     +1
