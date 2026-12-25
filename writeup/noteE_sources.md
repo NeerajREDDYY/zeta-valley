@@ -332,3 +332,13 @@ These lines replace the older lines above where they speak about the same place.
 | Finding 4(f), larger d | b from size 320 to 450: 0.407 to 0.453, 0.173 to 0.215, 0.138 to 0.152, 0.280 to 0.354; s: 0.42 to 0.47, 0.18 to 0.23, 0.11 to 0.15, 0.23 to 0.32; size 600: 0.226 and 0.413; 0.53 and 0.38 at 450 (0.50 and 0.40 at 320); "10 to 47%" (smallest and largest growth: 27 from 320 to 450, 29 from 320 to 600) | F33.89, F33.91, F33.93 | `E/size_check_batch_chi4.txt`, `E/size_check_batch_chi4_600.txt` | file; arith. N_1 "taken at d": 90 at d = 7.25 and 60 at d = 6.25, from `n1` in `experiments/exp33_runs.py` |
 | Final state (25 December, 16:45) | 72 statements read: 50 held, 9 failed, 9 between, 4 without such a verdict; row 42 (E1) 0.512 and 0.436, (E2) 0.407, 0.453, 0.469 and 0.138, 0.152, 0.193 | F33.95 | `E/size_check_batch_chi4.txt`, `E/size_check_batch_chi4_600.txt` | file; recount: 70 before, (E1) held, (E2) failed |
 | Finding 4(f), three sizes | b at 320, 450, 600 for 23, 25, 27, 29; s at 600: 0.49, 0.26, 0.20, 0.40; last steps 3.5%, 5%, 26%, 17%; growth from 320 to 600: 15 to 47%; ratios 0.50, 0.53, 0.51 and 0.40, 0.38, 0.44; 0.226 / 0.469 = 0.48 | F33.93, F33.95 | `E/size_check_batch_chi4.txt`, `E/size_check_batch_chi4_600.txt` | file; arith. At size 600 only the 20 cut-offs up to one step above the whole number were run; the measures use those up to the whole number |
+
+## Added after the second read of row 31 (25 December 2026, 17:30)
+
+| Where in the note | Number | Source |
+|---|---|---|
+| Row 31, second read; Sizes paragraph | 0.805 (formula 3), 0.792 (formula 1) on the 32 new cut-offs 14.0625 to 16 | `results/exp33/ahead_14_16_read_at_16.txt`; log entry F33.96 |
+| Row 31, second read; Sizes paragraph; Section on the no-fit formula is NOT changed | size of the wave of 2 on c = 14 to 16: 0.78 | same file |
+| Abstract, Section 2, Finding 1, Limits (Range) | "up to c = 16 at one matrix size" (was 15.5); 32 more cut-offs | `results/exp33/runs/c14p*.json`, `c15*.json`, `c16_N1630.json` |
+| Not changed on purpose | the windows of two and four units (0.45 to 0.86; 0.62 to 0.80, mean 0.67) still end at 15.5 | `results/exp33/size_windows.txt` |
+| The count | stays 72: the second read of the same rules is not counted again | F33.96 |

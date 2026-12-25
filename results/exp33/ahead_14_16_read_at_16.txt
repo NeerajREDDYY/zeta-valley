@@ -1,0 +1,10 @@
+SECOND READ of the registered test F33.50, made when the scan had reached cut-off 16 (25 December 2026, 17:30).
+F33.50 said: 'If time is left the scan goes on to 16 and the same rules are read again on all new points up to 16.'
+The first read, at 15.5, is in ahead_14_16.txt (F33.84) and is not changed. Rule (3), the size of the wave of 2, was found
+to be badly made (F33.84): its verdict here ('curve') is the opposite of the first read ('kappa') and decides nothing.
+
+zeta, ln eps at one matrix size (2.4 times the last no-weight place), c = 4 to 16: 192 points, 32 NEW ones above 14 (largest c = 16)
+   formula 3: correlation on the NEW points 0.805 (all points 0.846); rms on the new points: formula 0.0559, measured 0.0610   REGISTERED (at least 0.7 HELD, below 0.4 FAILED) -> HELD
+   formula 1: correlation on the NEW points 0.792 (all points 0.815); rms on the new points: formula 0.0517, measured 0.0610   REGISTERED (at least 0.7 HELD, below 0.4 FAILED) -> HELD
+   sizes on c = 14 to 16 (33 points; in brackets phase minus the law's):  n = 2: 0.78 (-0.023);  n = 3: 0.67 (-0.065);  n = 4: 0.38 (-0.035);  n = 5: 0.35 (-0.005)
+   wave of 2: size 0.78   REGISTERED bands: 'curve' 0.71 to 0.91, 'kappa' 0.48 to 0.68  ->  curve
