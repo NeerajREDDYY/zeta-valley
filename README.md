@@ -486,7 +486,7 @@ The useful part is what happens above the end. There the zeros of F go back, slo
 
 Above the lowest state there is a ladder of other states with tiny eigenvalues. The ladder itself is public work (ACL, Carachalios) and is confirmed here. Every state keeps the zeta zeros, and state number k has exactly k extra "false" zeros (in 135 of 137 states). The false zeros are the zeros of orthogonal polynomials, a classical tool. For example, the one false zero of the first even state above the lowest is 3.2368 measured and 3.2367 in the model (cut-off 30). A random mix of the K lowest even states keeps every zeta zero below 2 pi c and has at most K - 1 false zeros. This explains two earlier findings: the counting rule of experiment 21 and the sharp edge at 2 pi c of experiment 23. No literature search of its own was made for this experiment.
 
-### Experiment 31: larger cut-offs, and the matrix size (24 and 25 December 2026)
+### Experiments 31 and 32: larger cut-offs, and the matrix size (24 and 25 December 2026)
 
 The law was tested again at cut-offs 64 and 80. The curve holds (the measured slope differs from g by at most 0.001 for x up to 0.8). The zero-error law holds: all 494 and 653 errors below 4 pi c are positive, and at the first zero "measured divided by law" is 1.00003. The experiment also showed how much depends on the matrix size:
 
@@ -494,7 +494,9 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 |---|---|
 | Is the rule size 2 c ln c enough? | For the zeros, yes. For the lowest eigenvalue, no: at 8 c ln c it is still 1.142 times its final value, and at 32 c ln c 1.014 times (measured in experiment 26) |
 | Does the eigenvalue fall smoothly when the matrix grows? | No. Near the rule size it falls in steps: at cut-off 30 the single step from size 203 to 204 lowers it by 9.45% |
-| Does the ratio "lowest eigenvalue / classical reference value" grow with the cut-off? | Only at the rule size (22.3 at cut-off 20, 32.99 at cut-off 80). For an infinite matrix it stays near 9 from cut-off 13 to 50 |
+| Does the ratio "lowest eigenvalue / classical reference value" grow with the cut-off? | Only at the rule size (22.3 at cut-off 20, 32.99 at cut-off 80). For an infinite matrix it is 7.06, 7.77, 9.375 and 9.04 to 9.10 at cut-offs 5, 8, 13 and 20; for larger cut-offs it is not known (correction of 25 December 2026: the earlier "near 9 up to cut-off 50" used matrices that were too small) |
+| Does the eigenvalue settle smoothly for large matrices? | No. It pauses at the matrix sizes c² × ln c divided by 1, 2, 3, ..., where the new rows carry almost no weight of the state (our level formula predicts the places). After the last pause it follows one common curve (experiment 32) |
+| Do the primes show in the matrix size? | Yes. Growing the matrix row by row, the new coefficient carries one wave for each prime power below the cut-off and almost none for a number like 6 (1,044 small runs) |
 | A published ratio of 18489 at cut-off 67 (Groskin) | It belongs to a matrix of size 100 (ours at that size: 18469.908). At the proper size it is 11226; the law gives 11215.0 |
 | Cut-off 100 | A prediction was written down before the run: 11642.5 for "error of the first zero / lowest eigenvalue". Measured: 11649.7, which is 0.06% away. All 861 zero errors are positive. A second prediction missed: the last zero the method still gets right was predicted as number 840 and is number 835 |
 | Cut-off 90 | A prediction put on GitHub before the run: 11545 from the formula, "about 11552" expected. Measured: 11552.8. All 756 zero errors are positive |
@@ -523,14 +525,16 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 > - The law for even characters, the fits that separate the powers, and the reading 7/2 in place of 9/2.
 > - The curve measured on the fake zeta.
 > - From experiments 21 to 23: the counting rule for false lines, the melting back to the ring, and the cavity recipe with its tolerance numbers.
-> - The test of the size rule as a prediction at cut-off 100, and the limit curve for larger matrices.
+> - The test of the size rule as a prediction at cut-off 100.
+> - From experiment 32: the false plateaus of the lowest eigenvalue and their places from the level formula (also for characters), the common curve after the last plateau, the waves of the prime powers in the matrix size, and a calculation with nothing fitted that reaches the true state.
 >
 > **What is open**
 > - No specialist has read any of it.
 > - The step from the guess to the true lowest state is not proved by anyone.
-> - The true lowest state carries one extra factor (an index excess of about 0.65 to 0.8). What it is, is clear (a small part of the "level 8" state, first seen by Luekens in November 2026 at small matrices); a formula for it is open.
+> - The true lowest state carries one extra factor (an index excess of 0.65, 0.78, 0.31 and 0.56 at cut-offs 5, 8, 13 and 20; its shape changes with the cut-off). What it is, is clear (a small part of the "level 8" state, first seen by Luekens in November 2026 at small matrices); a formula for it is open.
 > - The small rest of the level formula above the end.
-> - Much larger matrices at cut-offs of 30 and more (needed for a sharp test of the extra factor) do not fit in this machine's memory.
+> - Much larger matrices at cut-offs of 30 and more do not fit in this machine's memory, so there is no value for an infinite matrix there. Two numbers for a larger machine are written down in the log (cut-off 20 with matrices 2880 and 3840).
+> - No derivation of the common curve, and no formula for the shape of the extra factor.
 > - Three preprints of Durmagambetov that a machine could not read; a person must open them in a browser.
 > - The proofs are not refereed.
 
