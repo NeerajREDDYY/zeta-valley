@@ -12,3 +12,4 @@ c=100 N=924 prec=10240: done in 6920 s
 c=90 N=810 prec=9216: done in 4154 s
 c=30 N=1920 prec=2048: done in 2188 s
 c=20 N=2400 prec=1024: done in 1970 s
+c=13 N=2400 prec=1024: done in 1991 s

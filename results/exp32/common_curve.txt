@@ -20,6 +20,9 @@ PART 3. c = 20 (N_1 = 1161.6): 1920 and 2400 are z = 1.653 and 2.066
    curve of c = 5:  fall 1920 -> 2400 = 0.008524,  scale X = 0.04233,  limit of ln eps = -221.0333  (0.0423 below the value at 1920);  ln eps(2880) = -221.0078, ln eps(3840) = -221.0184
    curve of c = 8:  fall 1920 -> 2400 = 0.008524,  scale X = 0.04017,  limit of ln eps = -221.0312  (0.0402 below the value at 1920);  ln eps(2880) = -221.0070, ln eps(3840) = -221.0171
 
+PART 4. Outcome at c = 13, matrix 2400: ln eps = -134.999020, fall from 1920 = 0.00492
+   common curve said -134.999054 to -134.999308; power law said -134.999759
+
 PART 5. c = 6 and c = 7: limit and the value at matrix 960, from the stored small sizes and the common curve
    c = 6 (N_1 = 53.7; sizes (100, 150, 200, 250, 300), z = 1.86 to 5.58; ln eps at 300 = -50.974438):
       common curve, 10 pairs: limit -50.99237 to -50.99087 (middle 8: -50.99222 to -50.99116);  ln eps(960) = -50.99110 to -50.98965 (middle 8: -50.99096 to -50.98968)
