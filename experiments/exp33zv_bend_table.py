@@ -30,11 +30,9 @@ def rows_of(name):
             if (OUT / f).exists():
                 res.update({f + k: v for k, v in json.load(open(OUT / f)).items()})
         vals = list(res.values())
-    elif name in ("chi3", "chi4"):
-        vals = [v for v in json.load(open(OUT / "char_bends.json")).values() if v["name"] == name]
     else:
-        vals = []
-        for path in sorted(OUT.glob("char_bends_%s*.json" % name)):
+        vals = [v for v in json.load(open(OUT / "char_bends.json")).values() if v["name"] == name] if name in ("chi3", "chi4") else []
+        for path in sorted(OUT.glob("char_bends_%s_*.json" % name)):         # one file per process (tags)
             vals += list(json.load(open(path)).values())
     out = {}
     for k in sorted({v["m"] for v in vals}):
