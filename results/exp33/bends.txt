@@ -1,0 +1,7 @@
+zeta: second differences of ln eps (times 64^2) near whole-number cut-offs, one fixed matrix size per window
+   m = 5 (size 240, all proved simple and even: True):  B = 8.6   (largest |curvature| just below m: 102 at c = m-1/64; median away from m: 11.8)
+        curvature from m - 12/64 to m + 6/64:  -17  -2  +17  +34  +45  +45  +31  +2  -40  -83  -76  +102  +11  -17  +2  -4  -5  +1  -7
+   m = 6 (size 240, all proved simple and even: True):  B = 2.1   (largest |curvature| just below m: 20 at c = m-6/64; median away from m: 9.5)
+        curvature from m - 12/64 to m + 6/64:  -15  -16  -11  -4  +4  +15  +20  +18  +12  -2  -8  +13  +27  +14  +8  +15  +13  +7  +10
+   m = 7 (size 240, all proved simple and even: True):  B = 3.8   (largest |curvature| just below m: 78 at c = m-2/64; median away from m: 20.5)
+        curvature from m - 12/64 to m + 6/64:  -5  -24  -38  -46  -42  -18  +19  +49  +43  -7  -78  +3  -80  +90  -19  -27  -4  +16  -2

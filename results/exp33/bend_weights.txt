@@ -1,0 +1,6 @@
+zeta near the cut-offs 5, 6, 7 (matrix size 240, step 1/64). EXPLORATION after the outcomes of F33.41 and F33.44.
+curvature of the measured ln eps against the curvature of the wave law summed over n = 2..600 with four kinds of weights; a straight line taken out of both
+in each cell: correlation on the part below m / size ratio measured : law on the part below m / the same ratio on the last 4 steps before m
+   m = 5:   all: +0.973 / 0.37 / 0.35   pp: +0.946 / 0.84 / 0.89   mu: -0.161 / 0.93 / 7.97   low: +0.886 / 0.50 / 0.53
+   m = 6:   all: +0.794 / 0.10 / 0.06   pp: +0.841 / 0.22 / 0.16   mu: -0.216 / 0.22 / 0.99   low: +0.835 / 0.13 / 0.09
+   m = 7:   all: +0.916 / 0.39 / 0.26   pp: +0.882 / 0.81 / 0.74   mu: -0.141 / 0.78 / 2.63   low: +0.880 / 0.45 / 0.40

@@ -1,0 +1,10 @@
+zeta near the cut-offs 5, 6, 7 (size 240, step 1/64): curvature of the measured ln eps against the curvature of the law summed over the whole numbers 2 to 600
+   m = 5: correlation on the whole window +0.955; on the part below m +0.973; size ratio measured / law 0.37
+        measured    -17     -2    +17    +34    +45    +45    +31     +2    -40    -83    -76   +102    +11    -17     +2     -4     -5     +1     -7
+        law sum     -20     +7    +39    +70    +92    +93    +60    -13   -119   -212   -169   +346    -61    -35    -13    -12    -11    -10    -10
+   m = 6: correlation on the whole window +0.699; on the part below m +0.794; size ratio measured / law 0.12
+        measured    -15    -16    -11     -4     +4    +15    +20    +18    +12     -2     -8    +13    +27    +14     +8    +15    +13     +7    +10
+        law sum     -69    -68    -49    -12    +39    +92   +123   +104    +10   -143   -223   +230    +31     -4    +13    +13    +12    +11     +9
+   m = 7: correlation on the whole window +0.600; on the part below m +0.916; size ratio measured / law 0.51
+        measured     -5    -24    -38    -46    -42    -18    +19    +49    +43     -7    -78     +3    -80    +90    -19    -27     -4    +16     -2
+        law sum     -17    -51    -77    -82    -56     +0    +71   +117    +81    -77   -263    +77    +40    -30    -14    -12     -9     -6     -3
