@@ -10,3 +10,4 @@ c=80 N=704 prec=7680: done in 1058 s
 c=100 N=924 prec=8192: FAILED (could not certify: even block has a single eigenvalue below sigma)
 c=100 N=924 prec=10240: done in 6920 s
 c=90 N=810 prec=9216: done in 4154 s
+c=30 N=1920 prec=2048: done in 2188 s
