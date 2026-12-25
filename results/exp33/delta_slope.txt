@@ -2,4 +2,9 @@ Fit on c = 4 to 10 (95 inner points): wave of delta = 0.2465 x slope -0.5640 x l
    half 4 to 7: 0.2488 x slope -0.3651 x ln rho (explains 84.6%);  the other half's numbers explain 81.3% here
    half 7 to 10: 0.2448 x slope -0.8343 x ln rho (explains 83.8%);  the other half's numbers explain 79.3% here
 
-Look-ahead on c = 10 to 12: scan not complete yet.
+Look-ahead on c = 10 to 12 (step 1/8, 15 inner points), nothing refitted:
+   c:          10.125  10.250  10.375  10.500  10.625  10.750  10.875  11.000  11.125  11.250  11.375  11.500  11.625  11.750  11.875
+   predicted:  +0.101  +0.070  -0.206  -0.151  +0.048  +0.116  +0.101  -0.047  -0.151  +0.027  +0.164  +0.030  -0.077  -0.009  -0.015
+   measured:   +0.095  +0.097  -0.167  -0.232  +0.037  +0.209  +0.095  -0.062  -0.176  -0.043  +0.187  +0.045  -0.092  -0.036  +0.044
+   correlation +0.945;  rms error 0.0437 against rms of the measured wave 0.1266
+   REGISTERED VERDICT: HELD

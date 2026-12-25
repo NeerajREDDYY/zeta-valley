@@ -1,0 +1,3 @@
+zeta, ln rho for an infinite matrix, c = 4 to 12 (113 points; 14 NEW ones above 10):
+    correlation of the formula with the measurement on the NEW points only: 0.696   (all points: 0.878)
+    REGISTERED (at least 0.7 HELD, below 0.4 FAILED)  ->  weak

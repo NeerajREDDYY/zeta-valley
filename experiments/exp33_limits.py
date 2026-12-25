@@ -125,6 +125,8 @@ CUTS = sorted({Fraction(x) for x in ("5", "6", "7", "8", "9", "10", "11", "12", 
               | {Fraction(p.stem.split("_N")[0][1:].replace("p", ".")) for p in (ROOT / "exp33" / "runs").glob("c*_N*.json")})
 for cq in CUTS:
     c = float(cq)
+    if c < 4:                 # the small cut-offs (scan 1.25 to 4, F33.15) are read by exp33h_small_cutoffs.py, not here
+        continue
     pts, s1, ld4 = load(cq)
     N1 = n1(c)
     use = [n for n in pts if 1.6 < n / N1 < 13]

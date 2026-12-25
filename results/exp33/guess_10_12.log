@@ -1,0 +1,14 @@
+guess, c = 81/8: ln delta_4 = -102.270402, 10 ring points, 0.0 s
+guess, c = 41/4: ln delta_4 = -103.784353, 10 ring points, 0.0 s
+guess, c = 83/8: ln delta_4 = -105.299014, 10 ring points, 0.0 s
+guess, c = 21/2: ln delta_4 = -106.814367, 10 ring points, 0.0 s
+guess, c = 85/8: ln delta_4 = -108.330396, 10 ring points, 0.0 s
+guess, c = 43/4: ln delta_4 = -109.847084, 10 ring points, 0.0 s
+guess, c = 87/8: ln delta_4 = -111.364416, 11 ring points, 0.1 s
+guess, c = 89/8: ln delta_4 = -114.400950, 11 ring points, 0.1 s
+guess, c = 45/4: ln delta_4 = -115.920124, 11 ring points, 0.1 s
+guess, c = 91/8: ln delta_4 = -117.439883, 11 ring points, 0.1 s
+guess, c = 23/2: ln delta_4 = -118.960216, 11 ring points, 0.1 s
+guess, c = 93/8: ln delta_4 = -120.481109, 11 ring points, 0.1 s
+guess, c = 47/4: ln delta_4 = -122.002549, 12 ring points, 0.1 s
+guess, c = 95/8: ln delta_4 = -123.524526, 12 ring points, 0.1 s
