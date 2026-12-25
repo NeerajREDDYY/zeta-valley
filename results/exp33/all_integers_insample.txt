@@ -1,0 +1,6 @@
+Formula 1 (prime powers) against formula 2 (all whole numbers) on scans already read (NOT blind).  Correlation with the measured wave; rms.
+   zeta  (113 points): formula 1: 0.878;  formula 2: 0.816 (its single waves only: 0.774);  rms formula 1 0.0789, formula 2 0.0964, measured 0.0746
+   chi3  (81 points): formula 1: 0.828;  formula 2: 0.857 (its single waves only: 0.881);  rms formula 1 0.0617, formula 2 0.0787, measured 0.0667
+   chi4  (81 points): formula 1: 0.727;  formula 2: 0.682 (its single waves only: 0.608);  rms formula 1 0.0565, formula 2 0.0645, measured 0.0463
+   chi7  (81 points): formula 1: 0.611;  formula 2: 0.656 (its single waves only: 0.591);  rms formula 1 0.0900, formula 2 0.1169, measured 0.0914
+   chi12 (81 points): formula 1: 0.804;  formula 2: 0.804 (its single waves only: 0.268);  rms formula 1 0.0330, formula 2 0.0330, measured 0.0392
