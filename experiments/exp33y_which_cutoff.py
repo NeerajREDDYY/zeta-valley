@@ -124,3 +124,82 @@ def windows(spec=None):
 
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "windows":
     windows()
+
+
+# ---- "enter5": how the wave of a prime switches on when the cut-off of zeta passes it (stored data, exploration)
+def zeta_all():
+    """ln rho for an infinite matrix: c = 1.25 to 4 (step 1/32, small_cutoffs.txt) and 4 to 12 (step 1/16, limits.json)."""
+    import json
+    rows = {}
+    for line in open(OUT / "small_cutoffs.txt"):
+        t = line.split()
+        if len(t) == 7 and t[0][0].isdigit():
+            rows[float(t[0])] = math.log(float(t[6]))
+    lim = json.load(open(OUT / "limits.json"))
+    for k, v in lim.items():
+        if abs(float(k) * 16 - round(float(k) * 16)) < 1e-9 and float(k) <= 12.0001:
+            rows[float(k)] = math.log(v["rho_inf"])
+    cs = np.array(sorted(rows))
+    return cs, np.array([rows[c] for c in cs])
+
+
+def enter(n=5, width=2.0):
+    out = []
+
+    def pr(s=""):
+        out.append(s)
+        print(s)
+
+    c, v = zeta_all()
+    known = [1.5, 8 / 3, 3.75, 4.8, 35 / 6, 5 / 6]
+    f = n - 1 / n
+    others = [x for x in known if abs(x - f) > 1e-6]
+    pr("zeta: the wave of %d (%.3f swings per unit) on sliding windows of width %g (stored values for an infinite matrix; exploration)" % (n, f, width))
+    pr("joint fit with the waves at %s; cubic trend removed on each window" % ", ".join("%.3f" % x for x in others))
+    pr("size = measured / law (weight 1/sqrt(n), no common factor)")
+    lo = max(2.0, n - 3.0)
+    while lo + width <= min(12.0, n + 5.0) + 1e-9:
+        m = (c >= lo - 1e-9) & (c <= lo + width + 1e-9)
+        if lo < 4 < lo + width:            # two step sizes in one window: keep the coarse grid only
+            m &= np.abs(c * 16 - np.round(c * 16)) < 1e-9
+        y = wf.detr(c[m], v[m])
+        got = joint_fit(c[m], y, [f] + others)[0]
+        pm, am = model_wave("zeta", n, c[m])
+        off = (got[0] - pm + 0.5) % 1.0 - 0.5
+        pr("   c = %4.1f to %4.1f (%2d points): size %.2f, phase %+.3f from the law   %s" % (lo, lo + width, int(m.sum()), got[1] / am, off, "(all below %d)" % n if lo + width <= n else ("(all above %d)" % n if lo >= n else "")))
+        lo += 0.5
+    (OUT / ("which_cutoff_enter%d.txt" % n)).write_text("\n".join(out) + "\n")
+
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "enter":
+    enter(int(sys.argv[2]) if len(sys.argv) > 2 else 5, float(sys.argv[3]) if len(sys.argv) > 3 else 2.0)
+
+
+# ---- "zeta_above": the waves of the whole numbers 2..10 on the small cut-offs of zeta, where most of them are ABOVE the cut-off
+def zeta_above():
+    out = []
+
+    def pr(s=""):
+        out.append(s)
+        print(s)
+
+    c, v = zeta_all()
+    ns = [2, 3, 4, 5, 6, 7, 8, 9, 10]
+    fr = [n - 1 / n for n in ns] + [3 / 2 - 2 / 3]
+    pr("zeta at small cut-offs (stored values for an infinite matrix, step 1/32; exploration, the data were read before).")
+    pr("Joint fit of the waves of 2..10 and of the pair 3/2; cubic trend removed.  size = measured / law (weight 1/sqrt(n), no common factor)")
+    for lo, hi in ((1.5, 3), (2, 3.5), (2, 4), (2.5, 4), (1.25, 2.5)):
+        m = (c >= lo - 1e-9) & (c <= hi + 1e-9)
+        yy = wf.detr(c[m], v[m])
+        got = joint_fit(c[m], yy, fr)
+        pr()
+        pr("c = %g to %g (%d points)" % (lo, hi, int(m.sum())))
+        for i, n in enumerate(ns):
+            pm, am = model_wave("zeta", n, c[m])
+            off = (got[i][0] - pm + 0.5) % 1 - 0.5
+            pr("    n = %2d (%.3f): size %.2f, phase %+.3f from the law   %s" % (n, fr[i], got[i][1] / am, off, "[n ABOVE the cut-off on the whole window]" if n >= hi else ""))
+    (OUT / "which_cutoff_zeta_above.txt").write_text("\n".join(out) + "\n")
+
+
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "zeta_above":
+    zeta_above()

@@ -1,0 +1,7 @@
+chi4, d = 1 to 2.25 (true cut-off 4 to 9): joint fit of the waves of 3, 5, 7, 9, 11, 13 and the rhythms 1.067, 1.905; cubic trend removed
+   n =  3 (2.667 swings per unit): the law gives the phase 0.327 and the size 0.1091; n is below the true cut-off on the whole window
+   n =  5 (4.800 swings per unit): the law gives the phase 0.776 and the size 0.0399; n is above the true cut-off on a part of the window
+   n =  7 (6.857 swings per unit): the law gives the phase 0.255 and the size 0.0206; n is above the true cut-off on a part of the window
+   n =  9 (8.889 swings per unit): the law gives the phase 0.743 and the size 0.0125; n is ABOVE the true cut-off on the whole window
+   n = 11 (10.909 swings per unit): the law gives the phase 0.236 and the size 0.0084; n is ABOVE the true cut-off on the whole window
+   n = 13 (12.923 swings per unit): the law gives the phase 0.731 and the size 0.0060; n is ABOVE the true cut-off on the whole window

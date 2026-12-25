@@ -108,11 +108,47 @@ def outcome(name, n, lo, hi, extra=()):
     (ROOT / ("char_small_%s_n%d.txt" % (name, n))).write_text("\n".join(out) + "\n")
 
 
+def above(name, lo, hi, ns, extra, write=True):
+    """Joint fit of the waves of the whole numbers ns (and the rhythms in extra) on d = lo..hi; table against the law."""
+    import exp33p_wave_formula as wf
+    q = Q[name]
+    out = []
+
+    def pr(s=""):
+        out.append(s)
+        print(s)
+
+    fr = [n - 1 / n for n in ns] + list(extra)
+    pr("%s, d = %g to %g (true cut-off %g to %g): joint fit of the waves of %s%s; cubic trend removed" % (name, lo, hi, lo * q, hi * q, ", ".join(str(n) for n in ns), (" and the rhythms " + ", ".join("%.3f" % f for f in extra)) if extra else ""))
+    laws = {n: law(name, n, lo, hi) for n in ns}
+    path = OUT / (name + ".json")
+    res = json.load(open(path)) if (write and path.exists()) else {}
+    sizes = sorted({v["N"] for v in res.values()})
+    if not sizes:
+        for n in ns:
+            pr("   n = %2d (%.3f swings per unit): the law gives the phase %.3f and the size %.4f; n is %s" % (n, n - 1 / n, laws[n][0], laws[n][1], "ABOVE the true cut-off on the whole window" if n >= hi * q else ("below the true cut-off on the whole window" if n <= lo * q else "above the true cut-off on a part of the window")))
+        return out
+    for N in sizes:
+        rows = sorted((v["d"], v["ln_eps"]) for v in res.values() if v["N"] == N and lo - 1e-9 <= v["d"] <= hi + 1e-9)
+        d = np.array([r[0] for r in rows])
+        y = wf.detr(d, np.array([r[1] for r in rows]))
+        got, share = fit(d, y, fr)
+        pr("  matrix size %d (%d points): the fitted waves together explain %.1f%%" % (N, len(d), 100 * share))
+        for i, n in enumerate(ns):
+            off = (got[i][0] - laws[n][0] + 0.5) % 1.0 - 0.5
+            pr("   n = %2d (%.3f): phase %.3f, law %.3f, off %+.3f; size %.2f of the law   %s" % (n, fr[i], got[i][0], laws[n][0], off, got[i][1] / laws[n][1], "[n ABOVE the true cut-off on the whole window]" if n >= hi * q else ""))
+    if write:
+        (ROOT / ("char_small_%s_above_%g_%g.txt" % (name, lo, hi))).write_text("\n".join(out) + "\n")
+    return out
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "run":
         run(a[1], a[2], a[3], a[4], [int(x) for x in a[5].split(",")])
     elif a[0] == "predict":
         predict(a[1], int(a[2]), float(a[3]), float(a[4]))
+    elif a[0] in ("above", "above_law"):
+        above(a[1], float(a[2]), float(a[3]), [int(x) for x in a[4].split(",")], [float(eval(t)) for t in a[5].split(",")] if len(a) > 5 else [], write=(a[0] == "above"))
     elif a[0] == "outcome":
         outcome(a[1], int(a[2]), float(a[3]), float(a[4]), [float(eval(t)) for t in a[5].split(",")] if len(a) > 5 else ())

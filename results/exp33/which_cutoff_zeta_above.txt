@@ -1,0 +1,57 @@
+zeta at small cut-offs (stored values for an infinite matrix, step 1/32; exploration, the data were read before).
+Joint fit of the waves of 2..10 and of the pair 3/2; cubic trend removed.  size = measured / law (weight 1/sqrt(n), no common factor)
+
+c = 1.5 to 3 (49 points)
+    n =  2 (1.500): size 0.48, phase -0.010 from the law   
+    n =  3 (2.667): size 0.41, phase -0.001 from the law   [n ABOVE the cut-off on the whole window]
+    n =  4 (3.750): size 0.33, phase +0.014 from the law   [n ABOVE the cut-off on the whole window]
+    n =  5 (4.800): size 0.40, phase -0.011 from the law   [n ABOVE the cut-off on the whole window]
+    n =  6 (5.833): size 0.30, phase -0.014 from the law   [n ABOVE the cut-off on the whole window]
+    n =  7 (6.857): size 0.41, phase -0.033 from the law   [n ABOVE the cut-off on the whole window]
+    n =  8 (7.875): size 0.27, phase -0.057 from the law   [n ABOVE the cut-off on the whole window]
+    n =  9 (8.889): size 0.40, phase -0.052 from the law   [n ABOVE the cut-off on the whole window]
+    n = 10 (9.900): size 0.26, phase -0.144 from the law   [n ABOVE the cut-off on the whole window]
+
+c = 2 to 3.5 (49 points)
+    n =  2 (1.500): size 0.56, phase -0.003 from the law   
+    n =  3 (2.667): size 0.41, phase -0.035 from the law   
+    n =  4 (3.750): size 0.36, phase -0.022 from the law   [n ABOVE the cut-off on the whole window]
+    n =  5 (4.800): size 0.26, phase +0.003 from the law   [n ABOVE the cut-off on the whole window]
+    n =  6 (5.833): size 0.24, phase -0.038 from the law   [n ABOVE the cut-off on the whole window]
+    n =  7 (6.857): size 0.26, phase +0.010 from the law   [n ABOVE the cut-off on the whole window]
+    n =  8 (7.875): size 0.17, phase +0.003 from the law   [n ABOVE the cut-off on the whole window]
+    n =  9 (8.889): size 0.23, phase +0.013 from the law   [n ABOVE the cut-off on the whole window]
+    n = 10 (9.900): size 0.14, phase +0.102 from the law   [n ABOVE the cut-off on the whole window]
+
+c = 2 to 4 (65 points)
+    n =  2 (1.500): size 0.57, phase -0.000 from the law   
+    n =  3 (2.667): size 0.43, phase -0.010 from the law   
+    n =  4 (3.750): size 0.35, phase -0.047 from the law   [n ABOVE the cut-off on the whole window]
+    n =  5 (4.800): size 0.26, phase -0.079 from the law   [n ABOVE the cut-off on the whole window]
+    n =  6 (5.833): size 0.17, phase -0.105 from the law   [n ABOVE the cut-off on the whole window]
+    n =  7 (6.857): size 0.09, phase -0.119 from the law   [n ABOVE the cut-off on the whole window]
+    n =  8 (7.875): size 0.02, phase -0.103 from the law   [n ABOVE the cut-off on the whole window]
+    n =  9 (8.889): size 0.04, phase +0.309 from the law   [n ABOVE the cut-off on the whole window]
+    n = 10 (9.900): size 0.11, phase +0.320 from the law   [n ABOVE the cut-off on the whole window]
+
+c = 2.5 to 4 (49 points)
+    n =  2 (1.500): size 0.46, phase +0.016 from the law   
+    n =  3 (2.667): size 0.56, phase -0.030 from the law   
+    n =  4 (3.750): size 0.42, phase -0.003 from the law   [n ABOVE the cut-off on the whole window]
+    n =  5 (4.800): size 0.32, phase -0.135 from the law   [n ABOVE the cut-off on the whole window]
+    n =  6 (5.833): size 0.29, phase +0.004 from the law   [n ABOVE the cut-off on the whole window]
+    n =  7 (6.857): size 0.17, phase -0.238 from the law   [n ABOVE the cut-off on the whole window]
+    n =  8 (7.875): size 0.30, phase +0.082 from the law   [n ABOVE the cut-off on the whole window]
+    n =  9 (8.889): size 0.10, phase -0.370 from the law   [n ABOVE the cut-off on the whole window]
+    n = 10 (9.900): size 0.45, phase +0.137 from the law   [n ABOVE the cut-off on the whole window]
+
+c = 1.25 to 2.5 (41 points)
+    n =  2 (1.500): size 0.34, phase -0.006 from the law   
+    n =  3 (2.667): size 0.30, phase -0.003 from the law   [n ABOVE the cut-off on the whole window]
+    n =  4 (3.750): size 0.51, phase -0.023 from the law   [n ABOVE the cut-off on the whole window]
+    n =  5 (4.800): size 0.18, phase -0.216 from the law   [n ABOVE the cut-off on the whole window]
+    n =  6 (5.833): size 0.10, phase -0.067 from the law   [n ABOVE the cut-off on the whole window]
+    n =  7 (6.857): size 0.42, phase +0.202 from the law   [n ABOVE the cut-off on the whole window]
+    n =  8 (7.875): size 0.59, phase -0.058 from the law   [n ABOVE the cut-off on the whole window]
+    n =  9 (8.889): size 0.19, phase -0.106 from the law   [n ABOVE the cut-off on the whole window]
+    n = 10 (9.900): size 0.48, phase -0.370 from the law   [n ABOVE the cut-off on the whole window]
