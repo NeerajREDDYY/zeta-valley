@@ -1,0 +1,62 @@
+{
+ "smooth zeros (no primes)": {
+  "corr_measured": 0.051689425265657715,
+  "corr_true_model": 0.16179731998667637,
+  "rms_spacings": 0.23878580363880172
+ },
+ "prime 2 only": {
+  "corr_measured": 0.6425890029566265,
+  "corr_true_model": 0.7831834881331123,
+  "rms_spacings": 0.16838726231936807
+ },
+ "prime 3 only": {
+  "corr_measured": 0.20641614245753523,
+  "corr_true_model": 0.2918712313223303,
+  "rms_spacings": 0.19835064512960582
+ },
+ "prime 5 only": {
+  "corr_measured": 0.6119862408343054,
+  "corr_true_model": 0.6796949153522138,
+  "rms_spacings": 0.2167776294233878
+ },
+ "primes 2, 3": {
+  "corr_measured": 0.6507638790644171,
+  "corr_true_model": 0.8411894973949954,
+  "rms_spacings": 0.11924334150900845
+ },
+ "primes 2, 3, 5": {
+  "corr_measured": 0.6308859788933152,
+  "corr_true_model": 0.8330699424715384,
+  "rms_spacings": 0.10049894014806085
+ },
+ "primes 2, 3, 5, 7": {
+  "corr_measured": 0.6546306696293669,
+  "corr_true_model": 0.8597698815189941,
+  "rms_spacings": 0.09690586148348082
+ },
+ "primes 3, 5, 7, ... up to 100 (no 2)": {
+  "corr_measured": 0.7076473726294464,
+  "corr_true_model": 0.8345661966339496,
+  "rms_spacings": 0.1665582363222336
+ },
+ "primes 2, 5, 7, ... up to 100 (no 3)": {
+  "corr_measured": 0.5115865348499107,
+  "corr_true_model": 0.6536927668756306,
+  "rms_spacings": 0.18775114967690645
+ },
+ "all primes up to 20": {
+  "corr_measured": 0.5929505290588067,
+  "corr_true_model": 0.7827222821437273,
+  "rms_spacings": 0.13386106611370052
+ },
+ "all primes up to 100": {
+  "corr_measured": 0.4028569469902095,
+  "corr_true_model": 0.5428423661961884,
+  "rms_spacings": 0.19082945982753477
+ },
+ "all primes up to 1000": {
+  "corr_measured": 0.3489139788960782,
+  "corr_true_model": 0.47058385868758607,
+  "rms_spacings": 0.2580340072375002
+ }
+}
