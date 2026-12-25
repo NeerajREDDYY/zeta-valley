@@ -1,0 +1,7 @@
+chi3, small scan, d = 1 to 4; cubic trend removed
+  matrix size 120 (97 points, all proved simple and even: True; rms of the wave 0.0898)
+     formula 1: correlation 0.798 (rms 0.0702);   formula 3: correlation 0.936 (rms 0.0726)
+     main wave (n = 2, 1.500 swings per unit): explains 80.0%; phase 0.401, law 0.389, off +0.011; size 0.57 of the law
+  matrix size 180 (97 points, all proved simple and even: True; rms of the wave 0.0899)
+     formula 1: correlation 0.798 (rms 0.0702);   formula 3: correlation 0.936 (rms 0.0726)
+     main wave (n = 2, 1.500 swings per unit): explains 80.0%; phase 0.402, law 0.389, off +0.013; size 0.57 of the law
