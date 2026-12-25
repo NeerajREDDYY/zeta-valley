@@ -1,0 +1,15 @@
+(a) zeta's form without the prime sum (size 120): lowest eigenvalue of the even and of the odd block; zeta's own lowest eigenvalue at the same size
+   c = 3/2    without primes: even +9.029035353e-02, odd +6.226289338e-01;   zeta: 9.029035353e-02
+   c = 7/4    without primes: even +1.483660943e-02, odd +2.955322249e-01;   zeta: 1.483660943e-02
+   c = 63/32  without primes: even +1.681608671e-03, odd +9.857203799e-02;   zeta: 1.681608671e-03
+   c = 2      without primes: even +1.329826671e-03, odd +7.462363362e-02;   zeta: 1.329826671e-03
+   c = 17/8   without primes: even +1.054490008e-03, odd -1.335655065e-02;   zeta: 4.586997416e-04
+   c = 9/4    without primes: even +3.345889352e-04, odd -9.098433866e-02;   zeta: 1.434438625e-04
+   c = 5/2    without primes: even -1.019705683e-02, odd -2.232856355e-01;   zeta: 1.027594026e-05
+   c = 3      without primes: even -7.397198560e-02, odd -4.286025550e-01;   zeta: 5.552038784e-08
+
+(b) zeta, ln eps at matrix size 180, step 1/32: second difference times 32^2 (the curvature) near whole-number cut-offs
+   median |curvature| over the whole scan: 7.1
+   near c = 2:  1.844: -14;  1.875: -7;  1.906: +7;  1.938: +32;  1.969: +64;  2.000: -18;  2.031: -13;  2.062: -6;  2.094: -6
+   near c = 3:  2.844: -16;  2.875: -35;  2.906: -52;  2.938: -37;  2.969: +65;  3.000: +8;  3.031: -11;  3.062: -3;  3.094: -2
+   near c = 4:  3.844: +26;  3.875: +16;  3.906: -8;  3.938: -33;  3.969: +13
