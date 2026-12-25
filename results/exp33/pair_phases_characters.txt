@@ -1,0 +1,37 @@
+Pair waves of the characters: phase and size against the formula (script experiments/exp33u_pair_phase.py; single-frequency fits on the stored scans, d = 4 to 9; made on 25 December 2026 so that the numbers quoted in the log entries F33.24 to F33.34 have a stored file)
+
+    chi12 pair 7/5: frequency 0.686 (height x* = 1.057), explains 48.7%: phase predicted 0.551, measured 0.577 (+0.026); size measured/model 0.78
+    chi12 pair 11/5: frequency 1.745 (height x* = 1.327), explains 2.0%: phase predicted 0.022, measured 0.109 (+0.086); size measured/model 0.40
+    chi12 pair 11/7: frequency 0.935 (height x* = 1.104), explains 4.9%: phase predicted 0.043, measured 0.993 (-0.050); size measured/model 0.46
+    chi12 pair 13/5: frequency 2.215 (height x* = 1.492), explains 1.7%: phase predicted 0.014, measured 0.098 (+0.084); size measured/model 0.51
+    chi12 pair 13/7: frequency 1.319 (height x* = 1.198), explains 5.0%: phase predicted 0.032, measured 0.161 (+0.128); size measured/model 0.63
+
+    chi7  pair 3/2: frequency 0.833 (height x* = 1.083), explains 23.9%: phase predicted 0.978, measured 0.035 (+0.057); size measured/model 0.59
+    chi7  pair 5/2: frequency 2.100 (height x* = 1.450), explains 3.5%: phase predicted 0.882, measured 0.916 (+0.034); size measured/model 0.63
+    chi7  pair 5/3: frequency 1.067 (height x* = 1.133), explains 0.8%: phase predicted 0.456, measured 0.362 (-0.094); size measured/model 0.21
+    chi7  pair 4/3: frequency 0.583 (height x* = 1.042), explains 6.9%: phase predicted 0.004, measured 0.228 (+0.224); size measured/model 0.73
+
+    chi5  pair 3/2: frequency 0.833 (height x* = 1.083), explains 12.8%: phase predicted 0.537, measured 0.573 (+0.036); size measured/model 0.53
+    chi5  pair 4/3: frequency 0.583 (height x* = 1.042), explains 13.9%: phase predicted 0.046, measured 0.403 (+0.358); size measured/model 1.26
+    chi5  pair 7/2: frequency 3.214 (height x* = 1.893), explains 0.6%: phase predicted 0.494, measured 0.474 (-0.020); size measured/model 0.59
+    chi5  pair 7/3: frequency 1.905 (height x* = 1.381), explains 1.6%: phase predicted 0.511, measured 0.487 (-0.024); size measured/model 0.69
+
+    chi8m pair 5/3: frequency 1.067 (height x* = 1.133), explains 9.6%: phase predicted 0.957, measured 0.952 (-0.005); size measured/model 0.36
+    chi8m pair 7/3: frequency 1.905 (height x* = 1.381), explains 6.0%: phase predicted 0.895, measured 0.911 (+0.016); size measured/model 0.55
+    chi8m pair 7/5: frequency 0.686 (height x* = 1.057), explains 1.4%: phase predicted 0.495, measured 0.414 (-0.081); size measured/model 0.16
+    chi8m pair 11/7: frequency 0.935 (height x* = 1.104), explains 16.1%: phase predicted 0.970, measured 0.011 (+0.042); size measured/model 0.98
+
+    chi8p pair 5/3: frequency 1.067 (height x* = 1.133), explains 14.9%: phase predicted 0.535, measured 0.466 (-0.069); size measured/model 0.63
+    chi8p pair 7/3: frequency 1.905 (height x* = 1.381), explains 2.4%: phase predicted 0.016, measured 0.950 (-0.066); size measured/model 0.49
+    chi8p pair 7/5: frequency 0.686 (height x* = 1.057), explains 15.1%: phase predicted 0.047, measured 0.080 (+0.032); size measured/model 0.73
+    chi8p pair 11/7: frequency 0.935 (height x* = 1.104), explains 3.4%: phase predicted 0.039, measured 0.214 (+0.175); size measured/model 0.62
+
+    chi3  pair 5/2: frequency 2.100 (height x* = 1.450), explains 5.5%: phase predicted 0.373, measured 0.381 (+0.009); size measured/model 0.58
+    chi3  pair 7/2: frequency 3.214 (height x* = 1.893), explains 0.6%: phase predicted 0.827, measured 0.714 (-0.113); size measured/model 0.35
+    chi3  pair 5/4: frequency 0.450 (height x* = 1.025), explains 0.5%: phase predicted 0.008, measured 0.543 (-0.466); size measured/model 0.15
+    chi3  pair 7/4: frequency 1.179 (height x* = 1.161), explains 3.2%: phase predicted 0.436, measured 0.009 (-0.427); size measured/model 0.88
+    chi3  pair 7/5: frequency 0.686 (height x* = 1.057), explains 9.6%: phase predicted 0.983, measured 0.081 (+0.098); size measured/model 0.59
+
+    chi4  pair 5/3: frequency 1.067 (height x* = 1.133), explains 21.2%: phase predicted 0.949, measured 0.963 (+0.014); size measured/model 0.53
+    chi4  pair 7/3: frequency 1.905 (height x* = 1.381), explains 1.1%: phase predicted 0.387, measured 0.481 (+0.093); size measured/model 0.24
+    chi4  pair 7/5: frequency 0.686 (height x* = 1.057), explains 3.6%: phase predicted 0.987, measured 0.869 (-0.117); size measured/model 0.25

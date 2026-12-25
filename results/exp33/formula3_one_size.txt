@@ -1,0 +1,3 @@
+zeta, ln eps at one matrix size (2.4 N_1), cubic trend removed: correlation of the two formulas with the measured curve (not blind; made on 25 December 2026, after the fill-in of the half-steps between 10 and 12)
+   c = 4 to 12 (128 points): formula 1: 0.842;  formula 3: 0.883
+   c = 4 to 14 (160 points): formula 1: 0.842;  formula 3: 0.882
