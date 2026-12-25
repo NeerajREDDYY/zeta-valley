@@ -36,3 +36,15 @@ PART B. Dips of the coefficient profile of the stored states.  Profile: rms of j
         dip at N =    431 (depth 0.47)   nearest predicted place: k = 7 at    432   measured / predicted = 1.00
         dip at N =    772 (depth 0.40)   nearest predicted place: k = 4 at    744   measured / predicted = 1.04
         dip at N =   1033 (depth 0.38)   nearest predicted place: k = 3 at    991   measured / predicted = 1.04
+   c = 20 (matrix 2400; profile from N = 126 to 2457):
+        dip at N =    159 (depth 0.40)   nearest predicted place: k = 8 at    153   measured / predicted = 1.04
+        dip at N =    285 (depth 0.43)   nearest predicted place: k = 4 at    288   measured / predicted = 0.99
+        dip at N =    381 (depth 0.27)   nearest predicted place: k = 3 at    382   measured / predicted = 1.00
+        dip at N =    607 (depth 0.31)   nearest predicted place: k = 2 at    572   measured / predicted = 1.06
+        dip at N =   1294 (depth 0.41)   nearest predicted place: k = 1 at   1162   measured / predicted = 1.11
+   c = 30 (matrix 1920; profile from N = 214 to 1962):
+        dip at N =    271 (depth 0.43)   nearest predicted place: k = 12 at    266   measured / predicted = 1.02
+        dip at N =    431 (depth 0.46)   nearest predicted place: k = 7 at    432   measured / predicted = 1.00
+        dip at N =    772 (depth 0.41)   nearest predicted place: k = 4 at    744   measured / predicted = 1.04
+        dip at N =   1033 (depth 0.40)   nearest predicted place: k = 3 at    991   measured / predicted = 1.04
+        predicted places k <= 3 inside the profile with NO dip found: k = [2]

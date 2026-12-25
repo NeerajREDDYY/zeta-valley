@@ -93,7 +93,7 @@ RUNS = (
           "exp24/theory_helper/extraN_c13_N960.json", "exp25/runs/c13_N1440.json",
           "exp24/theory_helper/extraN_c13_N1920.json")),
     (20, ("exp19/runs/c20_N240.json", "exp19/runs/c20_N480.json", "exp24/theory_helper/extraN_c20_N960.json",
-          "exp25/runs/c20_N1920.json")),
+          "exp25/runs/c20_N1920.json", "exp25/runs/c20_N2400.json")),
     (30, ("exp19/runs/c30_N280.json", "exp19/runs/c30_N560.json", "exp25/runs/c30_N960.json",
           "exp25/runs/c30_N1440.json", "exp25/runs/c30_N1920.json")),
     (40, ("exp19/runs/c40_N400.json", "exp19/runs/c40_N800.json")),

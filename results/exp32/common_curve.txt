@@ -1,0 +1,21 @@
+c = 5: N_1 = 32.0, 248 sizes, power through 480, 960, 1920 = 2.09, limit of ln eps = -39.23152
+c = 8: N_1 = 117.2, 287 sizes, power through 480, 960, 1920 = 2.26, limit of ln eps = -74.61205
+
+PART 1. Share of the way still left, f(z), z = N / N_1 (1 at z = 1.652 by definition)
+   z        1.652    2.065    2.478    3.305    4.000    5.000    6.000    8.000   12.000
+   c = 5   1.0000   0.7997   0.6039   0.3528   0.2357   0.1421   0.0935   0.0480   0.0193
+   c = 8   1.0000   0.7877   0.6022   0.3508   0.2353   0.1434   0.0948   0.0493   0.0197
+
+PART 2. c = 13 (N_1 = 406.4): stored sizes 960, 1440, 1920 are z = 2.362, 3.543, 4.724; matrix 2400 is z = 5.905
+   curve of c = 5, sizes  960 and 1440:  scale X = 0.07748   limit = -135.00682   ln eps(2400) = -134.999308   fall from 1920 = 0.00521
+   curve of c = 5, sizes 1440 and 1920:  scale X = 0.07630   limit = -135.00646   ln eps(2400) = -134.999063   fall from 1920 = 0.00497
+   curve of c = 5, sizes  960 and 1920:  scale X = 0.07713   limit = -135.00660   ln eps(2400) = -134.999117   fall from 1920 = 0.00502
+   curve of c = 8, sizes  960 and 1440:  scale X = 0.07668   limit = -135.00659   ln eps(2400) = -134.999054   fall from 1920 = 0.00496
+   curve of c = 8, sizes 1440 and 1920:  scale X = 0.07688   limit = -135.00665   ln eps(2400) = -134.999095   fall from 1920 = 0.00500
+   curve of c = 8, sizes  960 and 1920:  scale X = 0.07674   limit = -135.00663   ln eps(2400) = -134.999086   fall from 1920 = 0.00499
+   power law through 960, 1440, 1920:   power 1.564               limit = -135.01331   ln eps(2400) = -134.999759   fall from 1920 = 0.00566
+   common curve: ln eps(2400) between -134.999054 and -134.999308 (fall 0.00496 to 0.00521);  power law: -134.999759 (fall 0.00566)
+
+PART 3. c = 20 (N_1 = 1161.6): 1920 and 2400 are z = 1.653 and 2.066
+   curve of c = 5:  fall 1920 -> 2400 = 0.008524,  scale X = 0.04233,  limit of ln eps = -221.0333  (0.0423 below the value at 1920);  ln eps(2880) = -221.0078, ln eps(3840) = -221.0184
+   curve of c = 8:  fall 1920 -> 2400 = 0.008524,  scale X = 0.04017,  limit of ln eps = -221.0312  (0.0402 below the value at 1920);  ln eps(2880) = -221.0070, ln eps(3840) = -221.0171

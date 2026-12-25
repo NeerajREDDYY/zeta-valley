@@ -73,10 +73,12 @@ pr("PART B. Dips of the coefficient profile of the stored states.  Profile: rms 
 pr("        A dip (found blind, without using part A) is a block that is the lowest within a factor 1.3 on both sides")
 pr("        and lower than 0.6 of the highest block on each side within that range.  Places closer together than a factor 1.3")
 pr("        (k = 4 and higher) cannot be told apart by this rule, so only k = 1, 2, 3 are a fair test.")
-FILES = {5: "exp24/theory_helper/extraN_c5_N1920.json", 8: "exp24/theory_helper/extraN_c8_N1920.json",
-         13: "exp24/theory_helper/extraN_c13_N1920.json", 20: "exp25/runs/c20_N1920.json", 30: "exp25/runs/c30_N1440.json"}
+FILES = [(5, "exp24/theory_helper/extraN_c5_N1920.json"), (8, "exp24/theory_helper/extraN_c8_N1920.json"),
+         (13, "exp24/theory_helper/extraN_c13_N1920.json"), (20, "exp25/runs/c20_N1920.json"), (30, "exp25/runs/c30_N1440.json"),
+         # added after the first version of this table: the two larger states computed on 25 December 2026
+         (20, "exp25/runs/c20_N2400.json"), (30, "exp25/runs/c30_N1920.json")]
 found = {}
-for c, p in FILES.items():
+for c, p in FILES:
     d = json.load(open(ROOT / p))
     xi = [abs(mp.mpf(x)) for x in d["xi"]]
     c2 = c * c * math.log(c)
@@ -98,14 +100,15 @@ for c, p in FILES.items():
         if v0 <= min(left) and v0 <= min(right) and v0 < 0.6 * max(left) and v0 < 0.6 * max(right):
             dips.append((n0, v0 / math.sqrt(max(left) * max(right))))
     pr("   c = %d (matrix %d; profile from N = %.0f to %.0f):" % (c, len(xi) - 1, prof[0][0], prof[-1][0]))
-    found[c] = []
+    key = "%d_N%d" % (c, len(xi) - 1)
+    found[key] = []
     for n0, depth in dips:
         k, Np = min(pred[c].items(), key=lambda kv: abs(math.log(kv[1] / n0)))
         pr("        dip at N = %6.0f (depth %.2f)   nearest predicted place: k = %d at %6.0f   measured / predicted = %.2f"
            % (n0, depth, k, Np, n0 / Np))
-        found[c].append({"N": n0, "depth": depth, "k": k, "predicted": Np})
+        found[key].append({"N": n0, "depth": depth, "k": k, "predicted": Np})
     missed = [k for k, Np in pred[c].items() if k <= 3 and prof[0][0] * 1.3 < Np < prof[-1][0] / 1.3
-              and not any(f["k"] == k and abs(math.log(f["N"] / Np)) < 0.2 for f in found[c])]
+              and not any(f["k"] == k and abs(math.log(f["N"] / Np)) < 0.2 for f in found[key])]
     if missed:
         pr("        predicted places k <= 3 inside the profile with NO dip found: k = %s" % missed)
 (ROOT / "exp32" / "dips.json").write_text(json.dumps({"predicted": pred, "found": found}, indent=1))

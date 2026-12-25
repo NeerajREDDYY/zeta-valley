@@ -1,0 +1,19 @@
+Sign changes of the running mean of j^2 xi_j, against the places N_k of the level formula.  ratio = measured / formula.
+
+ZETA (index 4)
+   c =  5, matrix 1920 (running mean ends at 1847):  k=2: 18 / 17 = 1.042   k=1: 32 / 32 = 1.009
+   c =  8, matrix 1920 (running mean ends at 1847):  k=3: 42 / 41 = 1.018   k=2: 61 / 59 = 1.028   k=1: 123 / 117 = 1.045
+   c = 13, matrix  960 (running mean ends at 924):  k=6: 74 / 74 = 0.999   k=5: 85 / 85 = 1.000   k=4: 104 / 104 = 1.001   k=3: 136 / 135 = 1.006   k=2: 204 / 201 = 1.017   k=1: 439 / 406 = 1.079
+   c = 13, matrix 1920 (running mean ends at 1847):  k=6: 74 / 74 = 0.999   k=5: 85 / 85 = 0.999   k=4: 104 / 104 = 1.000   k=3: 136 / 135 = 1.003   k=2: 203 / 201 = 1.010   k=1: 416 / 406 = 1.024
+   c = 20, matrix  960 (running mean ends at 924):  k=6: 200 / 197 = 1.015   k=5: 234 / 233 = 1.005   k=4: 290 / 288 = 1.007   k=3: 390 / 382 = 1.022   k=2: 593 / 572 = 1.036
+   c = 20, matrix 1920 (running mean ends at 1847):  k=6: 200 / 197 = 1.014   k=5: 234 / 233 = 1.003   k=4: 290 / 288 = 1.006   k=3: 389 / 382 = 1.020   k=2: 588 / 572 = 1.027   k=1: 1304 / 1162 = 1.123
+   c = 20, matrix 2400 (running mean ends at 2308):  k=6: 200 / 197 = 1.014   k=5: 234 / 233 = 1.003   k=4: 290 / 288 = 1.005   k=3: 389 / 382 = 1.019   k=2: 586 / 572 = 1.023   k=1: 1260 / 1162 = 1.085
+   c = 30, matrix 1440 (running mean ends at 1385):  k=6: 504 / 500 = 1.008   k=5: 604 / 597 = 1.011   k=4: 758 / 744 = 1.018   k=3: 1022 / 991 = 1.031
+   c = 30, matrix 1920 (running mean ends at 1847):  k=6: 504 / 500 = 1.007   k=5: 604 / 597 = 1.011   k=4: 755 / 744 = 1.015   k=3: 1014 / 991 = 1.023   k=2: 1606 / 1491 = 1.078
+
+RELATIVES (states of exp32g, matrix 320; index 1 for odd characters and the fake zeta, 0 for the even character chi5)
+   F_chi3_c18_N320: no signs stored yet
+   F_chi4_c24_N320: no signs stored yet
+   F_chi4_c32_N320: no signs stored yet
+   F_chi5_c30_N320: no signs stored yet
+   F_dh_c20_N320: no signs stored yet

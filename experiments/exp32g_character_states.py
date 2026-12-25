@@ -28,7 +28,7 @@ CASES = [e30.case("F", "chi3", "chi3", 18, N, q=3), e30.case("F", "chi4", "chi4"
 
 for case_ in CASES:
     path = OUT / (case_["id"] + ".json")
-    if path.exists():
+    if path.exists() and "ring_sign_xi" in json.loads(path.read_text())["states"][0]:
         print(case_["id"], "kept", flush=True)
         continue
     t0 = time.time()
@@ -53,12 +53,13 @@ for case_ in CASES:
         sqrt2 = arb(2).sqrt()
         xi0 = x[0, 0] / nrm
         xi = [xi0] + [x[k, 0] / (nrm * sqrt2) for k in range(1, N + 1)]
-        lnr = []
+        lnr, sgn = [], []
         for j in range(N + 1):
             rj = xi[j] / xi0
             lnr.append(None if rj == 0 else float(abs(rj).log().mid()))
+            sgn.append(0 if rj == 0 else (1 if rj > 0 else -1))      # sign of xi_j / xi_0 itself (second pass, for the sharper locator)
         out["states"] = [{"labels": ["lowest"], "mu": e30.sstr(mu, 30), "residual_log10": e30.log10abs(r) if not (r == 0) else None,
-                          "ring_ln_abs_F_over_F0": lnr}]
+                          "ring_ln_abs_F_over_F0": lnr, "ring_sign_xi": sgn}]
     out["seconds"] = time.time() - t0
     path.write_text(json.dumps(out, indent=1))
     print("%s: lowest eigenvalue %s, negative even eigenvalues %d, %.0f s" % (case_["id"], out["states"][0]["mu"][:12],

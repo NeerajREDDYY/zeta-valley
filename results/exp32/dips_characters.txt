@@ -1,0 +1,26 @@
+Dips of j^2 |xi_j| in the lowest states of five relatives of zeta (exp32g, matrix 320), found blind, against the places from the level formula
+with d = c / conductor.  'zeta rule' = the place the same k would have if c were NOT divided by the conductor.
+Blocks: 6% wide (at least one ring point).  A dip is the lowest block within a factor 1.3 on both sides and lower than
+0.6 of the highest block on each side.  Only places with both sides inside the stored range can be found.
+
+F_chi3_c18_N320    conductor 3, d =  6.0, index 1, stored ring up to j = 320; a dip can be found between N = 47 and 242
+     predicted places k <= 3 in that range: k=1: 104, k=2: 53      (all: k=1: 104, k=2: 53, k=3: 38)
+     dip at N =    52 (depth 0.12)   nearest predicted: k = 2 at    53   measured / predicted = 0.98   (zeta rule for this k: 468)
+     dip at N =   117 (depth 0.33)   nearest predicted: k = 1 at   104   measured / predicted = 1.12   (zeta rule for this k: 936)
+F_chi4_c24_N320    conductor 4, d =  6.0, index 1, stored ring up to j = 320; a dip can be found between N = 52 and 251
+     predicted places k <= 3 in that range: k=1: 114, k=2: 58      (all: k=1: 114, k=2: 58, k=3: 42)
+     dip at N =    57 (depth 0.21)   nearest predicted: k = 2 at    58   measured / predicted = 0.98   (zeta rule for this k: 915)
+     dip at N =   114 (depth 0.25)   nearest predicted: k = 1 at   114   measured / predicted = 1.00   (zeta rule for this k: 1831)
+F_chi4_c32_N320    conductor 4, d =  8.0, index 1, stored ring up to j = 320; a dip can be found between N = 76 and 243
+     predicted places k <= 3 in that range: k=1: 223, k=2: 111, k=3: 77      (all: k=1: 223, k=2: 111, k=3: 77, k=4: 61)
+     dip at N =   124 (depth 0.29)   nearest predicted: k = 2 at   111   measured / predicted = 1.11   (zeta rule for this k: 1774)
+     predicted places in range with NO dip found: k = [1, 3]
+F_chi5_c30_N320    conductor 5, d =  6.0, index 0, stored ring up to j = 320; a dip can be found between N = 56 and 253
+     predicted places k <= 3 in that range: k=1: 129, k=2: 65      (all: k=1: 129, k=2: 65, k=3: 46)
+     dip at N =    64 (depth 0.20)   nearest predicted: k = 2 at    65   measured / predicted = 0.98   (zeta rule for this k: 1531)
+     dip at N =   122 (depth 0.40)   nearest predicted: k = 1 at   129   measured / predicted = 0.95   (zeta rule for this k: 3061)
+F_dh_c20_N320      conductor 5, d =  4.0, index 1, stored ring up to j = 320; a dip can be found between N = 33 and 251
+     predicted places k <= 3 in that range: k=1: 48      (all: k=1: 48, k=2: 26)
+     dip at N =    43 (depth 0.12)   nearest predicted: k = 1 at    48   measured / predicted = 0.89   (zeta rule for this k: 1198)
+
+Characters, dips with k <= 3: 8 found; measured / predicted between 0.89 and 1.12
