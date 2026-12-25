@@ -1,0 +1,20 @@
+THE LAST CORRECT ZERO AT c = 100, done again after the run (POST-DICTION, not a prediction)
+found by the run (N = 924, ring top at 1.003 of the edge): zero 835 at height 1225.9;  registered before the run: zero 840 at 1231.7
+zeros near the place: 826: 1215.4, 827: 1216.2, 828: 1217.2, 829: 1219.1, 830: 1219.6, 831: 1220.8, 832: 1221.7, 833: 1223.0, 834: 1225.0, 835: 1225.9, 836: 1227.2, 837: 1227.9, 838: 1228.8, 839: 1230.6, 840: 1231.6, 841: 1232.5
+
+(a) arctan(Ai(Z)/Bi(Z))/pi = 0.01 at Z = 1.581   (the script of phase 3 used 1.5; coefficient 2.51 in place of 2.4)
+(b) closed form, Z = 1.500 (as registered): height 1231.7, the zero below it is number 840 (1231.6)      [turning point 1252.1]
+(b) closed form, Z = 1.581 (with the right Airy number): height 1230.6, the zero below it is number 839 (1230.6)      [turning point 1252.1]
+
+eigenvalue of the run: log10 eps = -528.8443;  log10 delta_4 = -530.3825;  so rho of the run = eps/delta_4 = 34.53
+(c) zero-by-zero law with the eigenvalue of the run: zero 829 (1219.1)
+    the same law with rho = 12.3 (eigenvalue of the window, assumed): zero 835 (1225.9)
+    the same law with rho = 11.0 (eigenvalue of the window, assumed): zero 835 (1225.9)
+    the same law with rho = 10.0 (eigenvalue of the window, assumed): zero 835 (1225.9)
+    the same law with rho = 9.0 (eigenvalue of the window, assumed): zero 835 (1225.9)
+
+(d) closed form that knows the eigenvalue of the run: 1%% point where arctan(Ai/Bi)/pi = 0.01/q, q = rho_run/rho_inf
+    rho_inf = 12.3:  q = 2.81,  Z = 1.980,  height 1225.2,  zero 834 (1225.0)
+    rho_inf = 11.0:  q = 3.14,  Z = 2.020,  height 1224.7,  zero 833 (1223.0)
+    rho_inf = 10.0:  q = 3.45,  Z = 2.054,  height 1224.2,  zero 833 (1223.0)
+    rho_inf =  9.0:  q = 3.84,  Z = 2.092,  height 1223.7,  zero 833 (1223.0)
