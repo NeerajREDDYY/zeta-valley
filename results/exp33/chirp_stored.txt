@@ -1,0 +1,11 @@
+zeta, small scan (size 180, step 1/32; read before, so NOT blind): curvature of ln eps against the curvature of the law summed over all whole numbers
+   numbers 2 to   5:  c = 1.5 to 4: +0.710 (size ratio 0.50);  c = 1.75 to 2.1: +0.755 (size ratio 0.40);  c = 2.7 to 3.1: +0.696 (size ratio 0.65);  c = 3.7 to 4: +0.782 (size ratio 0.54);  c = 2.1 to 2.7: +0.583 (size ratio 0.33);  c = 3.1 to 3.7: +0.798 (size ratio 0.29)
+   numbers 2 to  16:  c = 1.5 to 4: +0.911 (size ratio 0.28);  c = 1.75 to 2.1: +0.948 (size ratio 0.21);  c = 2.7 to 3.1: +0.956 (size ratio 0.34);  c = 3.7 to 4: +0.943 (size ratio 0.24);  c = 2.1 to 2.7: +0.907 (size ratio 0.48);  c = 3.1 to 3.7: +0.930 (size ratio 0.39)
+   numbers 2 to 100:  c = 1.5 to 4: +0.888 (size ratio 0.27);  c = 1.75 to 2.1: +0.918 (size ratio 0.19);  c = 2.7 to 3.1: +0.957 (size ratio 0.35);  c = 3.7 to 4: +0.960 (size ratio 0.26);  c = 2.1 to 2.7: +0.997 (size ratio 0.52);  c = 3.1 to 3.7: +0.982 (size ratio 0.40)
+   numbers 2 to 600:  c = 1.5 to 4: +0.878 (size ratio 0.26);  c = 1.75 to 2.1: +0.908 (size ratio 0.18);  c = 2.7 to 3.1: +0.945 (size ratio 0.34);  c = 3.7 to 4: +0.955 (size ratio 0.25);  c = 2.1 to 2.7: +0.996 (size ratio 0.52);  c = 3.1 to 3.7: +0.982 (size ratio 0.40)
+   near 2:  measured    -14     -7     +7    +32    +64    -18    -13     -6
+            law sum     -31    -15    +25   +113   +336   -246    -40     -6
+   near 3:  measured    -16    -35    -52    -37    +65     +8    -11     -3
+            law sum     -33    -82   -118    -78   +236    -47    -23     -6
+   near 4:  measured    +26    +16     -8    -33    +13
+            law sum     +73    +39    -54   -150    +84
