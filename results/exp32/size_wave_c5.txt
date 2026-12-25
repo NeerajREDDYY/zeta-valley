@@ -1,0 +1,44 @@
+c = 5: every matrix size N = 21 ... 260 (240 gains).  t_N = 2 pi N/ln c; the end 4 pi c is at N = 16.1; c^2 ln c = 40
+
+PART 1. gain g(N) and the last coefficient.  q(N) = [eps(N-1) - eps(N)] / [eps(N) xi_N^2]
+   largest / smallest gain g in the range: 9.045e-02 / 5.077e-05  (ratio 1781.5)
+   ln q(N) = 39.158 + 0.439 ln N, rms of the rest 0.1355, largest 0.5116   (for comparison: rms of ln g about its own line: 0.858)
+   so the gain is the square of the new coefficient times a smooth factor: roughly (the gain itself ranges over a factor 1781; after the division the scatter is 14% rms)
+
+PART 2. the wave in N.  r(N) = ln g(N) minus a smooth trend (polynomial of degree 4 in ln N)
+   rms of r = 0.664;  median of the periodogram (amplitude^2) = 3.92e-03
+
+   predicted places (frequency ln n/ln c folded into 0..1/2), amplitude of the wave found there (largest within +-0.004):
+     n   kind            frequency   amplitude   amplitude^2 / median
+     2   prime power       0.4307     0.3135          25.1
+     3   prime power       0.3174     0.3619          33.5
+     4   prime power       0.1386     0.1863           8.9
+
+   the ten highest peaks of the periodogram (local maxima), and the nearest predicted place:
+     f = 0.3178   amplitude 0.3619   (33 x median)   nearest: n=3    at 0.3174  (off by +0.0004)
+     f = 0.4306   amplitude 0.3135   (25 x median)   nearest: n=2    at 0.4307  (off by -0.0001)
+     f = 0.1403   amplitude 0.1863   (9 x median)   nearest: n=4    at 0.1386  (off by +0.0017)
+     f = 0.0286   amplitude 0.1545   (6 x median)   nearest: 3+2    at 0.1133  (off by -0.0847)
+     f = 0.0331   amplitude 0.1539   (6 x median)   nearest: 3+2    at 0.1133  (off by -0.0802)
+     f = 0.0375   amplitude 0.1512   (6 x median)   nearest: 3+2    at 0.1133  (off by -0.0758)
+     f = 0.0241   amplitude 0.1480   (6 x median)   nearest: 3+2    at 0.1133  (off by -0.0892)
+     f = 0.0419   amplitude 0.1464   (5 x median)   nearest: 3+2    at 0.1133  (off by -0.0714)
+     f = 0.0462   amplitude 0.1386   (5 x median)   nearest: 3+2    at 0.1133  (off by -0.0671)
+     f = 0.0194   amplitude 0.1380   (5 x median)   nearest: 3+2    at 0.1133  (off by -0.0939)
+
+PART 3 (added after the first look at part 2).  The signed last coefficient y(N) = N^2 xi_N / |xi| (sign fixed by xi_0 > 0).
+   In y the waves add up (in ln g they do not), so the sizes can be compared with Lambda(n)/sqrt(n) of F32.3.
+   rms of y = 5.133e-07; after removing a smooth trend the rms is 9.661e-08; median of the periodogram 3.94e-18
+     n   kind            frequency   amplitude / rms(y)   amplitude^2 / median    Lambda(n)/sqrt(n)   amplitude / [Lambda/sqrt(n)] (n = 3 set to 1)
+     2   prime power       0.4307        0.1571               1649.0             0.490               1.21
+     3   prime power       0.3174        0.1685               1897.9             0.634               1.00
+     4   prime power       0.1386        0.0879                516.6             0.347               0.95
+   the eight highest peaks of this periodogram:
+     f = 0.3180   amplitude / rms(y) = 0.1685   (1898 x median)   nearest: n=3    at 0.3174  (off by +0.0006)
+     f = 0.4301   amplitude / rms(y) = 0.1571   (1649 x median)   nearest: n=2    at 0.4307  (off by -0.0006)
+     f = 0.1393   amplitude / rms(y) = 0.0879   (517 x median)   nearest: n=4    at 0.1386  (off by +0.0007)
+     f = 0.3245   amplitude / rms(y) = 0.0423   (120 x median)   nearest: n=3    at 0.3174  (off by +0.0071)
+     f = 0.4235   amplitude / rms(y) = 0.0394   (104 x median)   nearest: n=2    at 0.4307  (off by -0.0072)
+     f = 0.3110   amplitude / rms(y) = 0.0303   (61 x median)   nearest: n=3    at 0.3174  (off by -0.0064)
+     f = 0.4371   amplitude / rms(y) = 0.0274   (50 x median)   nearest: n=2    at 0.4307  (off by +0.0064)
+     f = 0.3292   amplitude / rms(y) = 0.0260   (45 x median)   nearest: n=3    at 0.3174  (off by +0.0118)
