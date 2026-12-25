@@ -33,6 +33,7 @@ def measures(name, k, v):
 
 if __name__ == "__main__":
     name, ks, N2 = sys.argv[1], [int(x) for x in sys.argv[2].split(",")], int(sys.argv[3])
+    suffix = sys.argv[4] if len(sys.argv) > 4 else ""
     out = []
 
     def pr(s=""):
@@ -45,11 +46,15 @@ if __name__ == "__main__":
         vals = []
         for path in sorted(OUT.glob("char_bends_%ssize%d_%d*.json" % (name, N2, k))):
             vals += [x for x in json.load(open(path)).values() if x["m"] == k and x["N"] == N2]
-        r = sorted((x["j"], x["ln_eps"]) for x in vals)
-        if len(r) != 29 or not all(x["simple_even"] for x in vals):
-            pr("   k = %d: %d of 29 runs at size %d: not complete" % (k, len(r), N2)); continue
+        r = dict((x["j"], x["ln_eps"]) for x in vals)
+        # the measures use the part below k only: the cut-offs j = -18 .. 0 (the second difference at j = -17 .. -1)
+        if not all(j in r for j in range(-18, 1)) or not all(x["simple_even"] for x in vals):
+            pr("   k = %d: %d runs at size %d: the 19 cut-offs up to k are not complete" % (k, len(r), N2)); continue
         N1, v1 = old[k]
-        m1 = measures(name, k, v1); m2 = measures(name, k, np.array([x[1] for x in r]))
+        v2 = np.array([r.get(j, float("nan")) for j in range(-18, 11)])
+        m1 = measures(name, k, v1); m2 = measures(name, k, v2)
+        if len(r) < 29:
+            pr("   (k = %d, size %d: only the %d cut-offs up to j = %d were run; the measures use those up to k)" % (k, N2, len(r), max(r)))
         pr("   k = %d (d = %.2f):" % (k, k / ph.FAM[name][0]))
         pr("      size %4d:  s = %.3f (correlation %+.3f)   a = %+.3f   b = %+.3f" % (N1, m1[0], m1[1], m1[2], m1[3]))
         pr("      size %4d:  s = %.3f (correlation %+.3f)   a = %+.3f   b = %+.3f      b changes by %+.1f%%" % (N2, m2[0], m2[1], m2[2], m2[3], 100 * (m2[3] / m1[3] - 1)))
@@ -57,5 +62,5 @@ if __name__ == "__main__":
         pr("         size %4d:  %s" % (N1, " ".join("%+6.1f" % x for x in m1[4])))
         pr("         size %4d:  %s" % (N2, " ".join("%+6.1f" % x for x in m2[4])))
         res[k] = {"N1": N1, "N2": N2, "s1": m1[0], "s2": m2[0], "b1": m1[3], "b2": m2[3], "a1": m1[2], "a2": m2[2]}
-    (OUT / ("size_check_batch_%s.txt" % name)).write_text("\n".join(out) + "\n")
-    (OUT / ("size_check_batch_%s.json" % name)).write_text(json.dumps(res, indent=1))
+    (OUT / ("size_check_batch_%s%s.txt" % (name, suffix))).write_text("\n".join(out) + "\n")
+    (OUT / ("size_check_batch_%s%s.json" % (name, suffix))).write_text(json.dumps(res, indent=1))
