@@ -42,20 +42,20 @@ zeta, size of the wave of 2 as a part of the law, by window (in brackets: phase 
       c = 12.5 to 15.5 (49 points): 0.78 (-0.007)   size curve 0.80
       smallest 0.57, largest 0.80, mean 0.67
    windows of 4 units:
-      c =  4.0 to  8.0 (64 points): 0.62 (-0.006)   size curve 0.63
-      c =  4.5 to  8.5 (65 points): 0.62 (+0.014)   size curve 0.65
-      c =  5.0 to  9.0 (65 points): 0.67 (-0.000)   size curve 0.67
-      c =  5.5 to  9.5 (65 points): 0.70 (-0.022)   size curve 0.68
-      c =  6.0 to 10.0 (65 points): 0.63 (-0.007)   size curve 0.70
-      c =  6.5 to 10.5 (65 points): 0.63 (+0.001)   size curve 0.71
-      c =  7.0 to 11.0 (65 points): 0.70 (-0.009)   size curve 0.72
-      c =  7.5 to 11.5 (65 points): 0.80 (-0.029)   size curve 0.73
-      c =  8.0 to 12.0 (65 points): 0.68 (-0.040)   size curve 0.74
-      c =  8.5 to 12.5 (65 points): 0.62 (-0.046)   size curve 0.75
-      c =  9.0 to 13.0 (65 points): 0.66 (-0.010)   size curve 0.76
-      c =  9.5 to 13.5 (65 points): 0.68 (-0.007)   size curve 0.77
-      c = 10.0 to 14.0 (65 points): 0.74 (-0.022)   size curve 0.78
-      c = 10.5 to 14.5 (65 points): 0.66 (-0.019)   size curve 0.78
-      c = 11.0 to 15.0 (65 points): 0.67 (-0.008)   size curve 0.79
-      c = 11.5 to 15.5 (65 points): 0.63 (+0.005)   size curve 0.80
+      c =  4.0 to  8.0 (64 points): 0.62 (-0.006)   size curve 0.63   no-fit formula 0.537
+      c =  4.5 to  8.5 (65 points): 0.62 (+0.014)   size curve 0.65   no-fit formula 0.542
+      c =  5.0 to  9.0 (65 points): 0.67 (-0.000)   size curve 0.67   no-fit formula 0.546
+      c =  5.5 to  9.5 (65 points): 0.70 (-0.022)   size curve 0.68   no-fit formula 0.550
+      c =  6.0 to 10.0 (65 points): 0.63 (-0.007)   size curve 0.70   no-fit formula 0.554
+      c =  6.5 to 10.5 (65 points): 0.63 (+0.001)   size curve 0.71   no-fit formula 0.557
+      c =  7.0 to 11.0 (65 points): 0.70 (-0.009)   size curve 0.72   no-fit formula 0.559
+      c =  7.5 to 11.5 (65 points): 0.80 (-0.029)   size curve 0.73   no-fit formula 0.562
+      c =  8.0 to 12.0 (65 points): 0.68 (-0.040)   size curve 0.74   no-fit formula 0.564
+      c =  8.5 to 12.5 (65 points): 0.62 (-0.046)   size curve 0.75   no-fit formula 0.566
+      c =  9.0 to 13.0 (65 points): 0.66 (-0.010)   size curve 0.76   no-fit formula 0.568
+      c =  9.5 to 13.5 (65 points): 0.68 (-0.007)   size curve 0.77   no-fit formula 0.570
+      c = 10.0 to 14.0 (65 points): 0.74 (-0.022)   size curve 0.78   no-fit formula 0.572
+      c = 10.5 to 14.5 (65 points): 0.66 (-0.019)   size curve 0.78   no-fit formula 0.573
+      c = 11.0 to 15.0 (65 points): 0.67 (-0.008)   size curve 0.79   no-fit formula 0.575
+      c = 11.5 to 15.5 (65 points): 0.63 (+0.005)   size curve 0.80   no-fit formula 0.576
       smallest 0.62, largest 0.80, mean 0.67

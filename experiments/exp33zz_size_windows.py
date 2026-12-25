@@ -5,6 +5,8 @@ of the waves of 2, 3, 4, 5, 6 and of the pairs 3/2 and 7/5), on every window of 
 on windows of 3 and 4 units.  Output: results/exp33/size_windows.txt
 Run: PYTHONPATH=src:experiments ./.venv/bin/python experiments/exp33zz_size_windows.py
 """
+import math
+
 import numpy as np
 
 import exp33p_wave_formula as wf
@@ -22,6 +24,17 @@ def pr(s=""):
     print(s); out.append(s)
 
 
+def kappa(n, c, nmax=3000):
+    """the no-fit size formula (copied from exp33ze_size_ahead.py, which cannot be imported: it runs on import)"""
+    tot = math.log(4 * c)
+    for k in range(2, nmax + 1):
+        Xk = k * k / (2 * math.sqrt(k * k - 1))
+        u = math.acosh(Xk) + np.linspace(0, 40, 20001)
+        f = (2 / math.pi) * np.log(2 * c * np.cosh(u) / k ** 2) / np.cosh(u)
+        tot += 0.5 / k * float(np.sum((f[1:] + f[:-1]) / 2) * (u[1] - u[0]))
+    return math.log(c * (1 + n ** -2)) / tot
+
+
 def size2(lo, up):
     m = (c >= lo - 1e-9) & (c <= up + 1e-9)
     got = y.joint_fit(c[m], wf.detr(c[m], le[m]), fr)
@@ -37,6 +50,7 @@ for width in (2, 3, 4):
         s, p, n = size2(lo, lo + width)
         vals.append(s)
         mid = lo + width / 2
-        pr("      c = %4.1f to %4.1f (%2d points): %.2f (%+.3f)   size curve %.2f" % (lo, lo + width, n, s, p, (mid / 2) / (mid / 2 + 1.74)))
+        pr("      c = %4.1f to %4.1f (%2d points): %.2f (%+.3f)   size curve %.2f%s" % (lo, lo + width, n, s, p, (mid / 2) / (mid / 2 + 1.74),
+                                                                                      "   no-fit formula %.3f" % kappa(2, mid) if width == 4 else ""))
     pr("      smallest %.2f, largest %.2f, mean %.2f" % (min(vals), max(vals), float(np.mean(vals))))
 open(v.OUT / "size_windows.txt", "w").write("\n".join(out) + "\n")
