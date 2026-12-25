@@ -1,0 +1,41 @@
+Every measured bend below a whole number k of the true cut-off, against the bend of the single waves alone. EXPLORATION.
+q = B measured / B single waves;  in brackets: rms measured / rms single waves, and the correlation, on the part below k (line removed)
+   zeta:
+       k   d = k/conductor   sign   kind           matrix size    B measured   B single     q       (rms ratio, correlation)
+       5       5.00          +1    prime              240           +1.4         +2.2    +0.65     (0.38, +0.97)
+       6       6.00          +1    composite          240          +12.6         -5.8    -2.17     (0.10, +0.80)
+       7       7.00          +1    prime              240          -29.6        -80.6    +0.37     (0.38, +0.91)
+   chi4:
+       k   d = k/conductor   sign   kind           matrix size    B measured   B single     q       (rms ratio, correlation)
+       5       1.25          +1    prime              200           +3.8        +24.7    +0.15     (0.02, -0.89)
+       6       1.50          +0    composite          200           +0.4         +0.4     +nan     (nan, +0.42)
+       7       1.75          -1    prime              200          -13.2        -30.2    +0.44     (0.38, +0.99)
+      13       3.25          +1    prime              200          +16.4        +35.4    +0.46     (0.39, +0.96)
+      14       3.50          +0    composite          200           -0.2         +0.4     +nan     (nan, +0.11)
+      15       3.75          -1    composite          200           -1.8        -33.5    +0.05     (0.04, +0.55)
+   chi3:
+       k   d = k/conductor   sign   kind           matrix size    B measured   B single     q       (rms ratio, correlation)
+       4       1.33          +1    prime power        200           +7.9        +52.3    +0.15     (0.04, +0.57)
+       5       1.67          -1    prime              200          -21.7        -58.6    +0.37     (0.32, +0.99)
+       7       2.33          +1    prime              200          +23.5        +62.0    +0.38     (0.26, +0.91)
+       8       2.67          -1    prime power        200          -12.0        -60.9    +0.20     (0.15, +0.96)
+      10       3.33          +1    composite          200           +6.3        +56.2    +0.11     (0.07, +0.66)
+      11       3.67          -1    prime              200          -20.3        -49.2    +0.41     (0.41, +1.00)
+      13       4.33          +1    prime              200          +11.1        +34.3    +0.33     (0.39, +0.99)
+      14       4.67          -1    composite          200           +1.2        -29.7    -0.04     (0.03, +0.93)
+   chi5:
+       k   d = k/conductor   sign   kind           matrix size    B measured   B single     q       (rms ratio, correlation)
+      11       2.20          +1    prime              200           +9.2        +22.6    +0.41     (0.17, +0.82)
+      12       2.40          -1    composite          200           -1.5        -24.4    +0.06     (0.09, -0.50)
+      13       2.60          -1    prime              200          -12.3        -22.9    +0.54     (0.49, +1.00)
+      14       2.80          +1    composite          200           +1.0        +23.9    +0.04     (0.03, -0.67)
+      16       3.20          +1    prime power        200           +3.4        +23.9    +0.14     (0.09, +0.90)
+      17       3.40          -1    prime              200          -11.4        -24.7    +0.46     (0.43, +1.00)
+      18       3.60          -1    composite          200           -0.7        -24.2    +0.03     (0.01, -0.97)
+      19       3.80          +1    prime              200          +10.5        +24.3    +0.43     (0.42, +0.97)
+
+Summary by kind (only cut-offs with d above 2 and a non-zero sign).  Here q is the rms ratio with the sign of the correlation,
+because in zeta the law's curvature swings up and down inside the window and B is then a poor measure (B of the law is +2.2 below 5 and -80.6 below 7):
+   prime         q from +0.17 to +0.49, mean +0.37   (zeta 5: +0.38, zeta 7: +0.38, chi4 13: +0.39, chi3 7: +0.26, chi3 11: +0.41, chi3 13: +0.39, chi5 11: +0.17, chi5 13: +0.49, chi5 17: +0.43, chi5 19: +0.42)
+   prime power   q from +0.09 to +0.15, mean +0.12   (chi3 8: +0.15, chi5 16: +0.09)
+   composite     q from -0.09 to +0.10, mean +0.01   (zeta 6: +0.10, chi4 15: +0.04, chi3 10: +0.07, chi3 14: +0.03, chi5 12: -0.09, chi5 14: -0.03, chi5 18: -0.01)
