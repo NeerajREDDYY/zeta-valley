@@ -62,6 +62,12 @@ if __name__ == "__main__":
                          % (cc, float(np.corrcoef(w1[new], y[new])[0, 1]), float(np.corrcoef(w, y)[0, 1])))
             lines.append("   rms on the new points: formula %.4f, measured %.4f" % (float(w[new].std()), float(y[new].std())))
             lines.append("   REGISTERED (at least 0.7 HELD, below 0.4 FAILED)  ->  %s" % ("HELD" if cc >= 0.7 else ("FAILED" if cc < 0.4 else "weak")))
+            import exp33zb_formula3 as f3
+            w3 = wf.detr(d, f3.formula3("zeta", d, pair_curve=True))
+            c3 = float(np.corrcoef(w3[new], y[new])[0, 1])
+            lines.append("   formula 3 (F33.37: every term times t/(t + 1.74), t = cut-off / largest number of the term): correlation on the NEW points %.3f  (all points: %.3f); rms %.4f"
+                         % (c3, float(np.corrcoef(w3, y)[0, 1]), float(w3[new].std())))
+            lines.append("   REGISTERED for formula 3 (at least 0.7 HELD, below 0.4 FAILED)  ->  %s;   better than formula 1: %s" % ("HELD" if c3 >= 0.7 else ("FAILED" if c3 < 0.4 else "weak"), "yes" if c3 > cc else "no"))
         else:
             lines.append("   not enough new points yet")
         print("\n".join(lines))
