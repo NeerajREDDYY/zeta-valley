@@ -98,12 +98,10 @@ print("written: fig_waves_rho.png, fig_wave_spectrum.png")
 # fig_wave_spectrum_characters.png: the same picture for zeta and for characters in which one or two primes are
 # switched off.  ln eps at one matrix size (2.4 times the last no-weight place), cubic trend removed.
 CH = ROOT / "exp33" / "char_waves"
-panels = [("zeta: all primes present", fine, np.array([lim["%g" % c]["ln_eps"][0] for c in fine]), {2: 1, 3: 1, 4: 1, 5: 1})]
-for name, title, on in (("chi3", "character mod 3: the prime 3 is switched off", {2: 1, 3: 0, 4: 1, 5: 1}),
-                        ("chi7", "character mod 7: the primes 2, 3, 5 are present", {2: 1, 3: 1, 4: 1, 5: 1}),
-                        ("chi4", "character mod 4: the prime 2 is switched off", {2: 0, 3: 1, 4: 0, 5: 1}),
-                        ("chi8m", "character mod 8: the prime 2 is switched off", {2: 0, 3: 1, 4: 0, 5: 1}),
-                        ("chi12", "character mod 12: the primes 2 and 3 are switched off", {2: 0, 3: 0, 4: 0, 5: 1})):
+panels = [("zeta: all primes present", fine, np.array([lim["%g" % c]["ln_eps"][0] for c in fine]), {2: 1, 3: 1, 4: 1, 5: 1, 7: 1})]
+for name, title, on in (("chi3", "character mod 3: the prime 3 is switched off", {2: 1, 3: 0, 4: 1, 5: 1, 7: 1}),
+                        ("chi4", "character mod 4: the prime 2 is switched off", {2: 0, 3: 1, 4: 0, 5: 1, 7: 1}),
+                        ("chi12", "character mod 12: the primes 2 and 3 are switched off", {2: 0, 3: 0, 4: 0, 5: 1, 7: 1})):
     f = CH / (name + ".json")
     if f.exists():
         res = json.load(open(f))
@@ -125,13 +123,18 @@ for ax, (title, d, le, on) in zip(axes, panels):
         f = q - 1.0 / q
         ax.axvline(f, color=ORANGE if on[q] else MUTED, lw=1.0, ls=(0, (4, 3)) if on[q] else (0, (1, 3)), zorder=1)
         ax.text(f + 0.04, 76, ("%d" % q) if on[q] else ("%d off" % q), color=ORANGE if on[q] else MUTED, fontsize=8.5, va="top")
+    for (q1, q2), ha, dx in (((7, 5), "right", -0.04), ((3, 2), "left", 0.04)):      # the two strongest pair waves
+        f = q1 / q2 - q2 / q1
+        ok = on[q1] and on[q2]
+        ax.axvline(f, color=ORANGE if ok else MUTED, lw=0.9, ls=(0, (4, 3)) if ok else (0, (1, 3)), zorder=1)
+        ax.text(f + dx, 76, ("%d/%d" % (q1, q2)) if ok else ("%d/%d off" % (q1, q2)), color=ORANGE if ok else MUTED, fontsize=8.5, va="top", ha=ha)
     ax.plot(grid3, pg3, color=BLUE, lw=1.6, zorder=3)
     ax.set_xlim(0.3, 5.2)
     ax.set_ylim(0, 80)
     ax.set_yticks([0, 25, 50, 75])
     ax.grid(True, which="major", color=GRID, lw=0.7)
     ax.set_title(title + "   (size of the wave: %.3f)" % float(yy.std()), color=INK, fontsize=9.5, loc="left")
-axes[-1].set_xlabel("rhythm (swings per unit of cut-off / conductor); dashed lines: the law q - 1/q for the prime powers 2, 3, 4, 5")
+axes[-1].set_xlabel("rhythm (swings per unit of cut-off / conductor)\ndashed lines: the law, q - 1/q for the prime powers 2, 3, 4, 5 and r - 1/r for the pairs 3/2 and 7/5")
 fig.supylabel("share of the wave explained by one rhythm (%)", fontsize=10, color=INK)
 fig.tight_layout()
 fig.savefig(ROOT / "exp33" / "fig_wave_spectrum_characters.png")
@@ -145,32 +148,40 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import exp33p_wave_formula as wf
 
-rows4 = [("zeta", "zeta (values for an infinite matrix)", 4, 12, True)]
-for name, title in (("chi3", "character mod 3"), ("chi4", "character mod 4"), ("chi7", "character mod 7"),
-                    ("chi8m", "character mod 8"), ("chi12", "character mod 12")):
+rows4 = [("zeta", "zeta (infinite matrix)", 4, 12, True)]
+for name, title in (("chi3", "character mod 3 (odd)"), ("chi4", "character mod 4 (odd)"), ("chi7", "character mod 7 (odd)"),
+                    ("chi8m", "character mod 8 (odd)"), ("chi5", "character mod 5 (even)"), ("chi8p", "character mod 8 (even)"),
+                    ("chi12", "character mod 12 (even)")):
     f = CH / (name + ".json")
     if f.exists() and len([1 for v in json.load(open(f)).values() if "ln_eps" in v]) >= 81:
         rows4.append((name, title, None, None, False))
-fig, axes = plt.subplots(len(rows4), 1, figsize=(8.4, 1.75 * len(rows4) + 0.9), dpi=160)
-axes = np.atleast_1d(axes)
-for i, (ax, (fam, title, lo, hi, inf)) in enumerate(zip(axes, rows4)):
+nrow = (len(rows4) + 1) // 2
+fig, axes = plt.subplots(nrow, 2, figsize=(11.6, 1.9 * nrow + 1.0), dpi=160)
+axes = np.atleast_2d(axes)
+flat = [axes[i % nrow][i // nrow] for i in range(2 * nrow)]          # fill the left column first
+for i, ax in enumerate(flat):
+    if i >= len(rows4):
+        ax.axis("off")
+        continue
+    fam, title, lo, hi, inf = rows4[i]
     d, y, res = wf.compare(fam, lo, hi, inf)
     dd = np.linspace(d[0], d[-1], 1200)
     # the formula on a fine grid, with the trend that the same cubic removes on the measured grid
     xg = (d - d.mean()) / (d.max() - d.min())
     tr = np.polyfit(xg, wf.formula(fam, d), 3)
-    ax.plot(dd, wf.formula(fam, dd) - np.polyval(tr, (dd - d.mean()) / (d.max() - d.min())), color=ORANGE, lw=1.3, zorder=2)
-    ax.plot(d, y, color=BLUE, lw=0, marker="o", ms=2.6, zorder=3)
+    ax.plot(dd, wf.formula(fam, dd) - np.polyval(tr, (dd - d.mean()) / (d.max() - d.min())), color=ORANGE, lw=1.2, zorder=2)
+    ax.plot(d, y, color=BLUE, lw=0, marker="o", ms=2.4, zorder=3)
     top = 1.25 * max(np.abs(y).max(), 0.02)
     ax.set_ylim(-top, top)
     ax.set_xlim(3.9, 12.1 if fam == "zeta" else 9.1)
     ax.axhline(0, color=GRID, lw=0.8, zorder=1)
     ax.grid(True, which="major", axis="x", color=GRID, lw=0.7)
-    ax.set_title("%s:   formula and measurement agree with correlation %.2f" % (title, res["single + pair waves"][0]), color=INK, fontsize=9.5, loc="left")
-axes[-1].set_xlabel("cut-off (zeta)  or  cut-off / conductor (characters)")
+    ax.set_title("%s:   correlation %.2f" % (title, res["single + pair waves"][0]), color=INK, fontsize=9.5, loc="left")
+for ax in axes[-1]:
+    ax.set_xlabel("cut-off (zeta)  or  cut-off / conductor (characters)")
 fig.supylabel("wave of ln(lowest eigenvalue)", fontsize=10, color=INK)
-fig.suptitle("Dots: measured.   Line: the formula built from the primes (frequency, phase and size; nothing fitted but one common factor)",
-             fontsize=9.5, color=INK, x=0.012, ha="left")
+fig.suptitle("Dots: measured.   Line: the formula built from the primes (nothing fitted but one common factor)",
+             fontsize=10, color=INK, x=0.012, ha="left")
 fig.tight_layout()
 fig.savefig(ROOT / "exp33" / "fig_wave_formula.png")
 plt.close(fig)
