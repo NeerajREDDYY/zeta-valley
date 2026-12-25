@@ -82,5 +82,19 @@
   "delta_A_s1": 0.48379219203968116,
   "delta_A_s8": 0.49098687453504347,
   "certified_simple_even": true
+ },
+ {
+  "N": 680,
+  "ln_eps": -134.9305281830055,
+  "delta_A_s1": 0.47468888809255755,
+  "delta_A_s8": 0.4822708667899413,
+  "certified_simple_even": true
+ },
+ {
+  "N": 720,
+  "ln_eps": -134.93392125554456,
+  "delta_A_s1": 0.4663825395998143,
+  "delta_A_s8": 0.4742944145482807,
+  "certified_simple_even": true
  }
 ]
