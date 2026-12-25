@@ -56,8 +56,7 @@ def run(name, k, N):
         t0 = time.time()
         with ccm.working_precision(256):
             if name == "zeta":
-                tab = ccm.tables(cq, N) if hasattr(ccm, "tables") else None
-                gs = ccm.ground_state(cq, N) if tab is None else ccm.ground_state(None, N, tab)
+                gs = ccm.ground_state(cq, N, ccm.weil_tables(cq, N))
             else:
                 spec = e30.build_spec(e30.case("F", name, name, float(cq), N, q=q))
                 gs = ccm.ground_state(None, N, cg.general_tables(spec, cq, N))
