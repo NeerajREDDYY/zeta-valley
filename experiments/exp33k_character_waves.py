@@ -30,11 +30,13 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1] / "results"
 OUT = ROOT / "exp33" / "char_waves"
-Q = {"chi3": 3, "chi4": 4, "chi12": 12, "chi7": 7, "chi8m": 8, "chi3x": 3}
+Q = {"chi3": 3, "chi4": 4, "chi12": 12, "chi7": 7, "chi8m": 8, "chi3x": 3, "chi5": 5, "chi8p": 8}
 # characters not known to exp30_runs.build_spec: one period of values chi(1..q), parity (1 = odd), index of the level formula
 EXTRA = {"chi12": ([1, 0, 0, 0, -1, 0, -1, 0, 0, 0, 1, 0], 0, 0),
          "chi7": ([1, 1, -1, 1, -1, -1, 0], 1, 1),            # odd real character mod 7 (Legendre symbol): chi(2) = +1, chi(3) = -1
          "chi8m": ([1, 0, 1, 0, -1, 0, -1, 0], 1, 1),         # odd real character mod 8 (Kronecker symbol -8): chi(3) = +1, chi(5) = -1
+         "chi5": ([1, -1, -1, 1, 0], 0, 0),                    # even real character mod 5: chi(2) = chi(3) = -1
+         "chi8p": ([1, 0, -1, 0, -1, 0, 1, 0], 0, 0),          # even real character mod 8 (Kronecker symbol +8): chi(3) = chi(5) = -1
          "chi3x": ([1, -1, 0], 1, 1)}                         # chi3 again through this route (check of the route only)
 
 

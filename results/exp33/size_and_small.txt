@@ -1,0 +1,10 @@
+(E) size of the wave 1.5 in windows of zeta (ln rho, infinite matrix), against 1/sqrt(c):
+    c = 4.00 to 6.67: amplitude 0.0866, model 0.1276, ratio 0.68;  amplitude x sqrt(c) = 0.200;  phase 0.563 (formula 0.584)
+    c = 6.67 to 9.33: amplitude 0.0648, model 0.1040, ratio 0.62;  amplitude x sqrt(c) = 0.183;  phase 0.580 (formula 0.584)
+    c = 9.33 to 12.00: amplitude 0.0716, model 0.0907, ratio 0.79;  amplitude x sqrt(c) = 0.232;  phase 0.598 (formula 0.584)
+    chi3 d = 4.0 to 6.5: amplitude 0.0854, model 0.1283, ratio 0.67;  amplitude x sqrt(d) = 0.196
+    chi3 d = 6.5 to 9.0: amplitude 0.0751, model 0.1056, ratio 0.71;  amplitude x sqrt(d) = 0.209
+(C) small cut-offs: 89 points from 1.25 to 4 at matrix 180
+    c = 2.00 to 4.00 (65 points): correlation formula/measured 0.930 (single waves only 0.952); rms formula 0.0792, measured 0.0797
+    c = 1.25 to 2.00 (25 points): correlation formula/measured 0.935 (single waves only 0.936); rms formula 0.0438, measured 0.0329
+    c = 1.25 to 4.00 (89 points): correlation formula/measured 0.881 (single waves only 0.795); rms formula 0.0891, measured 0.1118

@@ -1,0 +1,13 @@
+zeta, ln rho (infinite matrix), step 1/16.  Wave of q fitted in windows below and above c = q (joint fit with 1.5, 0.8333, 2.667, 3.75, 4.8, 6.857):
+    q = 7, c = 4.00 to 6.95 (48 points, BELOW c = q): amplitude 0.0052 (model 0.0110, ratio 0.48), phase 0.084 (formula 0.142, off -0.059)
+    q = 7, c = 7.05 to 10.00 (48 points, above c = q): amplitude 0.0023 (model 0.0088, ratio 0.26), phase 0.199 (formula 0.142, off +0.057)
+    q = 5, c = 4.00 to 4.95 (16 points, BELOW c = q): amplitude 0.0078 (model 0.0236, ratio 0.33), phase 0.031 (formula 0.217, off -0.186)
+    q = 5, c = 5.05 to 7.50 (40 points, above c = q): amplitude 0.0072 (model 0.0199, ratio 0.36), phase 0.172 (formula 0.217, off -0.046)
+    q = 5, c = 7.50 to 10.00 (41 points, above c = q): amplitude 0.0083 (model 0.0169, ratio 0.49), phase 0.164 (formula 0.217, off -0.053)
+zeta, small cut-offs (matrix 180, step 1/32):
+    q = 2, c = 1.25 to 1.97 (24 points, BELOW c = q; waves fitted: [2]; quadratic trend): amplitude 0.0412 (model 0.2318, ratio 0.18), phase 0.358 (formula 0.530, off -0.172)
+    q = 2, c = 2.03 to 2.97 (31 points, above c = q; waves fitted: [2]; quadratic trend): amplitude 0.1192 (model 0.1860, ratio 0.64), phase 0.519 (formula 0.551, off -0.032)
+    q = 2, c = 3.03 to 4.00 (32 points, above c = q; waves fitted: [2]; quadratic trend): amplitude 0.0723 (model 0.1568, ratio 0.46), phase 0.568 (formula 0.565, off +0.003)
+    q = 3, c = 2.03 to 2.97 (31 points, BELOW c = q; waves fitted: [2, 3]; quadratic trend): amplitude 0.0252 (model 0.0854, ratio 0.30), phase 0.353 (formula 0.359, off -0.007)
+    q = 3, c = 3.03 to 4.00 (32 points, above c = q; waves fitted: [2, 3]; quadratic trend): amplitude 0.0302 (model 0.0720, ratio 0.42), phase 0.397 (formula 0.370, off +0.026)
+    q = 3, c = 1.25 to 1.97 (24 points, BELOW c = q; waves fitted: [2, 3]; quadratic trend): amplitude 0.0231 (model 0.1065, ratio 0.22), phase 0.522 (formula 0.341, off +0.181)

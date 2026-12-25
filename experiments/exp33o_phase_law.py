@@ -37,9 +37,11 @@ FAM = {
     "chi7": (7, 1 / 8, [1, 1, -1, 1, -1, -1, 0], (4.0, 9.0)),
     "chi8m": (8, 1 / 8, [1, 0, 1, 0, -1, 0, -1, 0], (4.0, 9.0)),
     "chi12": (12, -1 / 8, [1, 0, 0, 0, -1, 0, -1, 0, 0, 0, 1, 0], (4.0, 9.0)),
+    "chi5": (5, -1 / 8, [1, -1, -1, 1, 0], (4.0, 9.0)),                    # even, mod 5 (added for F33.24)
+    "chi8p": (8, -1 / 8, [1, 0, -1, 0, -1, 0, 1, 0], (4.0, 9.0)),           # even, mod 8, Kronecker symbol of +8 (added for F33.24)
 }
 # the registered waves: family -> prime power q
-MAIN = {"zeta": 2, "chi3": 2, "chi4": 3, "chi7": 2, "chi8m": 3, "chi12": 5}
+MAIN = {"zeta": 2, "chi3": 2, "chi4": 3, "chi7": 2, "chi8m": 3, "chi12": 5, "chi5": 2, "chi8p": 3}
 PRIMES = {2: (2, 1), 3: (3, 1), 4: (2, 2), 5: (5, 1), 7: (7, 1), 8: (2, 3), 9: (3, 2)}
 
 
@@ -100,7 +102,8 @@ if __name__ == "__main__":
                % (fam, q, p["frequency"], p["chi"], p["phase"], p["rms_model"], 0.7 * p["rms_model"],
                   ", ".join("%.2f" % ((k - p["phase"]) / p["frequency"]) for k in range(int(4 * p["frequency"]) + 2, int(4 * p["frequency"]) + 6))))
         pr("   other single waves (not registered):")
-        for fam, qs in (("zeta", (3, 4, 5)), ("chi3", (4, 5, 7)), ("chi4", (5, 7, 9)), ("chi7", (3, 4, 5)), ("chi8m", (5, 7, 9)), ("chi12", (7,))):
+        for fam, qs in (("zeta", (3, 4, 5)), ("chi3", (4, 5, 7)), ("chi4", (5, 7, 9)), ("chi7", (3, 4, 5)), ("chi8m", (5, 7, 9)), ("chi12", (7,)),
+                        ("chi5", (3, 4, 7)), ("chi8p", (5, 7, 9))):
             for q in qs:
                 if chi(fam, q):
                     p = predict(fam, q)

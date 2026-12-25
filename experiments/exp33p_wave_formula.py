@@ -124,6 +124,6 @@ if __name__ == "__main__":
                 cc = res["single + pair waves"][0]
                 pr("%s (%d points): correlation of the formula with the measured wave %.3f (single waves only: %.3f);  rms formula %.4f, measured %.4f"
                    % (fam, len(d), cc, res["single waves only"][0], res["single + pair waves"][1], res["single + pair waves"][2]))
-                hi_, lo_ = (0.7, 0.4) if fam == "chi7" else (0.5, 0.25)
+                hi_, lo_ = (0.7, 0.4) if fam in ("chi7", "chi5") else (0.5, 0.25)
                 pr("    REGISTERED (at least %.2f HELD, below %.2f FAILED)  ->  %s" % (hi_, lo_, "HELD" if cc >= hi_ else ("FAILED" if cc < lo_ else "weak")))
         (OUT / ("wave_formula_outcome_%s.txt" % "_".join(names))).write_text("\n".join(out) + "\n")

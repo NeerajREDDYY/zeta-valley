@@ -1,0 +1,21 @@
+(b) zeta, ln rho for an infinite matrix, 97 points:
+    q=2: phase predicted 0.584, measured 0.579 (-0.005); rms measured 0.0527, model 0.0813, ratio 0.65; explains 49.5%
+    q=3: phase predicted 0.387, measured 0.385 (-0.003); rms measured 0.0176, model 0.0373, ratio 0.47; explains 5.6%
+    q=4: phase predicted 0.282, measured 0.281 (-0.001); rms measured 0.0095, model 0.0107, ratio 0.89; explains 1.6%
+    q=5: phase predicted 0.217, measured 0.200 (-0.018); rms measured 0.0059, model 0.0138, ratio 0.43; explains 0.6%
+(c) the zero model P(c) itself (true zeros), ln P, cubic trend removed: rms 0.1146 (measured ln rho: 0.0750); correlation with measured 0.690
+    q=2: phase formula 0.584, model sum 0.576 (-0.008); rms model sum 0.0683, formula 0.0813, ratio 0.84
+    q=3: phase formula 0.387, model sum 0.305 (-0.082); rms model sum 0.0056, formula 0.0373, ratio 0.15
+    q=4: phase formula 0.282, model sum 0.347 (+0.065); rms model sum 0.0154, formula 0.0107, ratio 1.45
+    q=5: phase formula 0.217, model sum 0.184 (-0.033); rms model sum 0.0060, formula 0.0138, ratio 0.44
+(a) pair waves (second order; exploration):
+    zeta  3/2: frequency 0.833 (height x* = 1.083), explains 22.0%: phase predicted 0.259, measured 0.257 (-0.002)
+    zeta  5/3: frequency 1.067 (height x* = 1.133), explains 4.5%: phase predicted 0.192, measured 0.188 (-0.003)
+    zeta  5/2: frequency 2.100 (height x* = 1.450), explains 5.7%: phase predicted 0.968, measured 0.896 (-0.072)
+    zeta  4/3: frequency 0.583 (height x* = 1.042), explains 2.0%: phase predicted 0.337, measured 0.396 (+0.059)
+    chi4  5/3: frequency 1.067 (height x* = 1.133), explains 21.2%: phase predicted 0.949, measured 0.963 (+0.014)
+    chi3  5/2: frequency 2.100 (height x* = 1.450), explains 5.5%: phase predicted 0.373, measured 0.381 (+0.009)
+    chi3  7/5: frequency 0.686 (height x* = 1.057), explains 9.6%: phase predicted 0.983, measured 0.081 (+0.098)
+    chi4  7/5: frequency 0.686 (height x* = 1.057), explains 3.6%: phase predicted 0.987, measured 0.869 (-0.117)
+    chi4  9/7: frequency 0.508 (height x* = 1.032), explains 10.5%: phase predicted 0.006, measured 0.801 (-0.204)
+    chi4  7/3: frequency 1.905 (height x* = 1.381), explains 1.1%: phase predicted 0.387, measured 0.481 (+0.093)
