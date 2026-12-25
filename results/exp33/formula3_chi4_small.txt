@@ -1,0 +1,5 @@
+chi4, small scan (size 180), formulas against the measured wave (not blind: the scan was read in F33.36); cubic trend removed on each window
+   d = 1 to 4 (97 points): formula 1: 0.873 (rms 0.081);  formula 3: 0.914 (rms 0.061);  measured rms 0.053
+   d = 1.5 to 4 (81 points): formula 1: 0.882 (rms 0.084);  formula 3: 0.932 (rms 0.063);  measured rms 0.054
+   d = 2 to 4 (65 points): formula 1: 0.878 (rms 0.079);  formula 3: 0.937 (rms 0.062);  measured rms 0.052
+   d = 1 to 2.5 (49 points): formula 1: 0.922 (rms 0.072);  formula 3: 0.967 (rms 0.050);  measured rms 0.049

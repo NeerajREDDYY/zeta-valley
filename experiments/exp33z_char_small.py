@@ -21,11 +21,12 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1] / "results" / "exp33"
 OUT = ROOT / "char_small"
-Q = {"chi3": 3, "chi4": 4}
+Q = {"chi3": 3, "chi4": 4, "chi5": 5, "chi7": 7}
 
 
 def run(name, d1, d2, step, sizes):
     import exp30_runs as e30
+    import exp33k_character_waves as k33
     from zv import ccm
     from zv import ccm_general as cg
     q = Q[name]
@@ -40,8 +41,12 @@ def run(name, d1, d2, step, sizes):
             if key in res:
                 continue
             t0 = time.time()
-            case_ = e30.case("F", name, name, float(cq), N, q=q)
-            spec = e30.build_spec(case_)
+            if name in k33.EXTRA:
+                vals, parity, index = k33.EXTRA[name]
+                spec = cg.character_spec(name, vals, parity, q)
+            else:
+                case_ = e30.case("F", name, name, float(cq), N, q=q)
+                spec = e30.build_spec(case_)
             with ccm.working_precision(256):
                 tab = cg.general_tables(spec, cq, N)
                 gs = ccm.ground_state(None, N, tab)
@@ -142,6 +147,34 @@ def above(name, lo, hi, ns, extra, write=True):
     return out
 
 
+def formulas(name, lo, hi):
+    """Formula 1 (F33.21) and formula 3 (F33.37) against the measured wave of a small scan; main wave against the law."""
+    import exp33o_phase_law as ph
+    import exp33p_wave_formula as wf
+    import exp33zb_formula3 as f3
+    res = json.load(open(OUT / (name + ".json")))
+    out = []
+
+    def pr(s=""):
+        out.append(s)
+        print(s)
+
+    n = ph.MAIN[name]
+    pl, al = law(name, n, lo, hi)
+    pr("%s, small scan, d = %g to %g; cubic trend removed" % (name, lo, hi))
+    for N in sorted({v["N"] for v in res.values()}):
+        rows = sorted((v["d"], v["ln_eps"]) for v in res.values() if v["N"] == N and lo - 1e-9 <= v["d"] <= hi + 1e-9)
+        d = np.array([r[0] for r in rows])
+        y = wf.detr(d, np.array([r[1] for r in rows]))
+        w1 = wf.detr(d, wf.formula(name, d))
+        w3 = wf.detr(d, f3.formula3(name, d, pair_curve=True))
+        ((p, a),), share = fit(d, y, [n - 1 / n])
+        pr("  matrix size %d (%d points, all proved simple and even: %s; rms of the wave %.4f)" % (N, len(d), all(v["simple_even"] for v in res.values() if v["N"] == N), y.std()))
+        pr("     formula 1: correlation %.3f (rms %.4f);   formula 3: correlation %.3f (rms %.4f)" % (np.corrcoef(w1, y)[0, 1], w1.std(), np.corrcoef(w3, y)[0, 1], w3.std()))
+        pr("     main wave (n = %d, %.3f swings per unit): explains %.1f%%; phase %.3f, law %.3f, off %+.3f; size %.2f of the law" % (n, n - 1 / n, 100 * share, p, pl, (p - pl + 0.5) % 1 - 0.5, a / al))
+    (ROOT / ("char_small_%s_formulas.txt" % name)).write_text("\n".join(out) + "\n")
+
+
 if __name__ == "__main__":
     a = sys.argv[1:]
     if a[0] == "run":
@@ -150,5 +183,9 @@ if __name__ == "__main__":
         predict(a[1], int(a[2]), float(a[3]), float(a[4]))
     elif a[0] in ("above", "above_law"):
         above(a[1], float(a[2]), float(a[3]), [int(x) for x in a[4].split(",")], [float(eval(t)) for t in a[5].split(",")] if len(a) > 5 else [], write=(a[0] == "above"))
+    elif a[0] == "formulas":
+        formulas(a[1], float(a[2]), float(a[3]))
+    elif a[0] == "law":
+        print(a[1], int(a[2]), "law: phase %.3f, size %.4f" % law(a[1], int(a[2]), float(a[3]), float(a[4])))
     elif a[0] == "outcome":
         outcome(a[1], int(a[2]), float(a[3]), float(a[4]), [float(eval(t)) for t in a[5].split(",")] if len(a) > 5 else ())
