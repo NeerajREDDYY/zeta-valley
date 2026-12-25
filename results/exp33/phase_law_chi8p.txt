@@ -1,0 +1,6 @@
+chi8p  prime 3 (frequency 2.6667, 81 points, the wave explains 19.1%):
+    phase: predicted 0.504, measured 0.479, difference -0.026 cycles  ->  HELD
+    size (rms): model 0.0385, measured 0.0287, measured/model 0.75
+       not registered, q = 5 (4.800, explains 2.2%): phase predicted 0.488, measured 0.405 (-0.083); size measured/model 0.68
+       not registered, q = 7 (6.857, explains 0.6%): phase predicted 0.981, measured 0.924 (-0.058); size measured/model 0.72
+       not registered, q = 9 (8.889, explains 0.0%): phase predicted 0.978, measured 0.904 (-0.073); size measured/model 0.58

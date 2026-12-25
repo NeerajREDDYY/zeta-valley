@@ -1,0 +1,2 @@
+chi8p (81 points): correlation of the formula with the measured wave 0.721 (single waves only: 0.446);  rms formula 0.0480, measured 0.0658
+    REGISTERED (at least 0.50 HELD, below 0.25 FAILED)  ->  HELD
