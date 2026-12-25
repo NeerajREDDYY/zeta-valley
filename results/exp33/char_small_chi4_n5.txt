@@ -1,0 +1,5 @@
+chi4 at small d: the wave of the number 5 (4.800 swings per unit of d) on d = 1.5 to 4
+the law: phase 0.784, size 0.0311 (weight chi(n)/sqrt(n), no common factor)
+fitted jointly with the waves at 2.667, 1.067
+   matrix size 120 (81 points, all proved simple and even: True): the wave explains 4.7%; phase 0.763 (-0.020 from the law); size 0.0163 = 0.52 of the law
+   matrix size 180 (81 points, all proved simple and even: True): the wave explains 4.9%; phase 0.769 (-0.015 from the law); size 0.0167 = 0.54 of the law

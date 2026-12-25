@@ -1,0 +1,15 @@
+chi4, d = 1 to 2.25 (true cut-off 4 to 9): joint fit of the waves of 3, 5, 7, 9, 11, 13 and the rhythms 1.067, 1.905; cubic trend removed
+  matrix size 120 (41 points): the fitted waves together explain 96.9%
+   n =  3 (2.667): phase 0.332, law 0.327, off +0.006; size 0.52 of the law   
+   n =  5 (4.800): phase 0.769, law 0.776, off -0.006; size 0.46 of the law   
+   n =  7 (6.857): phase 0.303, law 0.255, off +0.048; size 0.35 of the law   
+   n =  9 (8.889): phase 0.741, law 0.743, off -0.002; size 0.39 of the law   [n ABOVE the true cut-off on the whole window]
+   n = 11 (10.909): phase 0.346, law 0.236, off +0.110; size 0.40 of the law   [n ABOVE the true cut-off on the whole window]
+   n = 13 (12.923): phase 0.749, law 0.731, off +0.019; size 0.47 of the law   [n ABOVE the true cut-off on the whole window]
+  matrix size 180 (41 points): the fitted waves together explain 96.9%
+   n =  3 (2.667): phase 0.333, law 0.327, off +0.006; size 0.52 of the law   
+   n =  5 (4.800): phase 0.770, law 0.776, off -0.006; size 0.47 of the law   
+   n =  7 (6.857): phase 0.303, law 0.255, off +0.049; size 0.35 of the law   
+   n =  9 (8.889): phase 0.742, law 0.743, off -0.001; size 0.40 of the law   [n ABOVE the true cut-off on the whole window]
+   n = 11 (10.909): phase 0.344, law 0.236, off +0.109; size 0.40 of the law   [n ABOVE the true cut-off on the whole window]
+   n = 13 (12.923): phase 0.748, law 0.731, off +0.017; size 0.48 of the law   [n ABOVE the true cut-off on the whole window]
