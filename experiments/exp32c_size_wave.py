@@ -14,7 +14,7 @@ length); if the mechanism is right this is smooth in N although g itself jumps u
 Part 2 (primes).  The side waves of the true state above the end have the phases t ln n, n a prime
 power below c (F32.3).  On the ring points t_N this is a wave in N with frequency ln n / ln c
 (taken modulo 1 and folded into 0 ... 1/2).  We divide g by a smooth trend and compute the
-periodogram.  Written down BEFORE the first look at the data (25 December 2026, 05:40):
+periodogram.  Written down BEFORE the first look at the data (25 December 2026, 05:35, commit ea6a31b):
   - peaks at the frequencies of the prime powers n < c;
   - no peak at the other whole numbers (c = 8: n = 6, folded frequency 0.1383) - the control.
 Output: results/exp32/size_wave_c<c>.txt / .json
