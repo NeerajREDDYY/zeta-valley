@@ -44,6 +44,8 @@ The background, the literature review and the full plan are in [docs/literature_
 | 29 | The valley of the Connes spectrum, and the levels above the end of the method | **Done** |
 | 30 | Does the curve belong to the window or to the primes? | **Done** |
 | 31 | Larger cut-offs (64 and 80), and what depends on the matrix size | **Done** (cut-offs 100 and 90 finished on 25 December; the first-zero predictions held at both, one other prediction at 100 missed) |
+| 32 | How the lowest state and its eigenvalue depend on the matrix size, far above the rule size (false plateaus, common curve, primes in the matrix size) | **Done** |
+| 33 | The two key numbers of the true state on a fine grid of cut-offs, for zeta and for relatives of zeta; the waves made by the primes | **Done for the main part** (25 December; registered tests held and failed as listed in the section on experiment 33; three scans and two helper checks were still running when this line was written) |
 | 9 | Write-up | Five drafts are in [writeup/](writeup/): three papers and two short notes (the second note is being revised) |
 
 All findings, with numbers, are in [FINDINGS.md](FINDINGS.md). This file explains them in plain language.
@@ -503,6 +505,25 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 
 ![Larger cut-offs](results/exp31/fig1_large_cutoffs.png)
 
+### Experiment 33: waves in the cut-off, and the primes behind them (25 December 2026)
+
+With the common curve of experiment 32 the two key numbers of the true lowest state (the ratio "lowest eigenvalue / classical reference value", and the strength of the extra factor) can be read for an infinite matrix at many cut-offs. On a fine grid from 4 to 12 they are not a trend. They are waves, and the waves come from the primes.
+
+| Question | Answer |
+|---|---|
+| How do the two key numbers depend on the cut-off? | They swing: the ratio between about 6 and 9.6, the strength between 0.3 and 1.1 (113 cut-offs). That this quantity is not smooth is partly known (Chekmachev, November 2026; Mori, October 2026; we have not read these sources ourselves) |
+| What sets the rhythm? | Each prime power q below the cut-off makes one wave with q - 1/q swings per unit of cut-off (2: 1.5; 3: 2.667; 4: 3.75; 5: 4.8). Two prime powers make a wave at their ratio r with r - 1/r swings (3/2: 0.833; 7/5: 0.686). My first guess (2 ln q), written down before the scan, failed |
+| Is it really the primes? | In relatives of zeta a prime can be switched off. Mod 4 (no prime 2): the 1.5 wave is gone (0.0% of the wave, against 50% for zeta) and the strongest wave is at 2.67, the value for the prime 3. Mod 3 (no prime 3): the 1.5 wave stays (73%), the wave of 3 is gone. Mod 12 (neither): both gone, and the pair wave of 7 and 5 is the largest. The cut-off must be divided by the conductor |
+| Where are the high points, and how large are the waves? | One formula gives the position and the size of every wave with nothing fitted; a character value -1 turns the wave upside down. Positions: 0.016 and 0.039 of a cycle from the formula for mod 3 and mod 4, 0.007 for mod 7 (whose wave of 2 is upside down against mod 3, as predicted), 0.005 or less for the waves of 2, 3, 4 of zeta with infinite-matrix values. Sizes: 0.6 to 0.8 of the formula's, by one common factor that is not explained |
+| Does the formula follow the whole curve? | Correlation with the measured wave: 0.90 (zeta, cut-offs 4 to 10; not blind), 0.80 (mod 12; blind), 0.70 (zeta, 14 new cut-offs between 10 and 12; blind), 0.61 (mod 7; blind) |
+| And the second key number? | It follows the first: the strength is a smooth part plus about 0.25 times the slope of the logarithm of the ratio. Tested ahead on cut-offs 10 to 12 with nothing refitted: correlation 0.945 |
+| Which registered tests failed? | A smooth curve expected below cut-off 2 (it is not smooth; a smaller effect exists there that is not made by primes). By the letter: a small wave left in mod 3 (10.3% against a limit of 10%), the size of the wave of mod 12 (I had forgotten the pair wave of 7 and 5), a side condition for mod 7 (29.8% against 30%). "Weak": the formula on the new zeta cut-offs (0.696 against 0.7) and on mod 7 |
+| What is the formula worth? | It is a calculation inside a crude model (the zeta zeros near the height (q + 1/q)/2 times the end of the method are in step with the prime q), not a proof. It is incomplete: it would also give waves for primes above the cut-off, and those do not exist (the wave of 2 is absent below cut-off 2) |
+
+![Switching a prime off removes its wave](results/exp33/fig_wave_spectrum_characters.png)
+
+![One formula for all waves](results/exp33/fig_wave_formula.png)
+
 ### The last checks (25 December 2026)
 
 - **Theory report** ([writeup/phase3_proofs.md](writeup/phase3_proofs.md)). Proved for each single prolate function (for the guess, which is built from two of them, it follows if one formula cited from the literature is granted, and it is certified by computer at four cut-offs): the curve g and the second term, for every index, with an error of at most a constant times ln(c)/c. Also proved: the exact identity for the zero errors. Checked with error bounds, for the guess, at cut-offs 5, 13, 30 and 50 (largest difference 0.366 at cut-off 5, down to 0.035 at cut-off 50). Checked by numbers but not proved: everything above the end. Not proved by anyone: the step from the guess to the true lowest state. No mathematician has read these proofs.
@@ -528,6 +549,8 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 > - The test of the size rule as a prediction at cut-off 100.
 > - From experiment 32: the false plateaus of the lowest eigenvalue and their places from the level formula (also for characters), the common curve after the last plateau, the waves of the prime powers in the matrix size, and a calculation with nothing fitted that reaches the true state. (The last two are partly known: Echt, November 2026, described the corners of the state at the prime-power positions; Connes and Kastoris, December 2026, proved an upper bound with a trial state made of two prolate functions.)
 >
+> - From experiment 33: the values of the two key numbers without matrix-size error on a fine grid of cut-offs; the wave law (each prime power q below the cut-off makes a wave with q - 1/q swings per unit of cut-off, pairs at r - 1/r, for characters in the variable cut-off / conductor); the formula for the position and size of each wave, with the sign rule for characters; and that the second key number follows the slope of the first. (That the quantity is not smooth in the cut-off is partly known: Chekmachev, Mori. A second, targeted search for the formula is running.)
+>
 > **What is open**
 > - No specialist has read any of it.
 > - The step from the guess to the true lowest state is not proved by anyone.
@@ -535,6 +558,7 @@ The law was tested again at cut-offs 64 and 80. The curve holds (the measured sl
 > - The small rest of the level formula above the end.
 > - Much larger matrices at cut-offs of 30 and more do not fit in this machine's memory, so there is no value for an infinite matrix there. Two numbers for a larger machine are written down in the log (cut-off 20 with matrices 2880 and 3840).
 > - No derivation of the common curve, and no formula for the shape of the extra factor.
+> - A proof of the wave formula of experiment 33; why the waves are 0.6 to 0.8 of its size; why primes above the cut-off drop out; the slow waves; why the factor between the two key numbers is 0.25.
 > - Three preprints of Durmagambetov that a machine could not read; a person must open them in a browser.
 > - The proofs are not refereed.
 
