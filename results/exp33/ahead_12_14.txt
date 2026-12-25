@@ -1,0 +1,6 @@
+zeta, ln eps at one matrix size (2.4 times the last no-weight place), c = 4 to 14: 148 points, 31 NEW ones above 12
+   correlation formula / measured on the NEW points: 0.838   (single waves only: 0.544;  all points: 0.845)
+   rms on the new points: formula 0.0739, measured 0.0636
+   REGISTERED (at least 0.7 HELD, below 0.4 FAILED)  ->  HELD
+   formula 3 (F33.37: every term times t/(t + 1.74), t = cut-off / largest number of the term): correlation on the NEW points 0.890  (all points: 0.886); rms 0.0673
+   REGISTERED for formula 3 (at least 0.7 HELD, below 0.4 FAILED)  ->  HELD;   better than formula 1: yes
