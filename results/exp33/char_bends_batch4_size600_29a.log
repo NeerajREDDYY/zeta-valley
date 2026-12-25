@@ -1,0 +1,11 @@
+chi4 c=919/32 N=600: done in 312 s (simple and even: True)
+chi4 c=1839/64 N=600: done in 306 s (simple and even: True)
+chi4 c=115/4 N=600: done in 306 s (simple and even: True)
+chi4 c=1841/64 N=600: done in 302 s (simple and even: True)
+chi4 c=921/32 N=600: done in 293 s (simple and even: True)
+chi4 c=1843/64 N=600: done in 299 s (simple and even: True)
+chi4 c=461/16 N=600: done in 299 s (simple and even: True)
+chi4 c=1845/64 N=600: done in 295 s (simple and even: True)
+chi4 c=923/32 N=600: done in 299 s (simple and even: True)
+chi4 c=1847/64 N=600: done in 295 s (simple and even: True)
+finished
