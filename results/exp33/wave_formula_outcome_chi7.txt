@@ -1,0 +1,2 @@
+chi7 (81 points): correlation of the formula with the measured wave 0.611 (single waves only: 0.590);  rms formula 0.0900, measured 0.0914
+    REGISTERED (at least 0.70 HELD, below 0.40 FAILED)  ->  weak

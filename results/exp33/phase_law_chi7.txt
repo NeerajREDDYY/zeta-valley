@@ -1,0 +1,6 @@
+chi7   prime 2 (frequency 1.5000, 81 points, the wave explains 29.8%):
+    phase: predicted 0.920, measured 0.928, difference +0.007 cycles  ->  HELD
+    size (rms): model 0.0837, measured 0.0497, measured/model 0.59
+       not registered, q = 3 (2.667, explains 4.6%): phase predicted 0.355, measured 0.327 (-0.029); size measured/model 0.51
+       not registered, q = 4 (3.750, explains 2.0%): phase predicted 0.821, measured 0.750 (-0.071); size measured/model 1.17
+       not registered, q = 5 (4.800, explains 0.8%): phase predicted 0.300, measured 0.277 (-0.022); size measured/model 0.58
