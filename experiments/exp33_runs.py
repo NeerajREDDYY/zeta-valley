@@ -7,6 +7,7 @@ common curve of F32.21.
 
 "plan c ...": prints N_1 and the sizes at z = N/N_1 = 2.4, 3.5, 4.7 with the memory each needs.
 "scan first last step [max_gb [z,z,..]]": cut-offs first, first+step, ..., last (exact fractions such as 7.25); sizes at the given z (default 2.4,3.5,4.7).
+"fixed first last step N,N,N": the same matrix sizes at every cut-off (for small cut-offs, where N_1 is tiny).
 "run c:N ...": certified lowest state (1024 bits, program of experiment 25), one job after the other, written to
 results/exp33/runs/c<c>_N<N>.json.  A job is refused if its memory (measured rule: N^2 x (2050 + 1.1 bits) bytes)
 is above max_gb (last argument, default 3) or if less than that plus 6 GB is really free.
@@ -76,6 +77,26 @@ def one_frac(cq, N):
     return time.time() - t0, "done"
 
 
+def one_small(cq, N, bits=256):
+    """The same for small cut-offs (below 4), where the lowest eigenvalue is not tiny and the fast program cannot
+    certify: the plain certified program (whole spectrum of both parity blocks) at 256 bits."""
+    from zv import ccm
+    path = OUT / ("c%s_N%d.json" % (label(cq), N))
+    if path.exists():
+        return 0.0, "kept"
+    t0 = time.time()
+    with ccm.working_precision(bits):
+        tab = ccm.weil_tables(cq, N)
+        gs = ccm.ground_state(cq, N, tab)
+        s = lambda x: x.mid().str(60, radius=False)
+        out = {"cutoff": str(cq), "N": N, "prec_bits": bits, "L": s(tab["L"]),
+               "smallest_eigenvalue": s(gs["even_eigs"][0]), "eigenvalue_radius": float(gs["even_eigs"][0].rad()),
+               "xi": [s(x) for x in gs["xi"]], "xi_max_radius": max(float(x.rad()) for x in gs["xi"]),
+               "simple_even": bool(gs["simple_even"]), "seconds": time.time() - t0, "program": "ground_state (plain)"}
+    path.write_text(json.dumps(out))
+    return time.time() - t0, "done"
+
+
 def main():
     a = sys.argv[1:]
     if a[0] == "plan":
@@ -103,6 +124,20 @@ def main():
                     waited += 30
                 sec, what = one_frac(cq, N)
                 print("c=%s N=%d (z = %.1f): %s in %.0f s" % (cq, N, z, what, sec), flush=True)
+            cq += step
+        return
+    if a[0] == "fixed":          # fixed first last step N,N,N : the same matrix sizes at every cut-off (small cut-offs)
+        first, last, step = Fraction(a[1]), Fraction(a[2]), Fraction(a[3])
+        sizes = [int(x) for x in a[4].split(",")]
+        OUT.mkdir(parents=True, exist_ok=True)
+        cq = first
+        while cq <= last:
+            for N in sizes:
+                if need_gb(N) > 3.0 or r.avail_gb() < need_gb(N) + 6.0:
+                    print("c=%s N=%d: not run (memory)" % (cq, N), flush=True)
+                    continue
+                sec, what = one_small(cq, N)
+                print("c=%s N=%d: %s in %.0f s" % (cq, N, what, sec), flush=True)
             cq += step
         return
     jobs = [x for x in a[1:] if ":" in x]
