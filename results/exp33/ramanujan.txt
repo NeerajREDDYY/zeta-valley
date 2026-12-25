@@ -1,0 +1,17 @@
+Part 1 (no data). Bend of the pair waves of one denominator m below the whole number k, as a multiple of the bend of the single waves:
+regression slope of the curvature on the last 8 steps before k (step 1/64), against the guess c_m(k)/m
+   k = 5:   m =  2: -0.500 (guess -0.500)   m =  3: -0.334 (guess -0.333)   m =  5: +0.801 (guess +0.800)   m =  6: +0.167 (guess +0.167)   m =  7: -0.143 (guess -0.143)   m = 10: -0.400 (guess -0.400)
+   k = 6:   m =  2: +0.498 (guess +0.500)   m =  3: +0.658 (guess +0.667)   m =  5: -0.200 (guess -0.200)   m =  6: +0.331 (guess +0.333)   m =  7: -0.140 (guess -0.143)   m = 10: -0.100 (guess -0.100)
+   k = 7:   m =  2: -0.492 (guess -0.500)   m =  3: -0.331 (guess -0.333)   m =  5: -0.201 (guess -0.200)   m =  6: +0.163 (guess +0.167)   m =  7: +0.847 (guess +0.857)   m = 10: +0.098 (guess +0.100)
+
+Part 2 (measured data of the fine runs near 5, 6, 7, read before; exploration).
+total = singles + sum over squarefree denominators m = 2..30 of w(m) x pair waves;  in each cell: correlation below k / measured : law below k / the same on the last 4 steps
+   singles only                 k = 5: +0.973 / 0.37 / 0.35   k = 6: +0.794 / 0.10 / 0.06   k = 7: +0.916 / 0.39 / 0.26
+   Moebius w = mu(m)            k = 5: +0.972 / 0.34 / 0.32   k = 6: +0.809 / 0.22 / 0.13   k = 7: +0.916 / 0.30 / 0.21
+   Hardy w = mu(m) m/phi(m)     k = 5: +0.972 / 0.38 / 0.36   k = 6: +0.662 / 1.49 / 1.15   k = 7: +0.911 / 0.21 / 0.15
+   k = 5  measured:        -17     -2    +17    +34    +45    +45    +31     +2    -40    -83    -76   +102    +11    -17     +2     -4     -5     +1     -7
+   k = 5  Hardy weights:   -23     +4    +37    +68    +91    +93    +63     -8   -110   -201   -157   +350    -49    -22     +0     +2     +2     +3     +3
+   k = 6  measured:        -15    -16    -11     -4     +4    +15    +20    +18    +12     -2     -8    +13    +27    +14     +8    +15    +13     +7    +10
+   k = 6  Hardy weights:   -10     -8     -5     -1     +3     +8    +12    +14    +14    +12    +12    +28    +23    +23    +23    +23    +21    +19    +16
+   k = 7  measured:         -5    -24    -38    -46    -42    -18    +19    +49    +43     -7    -78     +3    -80    +90    -19    -27     -4    +16     -2
+   k = 7  Hardy weights:   -35    -95   -138   -143    -94    +12   +143   +229   +166   -118   -455   +163    +94    -33     -8     -6     -5     -4     -3
