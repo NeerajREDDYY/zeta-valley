@@ -1,7 +1,7 @@
 """Theory helper, exp33_theory: common tools for the wave checks (model of F33.4 / F33.19).
 
 Nothing here touches experiments/ or src/.  Run scripts as
-    cd /Users/saras/zeta-valley && PYTHONPATH=src:experiments:results/exp33_theory ./.venv/bin/python results/exp33_theory/<script>
+    PYTHONPATH=src:experiments:results/exp33_theory ./.venv/bin/python results/exp33_theory/<script>
 
 Notation: cut-off c, end T = 4 pi c, x = gamma / T = cosh w.  Family constant C (7/8 zeta, +1/8 odd, -1/8 even),
 conductor f (c = f d).  Smooth count Nbar(gamma) = (gamma/2pi) ln(f gamma / (2 pi e)) + C.

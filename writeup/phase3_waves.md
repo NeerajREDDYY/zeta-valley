@@ -189,7 +189,7 @@ Just above c = q the two copies of the window overlap only in a strip of width l
 1. Size of the wave of 2 for zeta at c = 12 to 20: trial function kappa_2 = 0.57 to 0.59 with the law's phase; zero model with the true zeros 0.35 (`tw12`).
 2. Features of eps(c) at whole numbers: 5.2 says a kink at prime powers only; the law says a wave for every whole number. Whole numbers that are not prime powers (6, 10, 12) carry only the wave.
 
-## 9. Files (all in `/Users/saras/zeta-valley/results/exp33_theory/`)
+## 9. Files (all in `results/exp33_theory/`)
 
 `tw_core.py` (tools); `tw1_integral_check.py/.txt`; `tw2_synthetic.py/.txt/.json`; `tw3_zero_by_zero.py/.txt`; `tw4_norm_k.py/.txt`; `tw5_alias_model.py/.txt/.json`; `tw6_even_zero_by_zero.py/.txt`; `tw7_above_cutoff.py/.txt`; `tw8_slow_pairs.py/.txt`; `tw9_kappa_small.py/.txt`; `tw10_true_zero_model.py/.txt`; `tw11_duality.py/.txt`; `tw12_size_vs_cutoff.py/.txt`.
-Run: `cd /Users/saras/zeta-valley && PYTHONPATH=src:experiments:results/exp33_theory ./.venv/bin/python results/exp33_theory/<script>` (each under 20 seconds, well under 1 GB).
+Run: `PYTHONPATH=src:experiments:results/exp33_theory ./.venv/bin/python results/exp33_theory/<script>` (each under 20 seconds, well under 1 GB).
