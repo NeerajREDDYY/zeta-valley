@@ -1,0 +1,4 @@
+First-order check of the corner at the prime 5 (exploration): eps~ - eps = 2 (ln p / sqrt p) ln(c/p) g(edge)^2, with g the lowest state of zeta's form, norm 1, at the edge of the window
+c = 5 (N = 240): sum xi = 1.000000; g(edge)^2 = 1.3434e-16
+c = 321/64 (N = 240): sum xi = 1.000000; g(edge)^2 = 1.2807e-16;   (eps~ - eps) / (2 (ln p / sqrt p) ln(c/p)) = 1.7111e-16;   ratio measured / first order = 1.336
+c = 161/32 (N = 240): sum xi = 1.000000; g(edge)^2 = 1.1059e-16;   (eps~ - eps) / (2 (ln p / sqrt p) ln(c/p)) = 2.1936e-16;   ratio measured / first order = 1.984
