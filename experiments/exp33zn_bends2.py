@@ -8,6 +8,7 @@ program at 1024 bits (ccm.ground_state_fast), which the larger matrices need.  D
 Measures (F33.41): d2 = second difference of ln eps times 64^2; jump J(m) = d2(m + h) - d2(m - h); rise R(m) = d2(m - h) - d2(m - 5h).
 Output: results/exp33/bends2.txt
 """
+import gc
 import json
 import sys
 import time
@@ -39,6 +40,8 @@ def run(spec):
             res[key] = {"c": float(cq), "m": m, "j": j, "N": N, "ln_eps": v, "simple_even": ok, "seconds": time.time() - t0}
             print("c=%s N=%d: done in %.0f s (simple and even: %s)" % (cq, N, time.time() - t0, ok), flush=True)
             PATH.write_text(json.dumps(res, indent=1))
+            del tab, gs          # free the big tables before the next run (memory only; no change of the computation)
+            gc.collect()
 
 
 def curv(res, m):
