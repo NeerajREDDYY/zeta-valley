@@ -1,0 +1,7 @@
+zeta at small cut-offs (values for an infinite matrix, step 1/32; read before, so not blind): formulas against the measured wave; cubic trend removed on each window
+   c = 1.25 to 2 (25 points): formula 1: 0.934 (single waves only 0.931; rms 0.044);  formula 3: 0.971 (rms 0.019);  measured rms 0.035
+   c = 1.25 to 2.5 (41 points): formula 1: 0.934 (single waves only 0.940; rms 0.081);  formula 3: 0.955 (rms 0.036);  measured rms 0.064
+   c = 1.25 to 3 (57 points): formula 1: 0.942 (single waves only 0.916; rms 0.093);  formula 3: 0.971 (rms 0.049);  measured rms 0.077
+   c = 1.25 to 4 (89 points): formula 1: 0.930 (single waves only 0.878; rms 0.089);  formula 3: 0.979 (rms 0.051);  measured rms 0.086
+   c = 1.5 to 3 (49 points): formula 1: 0.969 (single waves only 0.970; rms 0.099);  formula 3: 0.983 (rms 0.052);  measured rms 0.080
+   c = 2 to 4 (65 points): formula 1: 0.929 (single waves only 0.958; rms 0.079);  formula 3: 0.986 (rms 0.049);  measured rms 0.078
