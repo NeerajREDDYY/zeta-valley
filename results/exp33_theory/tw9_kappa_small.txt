@@ -1,0 +1,31 @@
+kappa_n = ln(c (1 + n^-2)) / M(c), c = conductor x d, evaluated at the two ends and the middle of each window; measured = wave / (law with weight chi(n)/sqrt(n), no factor)
+
+  family   window of d     n    kappa: start  middle  end   | measured size   source
+  zeta    1.50 to  3.00    2       0.351    0.437   0.477  |   0.48          which_cutoff_zeta_above.txt
+  zeta    1.50 to  3.00    3       0.285    0.387   0.434  |   0.41          same (3 above the cut-off)
+  zeta    1.50 to  3.00    4       0.260    0.369   0.418  |   0.33          same
+  zeta    1.50 to  3.00    5       0.248    0.359   0.410  |   0.40          same
+  zeta    1.50 to  3.00    6       0.242    0.354   0.406  |   0.30          same
+  zeta    1.50 to  3.00    7       0.238    0.351   0.403  |   0.41          same
+  zeta    2.00 to  4.00    2       0.417    0.477   0.506  |   0.57          same file, c = 2 to 4
+  zeta    2.00 to  4.00    3       0.363    0.434   0.469  |   0.43          same
+  zeta    2.00 to  4.00    4       0.343    0.418   0.455  |   0.35          same
+  zeta    2.00 to  5.00    5       0.333    0.432   0.471  |   0.25          coordinator's message (c = 2 to 5)
+  zeta    5.00 to  8.00    5       0.471    0.494   0.509  |   0.25          coordinator's message (c = 5 to 8)
+  zeta    4.00 to 10.00    2       0.506    0.546   0.564  |   0.65          F33.19
+  zeta    4.00 to 10.00    3       0.469    0.516   0.537  |   0.47          phase_checks.txt
+  zeta    4.00 to 10.00    4       0.455    0.505   0.527  |   0.445         phase_checks.txt (0.89 in units a_4 = 1/4)
+  zeta    4.00 to 10.00    5       0.448    0.499   0.523  |   0.43          phase_checks.txt
+  chi4    1.50 to  3.00    3       0.569    0.606   0.627  |   0.66          F33.35 blind test (3 > d)
+  chi4    1.50 to  4.00    5       0.549    0.605   0.630  |   0.54          F33.35 blind test
+  chi4    1.00 to  2.25    9       0.488    0.550   0.581  |   0.40-0.48     F33.36 (9, 11, 13 above c = 4d)
+  chi4    1.00 to  2.25   11       0.486    0.549   0.580  |   0.40-0.48     same
+  chi4    1.00 to  2.25   13       0.485    0.548   0.580  |   0.40-0.48     same
+  chi4    4.00 to  9.00    3       0.645    0.670   0.684  |   0.70          F33.19
+  chi3    4.00 to  9.00    2       0.599    0.620   0.631  |   0.68          F33.19
+  chi7    4.00 to  9.00    2       0.602    0.614   0.621  |   0.59          F33.2x
+  chi12   4.00 to  9.00    5       0.722    0.741   0.752  |   0.71          F33.2x
+  chi5    4.00 to  9.00    2       0.598    0.612   0.620  |   0.74          F33.2x
+  chi8m   4.00 to  9.00    3       0.679    0.697   0.708  |   0.71          F33.2x
+
+M(c) for zeta at small c: c=1.25: 1.531,  c=1.5: 1.790,  c=2: 2.198,  c=2.5: 2.515,  c=3: 2.773,  c=4: 3.181,  c=7: 3.975,  c=10: 4.481

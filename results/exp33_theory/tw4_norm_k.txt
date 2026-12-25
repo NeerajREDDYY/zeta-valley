@@ -1,0 +1,29 @@
+h_4(0)/h_0(0) = 0.612372;  b^2 = 0.727273 (8/11 = 0.727273);  norm of f on R: 1.00000000;  f(0) = 0.00e+00;  integral of f: -3.66e-16
+||k||^2 (limit of large cut-off) = int_0^inf |sum_n f(nu)|^2 du = 0.219247   (part below u = 0.02: 0.00e+00)
+   for comparison: int_0^inf f^2 = 0.5000 (the n = 1 term alone)
+
+zeta: mean level M(c), predicted rho = (8/11) M(c) / ||k||^2, against the measured rho for an infinite matrix (limits.json)
+      c     M(c)   ln(4c)   predicted rho   measured rho   measured/predicted
+     4.0   3.1814  2.7726     10.553          5.945          0.563
+     5.0   3.4980  2.9957     11.603          7.054          0.608
+     6.0   3.7566  3.1781     12.461          6.630          0.532
+     7.0   3.9753  3.3322     13.187          8.304          0.630
+     8.0   4.1647  3.4657     13.815          7.775          0.563
+     9.0   4.3318  3.5835     14.369          8.033          0.559
+    10.0   4.4813  3.6889     14.865          8.226          0.553
+    11.0   4.6165  3.7842     15.314          9.049          0.591
+    12.0   4.7400  3.8712     15.723          7.720          0.491
+    13.0   4.8535  3.9512     16.100          9.375          0.582
+    20.0   5.4647  4.3820     18.127          9.051          0.499
+   all 113 cut-offs from 4 to 12: mean of measured/predicted = 0.5835, rms scatter 0.0538 (the waves), slope of the ratio in ln c: -0.1030
+
+Size factor kappa_q = ln(c (1 + q^-2)) / M(c) of the wave of the whole number q (weight chi(q)/sqrt(q)); c = conductor x d at mid-scan
+   zeta   d = 7.0 (c = 7.0): M = 3.9753; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.7041;  kappa_q: q=2: 0.546,  q=3: 0.516,  q=4: 0.505,  q=5: 0.499,  q=6: 0.496,  q=7: 0.495
+   zeta   d = 8.0 (c = 8.0): M = 4.1647; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.7041;  kappa_q: q=2: 0.553,  q=3: 0.525,  q=4: 0.514,  q=5: 0.509,  q=6: 0.506,  q=7: 0.504
+   chi3   d = 6.5 (c = 19.5): M = 5.1546; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.7678;  kappa_q: q=2: 0.620,  q=4: 0.588,  q=5: 0.584,  q=7: 0.580
+   chi4   d = 6.5 (c = 26.0): M = 5.0194; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.8693;  kappa_q: q=3: 0.670,  q=5: 0.657,  q=7: 0.653,  q=9: 0.652
+   chi7   d = 6.5 (c = 45.5): M = 6.5810; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.7149;  kappa_q: q=2: 0.614,  q=3: 0.596,  q=4: 0.589,  q=5: 0.586,  q=6: 0.584
+   chi12  d = 6.5 (c = 78.0): M = 5.9336; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.9418;  kappa_q: q=5: 0.741,  q=7: 0.738,  q=11: 0.736
+   chi5   d = 6.5 (c = 32.5): M = 6.0557; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.7256;  kappa_q: q=2: 0.612,  q=3: 0.592,  q=4: 0.585,  q=6: 0.579,  q=7: 0.578
+   chi8m  d = 6.5 (c = 52.0): M = 5.8163; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.8693;  kappa_q: q=3: 0.697,  q=5: 0.686,  q=7: 0.683,  q=9: 0.681
+   chi8p  d = 6.5 (c = 52.0): M = 5.8163; flat-measure factor 1/sum_n (2/(pi n)) arcsin(1/n) = 0.8693;  kappa_q: q=3: 0.697,  q=5: 0.686,  q=7: 0.683,  q=9: 0.681

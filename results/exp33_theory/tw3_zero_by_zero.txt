@@ -1,0 +1,28 @@
+Zero by zero on the stored true states, c = 4 .. 7.5 (57 cut-offs), zeros with 1 <= x < 3.
+Y = measured weight W_k / (arcsec weight of the cell).   Predictors: Z = 1 - cos(2 pi d_k) (zero model);
+A = |D_N + e^{i Phi}|^2 / 2 (alias picture, sharp entry of the aliases); As = the same with a smooth entry; 'xdens' = times ln(gamma/2pi)/ln(4c).
+
+--- Phi with r0 as in exp33c ---
+   window of x        zeros   corr(Y,Z)  corr(Y,A)  corr(Y,A xdens)  corr(Y,As xdens) |  line Y = a + b Z      |  line Y = a + b (A xdens)
+   1.00 <= x < 1.10    163    +0.143     +0.539      +0.546           +0.495        |  0.443 + 0.106 Z      |  0.090 + 0.497 A
+   1.10 <= x < 1.25    257    +0.455     +0.463      +0.463           +0.535        |  0.329 + 0.454 Z      |  0.386 + 0.465 A
+   1.25 <= x < 1.60    646    +0.567     +0.672      +0.673           +0.671        |  0.309 + 0.565 Z      |  0.279 + 0.585 A
+   1.60 <= x < 2.00    798    +0.644     +0.672      +0.674           +0.681        |  0.238 + 0.658 Z      |  0.313 + 0.513 A
+   2.00 <= x < 3.00   2210    +0.722     +0.685      +0.684           +0.687        |  0.163 + 0.726 Z      |  0.349 + 0.412 A
+   1.00 <= x < 3.00   4074    +0.642     +0.661      +0.658           +0.662        |  0.223 + 0.644 Z      |  0.342 + 0.443 A
+   1.10 <= x < 3.00   3911    +0.662     +0.667      +0.659           +0.664        |  0.214 + 0.668 Z      |  0.353 + 0.441 A
+
+--- Phi with r0 = 0 ---
+   window of x        zeros   corr(Y,Z)  corr(Y,A)  corr(Y,A xdens)  corr(Y,As xdens) |  line Y = a + b Z      |  line Y = a + b (A xdens)
+   1.00 <= x < 1.10    163    +0.148     +0.534      +0.541           +0.477        |  0.428 + 0.112 Z      |  -0.122 + 0.611 A
+   1.10 <= x < 1.25    257    +0.382     +0.350      +0.349           +0.429        |  0.405 + 0.385 Z      |  0.512 + 0.336 A
+   1.25 <= x < 1.60    646    +0.451     +0.530      +0.531           +0.533        |  0.425 + 0.447 Z      |  0.405 + 0.458 A
+   1.60 <= x < 2.00    798    +0.523     +0.547      +0.549           +0.554        |  0.364 + 0.534 Z      |  0.421 + 0.418 A
+   2.00 <= x < 3.00   2210    +0.601     +0.584      +0.583           +0.587        |  0.285 + 0.605 Z      |  0.429 + 0.351 A
+   1.00 <= x < 3.00   4074    +0.527     +0.548      +0.549           +0.554        |  0.337 + 0.529 Z      |  0.427 + 0.370 A
+   1.10 <= x < 3.00   3911    +0.546     +0.555      +0.551           +0.557        |  0.332 + 0.550 Z      |  0.442 + 0.367 A
+
+Per cut-off: sum over the zeros with 1 <= x < 3 of the measured weights, against the two model sums (r0 as in exp33c).
+   measured share of the zeros 1 <= x < 3: mean 0.569, rms of its wave 0.0652
+   zero model sum: mean 0.856, rms of wave 0.1142, correlation with the measured share -0.523
+   alias sum:      mean 0.889, rms of wave 0.0438, correlation with the measured share -0.191

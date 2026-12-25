@@ -1,0 +1,5 @@
+zeta, one matrix size (2.4 N_1): size of single waves as a part of the law (in brackets: phase minus the law's phase)
+   c =  4 to  6 (32 points):  n = 2: 0.61 (-0.017);  n = 3: 0.44 (-0.018);  n = 4: 0.43 (+0.004);  n = 5: 0.34 (-0.098)    | wave of 2: kappa 0.525, size curve 0.590
+   c =  6 to  8 (33 points):  n = 2: 0.62 (+0.015);  n = 3: 0.55 (-0.063);  n = 4: 0.49 (-0.041);  n = 5: 0.38 (-0.044)    | wave of 2: kappa 0.546, size curve 0.668
+   c =  8 to 10 (33 points):  n = 2: 0.66 (-0.066);  n = 3: 0.56 (-0.052);  n = 4: 0.45 (+0.048);  n = 5: 0.62 (-0.117)    | wave of 2: kappa 0.559, size curve 0.721
+   c = 10 to 12 (17 points):  n = 2: 0.78 (-0.040);  n = 3: 0.64 (+0.009);  n = 4: 0.61 (-0.158);  n = 5: 0.94 (-0.080)    | wave of 2: kappa 0.568, size curve 0.760
