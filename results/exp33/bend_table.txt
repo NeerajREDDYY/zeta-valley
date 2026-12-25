@@ -20,6 +20,7 @@ q = B measured / B single waves;  in brackets: rms measured / rms single waves, 
       13       3.25          +1    prime              200          +16.4        +35.4    +0.46     (0.39, +0.96)
       14       3.50          +0    composite          200           -0.2         +0.4     +nan     (nan, +0.11)
       15       3.75          -1    composite          200           -1.8        -33.5    +0.05     (0.04, +0.55)
+      21       5.25          +1    composite          320           +1.1        +24.4    +0.04     (0.04, +0.89)
       23       5.75          -1    prime              320           -5.8        -20.0    +0.29     (0.42, +1.00)
       25       6.25          +1    prime power        320           +0.9        +15.8    +0.06     (0.18, +1.00)
       27       6.75          -1    prime power        320           +1.0        -12.5    -0.08     (0.11, +0.99)
@@ -51,6 +52,7 @@ q = B measured / B single waves;  in brackets: rms measured / rms single waves, 
       18       3.60          -1    composite          200           -0.7        -24.2    +0.03     (0.01, -0.97)
       19       3.80          +1    prime              200          +10.5        +24.3    +0.43     (0.42, +0.97)
       27       5.40          -1    prime power        320           -2.8        -18.6    +0.15     (0.14, +0.99)
+      28       5.60          -1    composite          320           -0.1        -18.6    +0.01     (0.03, +0.81)
       29       5.80          +1    prime              320           +5.0        +16.7    +0.30     (0.39, +0.99)
       31       6.20          +1    prime              320           +3.2        +15.4    +0.21     (0.32, +1.00)
       32       6.40          -1    prime power        320           -2.0        -15.2    +0.13     (0.10, +0.98)
@@ -59,4 +61,4 @@ Summary by kind (only cut-offs with d above 2 and a non-zero sign).  Here q is t
 because in zeta the law's curvature swings up and down inside the window and B is then a poor measure (B of the law is +2.2 below 5 and -80.6 below 7):
    prime         q from +0.17 to +0.49, mean +0.37   (zeta 5: +0.38, zeta 7: +0.38, zeta 11: +0.45, chi4 11: +0.40, chi4 13: +0.39, chi4 23: +0.42, chi4 29: +0.23, chi3 7: +0.26, chi3 11: +0.41, chi3 13: +0.39, chi3 17: +0.40, chi3 19: +0.32, chi5 11: +0.17, chi5 13: +0.49, chi5 17: +0.43, chi5 19: +0.42, chi5 29: +0.39, chi5 31: +0.32)
    prime power   q from +0.09 to +0.28, mean +0.15   (zeta 8: +0.19, zeta 9: +0.28, chi4 9: +0.11, chi4 25: +0.18, chi4 27: +0.11, chi3 8: +0.15, chi3 16: +0.12, chi5 16: +0.09, chi5 27: +0.14, chi5 32: +0.10)
-   composite     q from -0.09 to +0.14, mean +0.04   (zeta 6: +0.10, zeta 10: +0.14, zeta 12: +0.11, chi4 15: +0.04, chi3 10: +0.07, chi3 14: +0.03, chi5 12: -0.09, chi5 14: -0.03, chi5 18: -0.01)
+   composite     q from -0.09 to +0.14, mean +0.04   (zeta 6: +0.10, zeta 10: +0.14, zeta 12: +0.11, chi4 15: +0.04, chi4 21: +0.04, chi3 10: +0.07, chi3 14: +0.03, chi5 12: -0.09, chi5 14: -0.03, chi5 18: -0.01, chi5 28: +0.03)

@@ -18,6 +18,7 @@ explained = part of the variance of the measured curvature that the two-part fit
       11    2.75  prime                +0.24               +0.37             99.9%
       13    3.25  prime                +1.35               +0.46             92.6%
       15    3.75  composite            +0.47               +0.03             90.9%
+      21    5.25  composite            +0.30               +0.02             99.2%
       23    5.75  prime                +0.56               +0.41             99.9%
       25    6.25  prime power          +0.23               +0.17             99.7%
       27    6.75  prime power          -0.25               +0.14             99.9%
@@ -49,6 +50,7 @@ explained = part of the variance of the measured curvature that the two-part fit
       18    3.60  composite            -0.05               -0.01             97.8%
       19    3.80  prime                +1.75               +0.47             95.8%
       27    5.40  prime power          +0.43               +0.12            100.0%
+      28    5.60  composite            +0.51               +0.02             96.8%
       29    5.80  prime                +0.81               +0.37             99.2%
       31    6.20  prime                +0.54               +0.30             99.4%
       32    6.40  prime power          +0.54               +0.06             99.2%
