@@ -1,0 +1,5 @@
+chi8m: 81 points, rms 0.0467
+   set [8/3]: explains 34.6%;  2.667: size 0.0388, phase 0.820
+   set [8/3,5/3-3/5,7/5-5/7]: explains 45.6%;  2.667: size 0.0387, phase 0.821;  1.067: size 0.0205, phase 0.947;  0.686: size 0.0085, phase 0.406
+   set [8/3,0.87]: explains 58.6%;  2.667: size 0.0391, phase 0.819;  0.870: size 0.0323, phase 0.465
+   set [8/3,5/3-3/5,7/5-5/7,7/3-3/7]: explains 53.1%;  2.667: size 0.0391, phase 0.823;  1.067: size 0.0214, phase 0.943;  0.686: size 0.0091, phase 0.399;  1.905: size 0.0180, phase 0.906

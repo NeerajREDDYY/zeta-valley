@@ -1,0 +1,6 @@
+chi8m: 81 cut-offs, d = 4 to 9 (failed: 0).  ln eps, cubic trend removed: rms 0.0467  (zeta on c = 4 to 10: 0.075)
+   one wave with the fixed frequency: 1.5 (prime 2): 1.7%;  0.8333 (3/2): 21.4%;  2.667 (3): 34.6%;  2.1 (5/2): 0.0%;  1.067 (5/3): 9.6%;  3.75 (4): 0.2%;  4.8 (5): 2.6%
+   best single frequency between 0.70 and 0.90: 23.6%
+   peaks (frequency per unit of d: share): 2.67: 35%, 0.87: 24%, 1.36: 12%, 1.82: 12%, 1.11: 11%, 0.59: 5%, 2.37: 4%, 4.80: 3%
+   REGISTERED (chi3: the wave of the prime 2 stays, at least 30%: 1.7%;  no wave between 0.70 and 0.90, below 10%: 23.6%)  ->  FAILED
+
