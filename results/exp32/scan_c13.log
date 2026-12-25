@@ -9,3 +9,4 @@ c=13 N=480 prec=1024: done in 23 s
 c=13 N=520 prec=1024: done in 28 s
 c=13 N=560 prec=1024: done in 34 s
 c=13 N=600 prec=1024: done in 41 s
+c=13 N=640 prec=1024: done in 50 s

@@ -21,3 +21,9 @@ c=5 N=210 prec=1024: done in 3 s
 c=5 N=220 prec=1024: done in 3 s
 c=5 N=230 prec=1024: done in 4 s
 c=5 N=240 prec=1024: done in 4 s
+c=5 N=250 prec=1024: done in 4 s
+c=5 N=260 prec=1024: done in 5 s
+c=5 N=270 prec=1024: done in 5 s
+c=5 N=280 prec=1024: done in 6 s
+c=5 N=290 prec=1024: done in 6 s
+c=5 N=300 prec=1024: done in 7 s
