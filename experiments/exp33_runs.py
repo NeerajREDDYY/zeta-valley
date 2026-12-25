@@ -6,7 +6,7 @@ common curve of F32.21.
     PYTHONPATH=src:experiments ./.venv/bin/python experiments/exp33_runs.py run 9:430 9:620 10:550 [max_gb]
 
 "plan c ...": prints N_1 and the sizes at z = N/N_1 = 2.4, 3.5, 4.7 with the memory each needs.
-"scan first last step [max_gb]": cut-offs first, first+step, ..., last (exact fractions such as 7.25), three sizes each.
+"scan first last step [max_gb [z,z,..]]": cut-offs first, first+step, ..., last (exact fractions such as 7.25); sizes at the given z (default 2.4,3.5,4.7).
 "run c:N ...": certified lowest state (1024 bits, program of experiment 25), one job after the other, written to
 results/exp33/runs/c<c>_N<N>.json.  A job is refused if its memory (measured rule: N^2 x (2050 + 1.1 bits) bytes)
 is above max_gb (last argument, default 3) or if less than that plus 6 GB is really free.
@@ -87,11 +87,12 @@ def main():
     if a[0] == "scan":           # scan first last step [max_gb]: cut-offs in equal steps, sizes at z = 2.4, 3.5, 4.7
         first, last, step = Fraction(a[1]), Fraction(a[2]), Fraction(a[3])
         max_gb = float(a[4]) if len(a) > 4 else 2.0
+        zs = tuple(float(x) for x in a[5].split(",")) if len(a) > 5 else (2.4, 3.5, 4.7)
         OUT.mkdir(parents=True, exist_ok=True)
         cq = first
         while cq <= last:
             N1 = n1(float(cq))
-            for z in (2.4, 3.5, 4.7):
+            for z in zs:
                 N = int(round(z * N1 / 10.0)) * 10
                 if need_gb(N) > max_gb:
                     print("c=%s N=%d: not run (needs %.1f GB, limit %.1f)" % (cq, N, need_gb(N), max_gb), flush=True)

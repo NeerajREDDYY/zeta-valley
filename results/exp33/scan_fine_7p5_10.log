@@ -1,0 +1,12 @@
+c=121/16 N=240 (z = 2.4): done in 4 s
+c=121/16 N=350 (z = 3.5): done in 10 s
+c=61/8 N=250 (z = 2.4): done in 4 s
+c=61/8 N=360 (z = 3.5): done in 11 s
+c=123/16 N=250 (z = 2.4): done in 4 s
+c=123/16 N=370 (z = 3.5): done in 12 s
+c=31/4 N=260 (z = 2.4): kept in 0 s
+c=31/4 N=380 (z = 3.5): kept in 0 s
+c=125/16 N=260 (z = 2.4): done in 5 s
+c=125/16 N=390 (z = 3.5): done in 13 s
+c=63/8 N=270 (z = 2.4): done in 5 s
+c=63/8 N=390 (z = 3.5): done in 13 s
