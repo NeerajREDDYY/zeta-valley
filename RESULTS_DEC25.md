@@ -157,4 +157,4 @@ This is a description, not a discovery of a real object. It may still be the mos
 
 ## 9. Status line
 
-25 December 2026, 16:00 (India time): points 1 to 24 are logged and on GitHub. Every registered test is decided and listed in the second note (70 statements: 49 held, 8 failed, 9 between, 4 without such a verdict). Nothing is running. The zeta scan was stopped at cut-off 15.75 to make room for the last checks; its test had been read at 15.5 as planned. The machine did not restart; the memory guard never had to stop a job.
+25 December 2026, 15:52 (India time): points 1 to 24 are logged and on GitHub. Every registered test up to this time is decided and listed in the second note (70 statements: 49 held, 8 failed, 9 between, 4 without such a verdict). One last check is running (the windows near 23 and 27 in mod 4 with the largest matrix, written down as F33.94); this line is updated when it ends. The zeta scan was stopped at cut-off 15.75 to make room for the last checks; its test had been read at 15.5 as planned. The machine did not restart; the memory guard never had to stop a job.
