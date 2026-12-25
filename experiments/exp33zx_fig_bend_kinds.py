@@ -2,10 +2,11 @@
 
     PYTHONPATH=src:experiments ./.venv/bin/python experiments/exp33zx_fig_bend_kinds.py
 
-Reads results/exp33/bend_table.json (made by exp33zv_bend_table.py).  One dot per window: the bend below the whole
-number k as a part of the single-wave law's bend (rms of the curvature below k, straight line removed, with the sign
-of the correlation).  Only cut-offs with d = k / conductor above 2 and a non-zero sign of the character.
-Columns: prime, square of a prime, third power, fourth power, composite number.  Dashed marks: mean of the primes divided by 1, 2, 3, 4.
+Reads results/exp33/two_parts.json (made by exp33zy_two_parts.py).  One dot per window: the strength b of the bend below
+the whole number k (the part of the curvature that the waves of the large numbers 13 to 600 make, as a part of what
+the single-wave law says; F33.76).  Only cut-offs with d = k / conductor of 2.5 and more (below that the measure is
+not usable) and a non-zero sign of the character.
+Columns: prime, square, third, fourth, fifth power of a prime, composite number.  Dashed marks: mean of the primes divided by 1, 2, 3, 4, 5.
 Output: results/exp33/fig_bend_kinds.png
 """
 import json
@@ -22,16 +23,17 @@ SYS = {"zeta": ("zeta", "#0072B2", "o"), "chi3": ("character mod 3", "#D55E00", 
 plt.rcParams.update({"font.size": 10, "axes.edgecolor": MUTED, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": MUTED,
                      "axes.spines.top": False, "axes.spines.right": False, "font.family": "DejaVu Sans"})
 
-rows = [r for r in json.load(open(OUT / "bend_table.json")) if r["d"] > 2]
+rows = [dict(r, rms_ratio=r["b"], correlation=1.0) for r in json.load(open(OUT / "two_parts.json")) if r["d"] >= 2.5]
 cols = [("prime", lambda r: r["kind"] == "prime"), ("square of a prime", lambda r: r["kind"] == "prime power" and r["power"] == 2),
         ("third power", lambda r: r["kind"] == "prime power" and r["power"] == 3), ("fourth power", lambda r: r["kind"] == "prime power" and r["power"] == 4),
+        ("fifth power", lambda r: r["kind"] == "prime power" and r["power"] == 5),
         ("composite number\n(two or more primes)", lambda r: r["kind"] == "composite")]
-fig, ax = plt.subplots(figsize=(9.2, 4.6), dpi=160)
+fig, ax = plt.subplots(figsize=(10.2, 4.6), dpi=160)
 ax.axhline(0, color=MUTED, lw=0.8)
 ax.yaxis.grid(True, color=GRID, lw=0.8); ax.set_axisbelow(True)
 pm = np.mean([r["rms_ratio"] * np.sign(r["correlation"]) for r in rows if r["kind"] == "prime"])
 for i, (name, sel) in enumerate(cols):
-    if i < 4:
+    if i < 5:
         ax.plot([i - 0.38, i + 0.38], [pm / (i + 1)] * 2, color=MUTED, lw=1.2, ls=(0, (4, 3)), zorder=1)
     for off, key in zip((-0.3, -0.1, 0.1, 0.3), SYS):
         pts = sorted([r for r in rows if sel(r) and r["system"] == key], key=lambda r: r["rms_ratio"] * np.sign(r["correlation"]))
@@ -48,13 +50,13 @@ for i, (name, sel) in enumerate(cols):
                 ax.plot(x, y, SYS[key][2], color=SYS[key][1], ms=7.5, mec="white", mew=1.0, zorder=3)
                 ax.annotate(str(r["k"]), (x, y), xytext=(0, 7) if len(cl) > 1 else (6, -3), ha="center" if len(cl) > 1 else "left",
                             textcoords="offset points", fontsize=7.5, color=INK, zorder=4)
-ax.text(1.0, 0.475, "dashed: the mean of the primes, divided by 1, 2, 3, 4", fontsize=8.5, color=MUTED, ha="left", va="center")
+ax.text(1.0, 0.445, "dashed: the mean of the primes, divided by 1, 2, 3, 4, 5", fontsize=8.5, color=MUTED, ha="left", va="center")
 ax.set_xticks(range(len(cols))); ax.set_xticklabels([c[0] for c in cols])
 ax.set_xlim(-0.6, len(cols) - 0.4)
-ax.set_ylabel("measured bend / bend of the single-wave law")
+ax.set_ylabel("strength of the bend  (1 = what the single-wave law says)")
 ax.set_title("How strongly the curve bends just below a whole-number cut-off k   (small numbers at the dots: k)", fontsize=10.5, color=INK, loc="left")
 handles = [plt.Line2D([], [], marker=SYS[k][2], color=SYS[k][1], ls="", ms=7.5, mec="white", label=SYS[k][0]) for k in SYS]
-ax.legend(handles=handles, frameon=False, loc="upper right", fontsize=9, bbox_to_anchor=(1.0, 0.93))
+ax.legend(handles=handles, frameon=False, loc="upper right", fontsize=9, bbox_to_anchor=(1.0, 1.0))
 fig.tight_layout()
 fig.savefig(OUT / "fig_bend_kinds.png")
 print("written", (OUT / "fig_bend_kinds.png").name)

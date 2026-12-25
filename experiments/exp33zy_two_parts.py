@@ -17,6 +17,7 @@ import numpy as np
 
 import exp33o_phase_law as ph
 from exp33zu_char_bends_pairs import chi_arr, d2, grid_c
+from exp33zi_bend_weights import factor
 from exp33zv_bend_table import kind, rows_of
 
 OUT = Path(__file__).resolve().parents[1] / "results" / "exp33"
@@ -40,6 +41,7 @@ def part(name, c, n1, n2):
 
 def main(nsplit, names):
     out = []
+    table = []
 
     def pr(s=""):
         out.append(s)
@@ -60,8 +62,14 @@ def main(nsplit, names):
             coef, *_ = np.linalg.lstsq(A, y, rcond=None)
             ex = 1 - ((y - A @ coef) ** 2).sum() / (y ** 2).sum()
             pr("      %2d   %5.2f  %-12s        %+6.2f              %+6.2f            %5.1f%%" % (k, k / cond, kind(k), coef[0], coef[1], 100 * ex))
+            f = factor(k)
+            table.append({"system": name, "k": k, "d": k / cond, "kind": kind(k), "power": int(list(f.values())[0]) if len(f) == 1 else 0,
+                          "a": float(coef[0]), "b": float(coef[1]), "explained": float(ex), "N": N})
     (OUT / "two_parts.txt").write_text("\n".join(out) + "\n")
+    if len(names) > 1:
+        import json
+        (OUT / "two_parts.json").write_text(json.dumps(table, indent=1))
 
 
 if __name__ == "__main__":
-    main(int(sys.argv[1]) if len(sys.argv) > 1 else 12, ["zeta"])
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 12, sys.argv[2:] or ["zeta", "chi4", "chi3", "chi5"])

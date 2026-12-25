@@ -1,0 +1,5 @@
+zeta, ln eps at one matrix size (2.4 times the last no-weight place), c = 4 to 15.5: 184 points, 24 NEW ones above 14 (largest c = 15.5)
+   formula 3: correlation on the NEW points 0.855 (all points 0.847); rms on the new points: formula 0.0528, measured 0.0581   REGISTERED (at least 0.7 HELD, below 0.4 FAILED) -> HELD
+   formula 1: correlation on the NEW points 0.824 (all points 0.815); rms on the new points: formula 0.0509, measured 0.0581   REGISTERED (at least 0.7 HELD, below 0.4 FAILED) -> HELD
+   sizes on c = 13.5 to 15.5 (33 points; in brackets phase minus the law's):  n = 2: 0.65 (-0.008);  n = 3: 0.62 (-0.046);  n = 4: 0.25 (+0.042);  n = 5: 0.34 (-0.031)
+   wave of 2: size 0.65   REGISTERED bands: 'curve' 0.71 to 0.91, 'kappa' 0.48 to 0.68  ->  kappa

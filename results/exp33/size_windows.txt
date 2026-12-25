@@ -1,0 +1,61 @@
+zeta, size of the wave of 2 as a part of the law, by window (in brackets: phase minus the law's phase); size curve t/(t+1.74) at the middle
+   windows of 2 units:
+      c =  4.0 to  6.0 (32 points): 0.61 (-0.017)   size curve 0.59
+      c =  4.5 to  6.5 (33 points): 0.65 (-0.008)   size curve 0.61
+      c =  5.0 to  7.0 (33 points): 0.68 (-0.020)   size curve 0.63
+      c =  5.5 to  7.5 (33 points): 0.65 (-0.017)   size curve 0.65
+      c =  6.0 to  8.0 (33 points): 0.62 (+0.015)   size curve 0.67
+      c =  6.5 to  8.5 (33 points): 0.58 (+0.047)   size curve 0.68
+      c =  7.0 to  9.0 (33 points): 0.70 (+0.006)   size curve 0.70
+      c =  7.5 to  9.5 (33 points): 0.76 (-0.032)   size curve 0.71
+      c =  8.0 to 10.0 (33 points): 0.66 (-0.066)   size curve 0.72
+      c =  8.5 to 10.5 (33 points): 0.55 (-0.028)   size curve 0.73
+      c =  9.0 to 11.0 (33 points): 0.81 (-0.012)   size curve 0.74
+      c =  9.5 to 11.5 (33 points): 0.86 (-0.025)   size curve 0.75
+      c = 10.0 to 12.0 (33 points): 0.75 (-0.041)   size curve 0.76
+      c = 10.5 to 12.5 (33 points): 0.57 (-0.043)   size curve 0.77
+      c = 11.0 to 13.0 (33 points): 0.45 (+0.005)   size curve 0.78
+      c = 11.5 to 13.5 (33 points): 0.54 (+0.050)   size curve 0.78
+      c = 12.0 to 14.0 (33 points): 0.76 (+0.010)   size curve 0.79
+      c = 12.5 to 14.5 (33 points): 0.80 (-0.021)   size curve 0.80
+      c = 13.0 to 15.0 (33 points): 0.73 (-0.033)   size curve 0.80
+      c = 13.5 to 15.5 (33 points): 0.65 (-0.008)   size curve 0.81
+      smallest 0.45, largest 0.86, mean 0.67
+   windows of 3 units:
+      c =  4.0 to  7.0 (48 points): 0.65 (-0.010)   size curve 0.61
+      c =  4.5 to  7.5 (49 points): 0.61 (-0.002)   size curve 0.63
+      c =  5.0 to  8.0 (49 points): 0.62 (-0.007)   size curve 0.65
+      c =  5.5 to  8.5 (49 points): 0.63 (+0.007)   size curve 0.67
+      c =  6.0 to  9.0 (49 points): 0.71 (+0.009)   size curve 0.68
+      c =  6.5 to  9.5 (49 points): 0.64 (-0.018)   size curve 0.70
+      c =  7.0 to 10.0 (49 points): 0.60 (-0.011)   size curve 0.71
+      c =  7.5 to 10.5 (49 points): 0.71 (-0.006)   size curve 0.72
+      c =  8.0 to 11.0 (49 points): 0.80 (-0.050)   size curve 0.73
+      c =  8.5 to 11.5 (49 points): 0.73 (-0.049)   size curve 0.74
+      c =  9.0 to 12.0 (49 points): 0.72 (-0.007)   size curve 0.75
+      c =  9.5 to 12.5 (49 points): 0.68 (-0.027)   size curve 0.76
+      c = 10.0 to 13.0 (49 points): 0.59 (-0.030)   size curve 0.77
+      c = 10.5 to 13.5 (49 points): 0.61 (+0.010)   size curve 0.78
+      c = 11.0 to 14.0 (49 points): 0.66 (+0.002)   size curve 0.78
+      c = 11.5 to 14.5 (49 points): 0.57 (-0.012)   size curve 0.79
+      c = 12.0 to 15.0 (49 points): 0.70 (+0.006)   size curve 0.80
+      c = 12.5 to 15.5 (49 points): 0.78 (-0.007)   size curve 0.80
+      smallest 0.57, largest 0.80, mean 0.67
+   windows of 4 units:
+      c =  4.0 to  8.0 (64 points): 0.62 (-0.006)   size curve 0.63
+      c =  4.5 to  8.5 (65 points): 0.62 (+0.014)   size curve 0.65
+      c =  5.0 to  9.0 (65 points): 0.67 (-0.000)   size curve 0.67
+      c =  5.5 to  9.5 (65 points): 0.70 (-0.022)   size curve 0.68
+      c =  6.0 to 10.0 (65 points): 0.63 (-0.007)   size curve 0.70
+      c =  6.5 to 10.5 (65 points): 0.63 (+0.001)   size curve 0.71
+      c =  7.0 to 11.0 (65 points): 0.70 (-0.009)   size curve 0.72
+      c =  7.5 to 11.5 (65 points): 0.80 (-0.029)   size curve 0.73
+      c =  8.0 to 12.0 (65 points): 0.68 (-0.040)   size curve 0.74
+      c =  8.5 to 12.5 (65 points): 0.62 (-0.046)   size curve 0.75
+      c =  9.0 to 13.0 (65 points): 0.66 (-0.010)   size curve 0.76
+      c =  9.5 to 13.5 (65 points): 0.68 (-0.007)   size curve 0.77
+      c = 10.0 to 14.0 (65 points): 0.74 (-0.022)   size curve 0.78
+      c = 10.5 to 14.5 (65 points): 0.66 (-0.019)   size curve 0.78
+      c = 11.0 to 15.0 (65 points): 0.67 (-0.008)   size curve 0.79
+      c = 11.5 to 15.5 (65 points): 0.63 (+0.005)   size curve 0.80
+      smallest 0.62, largest 0.80, mean 0.67
