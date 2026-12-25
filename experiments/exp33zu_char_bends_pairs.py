@@ -104,8 +104,12 @@ def predict(name, ms):
 
 
 def outcome(name):
-    path = OUT / ("char_bends.json" if name in ("chi3", "chi4") else "char_bends_%s.json" % name)
-    res = json.load(open(path))
+    if name in ("chi3", "chi4"):
+        res = json.load(open(OUT / "char_bends.json"))
+    else:
+        res = {}
+        for path in sorted(OUT.glob("char_bends_%s*.json" % name)):      # one file per process (tags)
+            res.update(json.load(open(path)))
     pred = json.load(open(OUT / ("char_bends_pairs_prediction_%s.json" % name)))
     out = []
 

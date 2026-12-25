@@ -24,7 +24,7 @@ import exp33p_wave_formula as wf
 
 OUT = Path(__file__).resolve().parents[1] / "results" / "exp33"
 PATH = OUT / "char_bends.json"
-Q = {"chi3": 3, "chi4": 4}
+Q = {"chi3": 3, "chi4": 4, "chi5": 5, "chi7": 7}
 NMAX = 600
 
 
@@ -56,11 +56,13 @@ def predict(name, ms):
     (OUT / ("char_bends_prediction_%s.json" % name)).write_text(json.dumps(res, indent=1))
 
 
-def run(name, ms, N):
+def run(name, ms, N, tag=""):
     import exp30_runs as e30
     from zv import ccm
     from zv import ccm_general as cg
     q = Q[name]
+    # chi3 and chi4 share the old file; every other name (and every tag) has its own file, so that two processes never write the same file
+    PATH = OUT / ("char_bends.json" if name in ("chi3", "chi4") and not tag else "char_bends_%s%s.json" % (name, tag))
     res = json.load(open(PATH)) if PATH.exists() else {}
     for m in ms:
         for j in range(-18, 11):
@@ -113,6 +115,6 @@ if __name__ == "__main__":
     if a[0] == "predict":
         predict(a[1], [int(x) for x in a[2].split(",")])
     elif a[0] == "run":
-        run(a[1], [int(x) for x in a[2].split(",")], int(a[3]))
+        run(a[1], [int(x) for x in a[2].split(",")], int(a[3]), a[4] if len(a) > 4 else "")
     else:
         outcome(a[1])

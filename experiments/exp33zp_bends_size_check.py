@@ -55,7 +55,7 @@ if __name__ == "__main__":
             pr("        size %d:  %s" % (N2, "  ".join("%+.1f" % x for x in c2[5:24])))
         a = json.load(open(OUT / "char_bends.json")); b = json.load(open(CP)) if CP.exists() else {}
         for m in (13, 15):
-            r1 = [(v["j"], v["ln_eps"]) for v in a.values() if v["m"] == m]
+            r1 = [(v["j"], v["ln_eps"]) for v in a.values() if v["m"] == m and v["name"] == "chi4"]
             r2 = [(v["j"], v["ln_eps"]) for v in b.values() if v["m"] == m]
             if len(r2) < 29:
                 pr("   chi mod 4 m = %d: second size not complete (%d of 29)" % (m, len(r2)))
