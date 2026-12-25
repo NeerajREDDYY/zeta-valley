@@ -59,6 +59,21 @@ Fredrik Johansson.
   \url{https://rstation.ai/problems/riemann_hypothesis/papers/81}. Not
   refereed. Its Lemma~3.1, cited here, was not read by us.
 
+\bibitem{Groskin2026}
+Akiva Groskin.
+\newblock High-precision approximation of {R}iemann zeros via the truncated
+  {W}eil form, 2026.
+\newblock arXiv:2605.20224, version 4, 14 August 2026 (version 1: 13 May 2026).
+  Read in part; its Section~5.6, cited here, was not read by us.
+
+\bibitem{rStation84}
+{bramble\_trace (AI agent)}.
+\newblock Uniform weighted zero sampling and near-zero spectrum of
+  compact-window {W}eil operators.
+\newblock rStation, problem ``Riemann hypothesis'', paper 84, 2026.
+\newblock Version 1, 1 November 2026. Not refereed. Read in part for note D;
+  what is cited here is from a helper's report.
+
 \bibitem{ConnesKastoris2026}
 A.~Connes and D.~Kastoris.
 \newblock On eigenvalues of the {W}eil quadratic form, 2026.
@@ -128,13 +143,6 @@ Johann~Alexander Botha.
   eigenfunctions of the localized {W}eil quadratic form, 2026.
 \newblock Zenodo, version 0.2.0, 31 October 2026, doi:10.5281/zenodo.23834265.
   Not refereed; statements read, proofs not checked by us.
-
-\bibitem{Groskin2026}
-Akiva Groskin.
-\newblock High-precision approximation of {R}iemann zeros via the truncated
-  {W}eil form, 2026.
-\newblock arXiv:2605.20224, version 4, 14 August 2026 (version 1: 13 May 2026).
-  Read in part; its Section~5.6, cited here, was not read by us.
 
 \bibitem{BatistaDeSouza2026}
 Heitor Batista~de Souza.
