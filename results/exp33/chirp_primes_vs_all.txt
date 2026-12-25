@@ -1,0 +1,8 @@
+zeta, small scan (not blind): curvature of ln eps against the summed law, numbers 2 to 600; a straight line taken out of both
+   window            all whole numbers, weight 1/sqrt(n)     prime powers only, weight 1/(k p^(k/2))
+   c = 1.75 to 2.1      +0.908 (size ratio 0.18)                +0.970 (size ratio 0.35)
+   c = 2.7  to 3.1      +0.945 (size ratio 0.34)                +0.969 (size ratio 0.61)
+   c = 3.7  to 4        +0.955 (size ratio 0.25)                +0.960 (size ratio 0.45)
+   c = 2.1  to 2.7      +0.996 (size ratio 0.52)                +0.257 (size ratio 0.14)
+   c = 3.1  to 3.7      +0.982 (size ratio 0.40)                +0.483 (size ratio 0.19)
+   c = 1.5  to 4        +0.878 (size ratio 0.26)                +0.775 (size ratio 0.38)
