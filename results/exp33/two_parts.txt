@@ -1,0 +1,46 @@
+Bend below k split in two: measured curvature = a x (law of the numbers 2..12) + b x (law of the numbers 13..600), part below k, straight line removed. EXPLORATION.
+explained = part of the variance of the measured curvature that the two-part fit explains
+   zeta:
+       k     d    kind            a (ordinary waves)   b (large numbers)   explained
+       5    5.00  prime                +0.42               +0.31             96.0%
+       6    6.00  composite            +0.12               +0.03             81.5%
+       7    7.00  prime                +0.41               +0.27             86.1%
+       8    8.00  prime power          +0.21               +0.10             78.1%
+       9    9.00  prime power          +0.29               +0.17             79.0%
+      10   10.00  composite            +0.15               +0.10             77.1%
+      11   11.00  prime                +0.50               +0.30             81.5%
+      12   12.00  composite            +0.14               +0.05             69.5%
+   chi4:
+       k     d    kind            a (ordinary waves)   b (large numbers)   explained
+       5    1.25  prime                -0.03               -0.02             83.2%
+       7    1.75  prime                +0.05               +0.25             99.7%
+       9    2.25  prime power          -0.88               -0.19             87.4%
+      11    2.75  prime                +0.24               +0.37             99.9%
+      13    3.25  prime                +1.35               +0.46             92.6%
+      15    3.75  composite            +0.47               +0.03             90.9%
+   chi3:
+       k     d    kind            a (ordinary waves)   b (large numbers)   explained
+       4    1.33  prime power          -0.10               -0.03             66.8%
+       5    1.67  prime                +0.10               +0.23             99.6%
+       7    2.33  prime                +0.66               +0.32             88.1%
+       8    2.67  prime power          +0.26               +0.16             94.2%
+      10    3.33  composite            +0.25               +0.03             77.0%
+      11    3.67  prime                +0.50               +0.40            100.0%
+      13    4.33  prime                +0.48               +0.37             98.7%
+      14    4.67  composite            +0.00               +0.04             88.5%
+      16    5.33  prime power          +0.18               +0.10             97.9%
+      17    5.67  prime                +0.23               +0.43             99.8%
+      19    6.33  prime                +0.09               +0.34             97.6%
+   chi5:
+       k     d    kind            a (ordinary waves)   b (large numbers)   explained
+       7    1.40  prime                -0.23               +0.14             99.8%
+       8    1.60  prime power          -0.27               -0.07             70.8%
+       9    1.80  prime power          -0.61               -0.16             90.2%
+      11    2.20  prime                -1.09               -0.14             96.6%
+      12    2.40  composite            -0.39               -0.11             26.9%
+      13    2.60  prime                +0.19               +0.43             99.8%
+      14    2.80  composite            -0.60               -0.12             85.2%
+      16    3.20  prime power          +0.41               +0.12             81.7%
+      17    3.40  prime                +0.38               +0.43            100.0%
+      18    3.60  composite            -0.05               -0.01             97.8%
+      19    3.80  prime                +1.75               +0.47             95.8%

@@ -33,20 +33,28 @@ pm = np.mean([r["rms_ratio"] * np.sign(r["correlation"]) for r in rows if r["kin
 for i, (name, sel) in enumerate(cols):
     if i < 4:
         ax.plot([i - 0.38, i + 0.38], [pm / (i + 1)] * 2, color=MUTED, lw=1.2, ls=(0, (4, 3)), zorder=1)
-    for off, key in zip((-0.27, -0.09, 0.09, 0.27), SYS):
-        pts = sorted([r for r in rows if sel(r) and r["system"] == key], key=lambda r: r["k"])
-        for n, r in enumerate(pts):
+    for off, key in zip((-0.3, -0.1, 0.1, 0.3), SYS):
+        pts = sorted([r for r in rows if sel(r) and r["system"] == key], key=lambda r: r["rms_ratio"] * np.sign(r["correlation"]))
+        clusters = []                                # dots of one system that are close in height are spread sideways
+        for r in pts:
             y = r["rms_ratio"] * np.sign(r["correlation"])
-            ax.plot(i + off, y, SYS[key][2], color=SYS[key][1], ms=7.5, mec="white", mew=1.0, zorder=3)
-            ax.annotate(str(r["k"]), (i + off, y), xytext=(6, -3 if n % 2 == 0 else 3), textcoords="offset points", fontsize=7.5, color=INK, zorder=4)
-ax.annotate("dashed: mean of the primes,\ndivided by 1, 2, 3, 4", (3.42, pm / 4), xytext=(3.05, 0.36), fontsize=8, color=MUTED,
-            arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.6))
+            if clusters and abs(y - clusters[-1][-1][0]) < 0.03:
+                clusters[-1].append((y, r))
+            else:
+                clusters.append([(y, r)])
+        for cl in clusters:
+            for n, (y, r) in enumerate(cl):
+                x = i + off + (n - (len(cl) - 1) / 2) * 0.075
+                ax.plot(x, y, SYS[key][2], color=SYS[key][1], ms=7.5, mec="white", mew=1.0, zorder=3)
+                ax.annotate(str(r["k"]), (x, y), xytext=(0, 7) if len(cl) > 1 else (6, -3), ha="center" if len(cl) > 1 else "left",
+                            textcoords="offset points", fontsize=7.5, color=INK, zorder=4)
+ax.text(1.0, 0.475, "dashed: the mean of the primes, divided by 1, 2, 3, 4", fontsize=8.5, color=MUTED, ha="left", va="center")
 ax.set_xticks(range(len(cols))); ax.set_xticklabels([c[0] for c in cols])
 ax.set_xlim(-0.6, len(cols) - 0.4)
 ax.set_ylabel("measured bend / bend of the single-wave law")
 ax.set_title("How strongly the curve bends just below a whole-number cut-off k   (small numbers at the dots: k)", fontsize=10.5, color=INK, loc="left")
 handles = [plt.Line2D([], [], marker=SYS[k][2], color=SYS[k][1], ls="", ms=7.5, mec="white", label=SYS[k][0]) for k in SYS]
-ax.legend(handles=handles, frameon=False, loc="upper right", fontsize=9)
+ax.legend(handles=handles, frameon=False, loc="upper right", fontsize=9, bbox_to_anchor=(1.0, 0.93))
 fig.tight_layout()
 fig.savefig(OUT / "fig_bend_kinds.png")
 print("written", (OUT / "fig_bend_kinds.png").name)
