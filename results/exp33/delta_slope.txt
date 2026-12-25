@@ -1,0 +1,5 @@
+Fit on c = 4 to 10 (95 inner points): wave of delta = 0.2465 x slope -0.5640 x ln rho;  explains 83.2%;  correlation of delta with the slope alone +0.882, with ln rho alone -0.258
+   half 4 to 7: 0.2488 x slope -0.3651 x ln rho (explains 84.6%);  the other half's numbers explain 81.3% here
+   half 7 to 10: 0.2448 x slope -0.8343 x ln rho (explains 83.8%);  the other half's numbers explain 79.3% here
+
+Look-ahead on c = 10 to 12: scan not complete yet.
