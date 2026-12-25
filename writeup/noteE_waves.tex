@@ -1,0 +1,359 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{../results/}}
+
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\st}[1]{\textup{\textsc{[#1]}}}
+\newcommand{\pending}[1]{\textbf{[PENDING: #1]}}
+\newcommand{\cm}[1]{\texttt{#1}}
+\newcommand{\RR}{\raggedright\arraybackslash}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+\setlength{\textfloatsep}{12pt plus 2pt minus 4pt}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\emergencystretch=2em
+\setlength{\LTcapwidth}{\textwidth}
+\makeatletter
+\renewcommand\paragraph{\@startsection{paragraph}{4}{\z@}{1.6ex \@plus .6ex \@minus .2ex}{-1em}{\normalfont\normalsize\bfseries}}
+\makeatother
+\let\oldthebibliography\thebibliography
+\renewcommand{\thebibliography}[1]{\oldthebibliography{#1}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}}
+\renewenvironment{abstract}{\small\noindent\textbf{Summary.}\ }{\par\medskip}
+\theoremstyle{definition}
+\newtheorem{finding}{Numerical finding}
+\newtheorem{heuristic}{Heuristic derivation}
+
+\title{\vspace{-2.0cm}Waves in the cut-off of the truncated Weil form:\\ a law for their frequencies, signs and phases\\[4pt] {\large numerical findings, registered tests, and a heuristic derivation}}
+\author{Neeraj Reddy Mandadi\\[3pt] {\normalsize Independent researcher, Hyderabad, India}}
+\date{Draft of 25 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+This note is about one quantity of the truncated Weil quadratic form of Connes, Consani and Moscovici (window $[\lambda^{-1},\lambda]$, $2N+1$ Fourier modes): its lowest eigenvalue $\varepsilon$ as a function of the cut-off $c=\lambda^2$. We measured it on fine grids: for zeta at $113$ cut-offs ($c=4$ to $12$; values for an infinite matrix) and for seven real Dirichlet characters of conductor $q$ ($d=c/q$ from $4$ to $9$, one of them also from $1$ to $4$; one matrix size). With a smooth trend removed, $\ln\varepsilon$ is a sum of waves in $d$ (root mean square $0.04$ to $0.11$). \emph{Numerical finding:} each whole number $n\ge2$ with $\chi(n)\ne0$ gives a wave with $n-1/n$ cycles per unit of $d$ and with the sign of $\chi(n)$; as far as tested, $n$ need not lie below the cut-off. Its phase follows a closed formula with nothing fitted: on the main scans, of $33$ measured phases, $25$ lie within $0.065$ cycles of it and $29$ within $0.125$. Its size is smaller than a closed formula by a factor that is not one number ($0.59$ to $0.75$ for the main waves, less for weaker waves and at small cut-offs); a formula for this factor, derived by a helper from the trial function of Connes and Kastoris and not checked by us line by line, comes within about $20\%$ for the main waves and fails for others. Two whole numbers $n>m$ give a wave with $r-1/r$ cycles, $r=n/m$. The law was found on the data, first for prime powers, and then tested by predictions that were committed before each test. Of $38$ registered statements decided so far, $27$ held, $5$ failed by the letter, $4$ fell between the two thresholds, one was not judged and one was set aside; all are listed; eight more are pending. The derivation is heuristic (a sum over the zeros above the height $4\pi c$ and a stationary-phase step); it gives the frequency and the phase but not the size, and has further defects, which we list. The frequency $n-1/n$ is one line away from a remark of Connes and Kastoris, who locate the same stationary point in a cross term of their trial vector and treat that term as negligible. That the eigenvalue oscillates with the cut-off was seen before us by Chekmachev and by Mori, without a law. Nothing here is proved, no specialist has read this note, and nothing in it bears on the Riemann hypothesis.
+\end{abstract}
+
+\noindent\fbox{\parbox{\dimexpr\textwidth-2\fboxsep-2\fboxrule}{\small
+\textbf{Status of the statements in this note.}
+
+\smallskip
+\st{Numerical finding} (Sections~\ref{sec:law}, \ref{sec:tests}, \ref{sec:slope}). The waves; their frequencies $n-1/n$ and $r-1/r$; the rule that a wave is absent when $\chi(n)=0$; the phase formula; the measured sizes; the relation between the second key number $\eta_1$ and the slope of $\ln(\varepsilon/\delta_4)$. The numbers come from certified lowest eigenvalues of finite matrices, but the limits for an infinite matrix, the trends and the fits are not certified.
+
+\st{Heuristic derivation} (Section~\ref{sec:deriv}). The frequency, sign and phase formulas, from a crude model, re-derived by a helper. The model failed to reach ``held'' in its own registered test and does not control the sizes. A size formula from the trial function of Connes and Kastoris is derived by a helper and not checked by us line by line.
+
+\st{Open}. A proof of anything; the size factor, which falls towards small cut-offs; the pair waves; waves that the formula does not give; all cut-offs above those scanned.
+
+\st{known} (Section~\ref{sec:prior}): that the eigenvalue oscillates with the cut-off (Chekmachev; Mori); the stationary point of the cross term (Connes and Kastoris; Carachalios and Fox); the variable $c/q$ (rStation 80, 81).
+
+\smallskip
+\textbf{Not done.} No specialist has read this note. The prior-work searches were made by AI helpers; we have not read the sources ourselves (Section~\ref{sec:prior}). The classical literature was searched only weakly. \pending{eight outcomes (Table~\ref{tab:reg}, rows 21 and 25 to 30) are marked like this}}}
+
+\section{Setting and method}\label{sec:setting}
+
+We use the notation of the long note of this project~\cite{NoteD} (below: note~D), which follows~\cite{CCM2025} (below: CCM), and its status labels: \st{Certified}, \st{Numerical finding}, \st{Heuristic derivation}, \st{Open}; statements of other authors are marked \st{known}. There is no theorem in this note.
+
+\paragraph{The quantity.} Let $\lambda>1$, $c=\lambda^2$ the cut-off and $L=\ln c$. $QW^N_\lambda$ is the Weil quadratic form restricted to functions on the window $[\lambda^{-1},\lambda]$ and to the Fourier modes $|j|\le N$; $\varepsilon_N$ is its smallest eigenvalue and $\varepsilon=\lim_{N\to\infty}\varepsilon_N$. $F$ is the transform of the lowest eigenvector, and $x=t/(4\pi c)$ measures heights $t$ against the edge $4\pi c$: below it the zeros of $F$ follow the zeta zeros, above it they do not. The reference value $\delta_4$ is the one of CCM and of Andrews, Connes and La Gatta~\cite{ACL2026} (below: ACL): one minus the modulus of the eigenvalue of index $4$ of the Fourier transform truncated to $[-\lambda,\lambda]$; we use its exact value. We write $\rho=\varepsilon/\delta_4$. The second key number is $\eta_1$, the strength of the extra factor by which the true lowest state differs from the prolate trial function of CCM (note~D, Section~7.2; first measured, in another form, by Luekens~\cite{Luekens2026}).
+
+\st{Certified} Every run is a certified lowest state in the sense of note~D: the program proves in ball arithmetic~\cite{Johansson2017} that the smallest eigenvalue of the finite matrix is simple and that its eigenvector is even, and stops otherwise ($1024$ bits for zeta, $576$ to $896$ for the characters, $256$ at the small cut-offs). The project log records no failed certificate. Nothing else in this note is certified.
+
+\paragraph{Values for an infinite matrix.} \st{Numerical finding} Note~D (Section~10) finds that the lowest state settles only beyond the last place $N_1\approx c^2\ln c$ at which it has no weight ($N_1=16.5$, $32.0$, $209.6$, $332.8$ at $c=4,5,10,12$), and that beyond $N_1$ the distance of $\ln\varepsilon_N$ from its limit follows one common curve in $z=N/N_1$. The curve is measured (at $c=5$ and $8$), not derived. For each cut-off we ran two or three matrices, at $z\approx2.4$, $3.5$, $4.7$, and read the limit off this curve; $\eta_1$ is continued along a straight line in $\ln\varepsilon_N$. The scan has $113$ cut-offs: every sixteenth from $c=4$ to $10$, every eighth from $10$ to $12$ ($306$ matrices; $47$ cut-offs have two sizes only). A second scan covers $c=1.25$ to $4$ in steps of $\frac1{32}$ ($89$ cut-offs; sizes $80$, $120$, $180$; limit from a power-law tail). \emph{Its error.} Against direct limits from much larger matrices at $c=4$, $6$, $6.25$, $7$, the value read off from three small sizes is too high by $1.1\%$ to $3.9\%$ of the distance that was still left ($0.01$ to $0.04$ in $\ln\varepsilon$): at most $0.15\%$ in $\rho$ and $0.004$ in $\eta_1$. The error is one-sided, the spreads printed in our result file are too narrow, and the cut-offs with two sizes were not checked. The waves are about $100$ times larger (root mean square of the detrended $\ln\rho$: $0.075$).
+
+\paragraph{One matrix size.} \st{Numerical finding} The waves need neither $\delta_4$ nor the limit. For zeta on $c=4$ to $10$, $\ln\varepsilon_N$ at the single size $N\approx2.4N_1$, with a cubic trend removed, has the same waves as $\ln\rho$ for an infinite matrix: root mean square $0.075$, correlation $0.989$, the same peaks ($1.51$, $0.79$, $2.64$, $2.10$ cycles per unit of $c$). The phases move a little with the matrix size (Table~\ref{tab:phases}).
+
+\paragraph{Characters.} For a real primitive character $\chi$ of conductor $q$ the truncated Weil matrix of $L(s,\chi)$ is defined as in note~D (Appendix~G.1): there is no pole term and the prime sum carries $\chi$. The variable is $d=c/q$, and the edge is at $4\pi d$; this scaling is \st{known}~\cite{rStation80,rStation81}. We scanned $d=4$ to $9$ in steps of $\frac1{16}$ ($81$ cut-offs, $c=12$ to $108$) for the odd characters mod $3$, $4$, $7$, $8$ and the even characters mod $5$, $8$, $12$, with one matrix size each, $N\approx2.4N_1$ ($N=93$ to $933$). Below, $\chi_3$, $\chi_4$, $\chi_7$, $\chi_8^-$ and $\chi_5$, $\chi_8^+$, $\chi_{12}$ stand for these characters, and for zeta $q=1$, $d=c$, $\chi\equiv1$. A further scan of $\chi_4$ covers $d=1$ to $4$ in steps of $\frac1{32}$ ($97$ cut-offs, $c=4$ to $16$) at the matrix sizes $120$ and $180$, which give the same waves. For the characters we have no values for an infinite matrix.
+
+\paragraph{How a wave is measured.} Let $y(d)$ be $\ln\varepsilon_N$ (or $\ln\rho$) minus a cubic polynomial in $d$, fitted on the scan. For a fixed frequency $f$ we fit $R\cos(2\pi(fd+\phi))$ plus a constant by least squares. The \emph{share} of $f$ is the part of the variance of $y$ that this one wave removes; the \emph{phase} is $\phi$, in cycles; the \emph{size} is $R/\sqrt2$ divided by the root mean square of the formula below over the same scan. A scan of length $T$ separates frequencies that differ by about $1/T$: $0.17$ for zeta on $c=4$ to $10$ and $0.2$ for the characters. For zeta, $\chi_3$ and $\chi_4$ the peaks do not depend on the order of the trend (orders $3$ to $6$).
+
+\paragraph{Registered predictions.} A prediction is called \emph{registered} if its statement and its pass/fail rule were written into the project log and committed and pushed to the public repository before the analysis that tests it was run; Table~\ref{tab:reg} gives the commits. By the log, no value of the data in question had been read at that moment. Three limits: it is self-registration, by the same hands that made the tests. In rows 4, 12, 16, 22 and 24 the data were already on disk and the outcome was committed within four minutes of the prediction; the commit then shows only that the prediction was fixed before the analysis was run. And the thresholds were chosen by us: ``held'', ``failed'' and ``weak'' (between the two thresholds) are verdicts by the registered rule, \emph{by the letter}.
+
+\section{Earlier work}\label{sec:prior}
+
+As in note~D, earlier work is listed before our statements. Table~\ref{tab:prior} is taken from two reports of AI helpers that searched arXiv, Zenodo, rStation, MathOverflow, GitHub and Semantic Scholar up to 25 December 2026 (repository file \cm{writeup/lit\_check\_exp33.md}; project log, entries F33.13 and F33.28). \emph{We have not read these sources ourselves for this note.} The quotations are the helpers'. In the bibliography ``not read by us'' means: known to us only through such a report, with short quotations. These sources must be read before any submission.
+
+\begin{table}[ht]\footnotesize
+\begin{tabular}{@{}>{\RR}p{3.35cm}>{\RR}p{13.2cm}@{}}
+\toprule
+Source, date (2026) & What it has, and (after ``Not there:'') what it does not have \\
+\midrule
+Connes, Kastoris~\cite{ConnesKastoris2026}, 7 Dec. & Remark 10.2(b), for a trial vector built from the whole-number ``aliases'' $T_a$ of a prolate function: the cross term $B_a=\langle T_1,T_a\rangle$ ``has a non-degenerate stationary point at $x_{a,\lambda}=\sqrt{1+a^{-2}}+O(\gamma^{-1})$ \dots\ Stationary phase suggests $B_a=O_a(\lambda^{-1}\delta_4)=o(\delta_4)$ for each fixed $a$, with the anticipated amplitude proportional to $a^{-2}$''. Remark 10.2(a): $\|T_n\|^2=\frac{16}{11\pi n}\arcsin\frac1n\,\delta_4$. \emph{Not there:} the value of the phase at that point; any oscillation of $\varepsilon$ in $\lambda$. The term is treated as a negligible error. Pairs $2\le a<k$ are called non-stationary. \\
+Carachalios, Fox~\cite{CarachaliosFox2026}, 9 Dec. & Lemma 5.7, ``the resonant pair $(1,b)$'': the same stationary point, $z_b^2=1+b^{-2}$. Pairs $a,b\ge2$ are ``non-resonant'' (Lemma 5.6). \emph{Not there:} the phase value; any oscillation in $\lambda$. \\
+Carachalios~\cite{Carachalios2026}, 9 Dec. & Remark 13.11: ``Heuristic, not proved: the first-row interaction is a rank-one oscillatory structure''. \emph{Not there:} a law for the eigenvalue. \\
+Chekmachev~\cite{Chekmachev2026}, 20 Nov. (v.~3) & On a grid $c=6$ to $14$ with step $0.1$, at matrix size $128$: ``the values oscillate: adjacent local maxima are separated by gaps of 0.2--0.5 in $c$, and the derivative \dots\ changes sign 48 times''. Also a cusp of the derivative to the right of every prime power, and a formula $\dd\varepsilon/\dd\ln c=-2\beta^2$ with a boundary coefficient $\beta$. \emph{Not there:} an explanation or a frequency; values for an infinite matrix. \\
+Mori~\cite{Mori2026}, 10 Oct. & The ratio of the eigenvalue to a prolate value at whole cut-offs ``changes by up to 22\% between consecutive integers \dots\ A possible explanation is arithmetic: the prime-power terms $n<\mu$ of the explicit formula enter one at a time as $\mu$ grows. We have not tested this.'' \emph{Not there:} a test. The guessed mechanism (terms switching on) is not the law of this note. \\
+ACL~\cite{ACL2026}, 9 Nov. & Table 2: $\varepsilon/\delta_4$ at eleven cut-offs from $5$ to $100$ is not monotone ($7.06$, $8.11$, $9.49$, $9.17$, $9.31$, $9.76$, $11.16$, $10.46$, $11.12$, $9.66$, $12.27$). ``the higher aliases contribute 42\% of the mass and the interference terms are of lower order''. \emph{Not there:} a discussion of the scatter. \\
+Connes, Consani~\cite{ConnesConsani2023}, 2021 & Just above cut-off $2$ the prime $2$ ``first lowers the smallest eigenvalue in the interval $\exp L\in(2,2.27)$ but then saves it''. \emph{Not there:} a frequency. \\
+Groskin~\cite{Groskin2026}, May to Aug. & A log-periodic model in $L$ failed a blind test: ``no parametric model tested \dots\ captures the $c$-dependence''. \\
+Batista de Souza~\cite{BatistaDeSouza2026}, 1 Dec. & ``the edge fluctuates by several units around any smooth law''. \emph{Not there:} frequencies. \\
+rStation 80~\cite{rStation80}, 31 Oct. & Real odd characters: $d=c/q$, edge at $4\pi d$; ``The level depends on $L$ and $q$ only through $d$''. A scatter of up to about $0.5$ in $\ln\varepsilon$ is left unexplained. \emph{Not there:} waves; a factor $\chi(n)$. \\
+rStation 81~\cite{rStation81}, 31 Oct. & A trial function with free zeros beyond the edge, placed by a density that contains the function $h$ of Section~\ref{sec:deriv} (Lemma 3.1). \emph{Not there:} a resonance with the primes. \\
+\bottomrule
+\end{tabular}
+\caption{\st{known} Earlier work, from the helpers' reports. None of these sources was read by us for this note.}\label{tab:prior}
+\end{table}
+
+\paragraph{What was not found.} In these searches: the frequencies $n-1/n$ and $r-1/r$; the factor $\chi(n)$; the phase and size formulas; the step that matches the fluctuation of the zeros with the lattice of zeros of $F$; values for an infinite matrix on a fine grid; the relation of Section~\ref{sec:slope}. The helper puts its own confidence that no public source states the frequency law at $80$ to $85\%$. Known ingredients of the derivation: the eigenvalue as a sum over the zeros~\cite{Groskin2026b,Chehda2026}, the edge at $4\pi c$~\cite{Bieg2026,BatistaDeSouza2026}, the density of the zeros of a trial function beyond it~\cite{rStation81}. ``Not found'' is not a guarantee: the helper could not open Preprints.org, Google Scholar and two classical papers (Bombieri, 2000; Yoshida, 1992; full references are not in our files); Zenodo has no full-text search (about $35$ of some $300$ records were read in full); and versions 1 and 2 of Chekmachev's paper were not opened, so his sentence may be older than 20 November.
+
+\section{The law}\label{sec:law}
+
+\begin{finding}[the two key numbers are waves in the cut-off; partly known]\label{find:waves}
+For an infinite matrix, $\rho=\varepsilon/\delta_4$ runs between $5.94$ and $9.59$ and $\eta_1$ between $0.28$ and $1.08$ for $c$ from $4$ to $12$ ($113$ cut-offs; Figure~\ref{fig:rho}). Both are smooth on the grid of sixteenths. Values at a few whole cut-offs therefore show no trend. That $\varepsilon$ oscillates with $c$ is \st{known} from Chekmachev and Mori (Table~\ref{tab:prior}); ours are the values for an infinite matrix and what follows.
+\end{finding}
+
+For a number $r>1$ and a height $x>1$ put
+\begin{equation}\label{eq:defs}
+ \nu(r)=r-\frac1r,\qquad x^*_r=\frac12\Bigl(r+\frac1r\Bigr),\qquad A(x,d)=\frac{\sqrt2}{\pi}\,\frac1{\sqrt d\;x\,(x^2-1)^{1/4}},
+\end{equation}
+\begin{equation}\label{eq:phase}
+ \varphi_\kappa(x)=\frac{1-\kappa}8+\frac{\kappa}{4\pi}\arcsin\frac1x-r_0(x),\qquad r_0(x)=\frac1{2\pi}\arctan\frac{\pi}{2\ln(2cx)} ,
+\end{equation}
+with $\kappa=9$ for zeta, $\kappa=3$ for an odd and $\kappa=1$ for an even real character. Here $\kappa$ is twice the index of the prolate function plus one, as in the level formula of note~D; the project log writes $C=\kappa/8-\frac14$ ($\frac78$, $\frac18$, $-\frac18$), the constant in the smooth count of the zeros. The term $r_0$ is the rest of the level formula as estimated in note~D (Appendix~F.3) from the edge law of Botha's paper~\cite{Botha2026}; it is $0.04$ to $0.08$ cycles in the tests, and it contains the cut-off $c$ itself, not $d$.
+
+\begin{finding}[the wave law]\label{find:law}
+Let $y(d)$ be the detrended $\ln\varepsilon$ of Section~\ref{sec:setting}. On the ranges scanned (zeta: $c=4$ to $12$; seven characters: $d=4$ to $9$; $\chi_4$ also $d=1$ to $4$):
+
+(a) \emph{Single waves.} For every whole number $n\ge2$ with $\chi(n)\ne0$ that we could test ($n=2$ to $7$ and $9$; in the small scan of $\chi_4$ the odd $n$ up to $13$), $y$ contains a wave
+\begin{equation}\label{eq:single}
+ W_n(d)=K_n\,\frac{\chi(n)}{\sqrt n}\,A(x^*_n,d)\,\cos\Bigl(2\pi\bigl[\nu(n)\,d+\varphi_\kappa(x^*_n)\bigr]\Bigr).
+\end{equation}
+The frequency $\nu(n)=n-1/n$, the sign $\chi(n)$ and the phase are as written, with nothing fitted. The factor $K_n$ is measured. At $d=4$ to $9$ it is $0.59$ to $0.75$ for the strongest single wave of each of the eight families, $0.41$ to $0.73$ for twenty weaker waves, and $0.16$ to $0.44$ for five waves that explain less than $0.2\%$ of the variance (Table~\ref{tab:phases}); at $d=1$ to $4$ ($\chi_4$) it is $0.35$ to $0.66$.
+
+(b) \emph{Absence.} When $\chi(n)=0$ the wave of $n$ is absent: the share of the frequency $1.5$ is $50\%$ for zeta and $73\%$ for $\chi_3$, and $0.0\%$, $1.7\%$, $1.4\%$, $1.3\%$ for $\chi_4$, $\chi_8^-$, $\chi_8^+$, $\chi_{12}$, which vanish at $2$; the share of $2.667$ ($n=3$) is $34\%$, $35\%$, $19\%$ for $\chi_4$, $\chi_8^-$, $\chi_8^+$, and $0.2\%$ and $0.6\%$ for $\chi_3$ and $\chi_{12}$, which vanish at $3$ (Figure~\ref{fig:spectra}).
+
+(c) \emph{Pair waves.} For coprime $n>m\ge2$ with $\chi(nm)\ne0$, $y$ contains a wave with the frequency $\nu(r)$, $r=n/m$, and with the phase of $-\chi(n)\chi(m)\cos(2\pi[\nu(r)d+\varphi_\kappa(x^*_r)])$. This is seen for the pairs listed in Section~\ref{sec:evidence}; in all of them $m$ is a prime. Their sizes are not given reliably by $A$: the heights $x^*_r$ lie close to the edge, where $A$ grows without bound.
+
+(d) \emph{How much of $y$ this is.} A formula built from (a) and (c) with one common factor (``formula 1'' below) has a correlation of $0.61$ to $0.88$ with $y$ in the eight families (Figure~\ref{fig:formula}). So the law gives the larger part of the waves, not all of them.
+
+(e) \emph{No condition on the cut-off.} The wave of $n$ is there when $n$ lies above $d$ (registered test, Table~\ref{tab:reg}, row 23) and, as far as tested, when $n$ lies above the cut-off $c$ itself (row 24, and stored data for zeta). The evidence for the second statement is thin; it is set out, with a caution, in Section~\ref{sec:open}, item~\ref{it:below}.
+\end{finding}
+
+\begin{figure}[t]\footnotesize
+\begin{minipage}[t]{0.57\textwidth}\vspace{0pt}
+\includegraphics[width=\textwidth]{exp33/fig_waves_rho.png}
+\caption{\st{Numerical finding} Dots: $\rho=\varepsilon/\delta_4$ for an infinite matrix. Full line: two waves with the fixed frequencies $1.5$ and $0.8333$; their sizes and phases and a trend $a+b\ln c$ are fitted on $c\le10$ and on $c=11$, $12$, $13$; the fit leaves a root mean square of $0.33$. Dashed: its continuation, registered before the $14$ open circles were read (Table~\ref{tab:reg}, row 6): correlation $+0.665$, error $0.41$ against a deviation of $0.53$ (root mean squares). The heading inside the picture is our reading; the evidence for it is the character test of Finding~\ref{find:law}(b), not this picture.}\label{fig:rho}
+\caption{\st{Numerical finding} (Picture at the right.) The share of the variance of the detrended $\ln\varepsilon_N$ (one matrix size) that one wave of a given frequency explains. Zeta: $c=4$ to $10$; $\chi_3$, $\chi_4$, $\chi_{12}$: $d=4$ to $9$. Dashed: $\nu(n)$ for $n=2,3,4,5$ and $\nu(r)$ for $r=3/2$, $7/5$. Dotted: frequencies whose wave the law removes because $\chi$ vanishes at $2$ or at $3$. $\chi_5$, $\chi_7$, $\chi_8^\pm$ are not shown. Peaks that we do not assign are listed in Section~\ref{sec:evidence}.}\label{fig:spectra}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.40\textwidth}\vspace{0pt}
+\includegraphics[width=\textwidth]{exp33/fig_wave_spectrum_characters.png}
+\end{minipage}
+\end{figure}
+
+\emph{Remark (why a number above the cut-off can make a wave).} A prime power above $c$ is not a term of the quadratic form. We first took this to mean that it makes no wave, and until rows 23 and 24 the law carried the condition $n<c$ (log entry F33.23; withdrawn in F33.35, F33.36). But by the explicit formula the form is, for every cut-off, also a sum over all zeros of $L(s,\chi)$: below $c=2$ it has no prime term at all and still depends on the zeros. The model of Section~\ref{sec:deriv} uses the zeros only and has no such condition. This is a remark, not a proof of anything.
+
+\paragraph{History, and which formula was tested where.} (i) A first guess, frequencies $2\ln n$, failed (Table~\ref{tab:reg}, row 2). (ii) The model of Section~\ref{sec:deriv} was then built on the scan $c=4$ to $7.5$, and the frequencies $\nu(n)$ for prime powers and $\nu(r)$ for their ratios were read off from it (log entry F33.6). (iii) The phase and size formulas came later (F33.19), to first order in the fluctuation of the zeros: only prime powers $n=p^k$, with the weight $\Lambda(n)/(\sqrt n\ln n)$ in place of $n^{-1/2}$. For a prime the two weights are equal, and every registered test of a single wave except rows 22 and 24 used a prime. (iv) \emph{Formula 1} (F33.21) is $K=0.70$ times the sum of these single waves over the prime powers $n\le16$, minus the pair waves $\chi(n)\chi(m)\,a_na_m\,A\cos(\cdot)$, $a_n=\Lambda(n)/(\sqrt n\ln n)$, over all pairs of prime powers $m<n\le16$ with $\nu(n/m)\ge0.4$. $K$ was read off four waves before the formula was registered. It is the formula of rows 16 to 18, 19(d), 20(d) and 21. (v) That every whole number makes a wave, with the weight $n^{-1/2}$, came out of the prior-work check (Section~\ref{sec:ck}; F33.28) and was tested on the number $6$ (row 22): held for zeta and $\chi_5$, weak for $\chi_7$. This one test carries the step from prime powers to whole numbers. The weight $n^{-1/2}$ also brings the sizes at $n=4$ ($0.42$ to $0.58$) in line with those at the primes (first-order weight: $0.85$ to $1.17$); this was seen afterwards. (vi) A \emph{formula 2} (all $n\le16$ with $\chi(n)/\sqrt n$; pairs with $\mu(m)\chi(n)\chi(m)/\sqrt{nm}$) was compared with formula 1 only on scans already read, and was not better: its correlation with $y$ is lower for zeta ($0.816$ against $0.878$) and $\chi_4$, higher for $\chi_3$ and $\chi_7$, and its waves are too large. So Finding~\ref{find:law} does not say that such a formula describes the data; the weights of the pair waves are open.
+
+
+\section{The registered predictions and their outcomes}\label{sec:tests}
+
+Table~\ref{tab:reg} lists every prediction on this topic that was registered, in time order, with the entries of the project log (file \cm{FINDINGS.md}).
+
+{\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{longtable}{@{}>{\RR}p{0.5cm}>{\RR}p{9.75cm}>{\RR}p{6.2cm}@{}}
+\caption{All registered predictions on the waves in the cut-off, and their outcomes. In brackets: the log entries (registration $\to$ outcome), then the time (25 December 2026, local) and the commit of the registration. Shares are shares of the variance of the detrended series; phases are in cycles.}\label{tab:reg}\\
+\toprule
+No. & Prediction and rule & Outcome and \textbf{verdict} \\
+\midrule
+\endfirsthead
+\multicolumn{3}{@{}l}{\emph{Table~\ref{tab:reg}, continued}}\\
+\toprule
+No. & Prediction and rule & Outcome and \textbf{verdict} \\
+\midrule
+\endhead
+\bottomrule
+\endfoot
+1 & [after F33.1 $\to$ F33.2; 06:44 \cm{f9ff9cd}] ``$\eta_1$ is low when the cut-off is a prime from $7$ on'': $c=11$ below $0.45$; $c=10$ and $12$ above $0.55$. & $0.740$, $0.462$, $0.589$ at $c=10,11,12$. Before these values were in, a scan in quarter steps had shown that low values are not tied to primes. \textbf{Set aside as moot; by the letter failed} at $c=11$. \\
+2 & [after F33.2 $\to$ F33.3; 06:53 \cm{3df431e}] $\rho$ and $\eta_1$ have waves with $2\ln n$ cycles per unit of $c$ for $n=2,3,4,5$ ($1.386$, $2.197$, $2.773$, $3.219$). Held if the highest peaks of both spectra lie there (within $0.15$) and the control $n=6$ is below half of the smallest of them. & $57$ cut-offs, $c=4$ to $7.5$: highest peaks at $1.51$ ($\rho$), $1.54$ ($\eta_1$) and $0.80$; the second was not predicted; the control is not lower than $n=5$. On $c=4$ to $10$ the three frequencies explain $6.4\%$ and $6.3\%$. \textbf{Failed.} \\
+3 & [F33.4 $\to$ F33.7; 07:12 \cm{24b6e27}] The zero model of Section~\ref{sec:deriv}, nothing fitted, on $40$ new cut-offs $7.5625$ to $10$: held if the correlation of $\rho$/trend with $P$ is at least $0.6$ and that of $\eta_1$ with $S$ at least $0.55$; failed if either is below $0.4$. & $+0.464$ and $+0.517$. \textbf{Weak.} \\
+4 & [F33.6 $\to$ F33.7; 07:29 \cm{e412385}] Frequency law, $c=4$ to $10$ ($97$ cut-offs, quadratic trend removed). (1) Two waves with the fixed frequencies $1.5$ and $0.8333$ explain at least $60\%$ of $\rho$ and of $\eta_1$. (2) The strongest peak of $\rho$ lies in $[1.44,1.56]$ and a second one in $[0.77,0.89]$. Failed if the pair explains less than $40\%$. & $66.0\%$ ($\rho$), $75.0\%$ ($\eta_1$); peaks at $1.51$ and $0.78$. Two random frequencies explain $3.9\%$ (median) and $49.5\%$ (99th percentile) of $\rho$. $57$ of the $97$ cut-offs had been seen when the law was found. \textbf{Held.} \\
+5 & [F33.9 $\to$ F33.15; 07:35 \cm{9a22354}] Small cut-offs, $c=1.25$ to $4$, step $\frac1{32}$. (1) The roughness of $\rho$ on $[1.25,2)$, where the form has no prime term, is at most a third of that on $[2,3)$. (2) On $[2,4]$ the fixed frequency $1.5$ explains at least $40\%$, and the best single frequency lies in $[1.3,1.7]$. & (1) $0.0119$ against $0.0170$: ratio $0.70$. (2) $77.3\%$; best frequency $1.56$. But the range holds three swings, and a random frequency reaches $74\%$ in $5\%$ of the tries. \textbf{(1) failed; (2) held}, thin. \\
+6 & [F33.10 $\to$ F33.22; 07:36 \cm{a77d66e}] Look-ahead: the two fitted waves of Figure~\ref{fig:rho}, continued to $14$ new cut-offs $10.125$ to $11.875$. Correlation of predicted and measured deviation from the trend at least $0.6$: held; below $0.3$: failed; $\rho$ and $\eta_1$ each. & $\rho$: $+0.665$. $\eta_1$: $+0.641$, with an error ($0.148$) as large as the deviation itself ($0.142$). \textbf{Held; held.} \\
+7 & [F33.11 $\to$ F33.16; 07:42 \cm{596e7be}] $\chi_4$ ($\chi(2)=0$), scan not yet run: the fixed frequency $1.5$ explains less than $10\%$ (zeta: about $50\%$). & $0.0\%$. The strongest peaks are at $2.67$ ($34\%$) and $1.09$ ($22\%$); the law has $2.667$ for $n=3$ and $1.067$ for the pair $5/3$. \textbf{Held.} \\
+8 & [F33.11 $\to$ F33.18; 07:42 \cm{596e7be}] $\chi_3$ ($\chi(3)=0$), scan not yet run: $1.5$ explains at least $30\%$, and the best single frequency in $[0.70,0.90]$ explains less than $10\%$ (zeta: $30\%$). & $73.3\%$; $10.3\%$ (at $0.72$). \textbf{Failed by the letter}, by $0.3$ points. \\
+9 & [F33.12 $\to$ F33.18, F33.25; 07:45 \cm{14540a8}] A second reading, with no pass/fail rule: the wave of zeta near $0.78$ may be half the frequency of $n=2$ ($0.75$) and not the pair $3/2$ ($0.8333$); then $\chi_3$ keeps a clear wave near $0.75$. & $\chi_3$ keeps $10$ to $12\%$ at $0.66$ to $0.68$. $\chi_{12}$, which vanishes at $2$, has the same wave (row 11). \textbf{Not needed; not excluded.} \\
+10 & [F33.14 $\to$ F33.22; 07:50 \cm{1a38c83}] The relation of Section~\ref{sec:slope}, with the two coefficients from $c\le10$ unchanged, on $c=10$ to $12$: correlation with the measured wave of $\eta_1$ at least $0.6$: held; below $0.3$: failed. & $+0.945$ on $15$ cut-offs (one of them, $c=11$, was known); error $0.044$ against $0.127$. \textbf{Held.} \\
+11 & [F33.17 $\to$ F33.25; 08:03 \cm{738c8bd}] $\chi_{12}$ ($\chi(2)=\chi(3)=0$), scan not yet run. All three needed: $1.5$ explains less than $10\%$; $2.667$ less than $10\%$; root mean square of the whole wave below $0.03$. & $1.3\%$; $0.6\%$; $0.0392$. A wave near $0.72$, not counted beforehand, explains about half; the law has $0.686$ for the pair $7/5$. \textbf{Failed by the letter}: $0.039$ against $0.03$. \\
+12 & [F33.19 $\to$ F33.20; 08:22 \cm{46bf6e9}] Phases from~\eqref{eq:phase}. $\chi_3$, $n=2$: $0.410$. $\chi_4$, $n=3$: $0.350$. Held if both are within $0.125$; failed if one is off by more than $0.25$. (The scans existed; by the log their phases had not been computed.) & $0.394$ ($0.016$ off); $0.311$ ($0.039$ off). \textbf{Held.} \\
+13 & [F33.19 $\to$ F33.26; 08:22 \cm{46bf6e9}] $\chi_7$ ($\chi(2)=+1$), scan not yet run. (a) $1.5$ explains at least $30\%$. (b) Phase $0.920$, half a cycle from $\chi_3$; held within $0.125$. (c) Size $0.5$ to $1.0$. & (a) $29.8\%$. (b) $0.928$ ($0.007$ off). (c) $0.59$. \textbf{(a) failed} by $0.2$ points; \textbf{(b), (c) held.} \\
+14 & [F33.19 $\to$ F33.32; 08:22 \cm{46bf6e9}] $\chi_8^-$ ($\chi(2)=0$, $\chi(3)=+1$), scan not yet run. (a) $1.5$ explains less than $10\%$. (b) $n=3$: phase $0.857$, half a cycle from $\chi_4$; held within $0.125$. (c) Size $0.5$ to $1.0$. & (a) $1.7\%$. (b) $0.820$ ($0.037$ off); the difference to $\chi_4$ is $0.509$ (formula: $0.507$). (c) $0.71$. \textbf{All three held.} \\
+15 & [F33.19 $\to$ F33.25; 08:22 \cm{46bf6e9}] $\chi_{12}$, $n=5$: phase $0.491$, judged only if the wave explains at least $15\%$; size $0.5$ to $1.0$. & The wave explains $6.6\%$. For the record: $0.462$ ($0.029$ off), size $0.71$. \textbf{Not judged.} \\
+16 & [F33.21 $\to$ F33.22; 08:25 \cm{fe84bf1}] Formula 1, zeta, $\ln\rho$ on $c=4$ to $12$: correlation on the $14$ new cut-offs at least $0.7$: held; below $0.4$: failed. & $0.696$ (all $113$ cut-offs: $0.878$). \textbf{Weak.} \\
+17 & [F33.21 $\to$ F33.26; 08:25 \cm{fe84bf1}] Formula 1, $\chi_7$, whole scan: at least $0.7$: held; below $0.4$: failed. & $0.611$. \textbf{Weak.} \\
+18 & [F33.21 $\to$ F33.25, F33.32; 08:25 \cm{fe84bf1}] Formula 1, $\chi_{12}$ and $\chi_8^-$: at least $0.5$: held; below $0.25$: failed. & $\chi_{12}$: $0.804$ (single waves only: $0.268$). $\chi_8^-$: $0.736$ (single waves only: $0.588$). \textbf{Held; held.} \\
+19 & [F33.24 $\to$ F33.31; 08:38 \cm{66700f6}] $\chi_5$ (even; $\chi(2)=-1$), scan not yet run. (a) $1.5$ explains at least $30\%$. (b) Phase $0.519$; held within $0.06$, failed beyond $0.125$. (c) Size $0.5$ to $1.0$. (d) Formula 1: at least $0.7$. & (a) $30.5\%$. (b) $0.490$ ($0.029$ off). (c) $0.74$. (d) $0.705$. \textbf{All four held}; (a) by $0.5$ points, (d) by $0.005$. \\
+20 & [F33.24 $\to$ F33.34; 08:38 \cm{66700f6}] $\chi_8^+$ ($\chi(2)=0$, $\chi(3)=-1$), scan not yet run. (a) $1.5$ explains less than $10\%$. (b) $n=3$: phase $0.504$; held within $0.06$. (c) Size $0.5$ to $1.0$. (d) Formula 1: at least $0.5$. & (a) $1.4\%$. (b) $0.479$ ($0.026$ off). (c) $0.75$. (d) $0.721$ (single waves only: $0.446$). \textbf{All four held.} \\
+21 & [F33.27; 08:51 \cm{a6e021d}] Formula 1, zeta, $\ln\varepsilon_N$ at one matrix size on $c=4$ to $14$: correlation on the new cut-offs $12<c\le14$ (without $13$) at least $0.7$: held; below $0.4$: failed. & \pending{outcome and verdict for zeta, $c=12$ to $14$, F33.27} \\
+22 & [F33.29 $\to$ F33.30; 09:05 \cm{43a6fba}] The number $6$ (frequency $5.8333$), from~\eqref{eq:single}: phase $0.174$ (zeta), $0.286$ ($\chi_7$), $0.980$ ($\chi_5$). Held if within $0.125$ and the size is $0.3$ to $1.2$; failed if more than $0.25$ off. & Zeta: $0.141$ ($0.033$ off), size $0.43$. $\chi_5$: $0.930$ ($0.050$ off), size $0.51$. $\chi_7$: $0.135$ ($0.150$ off), size $0.65$. \textbf{Held; held; weak.} \\
+23 & [F33.33 $\to$ F33.36; 09:26 \cm{441a890}] Which cut-off counts in a character: $n<c$ (rule C) or $n<d$ (rule D)? New scan of $\chi_4$, $d=1$ to $4$, not yet run (except $d=4$, as a test of the program). (1) The wave of $3$ on $d=1.5$ to $3$ ($c=6$ to $12$): by~\eqref{eq:single} with $K_n=1$, phase $0.335$, size $0.0917$. (2) The wave of $5$ on $d=1.5$ to $4$, fitted jointly with $2.667$ and $1.067$: phase $0.784$, size $0.0311$. Each: rule C held if the phase is within $0.125$ and the size at least $0.3$ of that; rule D held if the size is below $0.15$ of it; otherwise unclear. & (1) The wave explains $74\%$; phase $0.349$ ($0.015$ off); size $0.66$. (2) Phase $0.769$ ($0.015$ off); size $0.54$. Matrix size $120$ gives $0.347$ and $0.763$. \textbf{Rule C held in both.} \\
+24 & [F33.35 $\to$ F33.36; 09:42 \cm{dd3d3cb}] Numbers above the cut-off $c$ itself. Same scan (still running; by the log one value of it had been seen), $d=1$ to $2.25$ ($c=4$ to $9$), size $180$: joint fit of the waves of $3$, $5$, $7$, $9$, $11$, $13$ and of $1.067$, $1.905$. By~\eqref{eq:single}: phases $0.743$ ($n=9$), $0.236$ ($11$), $0.731$ ($13$). Held if $9$ and $11$ are both within $0.125$ (by chance: $1$ case in $16$); failed if neither is; $13$ is reported, not judged. & $9$: $0.742$ ($0.001$ off). $11$: $0.344$ ($0.109$ off). $13$: $0.748$ ($0.017$ off). Sizes $0.40$, $0.40$, $0.48$. In the same fit $3$, $5$, $7$ are $0.006$, $0.006$, $0.049$ off. The window has $41$ cut-offs; eight waves and a cubic trend are fitted. \textbf{Held.} \\
+25 & [F33.37; 09:50 \cm{1eae6e6}] Formula 3 (Section~\ref{sec:evidence}, Sizes), zeta, on the scan of row 21 (still running; by the log no value read): correlation on $12<c\le14$ (without $13$) at least $0.7$: held; below $0.4$: failed. & \pending{formula 3 on $c=12$ to $14$, F33.37} \\
+26 & [F33.38; 09:51 \cm{22332cb}] New scans of $\chi_3$, $\chi_5$, $\chi_7$ on $d=1$ to $4$, not yet run (except $d=4$ for $\chi_5$ and $\chi_7$, as a test of the program). (1) The wave of $2$, one wave fitted: phases $0.389$, $0.500$, $0.906$. Held if all three are within $0.06$; failed if one is beyond $0.125$. (2) Formula 3: at least $0.7$ in each: held; below $0.4$ in one: failed. & \pending{small scans $\chi_3$, $\chi_5$, $\chi_7$, F33.38} \\
+27 & [F33.41; 09:58 \cm{af670d1}] Does the curve of zeta bend near $c=6$ as it does just below $2$, $3$ and $4$ (Section~\ref{sec:open}, item~\ref{it:small})? New runs in steps of $h=\frac1{64}$ around $c=5$, $6$, $7$, matrix size $240$ (one value computed, at $c=5$). $D$: second difference of $\ln\varepsilon_N$; jump $J(m)=D(m+h)-D(m-h)$; rise $R(m)=D(m-h)-D(m-5h)$. Guess: $|J(6)|$ and $|R(6)|$ are both below a third of the smaller of the values at $5$ and $7$ (the sharp features belong to prime powers). If one is at least two thirds of it: a feature at a whole number that is not a prime power. Between: unclear. & \pending{bends at $5$, $6$, $7$, F33.41} \\
+28 & [F33.43; 10:03 \cm{d17e59b}] Size of the wave of $2$ of zeta on $c=12$ to $14$ (scan of row 21; joint fit of the waves of $2$ to $6$ and of $3/2$, $7/5$). Formula~\eqref{eq:kappa} gives $0.574$, the curve $t/(t+1.74)$ gives $0.79$. Verdict ``formula'' if the size is $0.47$ to $0.67$; ``curve'' if $0.69$ to $0.89$; otherwise neither. & \pending{size on $c=12$ to $14$, F33.43} \\
+29 & [F33.44; 10:12 \cm{4ea5901}] The runs of row 27 (still running; by the log no value read) against the law~\eqref{eq:single} with $K_n=1$, summed over $n=2$ to $600$; its second difference on the grid of the runs is stored. For $m=5$, $6$, $7$: correlation of the measured with the predicted second difference on $c=m-\frac{17}{64}$ to $m-\frac1{64}$, a straight line taken out of both. Held if at least $0.7$ for all three. If at least $0.7$ at $5$ and $7$ and below $0.4$ at $6$: the features belong to the prime powers. Otherwise unclear. By the log, the guess of row 27 is now expected to fail. & \pending{bends at $5$, $6$, $7$ against the summed law, F33.44} \\
+30 & [F33.45; 10:14 \cm{eb3b669}] $\chi_4$, new runs, none computed: $c=m-\frac{18}{64}$ to $m+\frac{10}{64}$ in steps of $\frac1{64}$ for $m=5$, $6$, $7$, $13$, $14$, $15$, matrix size $200$. $D(m)$: mean second difference of $\ln\varepsilon_N$ over the $4$ steps just below $m$ minus its mean over $c=m-\frac{17}{64}$ to $m-\frac{12}{64}$. The summed law gives $+24.7$ ($5$), $+0.4$ ($6$), $-30.2$ ($7$), $+35.4$ ($13$), $+0.4$ ($14$), $-33.5$ ($15$). Held if $D(5)>0$, $D(13)>0$, $D(7)<0$, $D(15)<0$ and $|D(6)|$, $|D(14)|$ are each below a third of the smallest of those four. Failed if $D(15)$ is not negative, or not above $3|D(14)|$ in size, while $D(7)$ and $D(13)$ have the predicted signs. Otherwise unclear. ($15$ is not a prime power. The four signs come out right by chance in $1$ case of $16$.) & \pending{bends in $\chi_4$, F33.45} \\
+\end{longtable}}
+
+\paragraph{The count.} Counting each separately judged statement, $38$ are decided: $27$ held, $5$ failed by the letter (rows 2, 5(1), 8, 11, 13(a)), $4$ were weak (rows 3, 16, 17, and $\chi_7$ in row 22), one was not judged by its own rule (row 15) and one was set aside (row 1). \pending{update this count, and the one in the summary, when rows 21 and 25 to 30 are filled}
+
+\paragraph{How to read it.} The first guess (row 2) was simply wrong. The other four failures miss a threshold: by $0.3$ points (row 8), $0.2$ points (row 13(a)), a third of the limit (row 11), a factor two in a ratio (row 5(1)). In rows 8 and 11 the rule was broken by a wave near $0.7$ that we had not counted and now read as the pair wave of $7/5$. Row 5(1) assumed that $\rho$ is smooth below $c=2$; after rows 23 and 24 we read its failure as a wrong assumption, but this reading came after the fact. Some passes are as narrow as the misses (rows 19(a) and 19(d), the second peak of row 4, row 6, the phase of $11$ in row 24): a miss by $0.2$ points and a pass by $0.5$ points are the same evidence. The tests that carry the law are far from their thresholds: the absence of the wave of $2$ in $\chi_4$, $\chi_8^-$, $\chi_8^+$ (rows 7, 14(a), 20(a)), its presence at $73\%$ in $\chi_3$ (row 8), the six phases of rows 12, 13(b), 14(b), 19(b), 20(b), each within $0.04$ cycles, and rows 10 and 23. Formula 1 (rows 16 to 20) reached its threshold four times, three of them with the lower threshold $0.5$, and was weak twice.
+
+\begin{table}[b]\centering\footnotesize
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & $\kappa$ & $n=2$ & $3$ & $4$ & $5$ & $6$ & $7$ & $9$ \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Measured minus predicted phase, in cycles}}\\
+zeta, $N\approx2.4N_1$ & 9 & $-0.019$ & $-0.024$ & $-0.009$ & $-0.051$ & & & \\
+zeta, $N=\infty$ & 9 & $-0.005$ & $-0.003$ & $-0.001$ & $-0.018$ & $-0.033^*$ & & \\
+$\chi_3$ & 3 & $-0.016^*$ & -- & $-0.058$ & $-0.048$ & -- & $-0.018$ & -- \\
+$\chi_4$ & 3 & -- & $-0.039^*$ & -- & $-0.063$ & -- & $-0.051$ & $-0.129$ \\
+$\chi_7$ & 3 & $+0.007^*$ & $-0.029$ & $-0.071$ & $-0.022$ & $-0.150^*$ & -- & \\
+$\chi_8^-$ & 3 & -- & $-0.037^*$ & -- & $-0.063$ & -- & $-0.057$ & $-0.140$ \\
+$\chi_5$ & 1 & $-0.029^*$ & $-0.033$ & $-0.045$ & -- & $-0.050^*$ & $-0.164$ & \\
+$\chi_8^+$ & 1 & -- & $-0.026^*$ & -- & $-0.083$ & -- & $-0.058$ & $-0.073$ \\
+$\chi_{12}$ & 1 & -- & -- & -- & $-0.029^\circ$ & -- & $-0.087$ & -- \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Size $K_n$: measured root mean square over that of~\eqref{eq:single} with $K_n=1$}}\\
+zeta ($n=6$: $N=\infty$) & & $0.65$ & $0.48$ & $0.42$ & $0.41$ & $0.43$ & & \\
+$\chi_3$ & & $0.68$ & -- & $0.43$ & $0.54$ & -- & $0.30$ & -- \\
+$\chi_4$ & & -- & $0.70$ & -- & $0.66$ & -- & $0.53$ & $0.40$ \\
+$\chi_7$ & & $0.59$ & $0.51$ & $0.58$ & $0.58$ & $0.65$ & -- & \\
+$\chi_8^-$ & & -- & $0.71$ & -- & $0.52$ & -- & $0.43$ & $0.44$ \\
+$\chi_5$ & & $0.74$ & $0.60$ & $0.50$ & -- & $0.51$ & $0.16$ & \\
+$\chi_8^+$ & & -- & $0.75$ & -- & $0.68$ & -- & $0.72$ & $0.29$ \\
+$\chi_{12}$ & & -- & -- & -- & $0.71$ & -- & $0.73$ & -- \\
+\bottomrule
+\end{tabular}
+\caption{\st{Numerical finding} All single waves that were fitted. Zeta: $c=4$ to $10$; characters: $d=4$ to $9$, one matrix size. $^*$: registered (Table~\ref{tab:reg}); $^\circ$: registered but not judged (row 15); the others were looked at afterwards, and zeta at $n=2$ is not blind. ``--'': $\chi(n)=0$; empty: not fitted. A random phase lies within $0.065$ cycles in $13$ cases of $100$.}\label{tab:phases}
+\end{table}
+
+\section{The measurements behind the law}\label{sec:evidence}
+
+
+
+\paragraph{Frequencies.} \st{Numerical finding} For zeta on $c=4$ to $10$, two freely fitted frequencies come out as $1.506$ and $0.778$ ($\rho$) and $1.503$ and $0.792$ ($\eta_1$); the law has $1.5$ for $n=2$. Further peaks, with the law's value in brackets: zeta $2.09$ ($5/2$: $2.1$), $2.64$ ($3$: $2.667$), $1.04$ ($5/3$: $1.067$), $1.90$ ($7/3$: $1.905$); $\chi_4$ $2.67$, $1.09$, $4.82$ ($5$: $4.8$); $\chi_3$, $\chi_7$, $\chi_5$ $1.50$, $1.49$, $1.48$; $\chi_{12}$ $0.72$ ($7/5$: $0.686$), $4.82$; $\chi_8^-$ $2.67$, $1.11$; $\chi_8^+$ $2.65$, $1.09$. Only the main wave of zeta is fixed sharply ($0.4\%$); the others are fixed to the resolution of $0.2$, and with many pairs $n/m$ available a match of a weak peak means little. \emph{Not assigned:} zeta at $0.50$ ($6\%$); $\chi_4$ at $0.50$ ($11\%$), $0.82$ ($9\%$), $1.37$ ($7\%$), $2.20$, $2.02$; $\chi_8^-$ at $1.36$ and $1.82$ ($12\%$ each) and at $0.87$ ($24\%$; a joint fit of $2.667$ with the pairs $5/3$ and $7/5$ explains $45.6\%$, with a free wave at $0.87$ in their place $58.6\%$); $\chi_8^+$ at $0.55$ ($32\%$, its strongest peak, between the pairs $7/5$ and $9/7$). The second wave of zeta ($0.78$ to $0.79$) lies between the pairs $3/2$ ($0.8333$) and $7/5$; we read it as a blend that the scan cannot separate.
+
+\paragraph{Phases.} \st{Numerical finding} Table~\ref{tab:phases} has all $33$ single waves that were fitted. $25$ lie within $0.065$ cycles of~\eqref{eq:phase} and $29$ within $0.125$; the four others are small waves ($n=9$ in $\chi_4$ and $\chi_8^-$ and $n=7$ in $\chi_5$, which explain $0.15\%$, $0.17\%$ and $0.01\%$, and the wave of $6$ in $\chi_7$). The shift between an even and an odd character with the same $\chi(n)$ is $0.109$ by the formula and $0.096$ measured ($n=2$, $\chi_5$ against $\chi_3$), and $0.154$ and $0.168$ ($n=3$, $\chi_8^+$ against $\chi_4$); a change of sign of $\chi(n)$ gives $0.510$ by the formula and $0.534$ measured ($n=2$, $\chi_7$ against $\chi_3$), and $0.507$ and $0.509$ ($n=3$, $\chi_8^-$ against $\chi_4$). All differences but one are negative. For zeta they shrink to $0.001$ to $0.018$ when the values for an infinite matrix are used, so at least part of the offset is an effect of the matrix size; for the characters this could not be checked.
+
+\begin{figure}[t]\footnotesize
+\begin{minipage}[c]{0.57\textwidth}
+\includegraphics[width=\textwidth]{exp33/fig_wave_formula.png}
+\end{minipage}\hfill
+\begin{minipage}[c]{0.40\textwidth}
+\caption{\protect\raggedright\st{Numerical finding} Dots: the detrended $\ln\rho$ (zeta, infinite matrix) and $\ln\varepsilon_N$ (characters, one matrix size). Line: formula 1 with $K=0.70$, the same cubic trend removed; no frequency, phase or size is fitted. Only part of this is a blind comparison: zeta on the $14$ cut-offs from $10$ to $12$ (there $0.696$; row 16) and the five characters of rows 17 to 20. $\chi_3$ and $\chi_4$ had been read before the formula was written. The formula is too large for $\chi_4$ and $\chi_8^-$ (root mean square $0.057$ against $0.046$, $0.056$ against $0.047$) and too small for $\chi_5$ and $\chi_8^+$ ($0.086$ against $0.112$, $0.048$ against $0.066$).}\label{fig:formula}
+\end{minipage}
+\end{figure}
+
+\paragraph{Sizes.} \st{Numerical finding} The measured waves are smaller than~\eqref{eq:single} with $K_n=1$ (Table~\ref{tab:phases}), and $K_n$ is not one number. Between $d=4$ and $12$ the wave of $2$ falls roughly like $d^{-1/2}$ (size times $\sqrt d$: $0.200$, $0.183$, $0.232$ in three windows of zeta; $0.196$, $0.209$ in two of $\chi_3$). At small $d$ the sizes are lower: for $n=3$ in $\chi_4$, $0.70$ on $d=4$ to $9$, $0.66$ on $d=1.5$ to $3$ and $0.52$ on $d=1$ to $2.25$; for $n=5$, $0.66$, $0.54$ and $0.47$. For zeta, on windows of width $2$ (not blind; F33.37), the sizes of the waves of $2$ to $5$ rise with $t=c/n$: their mean is $0.31$ for $t<0.8$ ($4$ values) and $0.77$ for $t=4.6$ to $6$ ($2$ values), with a large scatter ($0.26$ to $0.81$ for $t=1.8$ to $2.6$). The curve $K=t/(t+1.74)$ fits them with a root mean square error of $0.105$ (one constant: $0.147$). \emph{Formula 3} is formula 1 with $K$ replaced in every term by this curve, $n$ being the largest whole number of the term. The number $1.74$ and the rule for pairs were fitted on the scans already read, so its higher correlation there (by $0.001$ to $0.051$) is not a test; its waves are up to $27\%$ too large ($\chi_8^-$). Its tests are rows 25 and 26; a formula with nothing fitted is in Section~\ref{sec:ck}. \emph{The wave of $6$} explains $0.2$ to $0.5\%$ of the variance. At four nearby frequencies where no whole number sits, the same fit gives sizes of $0.05$ to $0.23$ (zeta, against $0.43$), $0.12$ to $0.31$ ($\chi_5$, against $0.51$) and $0.10$ to $0.46$ ($\chi_7$, against $0.65$): the wave of $6$ rests on its phase, not on its size.
+
+\paragraph{Pair waves.} \st{Numerical finding} None was registered. Distance of the measured phase from the law (share in brackets): zeta $3/2$: $0.002$ ($22\%$); zeta $5/3$: $0.003$ ($4.5\%$); $\chi_4$ $5/3$: $0.014$ ($21\%$); $\chi_3$ $5/2$: $0.009$ ($5.5\%$); $\chi_{12}$ $7/5$: $0.026$ (about $50\%$); $\chi_7$ $3/2$: $0.057$ ($24\%$); $\chi_5$ $3/2$: $0.036$ ($13\%$); $\chi_8^-$ $5/3$: $0.005$ ($9.6\%$); $\chi_8^+$ $7/5$: $0.032$ ($15\%$). In all, $15$ of $29$ lie within $0.065$ cycles and $25$ within $0.125$. The four others: $9/7$ in $\chi_4$ ($0.204$, though it explains $10.5\%$), $13/7$ in $\chi_{12}$ ($0.128$), $4/3$ in $\chi_7$ and $\chi_5$ ($0.22$, $0.36$); $9/7$ and $4/3$ are among the pairs nearest to the edge ($x^*_r=1.03$, $1.04$). In every pair $m$ is a prime, so only the sign $-\chi(n)\chi(m)$ is tested. In $\chi_{12}$ and $\chi_8^+$ the pair waves carry the agreement: formula 1 has a correlation of $0.804$ and $0.721$ with them, $0.268$ and $0.446$ without.
+
+
+
+\section{A heuristic derivation, and its defects}\label{sec:deriv}
+
+\begin{heuristic}[zero model and stationary phase]\label{heur:model}
+Three ingredients are taken from note~D. (i) \st{known}~\cite{Groskin2026b,Chehda2026} When the zeros in play are on the line, $\varepsilon=\sum_\gamma F(\gamma)^2$ over the zeros of $L(s,\chi)$. (ii) \st{Heuristic derivation} Above the edge, $F$ is a wave whose zeros are fewer than those of $L$: with $x=t/(4\pi d)$, the smooth count of the zeros of $F$ up to $t$ is that of the zeros of $L$ minus
+\begin{equation}\label{eq:Phi}
+ \Phi(x)=2d\,h(x)+\frac\kappa8+\frac14-\frac\kappa{4\pi}\arcsin\frac1x+r_0(x),\qquad h(x)=x\,\mathrm{arcosh}\,x-\sqrt{x^2-1}
+\end{equation}
+(the level formula; $h'(x)=\mathrm{arcosh}\,x$). (iii) \st{Numerical finding} The zeros between the edge and the height $X\cdot4\pi d$ carry the share $\frac2\pi\mathrm{arcsec}\,X$ of $\varepsilon$ (the arcsec law).
+
+\emph{The model.} At the $k$-th zero $\gamma_k$ above the edge, write $F(\gamma_k)^2$ as an envelope times $2\sin^2(\pi\vartheta_k)$, where $\vartheta_k$ is the distance of $\gamma_k$ from the nearest zero of $F$, in units of their spacing. Take the envelope from (iii): $w_k$ is the increase of $\frac2\pi\mathrm{arcsec}\,x$ over the cell of $\gamma_k$. Then
+\begin{equation}\label{eq:P}
+ \frac{\varepsilon}{\text{its smooth trend}}\approx P=\sum_kw_k\,2\sin^2(\pi\vartheta_k)=1-\mathrm{Re}\,Z,\qquad Z=\sum_kw_k\,e^{2\pi i\vartheta_k}.
+\end{equation}
+By (ii), $\vartheta_k\equiv-\Phi(x_k)-S(\gamma_k)$ modulo $1$, where $S(t)=\frac1\pi\arg L(\frac12+it,\chi)$ is the fluctuating part of the count of the zeros.
+
+\emph{The fluctuation.} For real $\chi$, formally,
+\begin{equation}\label{eq:S}
+ e^{-2\pi iS(t)}=\frac{L(\frac12-it,\chi)}{L(\frac12+it,\chi)}=\sum_{n,m\ge1}\frac{\mu(m)\chi(n)\chi(m)}{\sqrt{nm}}\,e^{it\ln(n/m)} .
+\end{equation}
+Neither series converges on the critical line. To first order in $S$ only the prime powers remain, with the weights $\chi(n)\Lambda(n)/(\sqrt n\ln n)$.
+
+\emph{Stationary phase.} Replace the sum over $k$ by the integral $\frac2\pi\int_1^\infty\dd x/(x\sqrt{x^2-1})$. The term $r=n/m>1$ of~\eqref{eq:S} has the phase $4\pi d\,(x\ln r-h(x))$ plus slow terms. It is stationary at one height only, $\mathrm{arcosh}\,x=\ln r$, that is $x=x^*_r=\frac12(r+1/r)$. There the phase equals $4\pi d\sqrt{x^{*2}_r-1}=2\pi d\,(r-1/r)$, and its second derivative is $-4\pi d/\sqrt{x^{*2}_r-1}$. So
+\[
+ Z\approx\sum_{r}\frac{\mu(m)\chi(n)\chi(m)}{\sqrt{nm}}\,A(x^*_r,d)\,\exp\Bigl(2\pi i\Bigl[\nu(r)\,d-\frac\kappa8-\frac14+\frac\kappa{4\pi}\arcsin\frac1{x^*_r}-r_0-\frac18\Bigr]\Bigr),
+\]
+with $A$ as in~\eqref{eq:defs}, and $-\mathrm{Re}\,Z$ gives a wave $\cos(2\pi[\nu(r)d+\varphi_\kappa(x^*_r)])$ with $\varphi_\kappa$ as in~\eqref{eq:phase}. With $m=1$ this is~\eqref{eq:single} with $K_n=1$; with a prime $m$ it is the pair wave of Finding~\ref{find:law}(c). The terms with $r<1$ have no stationary point above the edge.
+\end{heuristic}
+
+\paragraph{Known defects.} This derivation is not a proof, and it is weaker than the law it suggested.
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\parsep}{1.5pt}
+\item \emph{The model failed to reach ``held'' in its own blind test} (Table~\ref{tab:reg}, row 3: $+0.464$ and $+0.517$). In the stored states the zeros \emph{below} the edge carry $23\%$ of $\varepsilon$ and $53\%$ of its wave, and the model leaves them out. Zero by zero the rule $2\sin^2(\pi\vartheta_k)$ holds loosely: correlation $0.14$ for $x<1.1$, rising to $0.64$ for $1.6\le x<2$ ($1864$ zeros, $c=4$ to $7.5$).
+\item \emph{The formula is not the model's sum.} On $c=4$ to $10$ the sum $P$, evaluated with the true zeros, has waves that differ from the stationary-phase formula: at $n=2,3,4,5$ the phase is $0.008$, $0.082$, $0.065$, $0.033$ cycles off and the size is $0.84$, $0.15$, $1.45$, $0.44$ of it. At $n=3$ and $4$ the measured phases agree with the formula ($0.003$, $0.001$ off), not with the sum from which it was derived. We do not understand this.
+\item \emph{The model does not control the size} (second helper, Section~\ref{sec:ck}). The first-order weights are the first term of a series that does not converge. Evaluated with the true zeros, the model's wave of $2$ is $1.08$, $0.81$, $0.38$ of~\eqref{eq:single} on $c=4$ to $6.7$, $6.7$ to $9.3$, $9.3$ to $12$, against $0.68$, $0.62$, $0.79$ measured; the helper derives that it dies out like $1/\ln c$. So the model gives the frequency and the phase, not the size, and $K=0.70$ in formula 1 is a measured number.
+\item \emph{Close to the edge.} $A$ grows like $(x^*-1)^{-1/4}$ as $r\to1$, the turning point of $F$ is not treated, and the arcsec law is rough for $x<1.5$. So the pair waves with $r$ near $1$, which are slow waves, are not given. The integral of the model also has a wave from its end $x=1$, with the frequency $2\ln n$ of our failed first guess (row 2) and nearly as strong as the main one; the data do not show it. Formula 1 drops all pairs with $\nu(r)<0.4$. It misses a slow wave near $0.35$ cycles per unit in $\chi_7$ ($27\%$ of the variance) and one near $0.46$ in $\chi_5$ ($26\%$).
+\item \emph{Formal steps.} The series~\eqref{eq:S} do not converge; the fluctuation is not small (the true zeros are $0.24$ of a spacing, root mean square, from their smooth places); and formula 2, which takes~\eqref{eq:S} at face value, was not better than formula 1 (Section~\ref{sec:law}).
+\item \emph{The term $r_0$} is itself a heuristic estimate, and the measured rest of the level formula is $1.5$ to $1.9$ times larger (note~D, Appendix~F.3). We kept the estimate as it was registered.
+\end{enumerate}
+
+\subsection{Relation to the cross term of Connes and Kastoris}\label{sec:ck}
+
+\st{known} (from a helper's report; not read by us). Connes and Kastoris~\cite{ConnesKastoris2026} bound $\varepsilon$ from above with a trial vector built from the whole-number aliases $T_a$ of a prolate function. Their Remark 10.2(b) (Table~\ref{tab:prior}) locates a stationary point of the cross term $B_a=\langle T_1,T_a\rangle$ at $x=\sqrt{1+a^{-2}}$, suggests $B_a=o(\delta_4)$ and treats the term as a negligible error. Its phase is not evaluated, and nothing is said about waves of the eigenvalue. Carachalios and Fox~\cite{CarachaliosFox2026} have the same point (Lemma 5.7).
+
+\emph{One line.} The phase that they quote for a prolate function is $\gamma\sqrt{z^2-1}$ plus slower terms, with $\gamma=2\pi c$. The difference $\gamma(\sqrt{a^2z^2-1}-\sqrt{z^2-1})$ is stationary at $z^2=1+a^{-2}$, where it equals $\gamma(a-1/a)=2\pi c\,(a-1/a)$: the phase of the law with $n=a$. So the frequency $n-1/n$ is one line away from their remark. It is not stated there, nor in any source that the helpers read.
+
+\emph{Two calculations by helpers.} The first helper evaluated $2\langle T_1,T_a\rangle$ relative to the sum of the $\|T_n\|^2$, in the WKB form quoted by Connes and Kastoris; this is in no source. Its result is the right side of~\eqref{eq:single} with $r_0=0$, for every whole number $a$, with the one number $K=\bigl(\sum_{n\ge1}\chi(n)^2\frac{2}{\pi n}\arcsin\frac1n\bigr)^{-1}$ ($0.7041$ for zeta). That every whole number makes a wave was then registered and tested on the number $6$ (Table~\ref{tab:reg}, row 22). A second helper checked the formulas independently (report \cm{writeup/phase3\_waves.md}; log entry F33.42); its report labels each statement as proved, derived in a model, numerical, or guess. We checked ourselves: the algebra behind the phase; a generating function for one prime; formula~\eqref{eq:kappa} below, coded again from the text (the same numbers to three digits); the constant $0.7041$; two of its twelve scripts. We did not check its calculations with the tail of the prolate function (its Sections 3.2 and 3.3), on which (b) and (c) rest, nor its resummed form of the zero model, nor ten scripts: \emph{those parts are derived by a helper, not checked by us line by line.}
+
+(a) \emph{Confirmed} by a second derivation: the frequency $n-1/n$, the height $x^*_n$, the phase constant with its $-\frac18$, and the signs (single waves $+$, pair waves $-$). The integral of the model, done by quadrature, has the phase of~\eqref{eq:phase} within $0.005$ cycles ($n=2,3,4$).
+
+(b) \emph{The trial function has the single waves}, as the first helper found. But the one number $K$ cannot give the fall of the sizes towards small cut-offs, and it is too large for the characters ($0.87$ for $\chi_4$, $0.94$ for $\chi_{12}$).
+
+(c) \emph{A size formula with nothing fitted.} Summing the trial function over the zeros with the explicit formula, the helper finds
+\begin{equation}\label{eq:kappa}
+ K_n(c)=\frac{\ln\bigl(c\,(1+n^{-2})\bigr)}{M(c)},\qquad M(c)=\ln4c+\frac12\sum_{n\ge2,\ \chi(n)\ne0}\frac1n\int_{X_n}^\infty\frac{2\ln(2cX/n^2)}{\pi X\sqrt{X^2-1}}\,\dd X,
+\end{equation}
+with the true cut-off $c$ and $X_n=n^2/(2\sqrt{n^2-1})$. For the strongest wave of each of the eight families it gives $0.55$ to $0.74$, and measured over formula is $0.96$ to $1.21$. It falls towards small cut-offs as the data do (zeta, $c=1.5$ to $3$: $0.35$ to $0.44$ against $0.30$ to $0.48$ measured; computed after the measured values were known). \emph{Where it fails:} for the wave of $2$ of zeta it rises too slowly ($0.53$, $0.55$, $0.56$, $0.57$ on $c=4$ to $6$, $6$ to $8$, $8$ to $10$, $10$ to $12$, against $0.61$, $0.62$, $0.66$, $0.78$ measured); it is too high for the wave of $5$ of zeta on $c=2$ to $8$ ($0.43$, $0.49$ against $0.26$, $0.27$) and for $9$, $11$, $13$ in $\chi_4$ ($0.55$ against $0.40$ to $0.48$). Row 28 of Table~\ref{tab:reg} tests it against the curve of Section~\ref{sec:evidence} (pending).
+
+(d) \emph{Numbers above the cut-off.} Neither derivation uses $n<c$. The form contains no prime power above $c$ (for $n>c$ the two copies of the window do not overlap), so below $c=n$ the wave of $n$ is not made by a term of $n$ in the form. Our own check: zeta's matrix with the prime sum left out gives zeta's lowest eigenvalue to ten digits at $c=1.5$ to $2$ and is no longer positive at $c=2.125$ (F33.40). The helper's reading, which is a guess: the whole numbers enter through the Poisson sum behind the form.
+
+(e) \emph{The two pictures} (numerical only). Zero by zero, the zero model is the expression of the trial function with a sum over the whole numbers up to about $c$ cut down to its first term; the identity behind this was checked on the zeros (correlation $0.985$ to $1.000$). So the cut-off enters as the length of a sum, not as a condition on which waves exist.
+
+(f) \emph{Not explained.} The pair waves: the trial function has none ($3/2$ comes out $13$ times too small), and the zero model with the true zeros has them about twice too strong. The term $r_0$: the true state has it, the trial function does not. The slow waves. The sizes of the higher numbers. The published statements are about a trial vector and ours about the eigenvalue; nothing here is proved about the true lowest state.
+
+\section{The second key number follows the slope}\label{sec:slope}
+
+\begin{finding}[measured, not derived]\label{find:slope}
+On $c=4$ to $10$ ($95$ inner cut-offs, quadratic trends removed, slope by central differences) the wave of $\eta_1$ has a correlation of $+0.882$ with the slope $\dd\ln\rho/\dd c$ and of $-0.258$ with $\ln\rho$ itself. The fit
+\[
+ \text{wave of }\eta_1=a\,\frac{\dd\ln\rho}{\dd c}+b\,\ln\rho,\qquad a=0.2465,\quad b=-0.564,
+\]
+explains $83.2\%$. The slope number is stable: $a=0.2488$ on $c=4$ to $7$ and $0.2448$ on $c=7$ to $10$; $b$ is not ($-0.365$ and $-0.834$). With $a$ and $b$ unchanged, the relation was carried to $c=10$ to $12$ as a registered test and held (Table~\ref{tab:reg}, row 10: correlation $+0.945$).
+\end{finding}
+
+So the extra factor is strong where $\varepsilon/\delta_4$ rises with the cut-off and weak where it falls, and the two numbers run about a quarter of a cycle apart. That $a$ is close to $\frac14$ is not explained. Chekmachev's formula $\dd\varepsilon/\dd\ln c=-2\beta^2$ (Table~\ref{tab:prior}) may be behind this; that is a guess, and our one attempt to test it failed (our stand-in for $\beta$ does not settle with the matrix size).
+
+\section{Limits and open questions}\label{sec:open}
+
+\begin{enumerate}\setlength{\itemsep}{0pt}\setlength{\parsep}{1.5pt}
+\item \emph{Nothing is proved.} Finding~\ref{find:law} describes scans, and the derivations are formal (Section~\ref{sec:deriv}). Registration is self-registration, sometimes minutes before the outcome, with thresholds of our choice (Section~\ref{sec:setting}). The sources of Table~\ref{tab:prior} were read by AI helpers, not by us, and the classical literature on the Weil form (Bombieri, Burnol, Yoshida and others) was searched only weakly: the law may be known in a form that the searches did not reach.
+\item \emph{One matrix size for the characters} at $d=4$ to $9$, and no values for an infinite matrix; the phases of zeta move by up to $0.03$ cycles between this size and the limit. For zeta the limit rests on the common curve, which is measured and was not checked at the $47$ cut-offs with two sizes.
+\item \emph{Sizes.} The factor $K_n$ is not explained and is not one number: $0.41$ to $0.75$ at $d=4$ to $9$ for the waves that explain $0.2\%$ or more, $0.35$ to $0.66$ at $d=1$ to $4$; for zeta it grows with $c/n$ (Section~\ref{sec:evidence}; not blind). Formula~\eqref{eq:kappa} is not checked by us line by line and fails for several waves; rows 25, 26 and 28 are pending.
+\item \emph{Pair waves.} None was registered. Only prime $m$ was seen, so the factor $\mu(m)$ of the formal series is untested. Four of $29$ phases are far off. The second wave of zeta is read as a blend of $3/2$ and $7/5$; a part at half the frequency of $n=2$ ($0.75$) is not needed and not excluded (Table~\ref{tab:reg}, row 9).
+\item \emph{Waves that the law does not give:} the slow waves of $\chi_7$ and $\chi_5$ (about a quarter of the variance each), most of the wave near $0.87$ in $\chi_8^-$, and the unassigned peaks of Section~\ref{sec:evidence}.
+\item\label{it:below} \emph{Numbers above the cut-off.} That a wave needs neither $n<d$ nor $n<c$ rests on: (i) row 23 (registered; $n>d$); (ii) row 24 (registered; $9$ and $11$ above $c$; by chance $1$ case in $16$); (iii) stored values for zeta at $c=1.25$ to $4$, not blind: in joint fits of the waves of $2$ to $10$ on five windows, $n=3$ and $4$ are within $0.05$ cycles of the law in every window ($4$ is above the cut-off in all five, $3$ in two), while $n=5$ to $9$ are within $0.06$ in two windows and up to $0.37$ off in the other three; and the wave of $5$ has the same phase on $c=2$ to $5$ ($0.001$ off) as on $c=5$ to $8$ ($0.011$ off). \emph{Caution.} For large $n$ the frequency $n-1/n$ is close to $n$, and the waves of the law are nearly in step at whole $d$. On a short window they cannot be told from something that happens whenever $d$ passes a whole number. Row 24 is of this kind: on its window, frequencies shifted up by $0.15$ fit nearly as well as those of the law ($3.7\%$ against $3.1\%$ unexplained). Only small $n$ on longer windows separate the two: zeta at $n=3,4,5$ (not blind), and $\chi_4$ on $d=1$ to $4$, where the frequencies of the law leave $5.1\%$ unexplained and whole-number frequencies $63.7\%$ (looked at after the outcome).
+\item \emph{The grid.} On a grid of sixteenths a wave with more than $8$ cycles per unit appears at $16$ minus its frequency. So the fits at $n=9$ ($8.889$) in Table~\ref{tab:phases} are fits at $7.111$, next to $n=7$ ($6.857$), and where $\chi(3)\ne0$ the scan separates the two poorly. The wave of $10$ would appear at $6.1$, $0.27$ from that of $6$; this touches the test of $6$ in $\chi_7$. Not examined further.
+\item\label{it:small} \emph{Small cut-offs.} Below $c=2$ the form has no prime term, and $\rho$ still swings: it rises from $2.49$ at $c=1.25$ to $4.72$ at $c=1.78$ and falls to $4.18$ at $c=1.94$ (row 5). Without the condition $n<c$ the law has waves there: formula 1 has a correlation of $0.934$ with the data on $c=1.25$ to $2$ ($25$ cut-offs, about one cycle) and of $0.930$ on $c=1.25$ to $4$ ($89$ cut-offs); formula 3, $0.971$ and $0.979$. None of this is blind (F33.39). Just below $c=2$, $3$ and $4$, where a prime power enters the form, the curve bends sharply: the second difference of $\ln\varepsilon_N$ reaches $64$, $65$ and $33$ in absolute value, against a median of $7$ over the scan (F33.40). Chekmachev reports a cusp of the derivative to the right of every prime power (Table~\ref{tab:prior}). On the same scan (not blind; F33.44) the law~\eqref{eq:single} with $K_n=1$, summed over $n=2$ to $600$, has such bends, because its waves for large $n$ come into step just below a whole number (item~\ref{it:below}): its second difference has a correlation of $0.91$ to $0.96$ with the measured one near $c=2$, $3$, $4$, and of $0.98$ to $1.00$ between them. But the measured bends are only $0.18$ to $0.34$ of the law's, and a sum over the prime powers alone does as well near the whole numbers ($0.96$ to $0.97$) and fails only between them ($0.26$, $0.48$). Whether such bends occur at whole numbers that are not prime powers is tested by rows 27, 29 and 30 (pending). Several minima of $\rho$ lie where a zeta zero crosses the edge ($c=1.99$, $2.99$, $3.82$, $6.02$, $9.89$; seen afterwards, not tested); the bends are not of this kind, since the curve is smooth at five other crossings (F33.44).
+\item \emph{Range.} Zeta up to $c=12$; seven real characters with $d$ up to $9$. Nothing is known for large cut-offs, for complex characters or for other $L$-functions. The relation of Section~\ref{sec:slope} is measured for zeta only and is not derived; its second coefficient is unstable.
+\end{enumerate}
+
+\paragraph{Code and data.} The programs, the stored results and the project log are in the repository \url{https://github.com/NeerajREDDYY/zeta-valley}; the commits of Table~\ref{tab:reg} are commits of it. The file \cm{writeup/noteE\_sources.md} gives the log entry and the result file of every number in this note.
+
+\paragraph{Use of AI tools.} The code, the experiments, the literature searches and the first draft of this text were produced with the assistance of an AI system (Claude, Anthropic) working under the direction of the author, who is responsible for the content.
+
+{\footnotesize
+\bibliographystyle{unsrt}
+\bibliography{noteE_refs}
+}
+
+\end{document}

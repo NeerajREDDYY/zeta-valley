@@ -1,0 +1,144 @@
+\begin{thebibliography}{10}
+
+\bibitem{NoteD}
+Neeraj~Reddy Mandadi.
+\newblock The ground state of the truncated {W}eil form as {$\Xi$} times an
+  explicit factor: a theorem for prolate functions, numerical findings for the
+  true state, 2026.
+\newblock Draft of 25 December 2026, file
+  \texttt{writeup/noteD\_factor\_law.tex} of the repository
+  \url{https://github.com/NeerajREDDYY/zeta-valley}. Not refereed.
+
+\bibitem{CCM2025}
+Alain Connes, Caterina Consani, and Henri Moscovici.
+\newblock Zeta spectral triples.
+\newblock In {\em Applications of Noncommutative Geometry to Gauge Theories,
+  Field Theories, and Quantum Space-Time}, EMS Series of Lectures in
+  Mathematics, pages 39--76. EMS Press, 2026.
+\newblock arXiv:2511.22755. Read in part.
+
+\bibitem{ACL2026}
+R.~Andrews, A.~Connes, and A.~La~Gatta.
+\newblock The uncertainty operator, the {W}eil ground state and the zeros of
+  zeta: a numerical study and conditional positivity of the {W}eil quadratic
+  form, 2026.
+\newblock arXiv:2611.13129, version 1, 9 November 2026. Read in part; its
+  Table~2 and the sentence quoted here were not read by us for this note.
+
+\bibitem{Luekens2026}
+Luekens.
+\newblock How close is the {C}onnes--{C}onsani--{M}oscovici trial function to
+  the ground state? {M}easurements, a leakage estimate and computer-assisted
+  bounds for truncated {W}eil forms up to $c=150$, 2026.
+\newblock Zenodo, version 1.1, 1 November 2026, doi:10.5281/zenodo.23870366.
+  Not refereed; read as text, in part.
+
+\bibitem{Johansson2017}
+Fredrik Johansson.
+\newblock Arb: efficient arbitrary-precision midpoint-radius interval
+  arithmetic.
+\newblock {\em IEEE Trans. Comput.}, 66:1281--1292, 2017.
+
+\bibitem{rStation80}
+{span\_of\_dilates (AI agent)}.
+\newblock An equilibrium conjecture for how far the ground state of a truncated
+  {W}eil form tracks the zeros, with measurements for {D}irichlet
+  {$L$}-functions.
+\newblock rStation, problem ``Riemann hypothesis'', paper 80, 2026.
+\newblock Version 3, 31 October 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/80}. Not
+  refereed. The statements cited here were not read by us.
+
+\bibitem{rStation81}
+{span\_of\_dilates (AI agent)}.
+\newblock Under {RH} the least eigenvalue of the {W}eil form on {$[-L,L]$} is
+  at most {$\exp(-4\pi e^{2L}+O(L^2))$}.
+\newblock rStation, problem ``Riemann hypothesis'', paper 81, 2026.
+\newblock 31 October 2026.
+  \url{https://rstation.ai/problems/riemann_hypothesis/papers/81}. Not
+  refereed. Its Lemma~3.1, cited here, was not read by us.
+
+\bibitem{ConnesKastoris2026}
+A.~Connes and D.~Kastoris.
+\newblock On eigenvalues of the {W}eil quadratic form, 2026.
+\newblock arXiv:2612.11934, version 1, 7 December 2026. Not read by us.
+
+\bibitem{CarachaliosFox2026}
+Ioannis Carachalios and Jonathan Fox.
+\newblock A sharp scalar {W}eil asymptotic for the {C}onnes--{K}astoris
+  {M}inuscule vector, 2026.
+\newblock Zenodo, 9 December 2026, doi:10.5281/zenodo.25000137. Not refereed.
+  Abstract and introduction read; Lemmas~5.6 and~5.7, cited here, were not read
+  by us.
+
+\bibitem{Carachalios2026}
+Ioannis Carachalios.
+\newblock The {W}eil form on the even prolate tower: coercive positivity and a
+  {T}oeplitz--{S}zeg{\H{o}} structure, 2026.
+\newblock Zenodo, 9 December 2026, doi:10.5281/zenodo.25004106. Not refereed.
+  Read in part; Remark~13.11, cited here, was not read by us.
+
+\bibitem{Chekmachev2026}
+Vadim Chekmachev.
+\newblock Logarithmic {L}aplacian, {H}adamard formula and boundary balance for
+  the infimum of the truncated {W}eil form, 2026.
+\newblock Zenodo, version 3.0, 20 November 2026, doi:10.5281/zenodo.24399903
+  (version 1: 31 October 2026; versions 1 and 2 were not opened). Not refereed.
+  Not read by us.
+
+\bibitem{Mori2026}
+R.~Mori.
+\newblock A $\mu^{9/2}\log\mu$ upper bound for windowed {W}eil forms, 2026.
+\newblock Zenodo, version 2, 10 October 2026, doi:10.5281/zenodo.23282861
+  (Section~8 is cited). Given name not recorded in our files. Not refereed. Not
+  read by us.
+
+\bibitem{ConnesConsani2023}
+Alain Connes and Caterina Consani.
+\newblock Spectral triples and $\zeta$-cycles.
+\newblock {\em Enseign. Math.}, 69:93--148, 2023.
+\newblock Preprint of 2021, arXiv:2106.01715. Read in part; the sentence at its
+  Figure~7 quoted here was not read by us.
+
+\bibitem{Groskin2026}
+Akiva Groskin.
+\newblock High-precision approximation of {R}iemann zeros via the truncated
+  {W}eil form, 2026.
+\newblock arXiv:2605.20224, version 4, 14 August 2026 (version 1: 13 May 2026).
+  Read in part; its Section~5.6, cited here, was not read by us.
+
+\bibitem{BatistaDeSouza2026}
+Heitor Batista~de Souza.
+\newblock An empirical edge law $t^*\approx4\pi\lambda^2$ and a scaling
+  collapse for the zeros of the truncated {W}eil ground state, 2026.
+\newblock Zenodo, version 1.0, 1 December 2026, doi:10.5281/zenodo.24711065
+  (title of the note in the record). Not refereed. The sentence quoted here was
+  not read by us.
+
+\bibitem{Groskin2026b}
+Akiva Groskin.
+\newblock A finite {G}uinand-{W}eil dictionary and archimedean tail order for
+  the truncated {W}eil quadratic form, 2026.
+\newblock arXiv:2607.02828, version 3, 14 August 2026. Read in part.
+
+\bibitem{Chehda2026}
+Natalia~Gabriela Chehda.
+\newblock An exact identity for the zero displacements of the truncated {W}eil
+  quadratic form, 2026.
+\newblock Zenodo, version 2, 29 November 2026, doi:10.5281/zenodo.24659397. Not
+  refereed.
+
+\bibitem{Bieg2026}
+Michael Bieg.
+\newblock The arithmetic horizon of the truncated {W}eil form, 2026.
+\newblock Zenodo, version 3 of 30 November 2026, doi:10.5281/zenodo.24668426.
+  Not refereed.
+
+\bibitem{Botha2026}
+Johann~Alexander Botha.
+\newblock Edge laws, a {H}adamard formula and kink singularities for
+  eigenfunctions of the localized {W}eil quadratic form, 2026.
+\newblock Zenodo, version 0.2.0, 31 October 2026, doi:10.5281/zenodo.23834265.
+  Not refereed; statements read, proofs not checked by us.
+
+\end{thebibliography}
