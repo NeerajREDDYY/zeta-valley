@@ -302,3 +302,24 @@ One matrix size per window. "Curvature" is the second difference of ln eps with 
 | F33.72, protocol note | "the mod 4 windows near 9 and 11" were in the table at 12:18 | the note repeats the log (row 38) | the table of 12:17 also had chi5 near 8 and 9 |
 | Section 8, shape of the bend for a character | not in the log | cos(4 pi sqrt(k(k - c)) / q + const) | the writer's own arithmetic |
 | Limits, item 3: the size curve near a prime | F33.70 | "log entry F33.70; no stored file" | log only |
+
+## Changes made after the last four registered tests ended (25 December 2026, 13:15 to 13:50)
+
+These lines replace the older lines above where they speak about the same place. `E/` stands for `results/exp33/` as above.
+
+| Place | Statement | Log | File | How checked |
+|---|---|---|---|---|
+| Summary; Section 4, "The count" | 64 statements decided: 44 held, 7 failed, 9 between, 4 without such a verdict; none pending | F33.80, F33.83, F33.84, F33.85 | Table 2 itself | recount: 56 before; row 41 failed; rows 31(1), 31(2), 39(1), 39(2), 40(1), 40(2) held; row 31(3) is a choice between two size formulas |
+| Table 2, row 31 | 0.855, 0.824; size 0.65, phase 0.008; 0.45 to 0.86 on 20 windows of two units | F33.84 | `E/ahead_14_16.txt`, `E/size_windows.txt` | file |
+| Table 2, row 39 | r = 0.545, 0.349, 0.402, 0.274; correlations +0.98 to +1.00; primes 0.42, 0.23, 0.39, 0.32; 21 and 28: 0.04, 0.03 | F33.83, F33.85 | `E/bend_table.txt`, `E/bend_table.json` | file; arith (prime power over the mean of the two primes of its character in the batch) |
+| Table 2, row 40 | r_b = 0.505, 0.401, 0.344, 0.172; b = 0.018, 0.016 at 21 and 28 | F33.83, F33.85 | `E/two_parts.txt`, `E/two_parts.json` | file; arith |
+| Table 2, row 41 | g = 0.67, 0.71 against 0.61, 0.63: failed | F33.80 | `E/zoom_chi4_11.txt`, `E/zoom_chi5_17.txt`, `E/zoom_chi3_13.txt`, `E/zoom_chi5_19.txt` | file |
+| Section 6, Sizes; Section 7(c); Limits, item on sizes | the two size tests gave opposite verdicts; wave of 2: 0.45 to 0.86 on windows of two units, 0.62 to 0.80 (mean 0.67) on windows of four units, no clear rise; phase within 0.066 cycles on every window; formula 0.53 to 0.58 | F33.84 | `E/size_windows.txt`; `E/size_ahead_new.txt` for the formula | file. The check was made after the outcome of row 31 was read: exploration |
+| Section 6, Sizes | formula 3 on 14 < c <= 15.5: 0.855; formula 1: 0.824 | F33.84 | `E/ahead_14_16.txt` | file |
+| Section 8, opening | 48 whole numbers (4 to 32) | F33.85 | `E/bend_table.txt` | recount (46 windows with a non-zero sign, and 6 and 14 in chi4) |
+| Table 4 | ten new rows (chi4 at 21, 23, 25, 27, 29; chi5 at 27, 28, 29, 31, 32), matrix size 320 | F33.83, F33.85 | `E/bend_table.txt` | file |
+| Finding 4(a) | eighteen primes with d above 2: 0.17 to 0.49, mean 0.37; correlations 0.82 to 1.00 | F33.85 | `E/bend_table.json` | recount by a short program |
+| Finding 4(c) | eight composite numbers in characters: 0.01 to 0.09 | F33.85 | `E/bend_table.json` | recount (0.035, 0.045, 0.067, 0.034, 0.092, 0.033, 0.006, 0.029) |
+| Finding 4(d) | ten prime powers by s; by b: primes (16) 0.27 to 0.47, mean 0.37; prime powers (9) 0.06 to 0.17; composite numbers (10) -0.12 to +0.10, mean 0.02; ratios 0.58, 0.51; 0.34, 0.44, 0.40, 0.34; 0.26, 0.27; 0.17 | F33.76, F33.83, F33.85 | `E/two_parts.json` | recount by a short program; the five ratios of the older windows are taken from the log (F33.83) and agree with the two-digit values of the file to 0.02 |
+| Finding 4(e) | seven close-ups; matrix sizes; the failed test of the two signs | F33.70, F33.80, F33.81, F33.82 | `E/zoom_*.txt` | file |
+| Layout | page margins 1.8 cm (before: 2 cm), so that the note stays at 16 pages with the longer Table 4 | none | `writeup/noteE_waves.tex`, line 2 | build: 16 pages, no error, no undefined reference, no overfull box |
