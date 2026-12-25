@@ -1727,3 +1727,14 @@ Scripts `experiments/exp33_runs.py` (small certified runs at matrix sizes chosen
 - F33.94 The whole mod 4 batch at a third matrix size, registered before the runs (25 December 2026, 15:52; nothing computed): the character mod 4 near 23 and near 27 with matrix size 600 (the 20 cut-offs up to the whole number and one above, as in F33.93). With them all four windows (23, 25, 27, 29) have the sizes 320, 450 and 600.
   - REGISTERED (ratios at size 600): r_b(25) is 0.38 to 0.62 and r_b(27) is 0.21 to 0.45 (b over the mean b of the primes 23 and 29, all at size 600): HELD if both; FAILED otherwise.
   - REGISTERED (settling): at 23 and at 27 the step of b from size 450 to 600 is less than half of the step from 320 to 450 (+0.046 at 23, +0.014 at 27): HELD if both; FAILED otherwise. Expected: yes at 23; at 27 I am not sure (the steps are small).
+
+- F33.95 OUTCOMES of F33.94: the four windows of the character mod 4 at three matrix sizes (25 December 2026, 16:45; registered 15:52; 40 runs at matrix size 600 near 23 and near 27, every lowest state simple and even; outputs `results/exp33/size_check_batch_chi4.txt` (sizes 320 and 450), `size_check_batch_chi4_600.txt` (320 and 600); data `results/exp33/char_bends_chi4size600_23a.json`, `_23b`, `_27a`, `_27b`). This was the last run of the day.
+  - b at sizes 320, 450, 600 (in brackets the two steps):
+    - prime 23 (d = 5.75): 0.407, 0.453, **0.469** (+0.047, +0.016): settles (last step 3.5 per cent).
+    - square 25 (d = 6.25): 0.173, 0.215, **0.226** (+0.042, +0.011): settles (5 per cent).
+    - third power 27 (d = 6.75): 0.138, 0.152, **0.193** (+0.014, +0.040): does NOT settle; the last step is the larger one (26 per cent).
+    - prime 29 (d = 7.25): 0.280, 0.354, **0.413** (+0.073, +0.059): does not settle (17 per cent).
+  - **REGISTERED (ratios at size 600): HELD.** r_b(25) = **0.512** (band 0.38 to 0.62), r_b(27) = **0.436** (band 0.21 to 0.45; close to its upper limit). The three sizes side by side: square over mean prime 0.505, 0.533, 0.512; third power over mean prime 0.401, 0.377, 0.436. By the rms measure: 0.545, 0.577, 0.588 and 0.349, 0.375, 0.450.
+  - **REGISTERED (settling): FAILED** (23 settles: ratio of steps 0.34; 27 does not: 2.81). I had said I was not sure about 27.
+  - The picture that comes out of the eleven extra runs of the afternoon: the two windows with the smaller d (23 and 25, d below 6.3) have settled at matrix size 600 to a few per cent; the two with the larger d (27 and 29, d = 6.75 and 7.25) have not. So the larger the cut-off (in units of the conductor), the larger the matrix must be, and for d near 7 even 600 is not enough. From the two settled windows alone: **square over prime = 0.226 / 0.469 = 0.48.** For the third power no settled value exists (0.38 to 0.44 of the mean prime, moving).
+  - Final count of the registered statements of 25 December on the waves and bends: 72 read; 50 held, 9 failed, 9 between, 4 without such a verdict.
