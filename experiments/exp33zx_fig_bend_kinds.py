@@ -28,31 +28,31 @@ cols = [("prime", lambda r: r["kind"] == "prime"), ("square of a prime", lambda 
         ("third power", lambda r: r["kind"] == "prime power" and r["power"] == 3), ("fourth power", lambda r: r["kind"] == "prime power" and r["power"] == 4),
         ("fifth power", lambda r: r["kind"] == "prime power" and r["power"] == 5),
         ("composite number\n(two or more primes)", lambda r: r["kind"] == "composite")]
-fig, ax = plt.subplots(figsize=(10.2, 4.6), dpi=160)
+fig, ax = plt.subplots(figsize=(11.2, 4.9), dpi=160)
 ax.axhline(0, color=MUTED, lw=0.8)
 ax.yaxis.grid(True, color=GRID, lw=0.8); ax.set_axisbelow(True)
 pm = np.mean([r["rms_ratio"] * np.sign(r["correlation"]) for r in rows if r["kind"] == "prime"])
 for i, (name, sel) in enumerate(cols):
     if i < 5:
-        ax.plot([i - 0.38, i + 0.38], [pm / (i + 1)] * 2, color=MUTED, lw=1.2, ls=(0, (4, 3)), zorder=1)
-    for off, key in zip((-0.3, -0.1, 0.1, 0.3), SYS):
+        ax.plot([i - 0.46, i + 0.46], [pm / (i + 1)] * 2, color=MUTED, lw=1.2, ls=(0, (4, 3)), zorder=1)
+    for off, key in zip((-0.36, -0.12, 0.12, 0.36), SYS):
         pts = sorted([r for r in rows if sel(r) and r["system"] == key], key=lambda r: r["rms_ratio"] * np.sign(r["correlation"]))
         clusters = []                                # dots of one system that are close in height are spread sideways
         for r in pts:
             y = r["rms_ratio"] * np.sign(r["correlation"])
-            if clusters and abs(y - clusters[-1][-1][0]) < 0.03:
+            if clusters and abs(y - clusters[-1][-1][0]) < 0.045:
                 clusters[-1].append((y, r))
             else:
                 clusters.append([(y, r)])
         for cl in clusters:
             for n, (y, r) in enumerate(cl):
-                x = i + off + (n - (len(cl) - 1) / 2) * 0.075
+                x = i + off + (n - (len(cl) - 1) / 2) * 0.078
                 ax.plot(x, y, SYS[key][2], color=SYS[key][1], ms=7.5, mec="white", mew=1.0, zorder=3)
-                ax.annotate(str(r["k"]), (x, y), xytext=(0, 7) if len(cl) > 1 else (6, -3), ha="center" if len(cl) > 1 else "left",
+                ax.annotate(str(r["k"]), (x, y), xytext=(0, 6), ha="center",
                             textcoords="offset points", fontsize=7.5, color=INK, zorder=4)
-ax.text(1.0, 0.445, "dashed: the mean of the primes, divided by 1, 2, 3, 4, 5", fontsize=8.5, color=MUTED, ha="left", va="center")
+ax.text(0.62, 0.45, "dashed: the mean of the primes, divided by 1, 2, 3, 4, 5", fontsize=8.5, color=MUTED, ha="left", va="center")
 ax.set_xticks(range(len(cols))); ax.set_xticklabels([c[0] for c in cols])
-ax.set_xlim(-0.6, len(cols) - 0.4)
+ax.set_xlim(-0.65, len(cols) - 0.35)
 ax.set_ylabel("strength of the bend  (1 = what the single-wave law says)")
 ax.set_title("How strongly the curve bends just below a whole-number cut-off k   (small numbers at the dots: k)", fontsize=10.5, color=INK, loc="left")
 handles = [plt.Line2D([], [], marker=SYS[k][2], color=SYS[k][1], ls="", ms=7.5, mec="white", label=SYS[k][0]) for k in SYS]
