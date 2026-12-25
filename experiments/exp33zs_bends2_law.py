@@ -39,7 +39,7 @@ def main():
             continue
         c = grid(k); cc = c[1:-1]; lo = cc < k - 1e-9
         m2 = d2(np.array([r[1] for r in rows]), 1 / 64)
-        R = m2[17] - m2[13]          # d2(k - h) - d2(k - 5h): index i <-> j = -17 + i
+        R = m2[16] - m2[12]          # d2(k - h) - d2(k - 5h): index i <-> j = -17 + i  (first version had 17 and 13, one step off; corrected 25 December 12:18)
         x = m2[lo] - np.polyval(np.polyfit(cc[lo], m2[lo], 1), cc[lo])
         cache = {m: d2(P(m, c), 1 / 64) for m in range(1, 31) if m == 1 or mu(m)}
         cells = []

@@ -5,11 +5,18 @@ q = B measured / B single waves;  in brackets: rms measured / rms single waves, 
        5       5.00          +1    prime              240           +1.4         +2.2    +0.65     (0.38, +0.97)
        6       6.00          +1    composite          240          +12.6         -5.8    -2.17     (0.10, +0.80)
        7       7.00          +1    prime              240          -29.6        -80.6    +0.37     (0.38, +0.91)
+       8       8.00          +1    prime power        290           +9.5        -22.5    -0.42     (0.19, +0.85)
+       9       9.00          +1    prime power        390           +4.6         -6.1    -0.75     (0.28, +0.87)
+      10      10.00          +1    composite          510           +5.2        +31.6    +0.16     (0.14, +0.87)
+      11      11.00          +1    prime              650          +20.6        +44.4    +0.46     (0.45, +0.88)
+      12      12.00          +1    composite          810           -5.1         +6.7    -0.77     (0.11, +0.76)
    chi4:
        k   d = k/conductor   sign   kind           matrix size    B measured   B single     q       (rms ratio, correlation)
        5       1.25          +1    prime              200           +3.8        +24.7    +0.15     (0.02, -0.89)
        6       1.50          +0    composite          200           +0.4         +0.4     +nan     (nan, +0.42)
        7       1.75          -1    prime              200          -13.2        -30.2    +0.44     (0.38, +0.99)
+       9       2.25          +1    prime power        200           +8.6        +34.3    +0.25     (0.11, +0.64)
+      11       2.75          -1    prime              200          -16.0        -35.9    +0.44     (0.40, +1.00)
       13       3.25          +1    prime              200          +16.4        +35.4    +0.46     (0.39, +0.96)
       14       3.50          +0    composite          200           -0.2         +0.4     +nan     (nan, +0.11)
       15       3.75          -1    composite          200           -1.8        -33.5    +0.05     (0.04, +0.55)
@@ -25,6 +32,8 @@ q = B measured / B single waves;  in brackets: rms measured / rms single waves, 
       14       4.67          -1    composite          200           +1.2        -29.7    -0.04     (0.03, +0.93)
    chi5:
        k   d = k/conductor   sign   kind           matrix size    B measured   B single     q       (rms ratio, correlation)
+       8       1.60          -1    prime power        200           -3.0        -20.8    +0.14     (0.07, +0.18)
+       9       1.80          +1    prime power        200           +5.2        +21.5    +0.24     (0.09, +0.16)
       11       2.20          +1    prime              200           +9.2        +22.6    +0.41     (0.17, +0.82)
       12       2.40          -1    composite          200           -1.5        -24.4    +0.06     (0.09, -0.50)
       13       2.60          -1    prime              200          -12.3        -22.9    +0.54     (0.49, +1.00)
@@ -36,6 +45,6 @@ q = B measured / B single waves;  in brackets: rms measured / rms single waves, 
 
 Summary by kind (only cut-offs with d above 2 and a non-zero sign).  Here q is the rms ratio with the sign of the correlation,
 because in zeta the law's curvature swings up and down inside the window and B is then a poor measure (B of the law is +2.2 below 5 and -80.6 below 7):
-   prime         q from +0.17 to +0.49, mean +0.37   (zeta 5: +0.38, zeta 7: +0.38, chi4 13: +0.39, chi3 7: +0.26, chi3 11: +0.41, chi3 13: +0.39, chi5 11: +0.17, chi5 13: +0.49, chi5 17: +0.43, chi5 19: +0.42)
-   prime power   q from +0.09 to +0.15, mean +0.12   (chi3 8: +0.15, chi5 16: +0.09)
-   composite     q from -0.09 to +0.10, mean +0.01   (zeta 6: +0.10, chi4 15: +0.04, chi3 10: +0.07, chi3 14: +0.03, chi5 12: -0.09, chi5 14: -0.03, chi5 18: -0.01)
+   prime         q from +0.17 to +0.49, mean +0.38   (zeta 5: +0.38, zeta 7: +0.38, zeta 11: +0.45, chi4 11: +0.40, chi4 13: +0.39, chi3 7: +0.26, chi3 11: +0.41, chi3 13: +0.39, chi5 11: +0.17, chi5 13: +0.49, chi5 17: +0.43, chi5 19: +0.42)
+   prime power   q from +0.09 to +0.28, mean +0.17   (zeta 8: +0.19, zeta 9: +0.28, chi4 9: +0.11, chi3 8: +0.15, chi5 16: +0.09)
+   composite     q from -0.09 to +0.14, mean +0.04   (zeta 6: +0.10, zeta 10: +0.14, zeta 12: +0.11, chi4 15: +0.04, chi3 10: +0.07, chi3 14: +0.03, chi5 12: -0.09, chi5 14: -0.03, chi5 18: -0.01)
