@@ -1,0 +1,46 @@
+c = 13, edge R = 4 pi c = 163.36, ring points per R: 66.69; smooth members psi_4 ... psi_64 at the ring points 1 ... 1320 (19.8 R) in 4.2 s
+family run: edge2_family_c13 (30 smooth weights, 1766 new weights, centres up to 17.5 R = ring point 1169); states compared: matrix 960, matrix 1440, matrix 1920
+
+1. BELOW THE EDGE: the extra factor D = ln(state / even guess) at ring points.  s1 = -ln cos(p/2) (form A), s2 = -(1/4) ln cos p (form B).
+   check of this script: delta(x = 0.1) of the family built here = 0.3072; stored by the family run: 0.3072
+   state              delta(0.1)   D/s1 at x = 0.3, 0.6, 0.8 over its value at 0.1    D/s2 the same              2 c_1     c_2/c_1  (series in v, as in edge2_family.py)
+   matrix 960         0.4151       1.002  1.018  1.102                                 0.992  0.963  0.967          0.4134    +0.314
+   matrix 1440        0.3588       1.003  1.025  1.121                                 0.993  0.969  0.984          0.3572    +0.258
+   matrix 1920        0.3366       1.004  1.027  1.130                                 0.993  0.972  0.992          0.3351    +0.233
+   family S           0.2941       1.005  1.037  1.144                                 0.995  0.980  1.004          0.2927    +0.151
+   family S+M+P+O     0.3072       1.004  1.032  1.144                                 0.994  0.976  1.004          0.3058    +0.195
+
+2. ABOVE THE EDGE: the coefficients xi_j / xi_0 in blocks of x = t_j / R.
+   'size' = sum of (xi_j/xi_0)^2 in the block, divided by the same sum for the even guess.
+   'follows' = correlation of the family with the matrix state over the block, and sum (family - matrix)^2 / sum matrix^2.
+   block of x     points   size: matrix 960     matrix 1440    matrix 1920    family S       family S+M+P+O   | family follows: matrix 960           matrix 1440          matrix 1920       
+     1.0-  1.3       20          2.1395         2.0854         2.0642         1.2367         2.0363         |                 0.9999  0.0008      1.0000  0.0002      1.0000  0.0001      
+     1.3-  2.0       47          1.4271         1.3937         1.3810         1.1041         1.3647         |                 0.9996  0.0014      0.9999  0.0003      1.0000  0.0001      
+     2.0-  3.0       67          0.9615         0.9376         0.9295         0.8159         0.9194         |                 0.9982  0.0041      0.9996  0.0009      0.9999  0.0003      
+     3.0-  5.0      133          0.6647         0.6572         0.6563         0.6627         0.6497         |                 0.9963  0.0074      0.9987  0.0027      0.9991  0.0018      
+     5.0-  8.0      200          0.3902         0.3604         0.3587         0.4635         0.3510         |                 0.9157  0.1626      0.9757  0.0481      0.9872  0.0254      
+     8.0- 12.0      267          0.2824         0.3771         0.4159         0.4242         0.4583         |                 0.9903  0.0998      0.9961  0.0191      0.9968  0.0091      
+    12.0- 16.0      267          -              0.4404         0.4730         0.4718         0.5116         |                 -                  0.9954  0.0159      0.9959  0.0101      
+    16.0- 20.0      253          -              0.4470         0.4757         0.4700         0.5104         |                 -                  0.9891  0.0280      0.9916  0.0187      
+   norm sum 1 + 2 sum_j (xi_j/xi_0)^2 over the ring points up to the top of each state: matrix 960 3.429792,  matrix 1440 3.429773,  matrix 1920 3.429765,  family S 3.429750,  family S+M+P+O 3.429755
+
+3. THE PLACES WITH NO WEIGHT: sign changes of the running mean of j^2 xi_j (window +-4%, as in exp32h_sign_places.py).
+   formula (level formula of F29.7, nothing fitted): k=1: 406   k=2: 201   k=3: 135   k=4: 104   k=5: 85   k=6: 74
+   state               top of the running mean    places found (place / formula = ratio)
+   even guess           1270                      k=6: 74 / 74 = 0.997   k=5: 86 / 85 = 1.001   k=4: 102 / 104 = 0.984   k=3: 132 / 135 = 0.976   k=2: 195 / 201 = 0.968   k=1: 389 / 406 = 0.957
+   matrix 960            924                      k=6: 74 / 74 = 0.999   k=5: 85 / 85 = 1.000   k=4: 104 / 104 = 1.001   k=3: 136 / 135 = 1.006   k=2: 204 / 201 = 1.017   k=1: 439 / 406 = 1.079
+   matrix 1440          1270                      k=6: 74 / 74 = 0.999   k=5: 85 / 85 = 0.999   k=4: 104 / 104 = 1.000   k=3: 136 / 135 = 1.005   k=2: 203 / 201 = 1.012   k=1: 423 / 406 = 1.040
+   matrix 1920          1270                      k=6: 74 / 74 = 0.999   k=5: 85 / 85 = 0.999   k=4: 104 / 104 = 1.000   k=3: 136 / 135 = 1.003   k=2: 203 / 201 = 1.010   k=1: 416 / 406 = 1.024
+   family S             1270                      k=6: 74 / 74 = 1.000   k=5: 85 / 85 = 1.000   k=4: 103 / 104 = 0.997   k=3: 135 / 135 = 0.994   k=2: 201 / 201 = 1.000   k=1: 416 / 406 = 1.024
+   family S+M+P+O       1270                      k=6: 74 / 74 = 0.999   k=5: 85 / 85 = 0.999   k=4: 104 / 104 = 0.999   k=3: 135 / 135 = 1.000   k=2: 202 / 201 = 1.007   k=1: 412 / 406 = 1.013
+
+   running mean of j^2 xi_j / xi_0 at some ring points j (in units of 1e-3 x its largest size above the edge in the family):
+   j (j / last formula place):     203 (0.50)     304 (0.75)     365 (0.90)     406 (1.00)     447 (1.10)     508 (1.25)     609 (1.50)     711 (1.75)    1214 (2.99)
+   even guess                         +60.6         +247.4          +77.4          -71.7         -190.8         -376.6         -576.0         -738.5        -1084.6
+   matrix 960                         -11.6         +266.8         +166.4          +70.0          -22.5         -153.4         -322.7         -443.0              -
+   matrix 1440                         -3.2         +256.1         +141.3          +36.0          -64.0         -202.9         -381.3         -508.3         -805.6
+   matrix 1920                         +0.1         +252.2         +132.1          +23.4          -79.3         -221.3         -402.8         -531.8         -828.9
+   family S                           +16.2         +245.7         +128.4          +20.4          -76.2         -220.6         -386.0         -515.7         -797.7
+   family S+M+P+O                      +4.1         +247.3         +119.6           +9.3          -90.0         -239.1         -413.5         -586.7         -907.2
+
+total time 5.0 s; largest memory use of this process 106 MB

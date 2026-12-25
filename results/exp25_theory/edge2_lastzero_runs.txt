@@ -1,0 +1,58 @@
+THE LAST CORRECT ZERO, done again after the runs  (POST-DICTION for every run in the table; nothing here was registered before the runs)
+
+Airy number: arctan(Ai(Z)/Bi(Z))/pi = 0.01 at Z = 1.581; the script of phase 3 used 1.5.  Coefficient Z 2^(2/3) = 2.51 in place of 2.38 (the text said 2.4).
+log10 delta_4 interpolated in c (form a c + b ln c + d + e/c through c = 30, 40, 50, 100, 200); error when one point is left out: c = 40: -0.0000; c = 50: 0.0000; c = 100: -0.0000
+
+c = 64, N = 544: edge at 804.2, ring top at 1.0219 of the edge, log10 eps of the run = -333.3396, log10 delta_4 = -334.7876 (interpolated), rho of the run = 28.1
+   found: last good zero number 471 at 774.1 (mean gap there 1.31)
+   A closed form, Z = 1.5:              height 782.2, zero 477      (difference from found: +6)
+   B closed form, Z = 1.581:            height 781.2, zero 476      (+5)
+   C zero-by-zero, eps of the run:      zero 470 (773.0)             (-1)
+   D zero-by-zero, rho = 9 to 12.3:     zero 471 to 476                    (+0 to +5)
+   E closed form B with q = rho_run/10 = 2.81: height 776.5, zero 473   (+2)
+
+c = 80, N = 704: edge at 1005.3, ring top at 1.0041 of the edge, log10 eps of the run = -420.1515, log10 delta_4 = -421.6698 (interpolated), rho of the run = 33.0
+   found: last good zero number 627 at 973.2 (mean gap there 1.25)
+   A closed form, Z = 1.5:              height 981.9, zero 634      (difference from found: +7)
+   B closed form, Z = 1.581:            height 980.8, zero 633      (+6)
+   C zero-by-zero, eps of the run:      zero 626 (971.1)             (-1)
+   D zero-by-zero, rho = 9 to 12.3:     zero 627 to 632                    (+0 to +5)
+   E closed form B with q = rho_run/10 = 3.30: height 975.1, zero 629   (+2)
+
+c = 90, N = 810: edge at 1131.0, ring top at 1.0000 of the edge, log10 eps of the run = -474.4930, log10 delta_4 = -476.0140 (interpolated), rho of the run = 33.2
+   found: last good zero number 729 at 1098.8 (mean gap there 1.22)
+   A closed form, Z = 1.5:              height 1106.8, zero 736      (difference from found: +7)
+   B closed form, Z = 1.581:            height 1105.7, zero 735      (+6)
+   C zero-by-zero, eps of the run:      zero 728 (1096.4)             (-1)
+   D zero-by-zero, rho = 9 to 12.3:     zero 731                    (+2)
+   E closed form B with q = rho_run/10 = 3.32: height 1099.7, zero 730   (+1)
+
+c = 100, N = 924: edge at 1256.6, ring top at 1.0032 of the edge, log10 eps of the run = -528.8443, log10 delta_4 = -530.3825, rho of the run = 34.5
+   found: last good zero number 835 at 1225.9 (mean gap there 1.19)
+   A closed form, Z = 1.5:              height 1231.7, zero 840      (difference from found: +5)
+   B closed form, Z = 1.581:            height 1230.6, zero 839      (+4)
+   C zero-by-zero, eps of the run:      zero 829 (1219.1)             (-6)
+   D zero-by-zero, rho = 9 to 12.3:     zero 835                    (+0)
+   E closed form B with q = rho_run/10 = 3.45: height 1224.2, zero 833   (-2)
+   zero by zero near the end (error / mean gap):  measured;  law C (eps of the run);  law D (rho = 10);  Airy form of B, arctan(Ai/Bi)/pi
+       818    1205.0    0.00002     0.00003     0.00001     0.00003
+       820    1208.5    0.00049     0.00080     0.00023     0.00007
+       822    1209.9    0.00042     0.00069     0.00020     0.00010
+       824    1212.1    0.00040     0.00067     0.00020     0.00018
+       826    1215.4    0.00049     0.00086     0.00025     0.00041
+       828    1217.2    0.00072     0.00130     0.00038     0.00062
+       830    1219.6    0.00732     0.01352     0.00391     0.00108
+       832    1221.7    0.00316     0.00597     0.00173     0.00171
+       834    1225.0    0.00245     0.00507     0.00147     0.00343
+       835    1225.9    0.00649     0.01377     0.00399     0.00405
+       836    1227.2    0.02466     0.05577     0.01615     0.00531
+       837    1227.9    0.04512     0.09336     0.02704     0.00606
+       838    1228.8    0.01516     0.03044     0.00882     0.00715
+
+SUMMARY (difference from the found zero number):
+     c      N    found     A (Z = 1.5)   B (Z = 1.58)   C (eps of run)   D (rho 9-12.3)   E (B, q = rho_run/10)    rho of the run
+     64    544     471        +6            +5             -1            +0/+5             +2                   28.1
+     80    704     627        +7            +6             -1            +0/+5             +2                   33.0
+     90    810     729        +7            +6             -1            +2                +1                   33.2
+    100    924     835        +5            +4             -6            +0                -2                   34.5
+

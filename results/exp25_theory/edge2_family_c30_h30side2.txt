@@ -1,0 +1,30 @@
+c = 30, gamma = 188.4956, edge R = 4 pi c = 376.991; smooth members psi_4 ... psi_132; steps of the centres: main 0.50, side 2.00 rad; lowest centre 0.85 R
+smooth members at 265 ring points below 1.3 R computed in 4.0 s (setup 3.1 s)
+check against the members stored by edge_family.py (7 members, 7230 zeros): largest difference / largest value = 0.0e+00
+smooth members at the 79 zeros deep in the valley (below 201.26): computed with 85-digit zeros in 3.9 s; psi_4 at the first zero 1.668e-79, with the zero moved by 1e-70: change 3.2e-73
+zeros used: 25880 (the first 79 are deep in the valley), up to 60.0 R; tail factor 1.2607 on the band x > 30.0
+HELD-OUT TEST: the minimisation sees only the 11693 zeros below 30 R (tail factor 1.3120 on its band x > 15.0); the energy is then counted with all 25880 zeros
+note: rho of the state given here (matrix 1920) is 9.1689; edge_family.py had used a state with rho = 9.265511355805518.  'true' below means the state given here,
+      except in the tables at the zeta zeros and on the fine grid, which still use the state of edge_family.py.
+centres per point: main 148 (from 0.85 R to 9.0 R), side 39; widths from 1.08 to 239
+new members: main (n = 1) 296, prime powers 2262, other n 0   [zeros used: 25880]
+memory expected from the number of columns (2622): about 638 MB; limit set for this run: 900 MB
+norm: F(0)^2 of the even guess with unit norm, exact sum over the ring points: 0.762259;  rule of T9.4 used by edge_family.py: 0.762268  (ratio 0.99999)
+
+ENERGIES (rho = eps/delta_4).  True state at N = 1920: rho = 9.1689.   Values of edge_family.py (with the rule of T9.4 for the norm): even guess 12.6310, smooth family (65 members) nan
+energy matrix (25880 zeros, 2622 columns) in 1.1 s
+  Penalty: mu^2 x (sum of squares of the weights of the new members), in units where the edge wave of the guess and the peak of
+  every new member have size 1.  It keeps the new part of 'edge size' (weights of order 1 to 1000), which is what makes the
+  norm rule F(0) = fixed valid.  The energy shown is the true energy of the state found (the penalty is not in it).
+  1/g0 = size of the edge wave of the guess / its value at t = 0 = 7.59e-78
+   family       members    mu       rho        rho/true   kappa_eff   weight of psi_8   delta(x=0.1)   a_8 c^2     largest / rms new weight   largest smooth weight
+   even guess       0    0        12.8409    1.4005     3.871
+   S               64    0        10.9455    1.1938     3.300       -0.2334          0.4865        0.00553      0.0e+00  0.0e+00    0.24
+                 held-out test: value with the zeros below 30 R only (what the minimiser saw) 10.8120;  with all zeros 10.9455;  difference +1.23%
+   S+M            360    0.03      9.3112    1.0155     2.807       -0.3236          0.6749        0.00766      1.2e+02  2.4e+01    0.54
+                 held-out test: value with the zeros below 30 R only (what the minimiser saw) 8.9146;  with all zeros 9.3112;  difference +4.45%
+   S+M+P         2622    0.03      8.9796    0.9794     2.707       -0.3102          0.6469        0.00734      4.6e+01  3.6e+00    1.60
+                 held-out test: value with the zeros below 30 R only (what the minimiser saw) 8.4852;  with all zeros 8.9796;  difference +5.83%
+   S+P           2326    0.03      8.7908    0.9588     2.650       -0.3260          0.6798        0.00772      2.9e+01  2.8e+00    1.72
+                 held-out test: value with the zeros below 30 R only (what the minimiser saw) 8.6284;  with all zeros 8.7908;  difference +1.88%
+total time 12.4 s; largest memory use of this process 570 MB   (held-out test: the other tables are not made)

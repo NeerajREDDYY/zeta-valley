@@ -1,0 +1,27 @@
+c = 20, gamma = 125.6637, edge R = 4 pi c = 251.327; smooth members psi_4 ... psi_92; steps of the centres: main 0.50, side 1.00 rad; lowest centre 0.85 R
+smooth members at 155 ring points below 1.3 R computed in 1.1 s (setup 1.4 s)
+check against the members stored by edge_family.py (19 members, 16254 zeros): largest difference / largest value = 0.0e+00
+smooth members at the 27 zeros deep in the valley (below 95.87): computed with 85-digit zeros in 1.0 s; psi_4 at the first zero 1.063e-51, with the zero moved by 1e-70: change 0.0e+00
+zeros used: 16281 (the first 27 are deep in the valley), up to 60.0 R; tail factor 1.2690 on the band x > 30.0
+HELD-OUT TEST: the minimisation sees only the 10205 zeros below 40 R (tail factor 1.2972 on its band x > 20.0); the energy is then counted with all 16281 zeros
+centres per point: main 101 (from 0.85 R to 10.4 R), side 52; widths from 1.08 to 324
+new members: main (n = 1) 202, prime powers 2184, other n 0   [zeros used: 16281]
+norm: F(0)^2 of the even guess with unit norm, exact sum over the ring points: 0.756828;  rule of T9.4 used by edge_family.py: 0.756861  (ratio 0.99996)
+
+ENERGIES (rho = eps/delta_4).  True state at N = 1920: rho = 9.4325.   Values of edge_family.py (with the rule of T9.4 for the norm): even guess 12.2343, smooth family (45 members) nan
+energy matrix (16281 zeros, 2430 columns) in 0.6 s
+  Penalty: mu^2 x (sum of squares of the weights of the new members), in units where the edge wave of the guess and the peak of
+  every new member have size 1.  It keeps the new part of 'edge size' (weights of order 1 to 1000), which is what makes the
+  norm rule F(0) = fixed valid.  The energy shown is the true energy of the state found (the penalty is not in it).
+  1/g0 = size of the edge wave of the guess / its value at t = 0 = 7.13e-51
+   family       members    mu       rho        rho/true   kappa_eff   weight of psi_8   delta(x=0.1)   a_8 c^2     largest / rms new weight   largest smooth weight
+   even guess       0    0        12.2343    1.2970     3.688
+   S               44    0        10.6807    1.1323     3.220       -0.2413          0.5137        0.00591      0.0e+00  0.0e+00    0.24
+                 held-out test: value with the zeros below 40 R only (what the minimiser saw) 10.7031;  with all zeros 10.6807;  difference -0.21%
+   S+M            246    0.03      9.4106    0.9977     2.837       -0.2829          0.6023        0.00692      1.0e+02  2.2e+01    0.39
+                 held-out test: value with the zeros below 40 R only (what the minimiser saw) 9.3588;  with all zeros 9.4106;  difference +0.55%
+   S+M+P         2430    0.03      9.1263    0.9675     2.751       -0.2642          0.5623        0.00646      3.9e+01  2.3e+00    1.16
+                 held-out test: value with the zeros below 40 R only (what the minimiser saw) 9.0384;  with all zeros 9.1263;  difference +0.97%
+   S+P           2228    0.03      9.1075    0.9655     2.746       -0.2710          0.5768        0.00663      9.7e+00  1.4e+00    1.27
+                 held-out test: value with the zeros below 40 R only (what the minimiser saw) 9.1077;  with all zeros 9.1075;  difference -0.00%
+total time 4.3 s; largest memory use of this process 448 MB   (held-out test: the other tables are not made)

@@ -584,3 +584,404 @@ Every run: from the project root, after `/usr/bin/python3 tools/memcheck.py 1` h
 What a result of (a) and (b) would mean: if rho at c = 20 stays within 0.3% from X = 40 to 60, and if the value
 counted with all zeros in (b) is within 0.3% of 9.04, the family value at c = 20 stands. If rho still rises with X
 at 60, the limit is higher than 9.04 by about the last step.
+
+
+---
+
+# Fourth task (25 December 2026, 07:07 to 07:45): the four checks, the family against matrix 2400, and cut-off 30
+
+Asked by the coordinator after the run c = 20 with matrix 2400 (FINDINGS F32.15 to F32.23). Rules as before: only stored
+states and stored zeta zeros, no eigenvalue run, every job below 1 GB, one job at a time. Labels in this section:
+**CHECKED** (by numbers), **HEURISTIC** (a rule read from the numbers, no derivation), **GUESS**.
+Words: "cut X" means that only the zeta zeros below X times R are used and the rest is counted by the tail rule;
+"centres up to S" means that the new members of the family sit at heights up to S times R.
+
+## G0. In short
+
+1. **All four checks were run. The weak point of section F9 is real, and its size is now measured** (CHECKED).
+   The minimiser does gain from the tail rule when the new members sit near the band that the rule counts twice.
+   The reference runs (centres up to 18 R, zeros up to 60 R) have a little of this gain in them. With the centres
+   kept below 12 R the gain is gone (the value does not depend on the cut any more), and the number is then an
+   honest **upper bound**. The truth lies near or between the two family values where it is known:
+
+   | c | safe value of rho (upper bound) | delta | reference value in sections 0 to F10 | truth, where known |
+   |---|---|---|---|---|
+   | 5 | 7.0625 | 0.6545 | 7.0578, 0.6530 | 7.0563, 0.655 |
+   | 8 | 7.7789 | 0.7796 | 7.7665, 0.7761 | 7.772, 0.778 |
+   | 13 | 9.3938 | 0.3157 | 9.3543, 0.3072 | not known (matrix 2400: 9.446, 0.327) |
+   | 20 | 9.0836 | 0.5714 | 9.0398, 0.5616 | not known (matrix 2400: 9.353, 0.633) |
+
+   At c = 5 and c = 8 the safe value is 0.09% above the truth (it must be above; the rest is the gain from members
+   above 12 R, which the safe family does not have). The reference value is 0.02% above the truth at c = 5 and
+   0.07% below it at c = 8.
+
+2. **c = 20: the value moves by 0.18% when the cut goes from 60 R to 40 R, and "9.04 to 9.13" still stands**
+   (CHECKED for the upper end, HEURISTIC for the lower end). It can now be said more sharply:
+   **rho for an infinite matrix at c = 20 is below 9.09** (upper bound), **and most likely between 9.04 and 9.08**
+   (between the two family values); delta between 0.56 and 0.57. The old number 9.040 is the low end, not the
+   middle. For c = 13: below 9.40, most likely 9.35 to 9.39, delta 0.307 to 0.316 (the coordinator's common curve:
+   9.375 and 0.310, in the middle of this range).
+
+3. **Family against matrix 2400 at c = 20** (CHECKED). In every number I looked at, the matrix states 960, 1920, 2400
+   move towards the family as the matrix grows: delta 0.690, 0.652, 0.633 (family 0.571); shape number 0.446, 0.426,
+   0.410 (family 0.359); coefficients below 8 R (the family follows matrix 2400 to 0.02 to 1.2%, better than it
+   follows 1920 and 960). **The last place with no weight: the family has it at 1185 to 1191, that is 2.0 to 2.5%
+   above the formula value 1162**, not at 1162 itself; the matrix states have 1304 (matrix 1920) and 1260 (matrix
+   2400). The same small excess over the formula is there where the truth is known (c = 5: 0.9%, c = 8: 4.4%, family
+   and matrix alike). So the 8.5% excess of matrix 2400 is the matrix size; the limit is about 1188.
+
+4. **c = 30** (section G7; the range is HEURISTIC, the upper bound is CHECKED): **rho for an infinite matrix is below
+   8.71 and most likely between 8.57 and 8.67; delta 0.665 to 0.69.** The largest stored state (matrix 1920, rho =
+   9.169, delta = 0.802) is at least 5.3% above the limit, most likely 5.8 to 7.0%. The shape number is +0.05 to +0.09
+   (close to form B). This rests on less than the values at c <= 20: see G7.
+
+5. The last good zero, done again for the runs c = 64, 80, 90, 100 (post-diction), and the shape of the closed models
+   with real output lines: section G5.
+
+6. **What went wrong**: one job (the first at c = 30) reached 945 MB by my watch and 970 MB by its own count, nearer
+   to the limit of 1 GB than I had planned (G9). Nothing went above 1 GB. Three jobs were refused by the memory
+   check at 07:27 and run two minutes later. Computing time: 15.5 minutes in 117 jobs.
+
+## G1. Check 1: the list of zeros cut at X times R
+
+Final family (all n; at c = 5 all n are prime powers). As in the first test (X = 20), the centres of the new members
+stop at 0.3 X R. CHECKED.
+
+| cut X | c = 5 | c = 8 | c = 13 | c = 20 | delta at c = 20 |
+|---|---|---|---|---|---|
+| 10 R | 6.963 | 7.494 | 8.565 | 8.076 | 0.330 |
+| 20 R | 7.008 | 7.700 | 9.211 | 8.767 | 0.502 |
+| 30 R | 7.048 | 7.722 | 9.310 | 8.959 | 0.546 |
+| 40 R | 7.051 | 7.742 | 9.356 | 9.024 | 0.559 |
+| 50 R | 7.049 | 7.772 | 9.361 | 9.031 | 0.560 |
+| 60 R (reference) | 7.058 | 7.767 | 9.354 | 9.040 | 0.562 |
+| truth | 7.056 | 7.772 | | | |
+
+**Plainly, for c = 20:** from 60 R down to 50 R the value moves by 0.10%, down to 40 R by 0.18%, down to 30 R by
+0.9%, down to 20 R by 3.0%. So between 40 R and 60 R the value is steady to 0.2%. This scan alone cannot tell
+whether 60 R is enough, because two things change with X at once (the zeros and the members). Sections G2 and G3
+separate them.
+
+## G2. Check 2: the held-out test (E2_XSOLVE)
+
+The minimisation sees only the zeros below X R (with the tail rule on its own top band). The energy of the state it
+finds is then counted with all zeros up to 60 R. "seen" is what the minimiser reports, "counted" is the second
+number. CHECKED. (c = 20: members at prime powers only, to stay small with two matrices.)
+
+| X | c = 8: seen, counted | c = 13: seen, counted | c = 20: seen, counted |
+|---|---|---|---|
+| 10 R | 7.494, 8.387 (+11.9%) | 8.565, 11.922 (+39%) | 8.114, 14.081 (+74%) |
+| 20 R | 7.700, 7.919 (+2.8%) | 9.211, 9.759 (+6.0%) | 8.793, 9.717 (+10.5%) |
+| 30 R | 7.722, 7.852 (+1.7%) | 9.310, 9.514 (+2.2%) | 8.979, 9.230 (+2.8%) |
+| 40 R | 7.742, 7.804 (+0.8%) | 9.356, 9.424 (+0.7%) | 9.038, 9.126 (+1.0%) |
+
+* The code path was untested before. It ran at the first try, and two things check it: the "seen" values are equal
+  to the values of the cut scan (7.7418 at c = 8, X = 40; 8.7926 at c = 20, X = 20, prime powers), and for the
+  smooth family alone, which has little room to use the rule, seen and counted agree to 0.1 to 0.3% from 30 R on.
+* **The result is a clear yes: the minimiser gains from the rule.** At c = 8, where the truth is 7.772, the "seen"
+  value is below the truth at every X and the "counted" value is above it. A value below the truth is not possible
+  for an honest count.
+* The gain falls by a factor 2 to 4 for every 10 R. Carried on to 60 R this gives 0.1 to 0.3% (HEURISTIC).
+* The counted values are honest upper bounds. The clean row is 30 R (there the band that the rule uses, 30 to 60 R,
+  was not seen by the minimiser at all): **rho at c = 20 is below 9.23**, from a state that never saw a zero above
+  30 R. The matrix 2400 has 9.353.
+
+## G3. Two more tests, which separate the two effects
+
+**(a) All zeros up to 60 R, centres up to S R** (CHECKED). c = 20: prime powers only.
+
+| centres up to (real highest centre) | c = 5 | c = 8 | c = 13 | c = 20 |
+|---|---|---|---|---|
+| 3 R | 7.0657 | 7.7918 | 9.4374 | 9.1644 |
+| 6 R | 7.0640 | 7.7847 | 9.4007 | 9.1154 |
+| 9 R | 7.0636 | 7.7829 | 9.3976 | 9.1011 |
+| 12 R | 7.0625 | 7.7789 | 9.3938 | 9.0932 |
+| reference rule, 18 R (13.5, 16.2, 17.5, 17.8 R) | 7.0578 | 7.7665 | 9.3543 | 9.0516 |
+| 24 R (18.3, 21.9, 23.7, 22.8 R) | 7.0421 | 7.7362 | 9.3035 | 9.0098 |
+| 30 R (24.7, 29.5 R) | 7.0083 | 7.7059 | | |
+| truth | 7.0563 | 7.772 | | |
+
+Up to 12 R the value falls slowly and stays above the truth (c = 5 and 8), as an honest calculation must. When the
+centres come near the band above 30 R, which the rule counts 2.27 times, the value falls faster and goes below the
+truth: by 0.2% and 0.5% at 24 R, by 0.7% and 0.9% at 30 R. That is the gain from the rule. The reference runs
+(centres up to 18 R) sit where this has just begun. The check that the new option changes nothing: "18 R" with
+prime powers at c = 20 gives 9.0516, the value of the reference run.
+
+The state shows the same thing (c = 20, energy by bands, all n): with centres up to 18 R the wave is 16% smaller in
+the band 30 to 60 R (0.077 against 0.092) and 20% larger between 14 and 30 R (0.213 against 0.177) than with
+centres up to 12 R. The minimiser moves weight out of the band that counts twice.
+
+**(b) A fixed set of members, the cut moved** (CHECKED). If the tail rule were exact, a fixed set of members would
+give the same value for every cut.
+
+| centres, cut | c = 5 | c = 8 | c = 13 | c = 20 (prime powers) |
+|---|---|---|---|---|
+| up to 6 R: cut 30, 40, 50, 60 R | 7.0697, 7.0691, 7.0666, 7.0640 | 7.7866, 7.7901, 7.7875, 7.7847 | 9.3910, 9.4088, 9.4053, 9.4007 | 9.0503, 9.1077, 9.1163, 9.1154 |
+| up to 12 R: cut 30, 40, 50, 60 R | 6.9962, 7.0511, 7.0618, 7.0625 | 7.6523, 7.7418, 7.7716, 7.7789 | 9.2420, 9.3562, 9.3874, 9.3938 | 8.9139, 9.0384, 9.0808, 9.0932 |
+
+With centres up to 6 R the value is the same to 0.1% from 40 R on. With centres up to 12 R the last step (50 to
+60 R) is +0.01%, +0.09%, +0.07%, +0.14%, and the steps shrink by a factor 3 to 5 for every 10 R; what is left above
+60 R is less than +0.01%, about +0.03%, +0.02%, and +0.05 to 0.09% (HEURISTIC). So with centres up to 12 R and
+zeros up to 60 R the family value is honest to about 0.1% or better.
+
+## G4. What follows: the safe values, and corrections to the sections above
+
+**The safe rule: centres up to 12 R, zeros up to 60 R.** I chose "12 R" after looking at these scans, so the choice
+is informed by c = 5 and c = 8, where the truth is known; any choice between 6 R and 12 R gives the same value to
+0.1% at c <= 13 and to 0.25% at c = 20. Nothing else is changed, and nothing is fitted to a true state.
+
+| c | rho | delta at x = 0.1 | shape number c_2/c_1 | a_8 c^2 | truth or largest matrix |
+|---|---|---|---|---|---|
+| 5 | 7.0625 | 0.6545 | -0.623 | 0.00856 | 7.0563; 0.655; -0.628 |
+| 8 | 7.7789 | 0.7796 | -0.257 | 0.00952 | 7.772; 0.778; -0.257 |
+| 13 | 9.3938 | 0.3157 | +0.208 | 0.00370 | matrix 2400: 9.446; 0.327; +0.222 |
+| 20 | 9.0836 (prime powers only: 9.0932) | 0.5714 | +0.359 | 0.00657 | matrix 2400: 9.353; 0.633; +0.410 |
+
+* **These are upper bounds** (CHECKED up to the small rest of G3b): every family state is a real function in the
+  window, so its energy cannot be below the lowest eigenvalue. With the rest above 60 R: rho for an infinite matrix
+  is below 7.063, 7.781, 9.396 and 9.09 at c = 5, 8, 13, 20.
+* **Where the truth is** (HEURISTIC): at c = 8 it lies between the two family values (0.09% below the safe value,
+  0.07% above the reference value); at c = 5 it is 0.09% below the safe value and 0.02% below the reference value.
+  If c = 13 and c = 20 behave like this, the truth is between the reference and the safe value: **9.35 to 9.39 at
+  c = 13 and 9.04 to 9.08 at c = 20**. I cannot say more from the family alone: the step from "6 R" to "12 R" grows
+  with c (0.02%, 0.07%, 0.07%, 0.25% at c = 5, 8, 13, 20), so the gain from the members above 12 R may grow too.
+  A second route that shares nothing with this one agrees: the coordinator's common curve of the matrix runs gives
+  9.375 and 9.04 to 9.10 (F32.21).
+* delta: along the family, delta changes by 0.22 for a change of 1 in rho. So delta = 0.307 to 0.316 (c = 13) and
+  0.56 to 0.57 (c = 20) (HEURISTIC).
+* The new run c = 13 with matrix 2400 (finished 07:07; rho = 9.446, delta = 0.3267, shape number +0.222, last place
+  414) lies between matrix 1920 and the family in each of these numbers (family: 9.39, 0.316, +0.208, 413).
+
+**Corrections to the sections above** (the text there is left as it was):
+
+1. Section 0, point 1, and F3: "rho agrees to 0.01% (c = 5) and 0.07 to 0.2% (c = 8)". The numbers are right, but the
+   close agreement was partly two errors of about 0.1% that cancel: the reference family lacks members above 18 R
+   (too high) and gains from the tail rule (too low). The honest statement: the safe family is 0.09% above the
+   truth at both cut-offs; delta agrees to 0.1 to 0.2%; the shape numbers agree as before (-0.623 against -0.628,
+   -0.257 against -0.257).
+2. Section 0, points 2 and 3, F5, F10 point 3: the limits "9.354 and 0.307" (c = 13) and "9.04 and 0.562"
+   (c = 20) are the low ends of the range, not its middle. Now: 9.35 to 9.39 and 0.307 to 0.316; 9.04 to 9.08 (bound
+   9.09) and 0.56 to 0.57. The stored states with matrix 1920 are 1.1 to 1.5% (c = 13) and 3.9 to 4.3% (c = 20)
+   above the limit.
+3. F9, "the weak point": its size is now measured (G2, G3). The sentence there that the family at c = 13 (9.354)
+   agrees with the limit read from the matrix runs (9.36 to 9.37) compared two numbers that were both a little low.
+4. F4 and section 0, point 7 (level shift at c = 20): with the safe family the shift is 0.058 to 0.070 ring spacings
+   for x from 2 to 14 (reference family: 0.053 to 0.062; stored state 0.08 to 0.15). The conclusion stays.
+5. F6 (the shape number): with the safe family -0.62, -0.26, +0.21, +0.36 for c = 5, 8, 13, 20, and now
+   +0.05 to +0.09 at c = 30 (G7). So c = 20 is a local maximum, as the stored data had suggested.
+6. F10, the registered numbers: unchanged. The one for c = 20 with matrix 2400 was tested by the coordinator and held
+   (F32.19).
+
+## G5. Checks 3 and 4: the two small scripts
+
+**The last good zero for four runs** (`edge2_lastzero_runs.txt`; a POST-DICTION for every run). The number is the
+predicted zero number minus the found one.
+
+| c | matrix | found | closed form, Z = 1.5 | closed form, Z = 1.581 | zero by zero, eps of the run | zero by zero, rho = 9 to 12.3 | closed form with the error times rho_run/10 | rho of the run |
+|---|---|---|---|---|---|---|---|---|
+| 64 | 544 | 471 | +6 | +5 | -1 | 0 to +5 | +2 | 28.1 |
+| 80 | 704 | 627 | +7 | +6 | -1 | 0 to +5 | +2 | 33.0 |
+| 90 | 810 | 729 | +7 | +6 | -1 | +2 | +1 | 33.2 |
+| 100 | 924 | 835 | +5 | +4 | -6 | 0 | -2 | 34.5 |
+
+So the closed form is 4 to 7 zeros too high in all four runs (the same numbers as the coordinator's table
+`results/exp32/last_good_zero_large_c.txt` for Z = 1.581). The zero-by-zero law with the eigenvalue of the run is
+one zero low at c = 64, 80, 90 and six low at c = 100. At c = 100 it gives errors 1.6 to 2.3 times the measured
+ones near the end (zero 830: 0.0135 of a gap predicted, 0.0073 measured), and with rho = 10 it gives 0.5 to 0.65
+of the measured ones. CHECKED as arithmetic; no law here was registered before the runs.
+
+**The shape of the closed models** (`edge2_shape_model.txt`): the script was run again and its last lines are now
+real output: c_2/c_1 = 0.34 to 0.35 (model 1) and 0.40 to 0.44 (plain symbol) for every c from 5 to 100. The table
+did not change. The family gives -0.62, -0.26, +0.21, +0.36, +0.07 for c = 5, 8, 13, 20, 30, so the closed models
+do not describe the shape. CHECKED.
+
+## G6. Task 2: the family state against the stored state with matrix 2400 (c = 20)
+
+Script `edge2_coeffs.py`. The coefficient of a matrix state is its transform at a ring point,
+xi_j / xi_0 = (-1)^j F(t_j) / F(0). The family state is a function, so it has such a number for every j. The script
+builds the family state again from its stored weights (check: it gives the same delta as the family run, 0.5714)
+and compares. "Family" below is the safe family (centres up to 12 R); the reference family gives nearly the same
+(file `edge2_coeffs_c20.txt`). All CHECKED.
+
+**(a) The extra factor below the edge.**
+
+| state | delta at x = 0.1 | form A at x = 0.3, 0.6, 0.8 (ratio to x = 0.1) | form B the same | shape number c_2/c_1 |
+|---|---|---|---|---|
+| matrix 960 | 0.6904 | 1.002, 1.008, 1.009 | 0.992, 0.953, 0.882 | +0.446 |
+| matrix 1920 | 0.6524 | 1.003, 1.011, 1.014 | 0.992, 0.955, 0.886 | +0.426 |
+| matrix 2400 | 0.6330 | 1.003, 1.013, 1.017 | 0.992, 0.957, 0.889 | +0.410 |
+| family | 0.5714 | 1.004, 1.019, 1.029 | 0.994, 0.963, 0.899 | +0.359 |
+
+Every column moves towards the family as the matrix grows. Form A is still flat to 1.7% at matrix 2400; the
+family says 2.9% in the limit.
+
+**(b) The coefficients above the edge**, in blocks of x = t_j / R. "Size" is the sum of squares in the block divided
+by the same sum for the even guess. "Rest" is sum (family - matrix)^2 / sum matrix^2.
+
+| block | size: matrix 1920 | matrix 2400 | family | rest against matrix 960 | 1920 | 2400 |
+|---|---|---|---|---|---|---|
+| 1.0 to 1.3 R | 2.555 | 2.534 | 2.466 | 0.08% | 0.03% | 0.02% |
+| 1.3 to 2 R | 0.813 | 0.805 | 0.779 | 0.26% | 0.12% | 0.07% |
+| 2 to 3 R | 0.600 | 0.597 | 0.588 | 0.39% | 0.16% | 0.10% |
+| 3 to 5 R | 0.499 | 0.490 | 0.464 | 2.3% | 1.2% | 0.9% |
+| 5 to 8 R | 0.388 | 0.381 | 0.371 | 3.4% | 1.6% | 1.2% |
+| 8 to 12 R | 0.359 | 0.312 | 0.253 | | 27% | 18% |
+| 12 to 16 R | 0.107 | 0.137 | 0.232 | | 41% | 15% |
+| 16 to 20 R | | 0.182 | 0.218 | | | 5% |
+
+Below 8 R the family is the matrix state to about 1%, and the rest shrinks with the matrix in every block. Between
+8 R and 16 R, where the last place sits (ring points 1160 to 1300 are 9.7 to 10.8 R), they still differ by 15 to
+18%, and this is where the matrix state moves most (27% to 18%, 41% to 15% from matrix 1920 to 2400). The norm
+sums agree to 3 parts in a million (3.958379 and 3.958368).
+
+**(c) The places with no weight** (sign changes of the running mean of j^2 xi_j; the functions are copied unchanged
+from `experiments/exp32h_sign_places.py`, and for the matrix states the script gives the coordinator's numbers).
+
+| state | k = 3 | k = 2 | k = 1 (the last place) | last place / formula |
+|---|---|---|---|---|
+| formula | 382 | 572 | 1162 | 1 |
+| even guess | 376 | 558 | 1124 | 0.968 |
+| matrix 960 | 390 | 593 | | |
+| matrix 1920 | 389 | 588 | 1304 | 1.123 |
+| matrix 2400 | 389 | 586 | 1260 | 1.085 |
+| family, smooth members only | 385 | 580 | 1192 | 1.026 |
+| family, centres up to 12 R | 385 | 581 | 1191 | 1.025 |
+| family, reference (centres up to 18 R) | 385 | 578 | 1185 | 1.020 |
+
+**Answer to the question: no, not at the formula value, but 2.0 to 2.5% above it (1185 to 1191 against 1162), and
+far below the matrix states (1304, 1260).** The same at the other cut-offs:
+
+| c | formula | family | matrix states |
+|---|---|---|---|
+| 5 | 32 | 1.009 | 1.009 (matrix 1920) |
+| 8 | 117 | 1.044 | 1.047, 1.045 (matrix 960, 1920) |
+| 13 | 406 | 1.016 (413) | 1.079, 1.040, 1.024, 1.019 (matrix 960, 1440, 1920, 2400: 439, 423, 416, 414) |
+| 20 | 1162 | 1.020 to 1.025 | 1.123, 1.085 (matrix 1920, 2400) |
+
+So the small excess over the formula (1 to 4%) belongs to the true state; it is the known small rest of the level
+formula. What is above that in a matrix state is the matrix size, and it goes away as the matrix grows (c = 13:
+8%, 4%, 2.4%, 1.9% against 1.6%). The place is set by the smooth part of the state: the smooth family alone, with
+no free side waves, already has it at 1192.
+
+## G7. Task 3: the family value at cut-off 30
+
+What was done: 65 smooth members (psi_4 to psi_132) at the 25,880 zeta zeros up to 60 R (6.5 minutes in two jobs), then 14
+short jobs of 10 to 16 seconds. The memory limit did not allow the full family of the other cut-offs (it would have about 8,000 columns). So
+the members sit at prime powers only, and after the first run the side centres are 1.5 rad apart, not 1.0.
+All numbers CHECKED as numbers; the readings are labelled.
+
+| centres up to | side spacing | cut | rho | delta | shape number |
+|---|---|---|---|---|---|
+| 12 R (10.8 R) | 1.0 rad | 40 R | 8.5539 | 0.6639 | +0.051 |
+| 12 R | 1.5 | 40 R | 8.5752 | 0.6679 | |
+| 12 R | 1.5 | 50 R | 8.6420 | 0.6827 | |
+| **12 R** | **1.5** | **60 R** | **8.6681** | **0.6882** | **+0.079** |
+| 9 R | 1.5 | 60 R | 8.6825 | 0.6914 | |
+| 6 R (5.9 R) | 1.5 | 40 R | 8.6718 | 0.6898 | |
+| 6 R | 1.5 | 50 R | 8.7005 | 0.6957 | |
+| 6 R | 1.5 | 60 R | 8.7064 | 0.6967 | +0.089 |
+| reference rule (15.6 R) | 1.5 | 60 R | 8.6370 | 0.6812 | +0.071 |
+| 12 R | 2.0 | 60 R | 8.6772 | 0.6898 | |
+| 12 R | 3.0 | 60 R | 8.6922 | 0.6920 | |
+| 12 R, all n | 3.0 | 60 R | 8.6476 | 0.6844 | +0.076 |
+| 12 R, 55 smooth members | 2.0 | 60 R | 8.6812 | 0.6888 | |
+| 12 R, 45 smooth members | 2.0 | 60 R | 8.7925 | 0.6728 | |
+| 12 R, 35 smooth members | 2.0 | 60 R | 8.8585 | 0.6586 | |
+
+Penalty mu = 0.3, 0.1, 0.03, 0.01, 0.003 (third bold row): 8.7016, 8.6814, 8.6681, 8.6591, 8.6493.
+Held-out test at 30 R (side spacing 2.0, centres up to 9 R): seen 8.485, counted 8.980.
+Stored matrix states, N = 560, 960, 1440, 1920: rho = 10.648, 9.659, 9.266, 9.169; delta = 1.074, 0.902, 0.823,
+0.802; shape number +0.311, +0.264, +0.214, +0.197.
+
+**The reading.**
+
+1. **Upper bound: rho for an infinite matrix at c = 30 is below 8.71** (CHECKED, with one small step that is
+   HEURISTIC). With centres up to 6 R the value is 8.6718, 8.7005, 8.7064 for the cuts 40, 50, 60 R: the steps shrink
+   by a factor 5, so the limit is about 8.709. Every such state is a real function, so the lowest eigenvalue cannot be
+   above its energy. Even the crudest honest number (held-out test, 8.98) is 2% below matrix 1920.
+   **So matrix 1920 (9.169) is at least 5.3% above the limit.**
+2. With centres up to 12 R the value at 60 R is 8.668, but here the cut is not yet settled (steps +0.067, +0.026);
+   carried on it gives 8.685 to 8.70 (HEURISTIC). This is the main difference from c <= 20, where 60 R was enough.
+3. What can still lower the number, each read from a pair of runs above or from the smaller cut-offs:
+   finer side spacing, 0.1 to 0.25%; members at all n, 0.1% (as at c = 20) to 0.5% (measured at the wide spacing,
+   where it is largest); a smaller penalty, 0.1 to 0.2%; members above 12 R, 0.1 to 0.4% (HEURISTIC: 0.09% at c = 5
+   and 8; here the reference rule, which has such members, is 0.36% below the bold row).
+4. The smooth members are enough: 55 and 65 members differ by 0.05% (45 members: 1.3% higher). This is the rule
+   "all members up to about psi_(4c)" of F2 again.
+5. **Range: rho = 8.57 to 8.67** (HEURISTIC: 8.685 to 8.70 from point 2, lowered by the four corrections of point 3,
+   all at their small size or all at their large size: 0.4% to 1.35%), **upper bound 8.71; delta = 0.665 to 0.69;
+   shape number +0.05 to +0.09; a_8 c^2 = 0.0077; kappa_eff = 2.58 to 2.61.** Matrix 1920 is then 5.8 to 7.0% above
+   the limit in rho and 0.11 to 0.14 above in delta.
+6. The coordinator's rough guess from the common curve was 5 to 8%. I did not tune to it: the choices (12 R, 60 R,
+   65 members, penalty 0.03) are those of the other cut-offs, and the number at the end is what came out.
+
+**What this rests on, and what is weaker than at c <= 20.**
+* There is no settled matrix state at c = 30 to compare with. At c = 5 and 8 the same method is within 0.09% of
+  the truth; at c = 13 and 20 it agrees with the common curve to 0.2 to 0.5%. That is the whole support.
+* The cut is less settled (point 2), the side spacing is wider, and only prime powers carry members. Each costs a
+  few tenths of a percent, in known directions; I put them into the range, not into the bound.
+* The zero-by-zero comparison printed in `edge2_family_c30_s12.txt` uses the state with matrix 1440 that
+  `edge_family.py` had stored; it is far from settled and is no test.
+
+## G8. Numbers that can be tested (written 25 December 2026, about 07:40, before any such run)
+
+1. c = 20, last place with no weight (GUESS for the two matrix sizes, from how the place came down at c = 13 and
+   between matrix 1920 and 2400): about 1245 +- 12 with matrix 2880, about 1213 +- 10 with matrix 3840. Limit:
+   1188 +- 4 (CHECKED as the value of the family; that the true state has it there is HEURISTIC). The formula
+   value 1162 is not reached.
+2. c = 20, infinite matrix: rho below 9.09, most likely 9.04 to 9.08; delta 0.56 to 0.57; shape number +0.36;
+   level shift 0.06 to 0.07 ring spacings for x from 2 to 14. The numbers of F10 for matrix 2880 and 3840 stay.
+3. c = 13, infinite matrix: rho below 9.40, most likely 9.35 to 9.39; delta 0.307 to 0.316; last place 413 +- 2.
+4. c = 30, infinite matrix: rho below 8.71, most likely 8.57 to 8.67; delta 0.665 to 0.69; shape number +0.05 to
+   +0.09. Any matrix run at c = 30 that gives rho below 8.5, or a settled value above 8.71, would show the family wrong.
+5. The run c = 13 with matrix 2400 was finished when I started; I wrote no number for it before, so it is not a test
+   of mine. It lies where the family says (G4).
+
+## G9. What went wrong, what I could not do, memory and time
+
+* **Memory.** Before every job the memory check had to print OK, and a watch looked at the job twice a second.
+  The first job at c = 30 (zeros to 40 R, side spacing 1.0) had 4,830 columns, not the 3,400 I had expected from
+  c = 20, and reached **945 MB by the watch and 970 MB by its own count**. The limit of 1 GB was not passed, but
+  the margin was far smaller than planned, and the watch (set to 950 MB then) did not act. After that the script
+  got a check of its own: it works out the memory from the number of columns and stops before the matrix is built
+  if more than 900 MB is expected; the watch was set to 920 MB. The largest job after that used 692 MB by its own
+  count (671 MB by the watch). The second largest job of the whole task was the full safe family at c = 20: 799 MB
+  by its own count (776 MB by the watch).
+  All jobs with exit code, largest memory and time: `edge2_task4_runs.log`.
+* **Refused jobs.** At 07:27:49 the memory check said NO three times (free 8.4 GB, other jobs of the coordinator).
+  Nothing was started then; the same jobs ran from 07:29.
+* **Changed script.** `edge2_family.py` (my script of the third task) got new options: E2_SMAXX (highest centre),
+  E2_SKIP_O (prime powers only), E2_MEMLIMIT_MB, reuse and extension of the stored smooth members, and the right rho
+  when another state is given. The defaults give the old runs (checked on one value: 9.0516). The version behind
+  sections 0 to F12 is kept as `edge2_family_before_task4.py`.
+* **Not done.**
+  (1) The zeros above 60 R were not used. The stored list goes up to 198 R at c = 20, but the smooth members there
+  cost about 8 minutes for each cut-off. So "what is left above 60 R" in G3b and G7 is read from the trend, not
+  counted.
+  (2) c = 30 with members at all n at the normal spacing, and the run "centres up to 12 R, spacing 1.0, cut 60 R":
+  too large for 1 GB.
+  (3) No fine grid at c = 30 (side waves, level shift): left out to save time.
+* **Time.** 15.5 minutes of computing in 117 jobs (limit: about 40 minutes). The longest: 245 s and 146 s (smooth
+  members at c = 30).
+* I touched no process that I did not start. Nothing was committed. No file outside `results/exp25_theory/edge2_*`
+  and this report was changed.
+
+## G10. Files of the fourth task (all in `results/exp25_theory/`)
+
+| file | what it is |
+|---|---|
+| `edge2_task4.sh` | every run of this section, by parts; the memory check and the watch are in it |
+| `edge2_task4_runs.log` | one line for every job: exit code, largest memory, seconds |
+| `edge2_family.py` | the family calculation with the new options; `edge2_family_before_task4.py` is the old version |
+| `edge2_family_c{5,8,13,20}_x{10..50}.txt` | check 1, the cut scan (G1) |
+| `edge2_family_c{8,13,20}_h{10..40}.txt` | check 2, the held-out test (G2) |
+| `edge2_family_c{5,8,13,20}_s{3..30}.txt`, `_s{6,12}x{20..50}.txt` | the two extra tests (G3) |
+| `edge2_family_c{5,8,13}_s12.txt`, `edge2_family_c20_s12full.txt` (+ `.json`, `.npz`) | the safe values (G4) |
+| `edge2_lastzero_runs.txt`, `edge2_shape_model.txt` | checks 3 and 4 (G5) |
+| `edge2_coeffs.py`, `edge2_coeffs_c{5,8,13}_s12.txt`, `edge2_coeffs_c20_s12full.txt`, `edge2_coeffs_c{5,8,13,20}.txt` | task 2 (G6); the last four use the reference family |
+| `edge2_family_c30_s12.txt` (main run), `_T40s12`, `_s12x40`, `_s12x50`, `_s6`, `_s6x40`, `_s6x50`, `_s9`, `_ref`, `_s12side2`, `_s12side3P`, `_s12side3`, `_s12side2_J35`, `_J45`, `_J55`, `_h30side2` | task 3 (G7) |
+| `edge2_smooth_c30_J65_T22619.npz` (and `_T15079`) | stored smooth members at c = 30 (intermediate data, 14 MB and 9 MB) |
+
+To repeat one part, from the project root: `zsh results/exp25_theory/edge2_task4.sh cut20` (parts: cut5, cut8, cut13,
+cut20, held8, held13, held20, range5, range8, range13, range20, cutrange5 to cutrange20, full20, small, coeffs,
+coeffs12, coeffs13b, c30a, c30b, c30c, c30d, c30g).

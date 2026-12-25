@@ -29,6 +29,9 @@ energy matrix (computed in pieces, so the memory stays small), with a small pena
 
 Usage:  edge2_family.py c state.json
 Environment: E2_DPHI_MAIN (0.5), E2_DPHI_SIDE (1.0), E2_XLOW (0.85), E2_MU (list of penalties), E2_MU_REF (0.03), E2_TAG
+Added for the fourth task (defaults leave every earlier run unchanged): E2_SKIP_O=1 (no members at the n that are not prime
+powers; saves memory), E2_SMAXX (highest centre of the new members in units of R; default 0.3 x highest zero used),
+E2_XCUT, E2_XSOLVE (tests of the tail rule, see the code), and a stored file of smooth members with MORE members is reused.
 Input (read only): edge_family_c{c}.npz, edge_levels_c{c}.npz (smooth members and the true state at the zeros and on the fine grid).
 Output: edge2_family_c{c}{tag}.txt, .json
 Memory below 1 GB, a few minutes.
@@ -154,14 +157,33 @@ else:
     zuse = np.array([float(z_) for z_ in zs_s] + zs_f)
     assert np.allclose(zuse[:len(zst)], zst[:len(zuse)]), "the zero lists do not match"
     cache = D + "edge2_smooth_c%d_J%d_T%d.npz" % (c, Jmax, int(Tm))
+    if not os.path.exists(cache):
+        # fourth task: a stored file with MORE smooth members (same zeros) can be used; its first columns are the same members
+        import glob
+        nJ = lambda p_: int(p_.split("_J")[-1].split("_")[0])
+        big = sorted([p_ for p_ in glob.glob(D + "edge2_smooth_c%d_J*_T%d.npz" % (c, int(Tm))) if nJ(p_) > Jmax], key=nJ)
+        if big:
+            cache = big[0]
+            pr("smooth members: the first %d members of the stored file %s are used" % (nm, cache))
     if os.path.exists(cache):
-        Cc = np.load(cache); ReB_st = Cc["ReB"]; Gm_own = Cc["grid"]
-        assert ReB_st.shape == (len(zuse), nm)
+        Cc = np.load(cache); ReB_st = Cc["ReB"][:, :nm]; Gm_own = Cc["grid"][:, :nm] if Cc["grid"].size else Cc["grid"]
+        assert [int(v) for v in Cc["mem"][:nm]] == mem and ReB_st.shape == (len(zuse), nm)
     else:
         t0 = time.time()
-        ReB_st = smooth_at(zuse, zs_s + [None] * len(zs_f))
-        lv_ = D + "edge_levels_c%d.npz" % c
-        Gm_own = smooth_at(np.load(lv_)["t"]) if (os.path.exists(lv_) and os.environ.get("E2_NOGRID", "0") == "0") else np.zeros((0, nm))
+        prev_ = None                 # fourth task: a stored file with the same members and FEWER zeros is extended, not computed again
+        for p_ in glob.glob(D + "edge2_smooth_c%d_J%d_T*.npz" % (c, Jmax)):
+            Cp = np.load(p_)
+            if len(Cp["zeros"]) < len(zuse) and np.allclose(Cp["zeros"], zuse[:len(Cp["zeros"])]) and (prev_ is None or len(Cp["zeros"]) > len(prev_["zeros"])):
+                prev_ = {k_: Cp[k_] for k_ in ("zeros", "ReB", "grid")}
+        n0_ = len(prev_["zeros"]) if prev_ is not None else 0
+        ex_ = zs_s + [None] * len(zs_f)
+        ReB_st = smooth_at(zuse[n0_:], ex_[n0_:])
+        if n0_:
+            ReB_st = np.vstack([prev_["ReB"], ReB_st]); Gm_own = prev_["grid"]
+            pr("smooth members: %d zeros taken from a stored file, %d zeros computed now" % (n0_, len(zuse) - n0_))
+        else:
+            lv_ = D + "edge_levels_c%d.npz" % c
+            Gm_own = smooth_at(np.load(lv_)["t"]) if (os.path.exists(lv_) and os.environ.get("E2_NOGRID", "0") == "0") else np.zeros((0, nm))
         np.savez(cache, ReB=ReB_st, grid=Gm_own, mem=np.array(mem), zeros=zuse)
         pr("smooth members psi_4 ... psi_%d computed at %d zeros (up to %.1f R) and on the fine grid in %.0f s (kept in %s)" % (mem[-1], len(zuse), zuse[-1] / R, time.time() - t0, cache))
     ci7 = [k_ for k_, m in enumerate(mem) if m in memst]
@@ -238,14 +260,22 @@ rho_true = float((eps_true / arb(Z["d4"].item())).mid()) if False else None
 # rho of the true state from the stored json of edge_family (same delta_4)
 fam_old = json.load(open(D + "edge_family_c%d.json" % c))
 rho_true = fam_old.get("rho_true_N"); rho_even_old = fam_old["rho_guess_even"]
+if d4 > 1e-290:                    # fourth task: the state given on the command line may be another one than edge_family.py used
+    rho_state_ = float(eps_true.mid()) / d4
+    if rho_true is None or abs(rho_state_ / rho_true - 1) > 1e-6:
+        pr("note: rho of the state given here (matrix %d) is %.4f; edge_family.py had used a state with rho = %s.  'true' below means the state given here," % (Ntrue, rho_state_, rho_true))
+        pr("      except in the tables at the zeta zeros and on the fine grid, which still use the state of edge_family.py.")
+        rho_true = rho_state_
 rho_AQ7_old = ([f["rho"] for f in fam_old["families"] if f["name"] == "AQ%d" % Jmax] + [float("nan")])[0]
 # ---------------------------------------------------------------------------------------------------------------------
 # 3. the new members
 # ---------------------------------------------------------------------------------------------------------------------
+SMAXX = float(os.environ.get("E2_SMAXX", "0"))           # highest centre in units of R (0 = the default rule, 0.3 x highest zero)
+SKIP_O = os.environ.get("E2_SKIP_O", "0") != "0"         # 1 = no members at the n that are not prime powers
 def centres(dphi):
     s = XLOW * R; res = []
     d0 = dphi / (0.5 * math.log(2.0))
-    smax = 0.3 * (XSOLVE * R if XSOLVE else gam[-1])
+    smax = SMAXX * R if SMAXX else 0.3 * (XSOLVE * R if XSOLVE else gam[-1])
     while s < smax:
         xx = s / R
         if xx <= 1.0:
@@ -267,6 +297,8 @@ sM, aM = centres(DPM); sS, aS = centres(DPS)
 blocks = [("M", 1, "c", sM, aM)]
 for n in range(2, c):
     kind = "P" if mangoldt(n) > 0 else "O"
+    if kind == "O" and SKIP_O:
+        continue
     blocks.append((kind, n, "c", sS, aS))
     if c % n != 0:
         blocks.append((kind, n, "a", sS, aS))
@@ -294,6 +326,14 @@ def cols_of(kinds):
     return np.array([k for i, b in enumerate(blocks) if b[0] in kinds for k in range(bstart[i], bstart[i + 1])], dtype=int)
 pr("centres per point: main %d (from %.2f R to %.1f R), side %d; widths from %.2f to %.0f" % (len(sM), sM[0] / R, sM[-1] / R, len(sS), aM.min(), aM.max()))
 pr("new members: main (n = 1) %d, prime powers %d, other n %d   [zeros used: %d]" % (len(cols_of("M")), len(cols_of("P")), len(cols_of("O")), nz))
+# fourth task: a guard on the memory.  Rule read from the earlier runs: about 220 + 45 (columns/1000)^2 MB (more with E2_XSOLVE).
+MEMLIM = float(os.environ.get("E2_MEMLIMIT_MB", "0"))
+if MEMLIM:
+    est_ = 220 + 45 * ((M_ + 1) / 1000.0) ** 2 * (1.35 if XSOLVE else 1.0)
+    pr("memory expected from the number of columns (%d): about %.0f MB; limit set for this run: %.0f MB" % (M_, est_, MEMLIM))
+    if est_ > MEMLIM:
+        pr("STOPPED before the energy matrix is built: too many columns for the memory limit")
+        out.close(); sys.exit(3)
 above = x > 1
 g0 = 1.0 / math.sqrt(np.mean(RZ[above, 0] ** 2))            # overall scale: the guess has size 1 above the edge
 ysm = RZ[:, 0] * g0
@@ -433,6 +473,7 @@ for name, cols in fam_defs:
         res["families"].append({"name": name, "members": int(nS + len(cols)), "mu": mu if len(cols) else 0, "rho": rho, "rho_over_true": rho / rho_true, "w8": float(a_s[k8 - 1] / a0),
                                 "delta01": dl, "a8c2": float(-a8c2(a_s)), "max_new_weight": float(np.max(np.abs(bsel))) if len(cols) else 0.0})
         if XSOLVE:
+            res["families"][-1]["rho_seen_by_minimiser"] = CLAIM[(len(cols), mu)]
             pr("                 held-out test: value with the zeros below %.0f R only (what the minimiser saw) %.4f;  with all zeros %.4f;  difference %+.2f%%" % (
                 XSOLVE, CLAIM[(len(cols), mu)], rho, 100 * (rho / CLAIM[(len(cols), mu)] - 1)))
         if mu == MU_REF:

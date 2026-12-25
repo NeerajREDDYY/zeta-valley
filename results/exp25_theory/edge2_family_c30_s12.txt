@@ -1,0 +1,102 @@
+c = 30, gamma = 188.4956, edge R = 4 pi c = 376.991; smooth members psi_4 ... psi_132; steps of the centres: main 0.50, side 1.50 rad; lowest centre 0.85 R
+smooth members at 265 ring points below 1.3 R computed in 4.2 s (setup 3.2 s)
+smooth members: 16202 zeros taken from a stored file, 9599 zeros computed now
+smooth members psi_4 ... psi_132 computed at 25801 zeros (up to 60.0 R) and on the fine grid in 129 s (kept in results/exp25_theory/edge2_smooth_c30_J65_T22619.npz)
+check against the members stored by edge_family.py (7 members, 7230 zeros): largest difference / largest value = 0.0e+00
+smooth members at the 79 zeros deep in the valley (below 201.26): computed with 85-digit zeros in 4.0 s; psi_4 at the first zero 1.668e-79, with the zero moved by 1e-70: change 3.2e-73
+zeros used: 25880 (the first 79 are deep in the valley), up to 60.0 R; tail factor 1.2607 on the band x > 30.0
+note: rho of the state given here (matrix 1920) is 9.1689; edge_family.py had used a state with rho = 9.265511355805518.  'true' below means the state given here,
+      except in the tables at the zeta zeros and on the fine grid, which still use the state of edge_family.py.
+centres per point: main 150 (from 0.85 R to 10.8 R), side 52; widths from 1.08 to 350
+new members: main (n = 1) 300, prime powers 3016, other n 0   [zeros used: 25880]
+memory expected from the number of columns (3380): about 734 MB; limit set for this run: 900 MB
+norm: F(0)^2 of the even guess with unit norm, exact sum over the ring points: 0.762259;  rule of T9.4 used by edge_family.py: 0.762268  (ratio 0.99999)
+
+ENERGIES (rho = eps/delta_4).  True state at N = 1920: rho = 9.1689.   Values of edge_family.py (with the rule of T9.4 for the norm): even guess 12.6310, smooth family (65 members) nan
+energy matrix (25880 zeros, 3380 columns) in 1.3 s
+  Penalty: mu^2 x (sum of squares of the weights of the new members), in units where the edge wave of the guess and the peak of
+  every new member have size 1.  It keeps the new part of 'edge size' (weights of order 1 to 1000), which is what makes the
+  norm rule F(0) = fixed valid.  The energy shown is the true energy of the state found (the penalty is not in it).
+  1/g0 = size of the edge wave of the guess / its value at t = 0 = 7.59e-78
+   family       members    mu       rho        rho/true   kappa_eff   weight of psi_8   delta(x=0.1)   a_8 c^2     largest / rms new weight   largest smooth weight
+   even guess       0    0        12.8409    1.4005     3.871
+   S               64    0        10.8832    1.1870     3.281       -0.2385          0.4970        0.00564      0.0e+00  0.0e+00    0.25
+   S+M            364    0.3       9.5831    1.0452     2.889       -0.3057          0.6375        0.00724      2.3e+01  4.2e+00    0.31
+   S+M            364    0.1       9.2635    1.0103     2.793       -0.3318          0.6920        0.00785      4.6e+01  1.0e+01    0.39
+   S+M            364    0.03      9.0830    0.9906     2.738       -0.3412          0.7116        0.00808      1.2e+02  2.3e+01    0.53
+   S+M            364    0.01      9.0398    0.9859     2.725       -0.3439          0.7172        0.00814      2.1e+02  3.9e+01    0.61
+   S+M            364    0.003     9.0256    0.9844     2.721       -0.3439          0.7172        0.00814      2.8e+02  7.4e+01    1.14
+   S+M+P         3380    0.3       8.7016    0.9490     2.623       -0.3327          0.6938        0.00788      4.0e+00  4.9e-01    0.65
+   S+M+P         3380    0.1       8.6814    0.9468     2.617       -0.3314          0.6910        0.00784      7.4e+00  8.5e-01    0.92
+   S+M+P         3380    0.03      8.6681    0.9454     2.613       -0.3300          0.6882        0.00781      2.3e+01  2.0e+00    1.37
+   S+M+P         3380    0.01      8.6591    0.9444     2.610       -0.3291          0.6863        0.00779      7.0e+01  5.2e+00    2.64
+   S+M+P         3380    0.003     8.6493    0.9433     2.607       -0.3282          0.6845        0.00777      1.9e+02  1.7e+01    6.02
+   S+P           3080    0.3       8.7145    0.9504     2.627       -0.3339          0.6962        0.00790      4.0e+00  5.1e-01    0.65
+   S+P           3080    0.1       8.6987    0.9487     2.622       -0.3330          0.6944        0.00788      7.4e+00  8.1e-01    0.93
+   S+P           3080    0.03      8.6905    0.9478     2.620       -0.3322          0.6928        0.00786      1.5e+01  1.7e+00    1.43
+   S+P           3080    0.01      8.6864    0.9474     2.619       -0.3319          0.6920        0.00785      3.3e+01  3.7e+00    2.72
+   S+P           3080    0.003     8.6820    0.9469     2.617       -0.3316          0.6914        0.00785      1.4e+02  1.2e+01    6.18
+   The tables below are for mu = 0.03.
+   (true state: delta(x=0.1) = 0.8023)
+
+  STORED STATES at other matrix sizes N, against the family (which has no matrix size):
+       N     ring top / R      rho       delta(x=0.1)
+      560        2.7         10.6475      1.0738
+      960        4.7          9.6587      0.9024
+     1440        7.1          9.2655      0.8230
+     1920        9.4          9.1689      0.8023
+   family S+M+P                  8.6681      0.6882      (mu = 0.03)
+
+BELOW THE EDGE: D = ln(state / even guess) at ring points, divided by s1 = -ln cos(p/2) and by s2 = -(1/4) ln cos p
+     x        s1        s2      | true: D/s1   D/s2  | S         D/s1   D/s2  | S+M       D/s1   D/s2  | S+M+P     D/s1   D/s2 
+   0.049   0.00030   0.00030  |     0.8018   0.8016  |            0.4968  0.4967 |            0.7110  0.7107 |            0.6876  0.6874 | 
+   0.098   0.00120   0.00121  |     0.8023   0.8013  |            0.4970  0.4964 |            0.7116  0.7107 |            0.6882  0.6873 | 
+   0.201   0.00512   0.00515  |     0.8043   0.8001  |            0.4978  0.4952 |            0.7143  0.7106 |            0.6906  0.6870 | 
+   0.299   0.01156   0.01170  |     0.8076   0.7981  |            0.4990  0.4932 |            0.7187  0.7103 |            0.6946  0.6865 | 
+   0.402   0.02153   0.02201  |     0.8129   0.7950  |            0.5008  0.4898 |            0.7258  0.7098 |            0.7010  0.6856 | 
+   0.500   0.03464   0.03593  |     0.8201   0.7907  |            0.5032  0.4851 |            0.7354  0.7090 |            0.7097  0.6842 | 
+   0.598   0.05223   0.05528  |     0.8304   0.7845  |            0.5060  0.4781 |            0.7489  0.7075 |            0.7218  0.6820 | 
+   0.701   0.07733   0.08442  |     0.8464   0.7753  |            0.5097  0.4668 |            0.7696  0.7049 |            0.7404  0.6782 | 
+   0.799   0.11105   0.12701  |     0.8717   0.7622  |            0.5140  0.4494 |            0.8014  0.7007 |            0.7688  0.6722 | 
+   0.848   0.13381   0.15853  |     0.8926   0.7534  |            0.5171  0.4365 |            0.8268  0.6979 |            0.7915  0.6680 | 
+   0.902   0.16687   0.20955  |     0.9389   0.7477  |            0.6035  0.4806 |            0.8841  0.7040 |            0.8399  0.6688 | 
+  drift of D/shape from x = 0.1 to 0.6 (max - min over mean):  true: s1 0.035, s2 0.021;  S: s1 0.018, s2 0.037;  S+M: s1 0.051, s2 0.004;  S+M+P: s1 0.048, s2 0.008
+
+  THE SHAPE as a power series in v = -tan^2(p/2), fitted on the 118 ring points with 0.04 < x < 0.62:  D = -(c_1 (v + v^3/3) + c_2 v^2)
+  [cos(p/2)^(-delta) has c_2/c_1 = 0.5;   (cos p)^(-delta/4) has c_2/c_1 = 0;  both have the third coefficient c_1/3]
+     state        2 c_1 (= delta)    c_2/c_1     largest error of the fit / largest D
+     true           0.8020           +0.197      7.6e-05
+     S              0.4977           +0.357      4.4e-04
+     S+M            0.7113           +0.048      1.7e-04
+     S+M+P          0.6880           +0.079      1.9e-04
+
+  THE SHAPE of the stored states at other matrix sizes (same ring points, same fit):
+       N     ring top / R    delta(x=0.1)   drift of D/s1   drift of D/s2   (x = 0.1 to 0.6)    2 c_1     c_2/c_1
+      560        2.7         1.0738         0.022           0.034                            1.0737    +0.311
+      960        4.7         0.9024         0.027           0.029                            0.9021    +0.264
+     1440        7.1         0.8230         0.033           0.023                            0.8226    +0.214
+     1920        9.4         0.8023         0.035           0.021                            0.8020    +0.197
+   family S+M+P             0.6882         0.048           0.008                            0.6880    +0.079
+
+AT THE ZETA ZEROS: 2 sum F(gamma)^2 by bands of x, divided by delta_4 (direct evaluation of the states)
+     band of x     zeros   true        even guess   S            S+M          S+M+P     
+     0.00-  0.50      73       -          0.0001       0.0014       0.0005       0.0003    
+     0.50-  0.90      89       -          0.0009       0.0135       0.0013       0.0001    
+     0.90-  1.00      25      1.2986      0.4431       0.8328       1.2607       1.2101    
+     1.00-  1.10      24      1.3260      2.0280       2.2848       1.2815       1.2551    
+     1.10-  1.30      52      1.6508      1.4989       1.8884       1.5747       1.5526    
+     1.30-  1.60      80      1.0334      1.3149       1.2018       1.0268       0.9579    
+     1.60-  2.00     112      0.8769      1.0226       1.0615       0.9057       0.8126    
+     2.00-  3.00     301      1.0507      1.7553       1.2076       1.0150       0.9682    
+     3.00-  5.00     656      0.8389      1.5500       0.9926       0.8401       0.7986    
+     5.00-  8.00    1072       -          0.9609       0.5340       0.4487       0.4255    
+     8.00- 14.00    2333       -          0.8044       0.3737       0.3268       0.3074    
+    14.00- 30.00    6876       -          0.6339       0.2210       0.1804       0.1769    
+    30.00-120.00   14187       -          0.3662       0.1195       0.0977       0.0898    
+   all zeros + tail                        12.8409      10.8832       9.0830       8.6681      (must agree with the table of energies)
+  zero by zero above 1.05 R (1685 zeros): correlation with the true F(gamma), and sum (true - model)^2 / sum true^2:
+     even guess  0.8222   0.4320
+     S           0.9098   0.2053
+     S+M         0.9646   0.0703
+     S+M+P       0.9940   0.0126
+total time 144.9 s; largest memory use of this process 692 MB

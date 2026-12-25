@@ -10,6 +10,6 @@ shape 1 = cos(p/2)^(-delta): c_2/c_1 = 0.500, c_3/c_1 = 0.333;   shape 2 = (cos 
     50      1.932         0.471        0.344     0.202      |                        0.177    0.438     0.274
    100      1.932         0.471        0.344     0.202      |                        0.157    0.444     0.280
 
-So the closed models give a shape between the two: c_2/c_1 about 0.38 to 0.45 (shape 1 has 0.5, shape 2 has 0), the same for
-every c.  The family calculation and the true states have -0.63 (c = 5), -0.27 (c = 8), +0.2 (c = 13), +0.35 (c = 20):
-see edge2_family_c*.txt.  (The last two lines are written by hand from those files; this script does not read them.)
+So both closed models give a shape between the two simple forms, nearer to shape 1: c_2/c_1 = 0.34 to 0.35 (model 1) and
+0.40 to 0.44 (plain symbol), almost the same for every c.  For the family calculation and the true states see the files
+edge2_family_c*.txt (table 'THE SHAPE as a power series').

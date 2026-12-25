@@ -1,0 +1,112 @@
+c = 8, gamma = 50.2655, edge R = 4 pi c = 100.531; smooth members psi_4 ... psi_40; steps of the centres: main 0.50, side 1.00 rad; lowest centre 0.85 R
+smooth members at 43 ring points below 1.3 R computed in 0.1 s (setup 0.3 s)
+check against the members stored by edge_family.py (7 members, 5633 zeros): largest difference / largest value = 0.0e+00
+zeros used: 3496 (the first 0 are deep in the valley), up to 40.0 R; tail factor 1.3003 on the band x > 20.0
+centres per point: main 40 (from 0.85 R to 5.7 R), side 21; widths from 1.08 to 96
+new members: main (n = 1) 80, prime powers 336, other n 84   [zeros used: 3496]
+norm: F(0)^2 of the even guess with unit norm, exact sum over the ring points: 0.731296;  rule of T9.4 used by edge_family.py: 0.731814  (ratio 0.99929)
+
+ENERGIES (rho = eps/delta_4).  True state at N = 1920: rho = 7.7815.   Values of edge_family.py (with the rule of T9.4 for the norm): even guess 9.7463, smooth family (19 members) nan
+energy matrix (3496 zeros, 518 columns) in 0.0 s
+  Penalty: mu^2 x (sum of squares of the weights of the new members), in units where the edge wave of the guess and the peak of
+  every new member have size 1.  It keeps the new part of 'edge size' (weights of order 1 to 1000), which is what makes the
+  norm rule F(0) = fixed valid.  The energy shown is the true energy of the state found (the penalty is not in it).
+  1/g0 = size of the edge wave of the guess / its value at t = 0 = 9.22e-19
+   family       members    mu       rho        rho/true   kappa_eff   weight of psi_8   delta(x=0.1)   a_8 c^2     largest / rms new weight   largest smooth weight
+   even guess       0    0         9.7652    1.2549     2.944
+   S               18    0         8.5059    1.0931     2.564       -0.2821          0.6651        0.00812      0.0e+00  0.0e+00    0.28
+   S+M             98    0.03      7.8538    1.0093     2.368       -0.3369          0.7943        0.00970      2.9e+01  7.2e+00    0.50
+   S+M+P          434    0.03      7.7931    1.0015     2.349       -0.3322          0.7834        0.00956      5.6e+00  1.3e+00    1.15
+   S+M+P+O        518    0.03      7.7901    1.0011     2.348       -0.3320          0.7828        0.00956      4.5e+00  8.7e-01    0.90
+   S+P            354    0.03      7.7978    1.0021     2.351       -0.3328          0.7849        0.00958      6.8e+00  1.7e+00    1.08
+   S+P+O          438    0.03      7.7935    1.0015     2.349       -0.3323          0.7836        0.00957      4.8e+00  1.0e+00    0.89
+   The tables below are for mu = 0.03.
+   (true state: delta(x=0.1) = 0.7810)
+
+BELOW THE EDGE: D = ln(state / even guess) at ring points, divided by s1 = -ln cos(p/2) and by s2 = -(1/4) ln cos p
+     x        s1        s2      | true: D/s1   D/s2  | S         D/s1   D/s2  | S+M       D/s1   D/s2  | S+M+P     D/s1   D/s2  | S+M+P+O   D/s1   D/s2  | S+P+O     D/s1   D/s2 
+   0.060   0.00045   0.00045  |     0.7804   0.7800  |            0.6647  0.6644 |            0.7937  0.7934 |            0.7828  0.7824 |            0.7822  0.7818 |            0.7830  0.7826 | 
+   0.090   0.00102   0.00102  |     0.7810   0.7802  |            0.6651  0.6644 |            0.7943  0.7935 |            0.7834  0.7826 |            0.7828  0.7820 |            0.7836  0.7828 | 
+   0.210   0.00563   0.00566  |     0.7860   0.7816  |            0.6687  0.6649 |            0.7994  0.7949 |            0.7885  0.7840 |            0.7878  0.7834 |            0.7886  0.7842 | 
+   0.301   0.01170   0.01184  |     0.7929   0.7835  |            0.6735  0.6655 |            0.8063  0.7968 |            0.7953  0.7859 |            0.7947  0.7853 |            0.7955  0.7861 | 
+   0.391   0.02028   0.02071  |     0.8031   0.7864  |            0.6807  0.6666 |            0.8166  0.7997 |            0.8055  0.7888 |            0.8048  0.7882 |            0.8056  0.7890 | 
+   0.511   0.03639   0.03782  |     0.8238   0.7927  |            0.6955  0.6693 |            0.8375  0.8058 |            0.8262  0.7950 |            0.8255  0.7944 |            0.8263  0.7951 | 
+   0.601   0.05291   0.05605  |     0.8479   0.8005  |            0.7131  0.6732 |            0.8618  0.8136 |            0.8503  0.8027 |            0.8496  0.8021 |            0.8504  0.8029 | 
+   0.691   0.07466   0.08123  |     0.8811   0.8098  |            0.7396  0.6798 |            0.8941  0.8218 |            0.8831  0.8116 |            0.8824  0.8110 |            0.8837  0.8122 | 
+   0.812   0.11649   0.13432  |     1.0064   0.8728  |            0.8952  0.7764 |            1.0203  0.8849 |            1.0086  0.8747 |            1.0079  0.8741 |            1.0088  0.8749 | 
+   0.842   0.13064   0.15398  |     1.1511   0.9766  |            1.6086  1.3647 |            1.1671  0.9901 |            1.1533  0.9784 |            1.1523  0.9776 |            1.1534  0.9786 | 
+   0.902   0.16690   0.20960  |     1.1298   0.8996  |            0.5990  0.4770 |            1.1450  0.9117 |            1.1320  0.9014 |            1.1313  0.9008 |            1.1321  0.9014 | 
+  drift of D/shape from x = 0.1 to 0.6 (max - min over mean):  true: s1 0.083, s2 0.026;  S: s1 0.070, s2 0.013;  S+M: s1 0.082, s2 0.025;  S+M+P: s1 0.083, s2 0.025;  S+M+P+O: s1 0.083, s2 0.025;  S+P+O: s1 0.083, s2 0.025
+
+  THE SHAPE as a power series in v = -tan^2(p/2), fitted on the 19 ring points with 0.04 < x < 0.62:  D = -(c_1 (v + v^3/3) + c_2 v^2)
+  [cos(p/2)^(-delta) has c_2/c_1 = 0.5;   (cos p)^(-delta/4) has c_2/c_1 = 0;  both have the third coefficient c_1/3]
+     state        2 c_1 (= delta)    c_2/c_1     largest error of the fit / largest D
+     true           0.7780           -0.257      4.3e-04
+     S              0.6626           -0.140      4.4e-04
+     S+M            0.7913           -0.249      4.2e-04
+     S+M+P          0.7804           -0.253      4.3e-04
+     S+M+P+O        0.7798           -0.254      4.3e-04
+     S+P+O          0.7806           -0.253      4.3e-04
+
+AT THE ZETA ZEROS: 2 sum F(gamma)^2 by bands of x, divided by delta_4 (direct evaluation of the states)
+     band of x     zeros   true        even guess   S            S+M          S+M+P        S+M+P+O      S+P+O     
+     0.00-  0.50      10      0.0000      0.0003       0.0010       0.0000       0.0000       0.0000       0.0000    
+     0.50-  0.90      15      0.0696      0.0319       0.1508       0.0703       0.0696       0.0696       0.0696    
+     0.90-  1.00       4      1.3964      0.8836       1.4329       1.4096       1.3980       1.3973       1.3979    
+     1.00-  1.10       4      1.8026      1.3833       1.6283       1.8081       1.8040       1.8038       1.8042    
+     1.10-  1.30      10      0.9364      0.9598       1.3198       0.9453       0.9377       0.9373       0.9377    
+     1.30-  1.60      15      0.8496      1.0359       0.9433       0.8574       0.8510       0.8507       0.8508    
+     1.60-  2.00      21      0.4448      0.7303       0.4741       0.4658       0.4456       0.4455       0.4458    
+     2.00-  3.00      59      0.8364      1.3727       0.9841       0.8330       0.8368       0.8374       0.8350    
+     3.00-  5.00     134      0.5670      0.9344       0.5778       0.5741       0.5695       0.5683       0.5761    
+     5.00-  8.00     222      0.3384      0.8785       0.3543       0.3376       0.3439       0.3452       0.3273    
+     8.00- 14.00     495      0.2395      0.6658       0.2693       0.2294       0.2174       0.2160       0.2281    
+    14.00- 30.00    1495      0.1582      0.4322       0.1793       0.1553       0.1509       0.1498       0.1543    
+    30.00-120.00    1012      0.0318      0.0934       0.0391       0.0346       0.0352       0.0355       0.0343    
+   all zeros + tail                         9.7652       8.5059       7.8538       7.7931       7.7901       7.7935      (must agree with the table of energies)
+  zero by zero above 1.05 R (3464 zeros): correlation with the true F(gamma), and sum (true - model)^2 / sum true^2:
+     even guess  0.9026   0.3132
+     S           0.9673   0.0763
+     S+M         0.9930   0.0140
+     S+M+P       0.9990   0.0020
+     S+M+P+O     0.9992   0.0017
+     S+P+O       0.9994   0.0012
+
+SIDE WAVES far above the edge (same fit as edge_sidewaves.py): size of the wave with the phase of lambda/n, relative to the main wave.
+  'law' = Lambda(n)/(sqrt(n) ln(t/2 pi)) (Botha's kink weight, first order).  A star marks a prime power; 'n&m' = two n with the same frequency.
+  band x = 4 to 10 (ln(t/2 pi) = 4.62); share of the signal explained by the fit: even guess 0.972, S 0.988, S+M+P+O 0.991, true 0.991
+     n         even guess   S            S+M+P+O      true         law
+      2&4*    0.469        0.318        0.178        0.178        0.106
+        3*    0.256        0.186        0.141        0.143        0.137
+        5*    0.196        0.143        0.155        0.159        0.156
+        6     0.183        0.134        0.037        0.042        0.000
+        7*    0.174        0.125        0.160        0.170        0.159
+     main wave, (size / size of the even guess)^2:  S 0.447,  S+M+P+O 0.430,  true 0.438
+  band x = 10 to 20 (ln(t/2 pi) = 5.42); share of the signal explained by the fit: even guess 0.995, S 0.996, S+M+P+O 0.997, true 0.996
+     n         even guess   S            S+M+P+O      true         law
+      2&4*    0.397        0.301        0.128        0.141        0.090
+        3*    0.286        0.190        0.113        0.120        0.117
+        5*    0.222        0.147        0.125        0.135        0.133
+        6     0.203        0.135        0.026        0.028        0.000
+        7*    0.188        0.125        0.129        0.141        0.136
+     main wave, (size / size of the even guess)^2:  S 0.450,  S+M+P+O 0.374,  true 0.421
+  band x = 20 to 40 (ln(t/2 pi) = 6.11); share of the signal explained by the fit: even guess 0.998, S 0.998, S+M+P+O 0.999, true 0.997
+     n         even guess   S            S+M+P+O      true         law
+      2&4*    0.260        0.194        0.070        0.085        0.080
+        3*    0.321        0.208        0.108        0.105        0.104
+        5*    0.249        0.161        0.117        0.120        0.118
+        6     0.227        0.147        0.021        0.016        0.000
+        7*    0.211        0.137        0.117        0.124        0.120
+     main wave, (size / size of the even guess)^2:  S 0.460,  S+M+P+O 0.425,  true 0.405
+
+POSITIONS OF THE ZEROS OF F above the edge, in ring spacings: mean +- error of the mean
+   band of x    levels   true - even guess   S - even guess       S+M - even guess     S+M+P+O - even guess   true - S             true - S+M           true - S+M+P+O       wave size^2: true/guess  S/guess  S+M/guess  S+M+P+O/guess
+    1.15-  1.50     12   +0.094+-0.015      +0.091+-0.021       +0.096+-0.016       +0.094+-0.015       +0.003+-0.011       -0.001+-0.001       -0.000+-0.000          1.003   1.174  1.008  1.004
+    1.50-  2.00     17   +0.114+-0.018      +0.110+-0.013       +0.121+-0.018       +0.114+-0.018       +0.004+-0.014       -0.007+-0.008       -0.000+-0.000          0.718   0.787  0.664  0.719
+    2.00-  3.00     34   +0.059+-0.013      +0.051+-0.010       +0.056+-0.012       +0.059+-0.013       +0.008+-0.008       +0.003+-0.005       -0.000+-0.001          0.567   0.688  0.564  0.567
+    3.00-  5.00     67   +0.097+-0.011      +0.104+-0.011       +0.100+-0.012       +0.098+-0.011       -0.007+-0.006       -0.003+-0.005       -0.001+-0.002          0.535   0.558  0.528  0.531
+    5.00-  8.00    100   +0.067+-0.008      +0.053+-0.006       +0.071+-0.007       +0.071+-0.008       +0.014+-0.004       -0.004+-0.003       -0.005+-0.002          0.340   0.368  0.334  0.342
+    8.00- 14.00    200   +0.034+-0.006      +0.023+-0.003       +0.031+-0.004       +0.036+-0.006       +0.011+-0.003       +0.002+-0.003       -0.002+-0.001          0.323   0.382  0.316  0.288
+   14.00- 30.00    532   +0.027+-0.004      +0.009+-0.002       +0.008+-0.003       -0.002+-0.004       +0.018+-0.002       +0.019+-0.002       +0.029+-0.001          0.331   0.393  0.331  0.306
+   30.00- 60.00    333   +0.035+-0.005      +0.005+-0.003       +0.003+-0.004       -0.007+-0.005       +0.030+-0.003       +0.032+-0.002       +0.042+-0.001          0.312   0.398  0.344  0.343
+total time 0.8 s; largest memory use of this process 197 MB
