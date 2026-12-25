@@ -1436,3 +1436,9 @@ Scripts `experiments/exp33_runs.py` (small certified runs at matrix sizes chosen
   - REGISTERED (1): formula 3 (F33.37, nothing changed): correlation at least 0.7 -> HELD; below 0.4 -> FAILED; between: weak.
   - REGISTERED (2): formula 1 (F33.21, nothing changed): the same limits. Guess: formula 3 is again the better one.
   - REGISTERED (3): the size of the wave of 2 on the last two units (c = 13.5 to 15.5; joint fit of the waves of 2 to 6 and the pairs 3/2 and 7/5, as in F33.43; the points from 13.5 to 14 were read before). The size curve says 0.81, the no-fit size formula says 0.58. Verdict "curve" if the measured size is 0.71 to 0.91; "kappa" if it is 0.48 to 0.68. Phase within 0.06 of the law expected.
+
+- F33.51 Sharp bends only below prime powers? Fine runs of zeta near 8, 9, 10, 11 and 12, registered before the runs (25 December 2026, 10:38; script `experiments/exp33zn_bends2.py`; nothing computed yet).
+  - Runs: c = m - 18/64 to m + 10/64 in steps of 1/64 for m = 9, 10, 11, 8, 12 (in this order), one fixed matrix size per window (390, 510, 650, 290, 810: about 2.4 times the last no-weight place), fast certified program at 1024 bits. 145 runs, about 100 minutes, under 2 GB.
+  - 8 = 2^3, 9 = 3^2 and 11 are prime powers; 10 and 12 are not. Measure: S(m) = |J(m)| + |R(m)| with the jump J and the rise R of F33.41. Near 5, 6, 7 it was 218.9, 7.2, 131.8.
+  - REGISTERED. HELD if S(9) and S(11) are each at least 3 times S(10) and at least 3 times S(12). FAILED if S(10) or S(12) is larger than the smaller of S(9) and S(11). Between: unclear.
+  - Guess only, not part of the verdict: S(8) is larger than S(10) and S(12), but smaller than S(9) and S(11), because the new term that enters at 8 has the small weight ln 2 / sqrt(8) = 0.25 (0.37 at 9, 0.72 at 11).
