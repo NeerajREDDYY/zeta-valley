@@ -6,6 +6,7 @@ Top row: zeta near the cut-offs 5, 6, 7.  Bottom row: the character mod 4 near t
 Dots: curvature of the measured ln eps (second difference in steps of 1/64, times 64^2).
 Line: curvature of the wave law summed over the whole numbers 2..600 (single waves only), times one common factor per row
 (0.4 for zeta, 0.45 for the character; the factors are read off at the primes, not fitted per panel).
+Grey band: at the whole number and to its right the values depend on the matrix size (F33.56); only the left part counts.
 Reads only stored results (bends.json, chirp_prediction.json, char_bends.json, char_bends_prediction_chi4.json).
 Output: results/exp33/fig_bends.png
 """
@@ -46,11 +47,13 @@ for r in range(2):
         x = m + j / 64
         ax.axhline(0, color=GRID, lw=0.9, zorder=1)
         ax.axvline(m, color=MUTED, lw=0.8, ls=(0, (2, 3)), zorder=1)
+        ax.axvspan(m - 0.004, m + 10 / 64, color="#f3f4f6", lw=0, zorder=0)   # at and right of m the values depend on the matrix size (F33.56)
         ax.plot(x, law, color=ORANGE, lw=1.6, zorder=2)
         ax.plot(x, meas, color=BLUE, lw=0.8, marker="o", ms=3.4, zorder=3)
         ax.set_title(titles[r][k], fontsize=9.5, color=INK, loc="left")
         ax.grid(True, axis="y", color=GRID, lw=0.6)
         ax.set_xticks([m - 0.25, m - 0.125, m, m + 0.125])
+        ax.set_xlim(m - 18.5 / 64, m + 10 / 64)
         ax.set_xticklabels(["%g" % (m - 0.25), "", "%d" % m, ""])
         if k == 0:
             ax.set_ylabel("curvature of ln(lowest eigenvalue)")
@@ -62,6 +65,7 @@ axs[0][0].text(4.735, ymax * 0.80, "summed waves,\ntimes 0.4", color=ORANGE, fon
 ymax = axs[1][0].get_ylim()[1]
 axs[1][0].text(12.735, ymax * 0.95, "measured", color=BLUE, fontsize=9, va="top")
 axs[1][0].text(12.735, ymax * 0.80, "summed waves with the\ncharacter's signs,\ntimes 0.45", color=ORANGE, fontsize=9, va="top")
+axs[0][1].text(6.012, axs[0][1].get_ylim()[0] * 0.92, "grey: depends on\nthe matrix size,\nnot judged", color=MUTED, fontsize=8, va="bottom")
 fig.suptitle("Just below a prime cut-off the curve bends as the summed waves say; below 6 and 15 it does not", fontsize=11, color=INK, x=0.01, ha="left")
 fig.tight_layout(rect=(0, 0, 1, 0.96))
 fig.savefig(OUT / "fig_bends.png")
