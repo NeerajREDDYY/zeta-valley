@@ -289,17 +289,18 @@ Alain Connes, Caterina Consani, and Henri Moscovici.
 \newblock Section 30.9, \url{https://dlmf.nist.gov/30.9}.
 
 \bibitem{Chekmachev2026}
-Chekmachev.
+Vadim Chekmachev.
 \newblock Logarithmic {L}aplacian, {H}adamard formula and boundary balance for
   the infimum of the truncated {W}eil form, 2026.
 \newblock Zenodo, version 3, 20 November 2026, doi:10.5281/zenodo.24399903. Not
-  read by us; known through a report with short quotations.
+  refereed. Not read by us; known through a report with short quotations.
 
 \bibitem{Mori2026}
-Mori, 2026.
-\newblock Paper V of a series, Section 8. Zenodo, October 2026,
-  doi:10.5281/zenodo.23282861. Title not recorded in our log. Not read by us;
-  known through a report with short quotations.
+R.~Mori.
+\newblock A $\mu^{9/2}\log\mu$ upper bound for windowed {W}eil forms, 2026.
+\newblock Zenodo, version 2, 10 October 2026, doi:10.5281/zenodo.23282861
+  (Section~8 is cited). Given name not recorded in our files. Not refereed. Not
+  read by us; known through a report with short quotations.
 
 \bibitem{Fuchs1964}
 W.~H.~J. Fuchs.
