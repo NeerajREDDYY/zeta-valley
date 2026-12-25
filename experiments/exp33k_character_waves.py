@@ -100,7 +100,7 @@ def analyse():
 
     grid = np.arange(0.3, 5.201, 0.01)
     verdicts = {}
-    for name in ("chi4", "chi3"):
+    for name in (sys.argv[2:] or ["chi4", "chi3"]):
         path = OUT / (name + ".json")
         if not path.exists():
             continue
@@ -135,7 +135,7 @@ def analyse():
             pr("   REGISTERED (chi3: the wave of the prime 2 stays, at least 30%%: %.1f%%;  no wave between 0.70 and 0.90, below 10%%: %.1f%%)  ->  %s"
                % (100 * expl(1.5), 100 * band, verdicts[name]))
         pr("")
-    (ROOT / "exp33" / "char_waves.txt").write_text("\n".join(out) + "\n")
+    (ROOT / "exp33" / ("char_waves%s.txt" % ("_" + "_".join(sys.argv[2:]) if sys.argv[2:] else ""))).write_text("\n".join(out) + "\n")
 
 
 if __name__ == "__main__":
