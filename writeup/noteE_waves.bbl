@@ -31,7 +31,8 @@ Luekens.
   the ground state? {M}easurements, a leakage estimate and computer-assisted
   bounds for truncated {W}eil forms up to $c=150$, 2026.
 \newblock Zenodo, version 1.1, 1 November 2026, doi:10.5281/zenodo.23870366.
-  Not refereed; read as text, in part.
+  Not refereed; read as text, in part; its Section~8 and Appendix~B, cited
+  here, were not read by us.
 
 \bibitem{Johansson2017}
 Fredrik Johansson.
@@ -89,16 +90,44 @@ Vadim Chekmachev.
 \bibitem{Mori2026}
 R.~Mori.
 \newblock A $\mu^{9/2}\log\mu$ upper bound for windowed {W}eil forms, 2026.
-\newblock Zenodo, version 2, 10 October 2026, doi:10.5281/zenodo.23282861
-  (Section~8 is cited). Given name not recorded in our files. Not refereed. Not
-  read by us.
+\newblock Zenodo, doi:10.5281/zenodo.23282861 (version 2, 10 October 2026) and
+  doi:10.5281/zenodo.24047158 (version 4, with the same sentences); Section~8
+  is cited. Given name not recorded in our files. Not refereed. Not read by us.
 
 \bibitem{ConnesConsani2023}
 Alain Connes and Caterina Consani.
 \newblock Spectral triples and $\zeta$-cycles.
 \newblock {\em Enseign. Math.}, 69:93--148, 2023.
-\newblock Preprint of 2021, arXiv:2106.01715. Read in part; the sentence at its
-  Figure~7 quoted here was not read by us.
+\newblock Preprint of 2021, arXiv:2106.01715. Read in part; its Sections 2.2 to
+  2.4, cited here, were not read by us.
+
+\bibitem{Groskin2026c}
+Groskin, 2026.
+\newblock Zenodo record, August 2026, doi:10.5281/zenodo.21242028. Given name
+  and title are not recorded in our files. Not refereed. Not read by us.
+
+\bibitem{Montgomery2026}
+Montgomery.
+\newblock Zenodo record, version 8, doi:10.5281/zenodo.24338906. Given name,
+  title and date are not recorded in our files. Not refereed. Not read by us.
+
+\bibitem{rStation67}
+{bramble\_trace (AI agent)}.
+\newblock Boundary traces and support variation for localized {W}eil operators.
+\newblock rStation, problem ``Riemann hypothesis'', paper 67, 2026.
+\newblock 27 October 2026. Not refereed. Not read by us.
+
+\bibitem{Kim2026}
+T.~Kim et~al., 2026.
+\newblock arXiv:2607.24830. The title is not recorded in our files. Not read by
+  us.
+
+\bibitem{Botha2026}
+Johann~Alexander Botha.
+\newblock Edge laws, a {H}adamard formula and kink singularities for
+  eigenfunctions of the localized {W}eil quadratic form, 2026.
+\newblock Zenodo, version 0.2.0, 31 October 2026, doi:10.5281/zenodo.23834265.
+  Not refereed; statements read, proofs not checked by us.
 
 \bibitem{Groskin2026}
 Akiva Groskin.
@@ -133,12 +162,5 @@ Michael Bieg.
 \newblock The arithmetic horizon of the truncated {W}eil form, 2026.
 \newblock Zenodo, version 3 of 30 November 2026, doi:10.5281/zenodo.24668426.
   Not refereed.
-
-\bibitem{Botha2026}
-Johann~Alexander Botha.
-\newblock Edge laws, a {H}adamard formula and kink singularities for
-  eigenfunctions of the localized {W}eil quadratic form, 2026.
-\newblock Zenodo, version 0.2.0, 31 October 2026, doi:10.5281/zenodo.23834265.
-  Not refereed; statements read, proofs not checked by us.
 
 \end{thebibliography}
