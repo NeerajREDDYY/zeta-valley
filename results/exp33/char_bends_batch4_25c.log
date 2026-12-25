@@ -1,0 +1,8 @@
+chi3 c=399/16 N=590: done in 298 s (simple and even: True)
+chi3 c=1597/64 N=590: done in 289 s (simple and even: True)
+chi3 c=799/32 N=590: done in 277 s (simple and even: True)
+chi3 c=1599/64 N=590: done in 284 s (simple and even: True)
+chi3 c=25 N=590: done in 271 s (simple and even: True)
+chi3 c=1601/64 N=590: done in 272 s (simple and even: True)
+chi3 c=801/32 N=590: done in 279 s (simple and even: True)
+finished

@@ -36,6 +36,8 @@ explained = part of the variance of the measured curvature that the two-part fit
       16    5.33  prime power          +0.18               +0.10             97.9%
       17    5.67  prime                +0.23               +0.43             99.8%
       19    6.33  prime                +0.09               +0.34             97.6%
+      23    7.67  prime                +0.59               +0.31             92.3%
+      25    8.33  prime power          +0.77               +0.15             96.3%
    chi5:
        k     d    kind            a (ordinary waves)   b (large numbers)   explained
        7    1.40  prime                -0.23               +0.14             99.8%

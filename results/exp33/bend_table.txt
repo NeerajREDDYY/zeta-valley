@@ -38,6 +38,8 @@ q = B measured / B single waves;  in brackets: rms measured / rms single waves, 
       16       5.33          +1    prime power        320           -0.8        +20.0    -0.04     (0.12, +0.99)
       17       5.67          -1    prime              320           -3.9        -17.9    +0.22     (0.40, +1.00)
       19       6.33          +1    prime              320           -0.2        +12.6    -0.01     (0.32, +0.99)
+      23       7.67          -1    prime              470           +0.2         -4.7    -0.03     (0.34, +0.96)
+      25       8.33          +1    prime power        590           -1.4         +1.3    -1.13     (0.19, +0.93)
    chi5:
        k   d = k/conductor   sign   kind           matrix size    B measured   B single     q       (rms ratio, correlation)
        7       1.40          -1    prime              200           -8.2        -18.7    +0.44     (0.33, +0.97)
@@ -59,6 +61,6 @@ q = B measured / B single waves;  in brackets: rms measured / rms single waves, 
 
 Summary by kind (only cut-offs with d above 2 and a non-zero sign).  Here q is the rms ratio with the sign of the correlation,
 because in zeta the law's curvature swings up and down inside the window and B is then a poor measure (B of the law is +2.2 below 5 and -80.6 below 7):
-   prime         q from +0.17 to +0.49, mean +0.37   (zeta 5: +0.38, zeta 7: +0.38, zeta 11: +0.45, chi4 11: +0.40, chi4 13: +0.39, chi4 23: +0.42, chi4 29: +0.23, chi3 7: +0.26, chi3 11: +0.41, chi3 13: +0.39, chi3 17: +0.40, chi3 19: +0.32, chi5 11: +0.17, chi5 13: +0.49, chi5 17: +0.43, chi5 19: +0.42, chi5 29: +0.39, chi5 31: +0.32)
-   prime power   q from +0.09 to +0.28, mean +0.15   (zeta 8: +0.19, zeta 9: +0.28, chi4 9: +0.11, chi4 25: +0.18, chi4 27: +0.11, chi3 8: +0.15, chi3 16: +0.12, chi5 16: +0.09, chi5 27: +0.14, chi5 32: +0.10)
+   prime         q from +0.17 to +0.49, mean +0.37   (zeta 5: +0.38, zeta 7: +0.38, zeta 11: +0.45, chi4 11: +0.40, chi4 13: +0.39, chi4 23: +0.42, chi4 29: +0.23, chi3 7: +0.26, chi3 11: +0.41, chi3 13: +0.39, chi3 17: +0.40, chi3 19: +0.32, chi3 23: +0.34, chi5 11: +0.17, chi5 13: +0.49, chi5 17: +0.43, chi5 19: +0.42, chi5 29: +0.39, chi5 31: +0.32)
+   prime power   q from +0.09 to +0.28, mean +0.15   (zeta 8: +0.19, zeta 9: +0.28, chi4 9: +0.11, chi4 25: +0.18, chi4 27: +0.11, chi3 8: +0.15, chi3 16: +0.12, chi3 25: +0.19, chi5 16: +0.09, chi5 27: +0.14, chi5 32: +0.10)
    composite     q from -0.09 to +0.14, mean +0.04   (zeta 6: +0.10, zeta 10: +0.14, zeta 12: +0.11, chi4 15: +0.04, chi4 21: +0.04, chi3 10: +0.07, chi3 14: +0.03, chi5 12: -0.09, chi5 14: -0.03, chi5 18: -0.01, chi5 28: +0.03)
