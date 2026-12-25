@@ -56,7 +56,7 @@ def predict(name, ms):
     (OUT / ("char_bends_prediction_%s.json" % name)).write_text(json.dumps(res, indent=1))
 
 
-def run(name, ms, N, tag=""):
+def run(name, ms, N, tag="", jlo=-18, jhi=10):
     import exp30_runs as e30
     from zv import ccm
     from zv import ccm_general as cg
@@ -65,7 +65,7 @@ def run(name, ms, N, tag=""):
     PATH = OUT / ("char_bends.json" if name in ("chi3", "chi4") and not tag else "char_bends_%s%s.json" % (name, tag))
     res = json.load(open(PATH)) if PATH.exists() else {}
     for m in ms:
-        for j in range(-18, 11):
+        for j in range(jlo, jhi + 1):                 # a window can be split over several processes (each with its own tag = its own file)
             cq = Fraction(m) + Fraction(j, 64)
             key = "%s|%s|%d" % (name, cq, N)
             if key in res:
@@ -115,6 +115,6 @@ if __name__ == "__main__":
     if a[0] == "predict":
         predict(a[1], [int(x) for x in a[2].split(",")])
     elif a[0] == "run":
-        run(a[1], [int(x) for x in a[2].split(",")], int(a[3]), a[4] if len(a) > 4 else "")
+        run(a[1], [int(x) for x in a[2].split(",")], int(a[3]), a[4] if len(a) > 4 else "", int(a[5]) if len(a) > 5 else -18, int(a[6]) if len(a) > 6 else 10)
     else:
         outcome(a[1])
