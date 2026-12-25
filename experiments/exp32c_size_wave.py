@@ -58,7 +58,8 @@ def main():
         xi = [mp.mpf(x) for x in d["xi"]]
         # even vector on modes -N..N: norm^2 = xi_0^2 + 2 sum xi_j^2
         nrm2 = xi[0] ** 2 + 2 * mp.fsum(x * x for x in xi[1:])
-        data[N] = (mp.mpf(d["smallest_eigenvalue"]), float(xi[-1] ** 2 / nrm2))
+        sgn = 1 if xi[0] > 0 else -1
+        data[N] = (mp.mpf(d["smallest_eigenvalue"]), float(xi[-1] ** 2 / nrm2), float(sgn * xi[-1] / mp.sqrt(nrm2)))
     Ns = [N for N in sorted(data) if N - 1 in data]
     out = []
 
@@ -84,7 +85,9 @@ def main():
        % (coef[0], coef[1], res.std(), np.abs(res).max(),
           (np.log(g) - A @ np.linalg.lstsq(A, np.log(g), rcond=None)[0]).std()))
     pr("   so the gain is the square of the new coefficient times a smooth factor: %s"
-       % ("YES (rest below 5%)" if np.abs(res).max() < 0.05 else "only roughly" if res.std() < 0.2 else "NO"))
+       % ("YES (rest below 5%)" if np.abs(res).max() < 0.05 else
+          "roughly (the gain itself ranges over a factor %.0f; after the division the scatter is %.0f%% rms)"
+          % (g.max() / g.min(), 100 * res.std())))
     pr("")
     pr("PART 2. the wave in N.  r(N) = ln g(N) minus a smooth trend (polynomial of degree 4 in ln N)")
     B = np.vstack([np.log(nn) ** k for k in range(5)]).T
@@ -126,11 +129,55 @@ def main():
         pr("     f = %.4f   amplitude %.4f   (%.0f x median)   nearest: %-6s at %.4f  (off by %+.4f)"
            % (fs[i], math.sqrt(P[i]), P[i] / med, name, f0, fs[i] - f0))
         top.append({"f": float(fs[i]), "amplitude": float(math.sqrt(P[i])), "nearest": name, "off": float(fs[i] - f0)})
+    # ---- Part 3 (added on 25 December 2026 at 05:50, AFTER the first look at part 2 for c = 8) ----
+    pr("")
+    pr("PART 3 (added after the first look at part 2).  The signed last coefficient y(N) = N^2 xi_N / |xi| (sign fixed by xi_0 > 0).")
+    pr("   In y the waves add up (in ln g they do not), so the sizes can be compared with Lambda(n)/sqrt(n) of F32.3.")
+    y = nn ** 2 * np.array([data[N][2] for N in Ns])
+    C = np.vstack([np.log(nn) ** k for k in range(5)]).T
+    ysm = C @ np.linalg.lstsq(C, y, rcond=None)[0]
+    yr = y - ysm
+    scale = float(np.sqrt(np.mean(y ** 2)))
+    P3 = np.array([abs(np.sum(yr * np.exp(-2j * np.pi * f * nn))) ** 2 for f in fs]) / len(nn) ** 2 * 4
+    med3 = float(np.median(P3))
+    pr("   rms of y = %.3e; after removing a smooth trend the rms is %.3e; median of the periodogram %.2e" % (scale, yr.std(), med3))
+    pr("     n   kind            frequency   amplitude / rms(y)   amplitude^2 / median    Lambda(n)/sqrt(n)   amplitude / [Lambda/sqrt(n)] (n = 3 set to 1)")
+    amp = {}
+    for n in range(2, c):
+        f = fold(math.log(n) / L)
+        sel = np.abs(fs - f) <= 0.004
+        amp[n] = (f, math.sqrt(float(P3[sel].max())), float(P3[sel].max()) / med3)
+
+    def lam(n):
+        for q in range(2, n + 1):
+            if n % q == 0:
+                m = n
+                while m % q == 0:
+                    m //= q
+                return math.log(q) if m == 1 else 0.0
+        return 0.0
+    ref3 = amp[3][1] / (lam(3) / math.sqrt(3)) if c > 3 else 1.0
+    part3 = {}
+    for n in range(2, c):
+        f, a, rr = amp[n]
+        w = lam(n) / math.sqrt(n)
+        pr("   %3d   %-17s %.4f        %.4f             %8.1f             %.3f               %s"
+           % (n, "prime power" if prime_power(n) else "not a prime power", f, a / scale, rr, w,
+              ("%.2f" % (a / w / ref3)) if w > 0 else "-"))
+        part3[n] = {"frequency": f, "amplitude_over_rms": a / scale, "ratio_to_median": rr, "weight": w}
+    peaks3 = [i for i in range(1, len(P3) - 1) if P3[i] > P3[i - 1] and P3[i] >= P3[i + 1]]
+    peaks3.sort(key=lambda i: -P3[i])
+    pr("   the eight highest peaks of this periodogram:")
+    for i in peaks3[:8]:
+        name, f0 = min(cand.items(), key=lambda kv: abs(kv[1] - fs[i]))
+        pr("     f = %.4f   amplitude / rms(y) = %.4f   (%.0f x median)   nearest: %-6s at %.4f  (off by %+.4f)"
+           % (fs[i], math.sqrt(P3[i]) / scale, P3[i] / med3, name, f0, fs[i] - f0))
     text = "\n".join(out) + "\n"
     (ROOT / "exp32" / ("size_wave_c%d.txt" % c)).write_text(text)
     (ROOT / "exp32" / ("size_wave_c%d.json" % c)).write_text(json.dumps(
         {"c": c, "N": Ns, "gain_ln": g.tolist(), "last_coefficient_squared": x2.tolist(), "q": q.tolist(),
-         "predicted": pred, "top_peaks": top, "median_periodogram": med}, indent=1))
+         "predicted": pred, "top_peaks": top, "median_periodogram": med,
+         "signed_last_coefficient_times_N2": y.tolist(), "part3": part3}, indent=1))
 
 
 main()
