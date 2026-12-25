@@ -1,0 +1,28 @@
+The wave of one whole number n, fitted on windows of d below and above d = n (stored scans; exploration).
+Joint fit with the other strong waves of the family; cubic trend removed on the window first.
+size = measured size / size by the law with the weight chi(n)/sqrt(n) (no factor K);  the common factor seen so far is about 0.7
+
+chi3   n = 7, d = 4 to 7 (49 points; true cut-off 12 to 21): size 0.40, phase -0.090 from the law   [n above d on most of the window]
+chi3   n = 7, d = 7 to 9 (33 points; true cut-off 21 to 27): size 0.46, phase -0.177 from the law   [n below d on most of the window]
+
+chi12  n = 7, d = 4 to 7 (49 points; true cut-off 48 to 84): size 0.76, phase -0.065 from the law   [n above d on most of the window]
+chi12  n = 7, d = 7 to 9 (33 points; true cut-off 84 to 108): size 0.67, phase -0.069 from the law   [n below d on most of the window]
+
+chi3   n = 5, d = 4 to 5.5 (25 points; true cut-off 12 to 16.5): size 0.37, phase -0.027 from the law   [n above d on most of the window]
+chi3   n = 5, d = 5.5 to 9 (57 points; true cut-off 16.5 to 27): size 0.48, phase -0.058 from the law   [n below d on most of the window]
+
+chi12  n = 5, d = 4 to 5.5 (25 points; true cut-off 48 to 66): size 0.79, phase -0.047 from the law   [n above d on most of the window]
+chi12  n = 5, d = 5.5 to 9 (57 points; true cut-off 66 to 108): size 0.77, phase -0.026 from the law   [n below d on most of the window]
+
+chi4   n = 5, d = 4 to 5.5 (25 points; true cut-off 16 to 22): size 0.70, phase -0.099 from the law   [n above d on most of the window]
+chi4   n = 5, d = 5.5 to 9 (57 points; true cut-off 22 to 36): size 0.66, phase -0.007 from the law   [n below d on most of the window]
+
+chi8m  n = 5, d = 4 to 5.5 (25 points; true cut-off 32 to 44): size 0.54, phase -0.056 from the law   [n above d on most of the window]
+chi8m  n = 5, d = 5.5 to 9 (57 points; true cut-off 44 to 72): size 0.58, phase -0.054 from the law   [n below d on most of the window]
+
+chi5   n = 7, d = 4 to 7 (49 points; true cut-off 20 to 35): size 0.32, phase -0.176 from the law   [n above d on most of the window]
+chi5   n = 7, d = 7 to 9 (33 points; true cut-off 35 to 45): size 0.20, phase +0.472 from the law   [n below d on most of the window]
+
+chi7   n = 5, d = 4 to 5.5 (25 points; true cut-off 28 to 38.5): size 0.48, phase -0.096 from the law   [n above d on most of the window]
+chi7   n = 5, d = 5.5 to 9 (57 points; true cut-off 38.5 to 63): size 0.44, phase -0.132 from the law   [n below d on most of the window]
+

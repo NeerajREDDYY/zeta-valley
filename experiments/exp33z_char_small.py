@@ -1,0 +1,118 @@
+"""Experiment 33, part 26: a character at SMALL d = cut-off / conductor.  Which cut-off decides whether a number makes
+a wave: the true cut-off c (rule C) or d (rule D)?
+
+    PYTHONPATH=src:experiments ./.venv/bin/python experiments/exp33z_char_small.py run chi4 1 4 1/32 120,180
+    PYTHONPATH=src:experiments ./.venv/bin/python experiments/exp33z_char_small.py predict chi4 3 1.5 3
+    PYTHONPATH=src:experiments ./.venv/bin/python experiments/exp33z_char_small.py outcome chi4 3 1.5 3
+
+For chi mod 4 and d between 1.5 and 3 the number 3 is ABOVE d but BELOW the true cut-off c = 4 d = 6 to 12.
+Method (as for zeta at small cut-offs, F33.15): the same matrix sizes at every cut-off, plain certified program at
+256 bits, because the lowest eigenvalue is not tiny there.  ln eps at the largest size, cubic trend removed on the window.
+States: results/exp33/char_small/<name>.json.  Outputs: results/exp33/char_small_prediction_<name>_n<number>.json, char_small_<name>_n<number>.txt
+"""
+import json
+import math
+import sys
+import time
+from fractions import Fraction
+from pathlib import Path
+
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[1] / "results" / "exp33"
+OUT = ROOT / "char_small"
+Q = {"chi3": 3, "chi4": 4}
+
+
+def run(name, d1, d2, step, sizes):
+    import exp30_runs as e30
+    from zv import ccm
+    from zv import ccm_general as cg
+    q = Q[name]
+    OUT.mkdir(parents=True, exist_ok=True)
+    path = OUT / (name + ".json")
+    res = json.load(open(path)) if path.exists() else {}
+    dq = Fraction(d1)
+    while dq <= Fraction(d2):
+        cq = dq * q
+        for N in sizes:
+            key = "%s|%d" % (dq, N)
+            if key in res:
+                continue
+            t0 = time.time()
+            case_ = e30.case("F", name, name, float(cq), N, q=q)
+            spec = e30.build_spec(case_)
+            with ccm.working_precision(256):
+                tab = cg.general_tables(spec, cq, N)
+                gs = ccm.ground_state(None, N, tab)
+                v = float(gs["even_eigs"][0].log().mid())
+                ok = bool(gs["simple_even"])
+            res[key] = {"d": float(dq), "cutoff": str(cq), "N": N, "ln_eps": v, "simple_even": ok, "seconds": time.time() - t0}
+            print("%s d=%s c=%s N=%d: ln eps = %.6f (simple and even: %s, %.0f s)" % (name, dq, cq, N, v, ok, time.time() - t0), flush=True)
+            path.write_text(json.dumps(res, indent=1))
+        dq += Fraction(step)
+
+
+def fit(d, y, freqs):
+    cols = []
+    for f in freqs:
+        cols += [np.cos(2 * np.pi * f * d), np.sin(2 * np.pi * f * d)]
+    A = np.array(cols).T
+    co = np.linalg.lstsq(A, y, rcond=None)[0]
+    res = y - A @ co
+    return [((math.atan2(-co[2 * i + 1], co[2 * i]) / (2 * math.pi)) % 1.0, math.hypot(co[2 * i], co[2 * i + 1])) for i in range(len(freqs))], 1 - float(np.sum(res ** 2) / np.sum(y ** 2))
+
+
+def law(name, n, lo, hi, step=1 / 32):
+    """Phase and size of the wave of n by the law (weight chi(n)/sqrt(n), no factor K) on the window, fitted the same way."""
+    import exp33o_phase_law as ph
+    import exp33p_wave_formula as wf
+    d = np.arange(lo, hi + 1e-9, step)
+    t = ph.chi(name, n) / math.sqrt(n) * wf.term(name, n, d)
+    (pa,), _ = fit(d, t, [n - 1 / n])
+    return pa
+
+
+def predict(name, n, lo, hi):
+    p, a = law(name, n, lo, hi)
+    out = {"family": name, "number": n, "window": [lo, hi], "frequency": n - 1 / n, "phase_law": p, "size_law_no_K": a}
+    (ROOT / ("char_small_prediction_%s_n%d.json" % (name, n))).write_text(json.dumps(out, indent=1))
+    print(json.dumps(out, indent=1))
+
+
+def outcome(name, n, lo, hi, extra=()):
+    import exp33p_wave_formula as wf
+    res = json.load(open(OUT / (name + ".json")))
+    sizes = sorted({v["N"] for v in res.values()})
+    out = []
+
+    def pr(s=""):
+        out.append(s)
+        print(s)
+
+    pr("%s at small d: the wave of the number %d (%.3f swings per unit of d) on d = %g to %g" % (name, n, n - 1 / n, lo, hi))
+    pl, al = law(name, n, lo, hi)
+    pr("the law: phase %.3f, size %.4f (weight chi(n)/sqrt(n), no common factor)" % (pl, al))
+    if extra:
+        pr("fitted jointly with the waves at " + ", ".join("%.3f" % f for f in extra))
+    for N in sizes:
+        rows = sorted((v["d"], v["ln_eps"]) for v in res.values() if v["N"] == N and lo - 1e-9 <= v["d"] <= hi + 1e-9)
+        d = np.array([r[0] for r in rows])
+        y = wf.detr(d, np.array([r[1] for r in rows]))
+        got, share_all = fit(d, y, [n - 1 / n] + list(extra))
+        p, a = got[0]
+        share = fit(d, y, [n - 1 / n])[1]
+        off = (p - pl + 0.5) % 1.0 - 0.5
+        pr("   matrix size %d (%d points, all proved simple and even: %s): the wave explains %.1f%%; phase %.3f (%+.3f from the law); size %.4f = %.2f of the law"
+           % (N, len(d), all(v["simple_even"] for v in res.values() if v["N"] == N), 100 * share, p, off, a, a / al))
+    (ROOT / ("char_small_%s_n%d.txt" % (name, n))).write_text("\n".join(out) + "\n")
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a[0] == "run":
+        run(a[1], a[2], a[3], a[4], [int(x) for x in a[5].split(",")])
+    elif a[0] == "predict":
+        predict(a[1], int(a[2]), float(a[3]), float(a[4]))
+    elif a[0] == "outcome":
+        outcome(a[1], int(a[2]), float(a[3]), float(a[4]), [float(eval(t)) for t in a[5].split(",")] if len(a) > 5 else ())

@@ -1,0 +1,11 @@
+{
+ "family": "chi4",
+ "number": 5,
+ "window": [
+  1.5,
+  4.0
+ ],
+ "frequency": 4.8,
+ "phase_law": 0.7837354493157757,
+ "size_law_no_K": 0.03106135573319968
+}
