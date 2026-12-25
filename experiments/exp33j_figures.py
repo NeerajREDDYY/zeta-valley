@@ -1,0 +1,95 @@
+"""Experiment 33: two pictures for the summary page.
+
+    PYTHONPATH=src ./.venv/bin/python experiments/exp33j_figures.py
+
+fig_waves_rho.png       the ratio rho = lowest eigenvalue / reference value (infinite matrix) against the cut-off,
+                        with the two-wave curve of the frequency law (frequencies fixed at 1.5 and 0.8333; fitted on
+                        4 to 10 and the whole cut-offs 11, 12, 13; continued ahead to 12)
+fig_wave_spectrum.png   which rhythms the waves of rho contain (share of the wave that one frequency explains),
+                        with the places r - 1/r of the law and the places 2 ln n of the failed first guess
+Reads only stored results (results/exp33/limits.json).
+"""
+import json
+import math
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+
+ROOT = Path(__file__).resolve().parents[1] / "results"
+INK, MUTED, GRID, BLUE, ORANGE = "#1f2328", "#6b7280", "#e5e7eb", "#2563a8", "#b45309"
+plt.rcParams.update({"font.size": 10, "axes.edgecolor": MUTED, "axes.labelcolor": INK, "xtick.color": MUTED,
+                     "ytick.color": MUTED, "axes.spines.top": False, "axes.spines.right": False,
+                     "font.family": "DejaVu Sans"})
+lim = json.load(open(ROOT / "exp33" / "limits.json"))
+allc = np.array(sorted(float(k) for k in lim))
+fine = np.array([c for c in allc if 4 <= c <= 10 and abs(c * 16 - round(c * 16)) < 1e-9])
+ahead = np.array([c for c in allc if 10 < c <= 13 and abs(c * 8 - round(c * 8)) < 1e-9])
+rho = lambda cs: np.array([lim["%g" % c]["rho_inf"] for c in cs])
+PAIR = [1.5, 5.0 / 6.0]
+
+
+def design(c, fs):
+    return np.vstack([np.ones(len(c)), np.log(c)] + [f(2 * np.pi * q * c) for q in fs for f in (np.cos, np.sin)]).T
+
+
+fit_c = np.concatenate([fine, [11.0, 12.0, 13.0]])
+co = np.linalg.lstsq(design(fit_c, PAIR), rho(fit_c), rcond=None)[0]
+
+# ---------------------------------------------------------------- figure 1
+fig, ax = plt.subplots(figsize=(8.4, 4.2), dpi=160)
+cc = np.linspace(4, 10, 600)
+ax.plot(cc, design(cc, PAIR) @ co, color=ORANGE, lw=1.6, zorder=2)
+ca = np.linspace(10, 12.05, 200)
+ax.plot(ca, design(ca, PAIR) @ co, color=ORANGE, lw=1.6, ls=(0, (4, 3)), zorder=2)
+ax.plot(fine, rho(fine), color=BLUE, lw=1.0, marker="o", ms=3.2, zorder=3)
+new = np.array([c for c in ahead if c <= 12.05 and c not in (11.0, 12.0)])
+if len(new):
+    ax.plot(new, rho(new), color=BLUE, lw=0, marker="o", ms=4.2, mfc="white", mew=1.2, zorder=4)
+old = np.array([c for c in (11.0, 12.0) if "%g" % c in lim])
+ax.plot(old, rho(old), color=BLUE, lw=0, marker="o", ms=3.2, zorder=4)
+ax.axvline(10, color=MUTED, lw=0.8, ls=(0, (2, 3)))
+ax.text(10.06, 5.75, "ahead of the fit" if len(new) else "ahead (not yet measured)", color=MUTED, fontsize=8.5, va="bottom")
+ax.text(4.05, 9.55, "measured (infinite matrix)", color=BLUE, fontsize=9, va="center")
+ax.text(4.05, 9.25, "two waves with fixed rhythm: 1.5 and 0.83 swings per unit", color=ORANGE, fontsize=9, va="center")
+ax.set_xlim(3.9, 12.15)
+ax.set_ylim(5.6, 9.8)
+ax.grid(True, which="major", color=GRID, lw=0.7)
+ax.set_xlabel("cut-off c")
+ax.set_ylabel("lowest eigenvalue / reference value")
+ax.set_title("The key ratio of the lowest state is a wave in the cut-off; the prime 2 sets its main rhythm", color=INK, fontsize=10.5, loc="left")
+fig.tight_layout()
+fig.savefig(ROOT / "exp33" / "fig_waves_rho.png")
+plt.close(fig)
+
+# ---------------------------------------------------------------- figure 2
+y = rho(fine)
+y = y - np.polyval(np.polyfit(fine, y, 2), fine)
+grid = np.arange(0.3, 4.201, 0.01)
+pg = []
+for f in grid:
+    A = np.vstack([np.cos(2 * np.pi * f * fine), np.sin(2 * np.pi * f * fine), np.ones(len(fine))]).T
+    c1 = np.linalg.lstsq(A, y, rcond=None)[0]
+    pg.append(100 * (1 - np.var(y - A @ c1) / np.var(y)))
+fig, ax = plt.subplots(figsize=(8.4, 4.0), dpi=160)
+ax.plot(grid, pg, color=BLUE, lw=1.8, zorder=3)
+for r, name, yy in ((1.5, "3/2", 44), (2.0, "2", 55), (2.5, "5/2", 44), (3.0, "3", 44), (4.0, "4", 44)):
+    f = r - 1.0 / r
+    ax.axvline(f, color=ORANGE, lw=1.0, ls=(0, (4, 3)), zorder=2)
+    ax.text(f + 0.03, yy, "r = %s\n%.2f" % (name, f), color=ORANGE, fontsize=8.5, va="top")
+for n in (2, 3, 4):
+    f = 2 * math.log(n)
+    ax.axvline(f, color=MUTED, lw=0.9, ls=(0, (1, 3)), zorder=1)
+ax.text(2 * math.log(2) - 0.03, 30, "first guess\n2 ln n\n(failed)", color=MUTED, fontsize=8, va="top", ha="right")
+ax.set_xlim(0.3, 4.2)
+ax.set_ylim(0, 58)
+ax.grid(True, which="major", color=GRID, lw=0.7)
+ax.set_xlabel("rhythm (swings per unit of cut-off)")
+ax.set_ylabel("share of the wave explained by one rhythm (%)")
+ax.set_title("Rhythms in the wave of the key ratio (cut-offs 4 to 10); the law puts them at r - 1/r", color=INK, fontsize=10.5, loc="left")
+fig.tight_layout()
+fig.savefig(ROOT / "exp33" / "fig_wave_spectrum.png")
+plt.close(fig)
+print("written: fig_waves_rho.png, fig_wave_spectrum.png")
