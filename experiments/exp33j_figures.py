@@ -93,3 +93,45 @@ fig.tight_layout()
 fig.savefig(ROOT / "exp33" / "fig_wave_spectrum.png")
 plt.close(fig)
 print("written: fig_waves_rho.png, fig_wave_spectrum.png")
+
+# ---------------------------------------------------------------- figure 3: zeta and its relatives
+# fig_wave_spectrum_characters.png: the same picture for zeta and for characters in which one or two primes are
+# switched off.  ln eps at one matrix size (2.4 times the last no-weight place), cubic trend removed.
+CH = ROOT / "exp33" / "char_waves"
+panels = [("zeta: all primes present", fine, np.array([lim["%g" % c]["ln_eps"][0] for c in fine]), {2: 1, 3: 1, 4: 1, 5: 1})]
+for name, title, on in (("chi3", "character mod 3: the prime 3 is switched off", {2: 1, 3: 0, 4: 1, 5: 1}),
+                        ("chi4", "character mod 4: the prime 2 is switched off", {2: 0, 3: 1, 4: 0, 5: 1}),
+                        ("chi12", "character mod 12: the primes 2 and 3 are switched off", {2: 0, 3: 0, 4: 0, 5: 1})):
+    f = CH / (name + ".json")
+    if f.exists():
+        res = json.load(open(f))
+        rows = sorted((v["d"], v["ln_eps"]) for v in res.values() if "ln_eps" in v)
+        if len(rows) >= 81:
+            panels.append((title, np.array([r[0] for r in rows]), np.array([r[1] for r in rows]), on))
+grid3 = np.arange(0.3, 5.201, 0.01)
+fig, axes = plt.subplots(len(panels), 1, figsize=(8.4, 2.1 * len(panels) + 0.6), dpi=160, sharex=True)
+axes = np.atleast_1d(axes)
+for ax, (title, d, le, on) in zip(axes, panels):
+    x = (d - d.mean()) / (d.max() - d.min())
+    yy = le - np.polyval(np.polyfit(x, le, 3), x)
+    pg3 = []
+    for f in grid3:
+        A = np.vstack([np.cos(2 * np.pi * f * d), np.sin(2 * np.pi * f * d), np.ones(len(d))]).T
+        c1 = np.linalg.lstsq(A, yy, rcond=None)[0]
+        pg3.append(100 * (1 - np.var(yy - A @ c1) / np.var(yy)))
+    for q in (2, 3, 4, 5):
+        f = q - 1.0 / q
+        ax.axvline(f, color=ORANGE if on[q] else MUTED, lw=1.0, ls=(0, (4, 3)) if on[q] else (0, (1, 3)), zorder=1)
+        ax.text(f + 0.04, 57, ("%d" % q) if on[q] else ("%d off" % q), color=ORANGE if on[q] else MUTED, fontsize=8.5, va="top")
+    ax.plot(grid3, pg3, color=BLUE, lw=1.6, zorder=3)
+    ax.set_xlim(0.3, 5.2)
+    ax.set_ylim(0, 60)
+    ax.set_yticks([0, 20, 40])
+    ax.grid(True, which="major", color=GRID, lw=0.7)
+    ax.set_title(title + "   (size of the wave: %.3f)" % float(yy.std()), color=INK, fontsize=9.5, loc="left")
+axes[-1].set_xlabel("rhythm (swings per unit of cut-off / conductor); dashed lines: the law q - 1/q for the prime powers 2, 3, 4, 5")
+axes[len(axes) // 2].set_ylabel("share of the wave explained by one rhythm (%)")
+fig.tight_layout()
+fig.savefig(ROOT / "exp33" / "fig_wave_spectrum_characters.png")
+plt.close(fig)
+print("written: fig_wave_spectrum_characters.png (%d panels)" % len(panels))

@@ -88,7 +88,9 @@ J.~Oviedo~Briones.
 \bibitem{ConnesKastoris2026}
 A.~Connes and D.~Kastoris.
 \newblock On eigenvalues of the {W}eil quadratic form, 2026.
-\newblock arXiv:2612.11934, version 1, 7 December 2026. Preprint; read in part.
+\newblock arXiv:2612.11934, version 1, 7 December 2026. Preprint; known to us
+  through reports with short quotations (abstract, first sections, single later
+  passages); not read in full by us.
 
 \bibitem{rStation83}
 {bramble\_trace (AI agent)}.
@@ -170,6 +172,15 @@ M.~Osman.
   \texttt{Osman209/prime-number-studies}, file
   \texttt{papers/odd\_parity\_sector.md}, 2026.
 \newblock Last change dated 14 August 2026. Not refereed; read in part.
+
+\bibitem{Echt2026}
+J.~Echt.
+\newblock An improved computation of the truncated {W}eil-form minimizer:
+  Breakpoints at the prime-power positions, 2026.
+\newblock Note in the GitHub repository
+  \texttt{energycode81/weil-form-breakpoints}, November 2026. Not refereed; the
+  note says that it was made with the assistance of an AI model. Not read by
+  us; known through a report with short quotations.
 
 \bibitem{Botha2026}
 Johann~Alexander Botha.
@@ -276,6 +287,19 @@ Alain Connes, Caterina Consani, and Henri Moscovici.
 \bibitem{DLMF}
 {NIST} {D}igital {L}ibrary of {M}athematical {F}unctions.
 \newblock Section 30.9, \url{https://dlmf.nist.gov/30.9}.
+
+\bibitem{Chekmachev2026}
+Chekmachev.
+\newblock Logarithmic {L}aplacian, {H}adamard formula and boundary balance for
+  the infimum of the truncated {W}eil form, 2026.
+\newblock Zenodo, version 3, 20 November 2026, doi:10.5281/zenodo.24399903. Not
+  read by us; known through a report with short quotations.
+
+\bibitem{Mori2026}
+Mori, 2026.
+\newblock Paper V of a series, Section 8. Zenodo, October 2026,
+  doi:10.5281/zenodo.23282861. Title not recorded in our log. Not read by us;
+  known through a report with short quotations.
 
 \bibitem{Fuchs1964}
 W.~H.~J. Fuchs.
