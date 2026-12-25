@@ -527,6 +527,8 @@ With the common curve of experiment 32 the two key numbers of the true lowest st
 
 ![One formula for all waves](results/exp33/fig_wave_formula.png)
 
+![Sharp bends just below the primes](results/exp33/fig_bends.png)
+
 ### The last checks (25 December 2026)
 
 - **Theory report** ([writeup/phase3_proofs.md](writeup/phase3_proofs.md)). Proved for each single prolate function (for the guess, which is built from two of them, it follows if one formula cited from the literature is granted, and it is certified by computer at four cut-offs): the curve g and the second term, for every index, with an error of at most a constant times ln(c)/c. Also proved: the exact identity for the zero errors. Checked with error bounds, for the guess, at cut-offs 5, 13, 30 and 50 (largest difference 0.366 at cut-off 5, down to 0.035 at cut-off 50). Checked by numbers but not proved: everything above the end. Not proved by anyone: the step from the guess to the true lowest state. No mathematician has read these proofs.

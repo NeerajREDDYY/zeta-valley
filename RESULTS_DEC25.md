@@ -113,6 +113,7 @@ This is a description, not a discovery of a real object. It may still be the mos
 | ![waves in the cut-off](results/exp33/fig_waves_rho.png) | **The key ratio is a wave in the cut-off** (points 19 and 20). Blue: measured. Orange: two waves with the fixed rhythms 1.5 and 0.83, fitted up to cut-off 10 and carried ahead (dashed). Open circles: measured after the curve was drawn. |
 | ![switching primes off](results/exp33/fig_wave_spectrum_characters.png) | **Switching a prime off removes its wave** (point 20). Each row shows which rhythms are in the wave. Dashed lines: the law q - 1/q for the prime powers 2, 3, 4, 5; grey where the prime is switched off. |
 | ![formula against measurement](results/exp33/fig_wave_formula.png) | **One formula for all waves** (point 21). Dots: measured. Line: the formula built from the primes; nothing is fitted but one common factor. |
+| ![bends below the primes](results/exp33/fig_bends.png) | **Sharp bends just below the primes** (point 24). Dots: how strongly the measured curve bends, in steps of 1/64. Line: what all the waves of single numbers together say, times one factor. They agree below the primes 5, 7 and 13. Below 6 and 15, which are not prime powers, the line asks for a bend that the curve does not have. |
 
 ## 7. Things only a person can do
 
