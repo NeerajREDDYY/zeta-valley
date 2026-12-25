@@ -27,6 +27,8 @@ PART 5. c = 6 and c = 7: limit and the value at matrix 960, from the stored smal
    c = 6 (N_1 = 53.7; sizes (100, 150, 200, 250, 300), z = 1.86 to 5.58; ln eps at 300 = -50.974438):
       common curve, 10 pairs: limit -50.99237 to -50.99087 (middle 8: -50.99222 to -50.99116);  ln eps(960) = -50.99110 to -50.98965 (middle 8: -50.99096 to -50.98968)
       power law through 200, 250, 300: power 2.03, limit -50.99386, ln eps(960) = -50.99204
+      OUTCOME: ln eps(960) = -50.990298
    c = 7 (N_1 = 82.0; sizes (140, 180, 230, 300, 390), z = 1.71 to 4.76; ln eps at 390 = -62.580292):
       common curve, 10 pairs: limit -62.60716 to -62.59544 (middle 8: -62.60613 to -62.60315);  ln eps(960) = -62.60378 to -62.59240 (middle 8: -62.60279 to -62.59998)
       power law through 230, 300, 390: power 1.70, limit -62.61577, ln eps(960) = -62.60809
+      OUTCOME: ln eps(960) = -62.602164
