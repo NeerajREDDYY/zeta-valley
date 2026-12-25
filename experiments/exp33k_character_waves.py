@@ -7,6 +7,9 @@ For a character the natural variable is d = cut-off / conductor (F29.7, F32.22).
 power q makes a wave with q - 1/q swings per unit of d, IF the character does not vanish at q.
    chi4 (mod 4): chi(2) = 0, so NO wave at 1.5 (and none at 0.83 = 3/2, 2.1 = 5/2, 3.75 = 4); waves from 3 (2.667), 5, 5/3 (1.067), ...
    chi3 (mod 3): chi(3) = 0, so the wave at 1.5 stays, but NO wave near 0.8 (3/2) and none at 2.667 (3).
+   chi12 (mod 12, even; added after chi4 was read): chi(2) = chi(3) = 0, so no wave at 1.5 and none at 2.667; the first
+         prime left is 5 (4.8), so the whole wave should be small.  Registered (F33.17): 1.5 below 10%, 2.667 below 10%,
+         rms of the wave below 0.03.
 Method: one matrix size for each cut-off, N = 2.4 times the last no-weight place (level formula with index 1); on zeta
 this single size shows the same waves as the infinite-matrix value (correlation 0.989).  ln eps, cubic trend in d
 removed.  Fast certified program (the same as for zeta; it accepts the tables of a character).
@@ -27,7 +30,9 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1] / "results"
 OUT = ROOT / "exp33" / "char_waves"
-Q = {"chi3": 3, "chi4": 4}
+Q = {"chi3": 3, "chi4": 4, "chi12": 12}
+# characters not known to exp30_runs.build_spec: one period of values chi(1..q), parity (1 = odd), index of the level formula
+EXTRA = {"chi12": ([1, 0, 0, 0, -1, 0, -1, 0, 0, 0, 1, 0], 0, 0)}
 
 
 def lead(x):
@@ -67,9 +72,15 @@ def run(name, d1, d2):
         if key not in res:
             d = float(dq)
             cq = dq * q
-            N = int(round(2.4 * n1_char(d, q)))
-            case_ = e30.case("F", name, name, float(cq), N, q=q)
-            spec = e30.build_spec(case_)
+            if name in EXTRA:
+                vals, parity, index = EXTRA[name]
+                N = int(round(2.4 * n1_char(d, q, n=index)))
+                spec = cg.character_spec(name, vals, parity, q)
+                case_ = {"prec": e30.prec_rule(d)}
+            else:
+                N = int(round(2.4 * n1_char(d, q)))
+                case_ = e30.case("F", name, name, float(cq), N, q=q)
+                spec = e30.build_spec(case_)
             t0 = time.time()
             got = None
             for bits in (case_["prec"], int(case_["prec"] * 1.5), case_["prec"] * 2):
@@ -126,7 +137,12 @@ def analyse():
            % tuple(100 * expl(f) for f in (1.5, 5 / 6, 8 / 3, 2.1, 16 / 15, 3.75, 4.8)))
         pr("   best single frequency between 0.70 and 0.90: %.1f%%" % (100 * band))
         pr("   peaks (frequency per unit of d: share): %s" % ", ".join("%.2f: %.0f%%" % (grid[i], 100 * pg[i]) for i in idx))
-        if name == "chi4":
+        if name == "chi12":
+            ok = expl(1.5) < 0.10 and expl(8 / 3) < 0.10 and float(y.std()) < 0.03
+            verdicts[name] = "HELD" if ok else "FAILED"
+            pr("   REGISTERED (chi12: no wave of the prime 2: %.1f%% (below 10%%);  no wave of the prime 3: %.1f%% (below 10%%);  rms below 0.03: %.4f)  ->  %s"
+               % (100 * expl(1.5), 100 * expl(8 / 3), float(y.std()), verdicts[name]))
+        elif name == "chi4":
             verdicts[name] = "HELD" if expl(1.5) < 0.10 else "FAILED"
             pr("   REGISTERED (chi4: the wave of the prime 2 is absent, below 10%%): %.1f%%  ->  %s" % (100 * expl(1.5), verdicts[name]))
         else:
