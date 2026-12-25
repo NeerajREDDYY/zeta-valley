@@ -1,0 +1,13 @@
+The formula against scans that were already read (NOT a blind test).  K = 0.70, prime powers up to 16.
+zeta (infinite matrix, ln rho): 97 points
+    single waves only:   correlation 0.769;  rms formula 0.0638, measured 0.0750;  explained with K = 0.70 as it is: 58.6%;  best factor on top of K: 0.91
+    single + pair waves: correlation 0.903;  rms formula 0.0819, measured 0.0750;  explained with K = 0.70 as it is: 78.1%;  best factor on top of K: 0.83
+zeta (one matrix size, ln eps): 97 points
+    single waves only:   correlation 0.767;  rms formula 0.0638, measured 0.0749;  explained with K = 0.70 as it is: 58.1%;  best factor on top of K: 0.90
+    single + pair waves: correlation 0.895;  rms formula 0.0819, measured 0.0749;  explained with K = 0.70 as it is: 76.1%;  best factor on top of K: 0.82
+chi3 (one matrix size, ln eps): 81 points
+    single waves only:   correlation 0.882;  rms formula 0.0599, measured 0.0667;  explained with K = 0.70 as it is: 77.8%;  best factor on top of K: 0.98
+    single + pair waves: correlation 0.828;  rms formula 0.0617, measured 0.0667;  explained with K = 0.70 as it is: 67.6%;  best factor on top of K: 0.89
+chi4 (one matrix size, ln eps): 81 points
+    single waves only:   correlation 0.606;  rms formula 0.0294, measured 0.0463;  explained with K = 0.70 as it is: 36.6%;  best factor on top of K: 0.95
+    single + pair waves: correlation 0.727;  rms formula 0.0565, measured 0.0463;  explained with K = 0.70 as it is: 28.5%;  best factor on top of K: 0.60
