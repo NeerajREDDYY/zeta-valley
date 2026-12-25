@@ -82,6 +82,8 @@ def main(names):
             pr("   %-12s  q from %+.2f to %+.2f, mean %+.2f   (%s)" % (kd, min(x[2] for x in qs), max(x[2] for x in qs), np.mean([x[2] for x in qs]),
                                                                       ", ".join("%s %d: %+.2f" % x for x in qs)))
     (OUT / "bend_table.txt").write_text("\n".join(out) + "\n")
+    (OUT / "bend_table.json").write_text(json.dumps([{"system": a, "k": k, "d": d, "kind": kk, "power": int(list(factor(k).values())[0]) if kk != "composite" else 0,
+                                                      "q_B": q, "rms_ratio": r, "correlation": cr} for a, k, d, kk, q, r, cr in table], indent=1))
 
 
 if __name__ == "__main__":

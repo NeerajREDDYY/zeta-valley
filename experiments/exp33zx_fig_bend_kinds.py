@@ -1,0 +1,52 @@
+"""Experiment 33: picture of every measured bend, by the kind of whole number below which it was measured.
+
+    PYTHONPATH=src:experiments ./.venv/bin/python experiments/exp33zx_fig_bend_kinds.py
+
+Reads results/exp33/bend_table.json (made by exp33zv_bend_table.py).  One dot per window: the bend below the whole
+number k as a part of the single-wave law's bend (rms of the curvature below k, straight line removed, with the sign
+of the correlation).  Only cut-offs with d = k / conductor above 2 and a non-zero sign of the character.
+Columns: prime, square of a prime, third power, fourth power, composite number.  Dashed marks: mean of the primes divided by 1, 2, 3, 4.
+Output: results/exp33/fig_bend_kinds.png
+"""
+import json
+from pathlib import Path
+
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+import numpy as np
+
+OUT = Path(__file__).resolve().parents[1] / "results" / "exp33"
+INK, MUTED, GRID = "#1f2328", "#6b7280", "#e5e7eb"
+SYS = {"zeta": ("zeta", "#0072B2", "o"), "chi3": ("character mod 3", "#D55E00", "s"), "chi4": ("character mod 4", "#009E73", "^"), "chi5": ("character mod 5", "#7a5195", "D")}
+plt.rcParams.update({"font.size": 10, "axes.edgecolor": MUTED, "axes.labelcolor": INK, "xtick.color": INK, "ytick.color": MUTED,
+                     "axes.spines.top": False, "axes.spines.right": False, "font.family": "DejaVu Sans"})
+
+rows = [r for r in json.load(open(OUT / "bend_table.json")) if r["d"] > 2]
+cols = [("prime", lambda r: r["kind"] == "prime"), ("square of a prime", lambda r: r["kind"] == "prime power" and r["power"] == 2),
+        ("third power", lambda r: r["kind"] == "prime power" and r["power"] == 3), ("fourth power", lambda r: r["kind"] == "prime power" and r["power"] == 4),
+        ("composite number\n(two or more primes)", lambda r: r["kind"] == "composite")]
+fig, ax = plt.subplots(figsize=(9.2, 4.6), dpi=160)
+ax.axhline(0, color=MUTED, lw=0.8)
+ax.yaxis.grid(True, color=GRID, lw=0.8); ax.set_axisbelow(True)
+pm = np.mean([r["rms_ratio"] * np.sign(r["correlation"]) for r in rows if r["kind"] == "prime"])
+for i, (name, sel) in enumerate(cols):
+    if i < 4:
+        ax.plot([i - 0.38, i + 0.38], [pm / (i + 1)] * 2, color=MUTED, lw=1.2, ls=(0, (4, 3)), zorder=1)
+    for off, key in zip((-0.27, -0.09, 0.09, 0.27), SYS):
+        pts = sorted([r for r in rows if sel(r) and r["system"] == key], key=lambda r: r["k"])
+        for n, r in enumerate(pts):
+            y = r["rms_ratio"] * np.sign(r["correlation"])
+            ax.plot(i + off, y, SYS[key][2], color=SYS[key][1], ms=7.5, mec="white", mew=1.0, zorder=3)
+            ax.annotate(str(r["k"]), (i + off, y), xytext=(6, -3 if n % 2 == 0 else 3), textcoords="offset points", fontsize=7.5, color=INK, zorder=4)
+ax.annotate("dashed: mean of the primes,\ndivided by 1, 2, 3, 4", (3.42, pm / 4), xytext=(3.05, 0.36), fontsize=8, color=MUTED,
+            arrowprops=dict(arrowstyle="-", color=MUTED, lw=0.6))
+ax.set_xticks(range(len(cols))); ax.set_xticklabels([c[0] for c in cols])
+ax.set_xlim(-0.6, len(cols) - 0.4)
+ax.set_ylabel("measured bend / bend of the single-wave law")
+ax.set_title("How strongly the curve bends just below a whole-number cut-off k   (small numbers at the dots: k)", fontsize=10.5, color=INK, loc="left")
+handles = [plt.Line2D([], [], marker=SYS[k][2], color=SYS[k][1], ls="", ms=7.5, mec="white", label=SYS[k][0]) for k in SYS]
+ax.legend(handles=handles, frameon=False, loc="upper right", fontsize=9)
+fig.tight_layout()
+fig.savefig(OUT / "fig_bend_kinds.png")
+print("written", (OUT / "fig_bend_kinds.png").name)
