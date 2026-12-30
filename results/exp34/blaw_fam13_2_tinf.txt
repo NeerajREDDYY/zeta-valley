@@ -1,0 +1,18 @@
+The b-law on the function fam13_2_tinf.
+
+fam13_2_tinf   (ahat/a = 0.2774-0.0000i, largest deviation 1.9e-15)
+     k     N   kind        a(k)    b(k)     P_a    P_b0    P_b1   cos_a  cos_b1  |D_b1|/|D_law|  chirp share
+    33   320   composite  +0.262  +0.807   +1.328  +0.496  +0.492   +1.00   +0.99      2.69          0.80
+    34   320   composite  -1.000  -0.807   +0.534  +0.657  +0.660   +1.00   +1.00      0.81          0.97
+    35   320   composite  -0.262  +0.000   -0.411  +0.415  +0.495   -0.90   +0.65      0.60          1.63
+    36   320   composite  -0.738  -0.381   +0.311  +0.557  +0.592   +0.99   +0.99      0.53          0.91
+    37   320   prime      +0.738  +0.738   +0.536  +0.536  +0.519   +0.99   +0.99      1.03          1.22
+    38   320   composite  +1.000  +0.807   +0.482  +0.585  +0.653   +0.99   +0.98      0.73          0.92
+    40   320   composite  +1.000  +0.000   +0.113  -1.649  +2.876   +0.70   +0.97      0.05          1.03
+    41   320   prime      +0.738  +0.738   +0.401  +0.401  +0.441   +0.99   +0.99      0.91          0.95
+    42   320   composite  -0.738  +0.384   -0.079  +0.294  +0.234   -0.68   +0.80      0.39          0.87
+    43   320   prime      -0.262  -0.262   +0.817  +0.817  +0.656   +0.97   +0.98      1.25          1.06
+   fam13_2_tinf  P_a   over the 9 windows with |D_b1| at least 0.3 |D_law|: mean 0.436, standard deviation 0.467, lowest -0.411, highest 1.328
+   fam13_2_tinf  P_b0  over the 9 windows with |D_b1| at least 0.3 |D_law|: mean 0.529, standard deviation 0.145, lowest 0.294, highest 0.817
+   fam13_2_tinf  P_b1  over the 9 windows with |D_b1| at least 0.3 |D_law|: mean 0.527, standard deviation 0.129, lowest 0.234, highest 0.660
+   fam13_2_tinf  cos with the summed law: median 0.99;  cos with the b-law: median 0.99  (all 10 windows)
