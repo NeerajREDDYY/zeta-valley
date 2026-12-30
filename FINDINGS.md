@@ -1963,3 +1963,14 @@ The Davenport-Heilbronn function f(s) (coefficients a = (1, kappa, -kappa, -1, 0
   - The two windows that I had set aside (small coefficient of their own, almost no weight in ln f): 45: r_P = +0.14; 48: +0.30. Neither shows the false bend that 35 showed in F34.11.
   - The count over the four systems without a product over primes, with this batch (windows that are not references; second measure; the two set-aside windows not counted): within 0.3 of "log": 38 of 44; by the tolerance registered for each group: 39 of 44.
   - All five statements held. My guess for G4 ("may be partly") was too careful.
+
+- F34.17 How strong are the reversed bends? A third batch, REGISTERED before any of its windows is run (31 December 2026, 01:59; table `results/exp34/fam_batch3_prediction.txt`, made without any measured value. Done before: one run each at matrix size 120, at the cut-offs 43 and 37 alone, to see that the two new functions have a positive, simple, even lowest state there; they do; one cut-off shows no curvature).
+  - Why: the one systematic difference from the rule so far is that reversed bends come out weaker (F34.15: 0.61 to 0.91 of "log" in nine windows, 0.26 in one). All ten are from three functions. Four new reversed windows in three functions, two of them new:
+    - modulus 13, the member t = 1/2 of the same family (new; a = 1, -0.421, 0.421, 0.579, -1, ...): 36 (a = +0.421, b = -0.561, "log" -1.33) and 42 (+0.421, -0.551, "log" -1.31); references 37, 41, 43;
+    - modulus 11, the member t = 1/2 (new): 28 (a = -0.426, b = +0.396, "log" -0.93); references 29, 31, 37;
+    - modulus 11, t = inf (the function of F34.14): 26 (a = +0.449, b = -0.353, "log" -0.79); references 29, 31, 37 as measured there.
+  - Ten windows, 19 cut-offs each, matrix size 320. Measure: r_P as before.
+  - REGISTERED (H1): the bend is reversed (r_P negative) in all four windows. All four: HELD; three: partly; fewer: FAILED.
+  - REGISTERED (H2), the strength: r_P over "log" lies between 0.5 and 1.0 (weaker than the rule, but at least half of it). HELD if in at least 3 of the 4; FAILED if in one or none.
+  - REGISTERED (H3), the rule with the small part that goes with a(k), with the number 0.11 of F34.10 and nothing new fitted: r_P is within 0.25 of (b/a + 0.11)/1.11, that is of -1.10 (36), -1.08 (42), -0.74 (28), -0.61 (26). HELD if in at least 3 of the 4; FAILED if in one or none.
+  - My guess: H1 holds. H2 and H3 are open: on the dial the reversed bends had 0.7 to 0.9 of the rule, at modulus 13 (42, t = inf) only a quarter.
