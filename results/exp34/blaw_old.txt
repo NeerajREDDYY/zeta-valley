@@ -1,0 +1,92 @@
+The b-law on windows that were read before (EXPLORATION): experiment 33 (zeta, characters) and the DH function.
+
+zeta   (ahat/a = 1.0000-0.0000i, largest deviation 0.0e+00)
+     k     N   kind        a(k)    b(k)     P_a    P_b0    P_b1   cos_a  cos_b1  |D_b1|/|D_law|  chirp share
+     5   240   prime      +1.000  +1.000   +0.368  +0.368  +0.368   +0.97   +0.97      1.00          1.00
+     6   240   composite  +1.000  -0.000   +0.086  +0.822  +0.822   +0.74   +0.52      0.07          0.99
+     7   240   prime      +1.000  +1.000   +0.355  +0.355  +0.358   +0.92   +0.91      0.99          0.98
+     8   290   power 3    +1.000  +0.333   +0.168  +0.525  +0.526   +0.79   +0.83      0.34          1.00
+     9   390   power 2    +1.000  +0.500   +0.236  +0.451  +0.467   +0.87   +0.87      0.50          0.98
+    10   510   composite  +1.000  +0.000   +0.123  +0.817  +0.817   +0.78   +0.60      0.12          0.98
+    11   650   prime      +1.000  +1.000   +0.392  +0.392  +0.388   +0.88   +0.88      1.00          0.99
+    12   810   composite  +1.000  +0.000   +0.093  +0.744  +0.744   +0.74   +0.38      0.06          1.01
+   zeta  P_a   over the 5 windows with |D_b1| at least 0.3 |D_law|: mean 0.304, standard deviation 0.087, lowest 0.168, highest 0.392
+   zeta  P_b0  over the 5 windows with |D_b1| at least 0.3 |D_law|: mean 0.418, standard deviation 0.063, lowest 0.355, highest 0.525
+   zeta  P_b1  over the 5 windows with |D_b1| at least 0.3 |D_law|: mean 0.421, standard deviation 0.065, lowest 0.358, highest 0.526
+   zeta  cos with the summed law: median 0.83;  cos with the b-law: median 0.85  (all 8 windows)
+
+chi4   (ahat/a = 0.0000+0.5000i, largest deviation 1.2e-16)
+     k     N   kind        a(k)    b(k)     P_a    P_b0    P_b1   cos_a  cos_b1  |D_b1|/|D_law|  chirp share
+     9   200   power 2    +1.000  +0.500   +0.241  +0.477  +0.477   +0.96   +0.96      0.51          0.99
+    11   200   prime      -1.000  -1.000   +0.423  +0.423  +0.423   +1.00   +1.00      1.00          1.01
+    13   200   prime      +1.000  +1.000   +0.425  +0.425  +0.417   +0.98   +0.98      1.02          1.01
+    15   200   composite  -1.000  +0.000   +0.036  -2.476  -2.476   +0.70   -0.79      0.02          1.00
+    21   320   composite  +1.000  +0.000   +0.036  +1.734  +1.734   +0.60   +0.83      0.03          0.99
+    23   320   prime      -1.000  -1.000   +0.386  +0.386  +0.385   +0.98   +0.98      1.00          1.00
+    25   320   power 2    +1.000  +0.500   +0.158  +0.321  +0.315   +0.94   +0.94      0.50          1.01
+    27   320   power 3    -1.000  -0.333   +0.106  +0.342  +0.342   +0.73   +0.78      0.33          1.00
+    29   320   prime      +1.000  +1.000   +0.255  +0.255  +0.252   +0.84   +0.82      0.99          0.98
+   chi4  P_a   over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.285, standard deviation 0.119, lowest 0.106, highest 0.425
+   chi4  P_b0  over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.376, standard deviation 0.069, lowest 0.255, highest 0.477
+   chi4  P_b1  over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.373, standard deviation 0.070, lowest 0.252, highest 0.477
+   chi4  cos with the summed law: median 0.94;  cos with the b-law: median 0.94  (all 9 windows)
+
+chi3   (ahat/a = 0.0000+0.5774i, largest deviation 2.3e-16)
+     k     N   kind        a(k)    b(k)     P_a    P_b0    P_b1   cos_a  cos_b1  |D_b1|/|D_law|  chirp share
+     7   200   prime      +1.000  +1.000   +0.333  +0.333  +0.335   +0.97   +0.97      1.00          1.00
+     8   200   power 3    -1.000  -0.333   +0.174  +0.532  +0.532   +0.98   +0.97      0.33          1.01
+    10   200   composite  +1.000  +0.000   +0.077  +2.311  +2.311   +0.81   +0.88      0.04          0.97
+    11   200   prime      -1.000  -1.000   +0.408  +0.408  +0.408   +1.00   +1.00      1.00          0.99
+    13   200   prime      +1.000  +1.000   +0.368  +0.368  +0.359   +0.99   +0.98      1.01          1.01
+    14   200   composite  -1.000  +0.000   +0.015  +1.042  +2.722   +0.33   +0.57      0.01          1.01
+    16   320   power 4    +1.000  +0.250   +0.121  +0.519  +0.519   +0.79   +0.90      0.26          0.99
+    17   320   prime      -1.000  -1.000   +0.401  +0.401  +0.401   +0.98   +0.98      1.00          0.99
+    19   320   prime      +1.000  +1.000   +0.313  +0.313  +0.317   +0.95   +0.95      0.99          0.99
+    23   470   prime      -1.000  -1.000   +0.326  +0.326  +0.327   +0.96   +0.96      1.00          1.00
+    25   590   power 2    +1.000  +0.500   +0.171  +0.341  +0.336   +0.91   +0.90      0.50          1.00
+   chi3  P_a   over the 8 windows with |D_b1| at least 0.3 |D_law|: mean 0.312, standard deviation 0.086, lowest 0.171, highest 0.408
+   chi3  P_b0  over the 8 windows with |D_b1| at least 0.3 |D_law|: mean 0.378, standard deviation 0.067, lowest 0.313, highest 0.532
+   chi3  P_b1  over the 8 windows with |D_b1| at least 0.3 |D_law|: mean 0.377, standard deviation 0.067, lowest 0.317, highest 0.532
+   chi3  cos with the summed law: median 0.96;  cos with the b-law: median 0.96  (all 11 windows)
+
+chi5   (ahat/a = 0.4472-0.0000i, largest deviation 1.9e-16)
+     k     N   kind        a(k)    b(k)     P_a    P_b0    P_b1   cos_a  cos_b1  |D_b1|/|D_law|  chirp share
+    11   200   prime      +1.000  +1.000   +0.405  +0.405  +0.381   +0.97   +0.98      1.07          1.03
+    12   200   composite  -1.000  -0.000   +0.103  +0.989  +0.989   +0.81   +0.96      0.12          0.91
+    13   200   prime      -1.000  -1.000   +0.512  +0.512  +0.487   +1.00   +0.99      1.05          1.07
+    14   200   composite  +1.000  -0.000   +0.041  +0.421  +0.891   +0.82   +0.41      0.02          0.99
+    16   200   power 4    +1.000  +0.250   +0.135  +0.578  +0.529   +0.97   +0.96      0.25          1.03
+    17   200   prime      -1.000  -1.000   +0.447  +0.447  +0.442   +0.99   +0.98      1.00          1.01
+    18   200   composite  -1.000  +0.000   +0.049  +0.594  +0.594   +0.61   +0.96      0.13          0.95
+    19   200   prime      +1.000  +1.000   +0.402  +0.402  +0.411   +0.98   +0.98      0.98          0.98
+    27   320   power 3    -1.000  -0.333   +0.138  +0.401  +0.404   +0.96   +0.98      0.35          1.00
+    28   320   composite  -1.000  +0.000   +0.013  +0.617  +0.422   +0.38   +0.79      0.06          0.98
+    29   320   prime      +1.000  +1.000   +0.349  +0.349  +0.348   +0.98   +0.98      1.00          1.02
+    31   320   prime      +1.000  +1.000   +0.278  +0.278  +0.276   +0.97   +0.95      0.99          0.98
+    32   320   power 5    -1.000  -0.200   +0.105  +0.461  +0.509   +0.97   +0.95      0.20          0.98
+   chi5  P_a   over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.362, standard deviation 0.114, lowest 0.138, highest 0.512
+   chi5  P_b0  over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.399, standard deviation 0.068, lowest 0.278, highest 0.512
+   chi5  P_b1  over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.393, standard deviation 0.063, lowest 0.276, highest 0.487
+   chi5  cos with the summed law: median 0.97;  cos with the b-law: median 0.96  (all 13 windows)
+
+Davenport-Heilbronn   (ahat/a = 0.0000+0.4472i, largest deviation 2.2e-16)
+     k     N   kind        a(k)    b(k)     P_a    P_b0    P_b1   cos_a  cos_b1  |D_b1|/|D_law|  chirp share
+     7   200   prime      +0.284  +0.284   +0.257  +0.257  +0.269   +0.98   +0.97      0.95          1.06
+     8   200   power 3    -0.284  +0.008   -0.006  +0.405  +0.381   -0.11   +0.53      0.08          1.03
+     9   200   power 2    -1.000  -1.040   +0.503  +0.484  +0.484   +1.00   +1.00      1.04          1.00
+    11   200   prime      +1.000  +1.000   +0.397  +0.397  +0.410   +0.98   +0.97      0.97          0.98
+    12   200   composite  +0.284  -0.307   -0.321  +0.321  +0.321   -0.97   +0.98      1.01          0.97
+    13   320   prime      -0.284  -0.284   +0.596  +0.596  +0.587   +0.98   +0.99      1.02          0.82
+    14   320   composite  -1.000  -1.081   +0.589  +0.546  +0.551   +1.00   +1.00      1.07          0.98
+    16   320   power 4    +1.000  +0.498   +0.269  +0.535  +0.531   +0.98   +0.97      0.51          0.99
+    17   320   prime      +0.284  +0.284   +0.437  +0.437  +0.438   +0.92   +0.95      1.04          1.05
+    18   320   composite  -0.284  +0.307   -0.329  +0.328  +0.328   -0.96   +0.99      1.04          0.96
+    19   320   prime      -1.000  -1.000   +0.464  +0.464  +0.465   +0.98   +0.99      1.00          1.02
+    21   320   composite  +1.000  +1.081   +0.494  +0.456  +0.455   +0.99   +0.98      1.08          1.01
+    22   320   composite  +0.284  +0.000   +0.030  +0.344  +0.760   +0.31   +0.72      0.09          0.98
+    23   320   prime      -0.284  -0.284   +0.482  +0.482  +0.377   +0.92   +0.78      1.09          1.00
+    24   320   composite  -1.000  +0.087   +0.039  +0.091  +0.203   +0.40   +0.22      0.11          1.00
+   dh  P_a   over the 12 windows with |D_b1| at least 0.3 |D_law|: mean 0.320, standard deviation 0.305, lowest -0.329, highest 0.596
+   dh  P_b0  over the 12 windows with |D_b1| at least 0.3 |D_law|: mean 0.442, standard deviation 0.096, lowest 0.257, highest 0.596
+   dh  P_b1  over the 12 windows with |D_b1| at least 0.3 |D_law|: mean 0.435, standard deviation 0.094, lowest 0.269, highest 0.587
+   dh  cos with the summed law: median 0.98;  cos with the b-law: median 0.97  (all 15 windows)

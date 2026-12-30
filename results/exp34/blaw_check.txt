@@ -1,0 +1,9 @@
+Check of the re-sorting (no measured value): share of the law's curvature below k carried by the chirp of k alone,
+and by the chirps of k ... k + J;  rest = rms of what is left over the rms of the law's curvature (17 steps below k).
+   zeta  k =  7: chirp of k: share 0.976, rest 0.112;   chirps of [7, 8]: share 0.996, rest 0.028
+   zeta  k = 10: chirp of k: share 0.978, rest 0.117;   chirps of [10, 11]: share 1.001, rest 0.063
+   zeta  k = 13: chirp of k: share 0.959, rest 0.156;   chirps of [13, 14, 15]: share 0.990, rest 0.040
+   chi4  k = 13: chirp of k: share 1.013, rest 0.029;   chirps of [13, 15]: share 0.997, rest 0.007
+   chi4  k = 21: chirp of k: share 0.993, rest 0.029;   chirps of [21, 23]: share 0.997, rest 0.014
+   chi5  k = 16: chirp of k: share 1.026, rest 0.031;   chirps of [16, 17, 18]: share 1.005, rest 0.026
+   chi5  k = 19: chirp of k: share 0.984, rest 0.019;   chirps of [19, 21]: share 1.001, rest 0.019
