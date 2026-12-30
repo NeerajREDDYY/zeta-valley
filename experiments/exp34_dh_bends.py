@@ -82,6 +82,14 @@ def measures(k, v):
     return float(y.std() / law.std()), float(np.corrcoef(y, law)[0, 1]), float(coef[0]), float(coef[1])
 
 
+def projection(k, v, name="dh"):
+    """Second measure (chosen after the first seven windows were seen): the measured curvature projected on the law's
+    curvature on the 17 steps below k, nothing fitted and no line removed:  P = sum(D_meas D_law) / sum(D_law^2)."""
+    c = grid(k)
+    y = d2(np.asarray(v)); L = d2(part(name, c, 2, 600))
+    return float((y * L).sum() / (L * L).sum()), float(y[-1]), float(L[-1])
+
+
 def rows():
     """k -> (N, 19 values) for every complete window, per matrix size: dict (k, N) -> array"""
     vals = []
@@ -162,6 +170,33 @@ def outcome():
         pr("within 0.3 of 'log': %d of %d;  of 'kind': %d;  of 'all': %d.   nearest idea: log %d, kind %d, all %d"
            % (n_log, len(res), sum(1 for x in res if abs(x[2] - x[3]["kind"]) <= 0.3), sum(1 for x in res if abs(x[2] - 1) <= 0.3),
               sum(1 for x in res if x[4] == "log"), sum(1 for x in res if x[4] == "kind"), sum(1 for x in res if x[4] == "all")))
+    pr()
+    pr("SECOND MEASURE, chosen after the first seven windows were seen (the two regressors of the fit above are almost the same curve")
+    pr("in these windows, correlation -0.8 to -0.98, so a and b are not stable):  P = sum(D_meas x D_law) / sum(D_law^2) on the 17 steps below k,")
+    pr("nothing fitted, no line removed.  r_P = P(k) / mean P of the references of the same matrix size.  On the old windows (zeta, three characters)")
+    pr("this measure gives composite numbers +0.1 (characters) and squares 0.49 to 0.63, so it has an offset of about +0.1.")
+    pr("    k    size     P      last step: measured / law    r_P    |  'log'   'kind'   'all'  |  nearest")
+    res2 = []
+    for N in sorted({n for _, n in got}):
+        P = {k: projection(k, got[(k, n)][0]) for (k, n) in got if n == N}
+        ref = [P[k][0] for k in P if k in REF]
+        for k in sorted(P):
+            p = pred[str(k)]
+            if k in REF or not ref:
+                pr("   %2d    %4d   %+.3f      %+7.1f / %+7.1f                 |                          |  %s" % (k, N, P[k][0], P[k][1], P[k][2], "(reference)" if k in REF else "(no reference yet)"))
+                continue
+            r = P[k][0] / float(np.mean(ref))
+            near = min(("log", "kind", "all"), key=lambda h: abs(r - p[h]))
+            res2.append({"k": k, "N": N, "rP": r, "log": p["log"], "kind": p["kind"], "nearest": near})
+            pr("   %2d    %4d   %+.3f      %+7.1f / %+7.1f      %+.3f   |  %+.2f    %.2f     1    |  %s" % (k, N, P[k][0], P[k][1], P[k][2], r, p["log"], p["kind"], near))
+    if res2:
+        x = np.array([z["log"] for z in res2]); y = np.array([z["rP"] for z in res2])
+        pr()
+        pr("second measure: within 0.3 of 'log': %d of %d;  of 'kind': %d;  of 'all': %d;  nearest idea: log %d, kind %d, all %d;  correlation of r_P with 'log': %+.3f"
+           % (int((abs(x - y) <= 0.3).sum()), len(res2), sum(1 for z in res2 if abs(z["rP"] - z["kind"]) <= 0.3), sum(1 for z in res2 if abs(z["rP"] - 1) <= 0.3),
+              sum(1 for z in res2 if z["nearest"] == "log"), sum(1 for z in res2 if z["nearest"] == "kind"), sum(1 for z in res2 if z["nearest"] == "all"),
+              float(np.corrcoef(x, y)[0, 1]) if len(res2) > 2 else float("nan")))
+    (OUT / "outcome_second_measure.json").write_text(json.dumps(res2, indent=1))
     (OUT / "outcome.txt").write_text("\n".join(out) + "\n")
     (OUT / "outcome.json").write_text(json.dumps([{"k": k, "N": N, "r": r, "log": p["log"], "kind": p["kind"], "nearest": near} for k, N, r, p, near in res], indent=1))
 

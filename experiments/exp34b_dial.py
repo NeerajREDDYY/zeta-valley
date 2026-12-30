@@ -83,6 +83,13 @@ def measures(t, k, v):
     return float(y.std() / law.std()), float(np.corrcoef(y, law)[0, 1]), float(coef[0]), float(coef[1])
 
 
+def projection(t, k, v):
+    """Second measure (F34.2a, registered before any dial window was read): P = sum(D_meas D_law) / sum(D_law^2), 17 steps below k."""
+    c = grid(k)
+    y = d2(np.asarray(v)); L = d2(part(name_of(t), c, 2, 600))
+    return float((y * L).sum() / (L * L).sum())
+
+
 def predict():
     OUT.mkdir(exist_ok=True)
     lines = ["Dial family at modulus 7: a_t(k), B_t(k) = coefficient of k^-s in ln f_t(s), and the ratio B/a that the idea 'log' predicts for the bend",
@@ -192,8 +199,37 @@ def outcome():
             x = np.array([z["log"] for z in new]); y = np.array([z["r"] for z in new])
             pr("members with t > 0 only (%d windows): within 0.3 of 'log': %d;  correlation %+.3f;  slope %.3f"
                % (len(new), int((abs(x - y) <= 0.3).sum()), float(np.corrcoef(x, y)[0, 1]) if len(new) > 2 else float("nan"), float((x * y).sum() / (x * x).sum())))
+    pr()
+    pr("SECOND MEASURE (F34.2a): r_P = P(k) / mean P of the three references of the same member;  P = sum(D_meas x D_law) / sum(D_law^2), nothing fitted")
+    res2 = []
+    for t in TS:
+        for N in sorted({n for (tt, _, n) in got if tt == t}):
+            P = {k: projection(t, k, got[(t, k, N)][0]) for (tt, k, n) in got if tt == t and n == N}
+            ref = [P[k] for k in REF if k in P]
+            pr("   t = %s, size %d: P of the references: %s" % (t, N, ", ".join("%d: %+.3f" % (k, P[k]) for k in REF if k in P) or "none yet"))
+            for k in sorted(P):
+                p = pred[t][str(k)]
+                if k in REF or abs(p["a"]) < AMIN or not ref:
+                    continue
+                r = P[k] / float(np.mean(ref)); R = p["B"] / p["a"]
+                res2.append({"t": t, "k": k, "N": N, "rP": r, "log": R})
+                pr("      k = %2d:  P = %+.3f   r_P = %+.3f   'log' %+.2f   difference %.3f" % (k, P[k], r, R, abs(r - R)))
+    if res2:
+        pr()
+        pr("The dose-response by the second measure (r_P measured / 'log' predicted), t = " + ", ".join(TS))
+        for k in KS:
+            cells = []
+            for t in TS:
+                x = [z for z in res2 if z["t"] == t and z["k"] == k]
+                cells.append("%+.2f / %+.2f" % (x[0]["rP"], x[0]["log"]) if x else "      -      ")
+            if any("/" in c for c in cells):
+                pr("   k = %2d:   %s" % (k, "     ".join(cells)))
+        for label, sel in (("all windows", res2), ("members with t > 0", [z for z in res2 if Fraction(z["t"]) > 0])):
+            if len(sel) > 2:
+                x = np.array([z["log"] for z in sel]); y = np.array([z["rP"] for z in sel])
+                pr("%s (%d): within 0.3 of 'log': %d;  correlation %+.3f;  slope through zero %.3f" % (label, len(sel), int((abs(x - y) <= 0.3).sum()), float(np.corrcoef(x, y)[0, 1]), float((x * y).sum() / (x * x).sum())))
     (OUT / "dial_outcome.txt").write_text("\n".join(out) + "\n")
-    (OUT / "dial_outcome.json").write_text(json.dumps(res, indent=1))
+    (OUT / "dial_outcome.json").write_text(json.dumps({"b": res, "P": res2}, indent=1))
 
 
 if __name__ == "__main__":
