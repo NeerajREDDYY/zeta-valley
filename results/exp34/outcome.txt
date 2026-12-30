@@ -1,0 +1,54 @@
+Davenport-Heilbronn function: bends below whole numbers k.  s = rms ratio to the summed law (with the correlation); a, b = the two parts
+    k    d     size   simple   s      corr      a        b     |  predicted ratio: 'log'  'kind'  'all'
+    7   1.40    200    yes    0.102   +0.372   -0.087   +0.008   |        +1.00    1.00    1     (reference)
+    8   1.60    200    yes    0.157   -0.817   -0.346   -0.202   |        -0.03    0.33    1
+    9   1.80    200    yes    0.388   +0.968   -0.139   +0.219   |        +1.04    0.50    1
+   11   2.20    200    yes    0.120   +0.767   -0.519   -0.076   |        +1.00    1.00    1     (reference)
+   12   2.40    200    yes    0.469   -0.965   -0.424   -0.445   |        -1.08    0.00    1
+   13   2.60    320    yes    0.358   +0.986   -0.245   +0.228   |        +1.00    1.00    1     (reference)
+   14   2.80    320    yes    0.579   +0.999   +0.172   +0.499   |        +1.08    0.00    1
+   16   3.20    320    yes    0.184   +0.865   -2.174   -0.183   |        +0.50    0.25    1
+   17   3.40    320    yes    0.448   +0.970   -1.415   +0.142   |        +1.00    1.00    1     (reference)
+   18   3.60    320    yes    0.397   -0.985   +0.305   -0.385   |        -1.08    0.00    1
+   19   3.80    320    yes    0.470   +1.000   +0.428   +0.467   |        +1.00    1.00    1     (reference)
+   21   4.20    320    yes    0.459   +0.967   +2.788   +0.524   |        +1.08    0.00    1
+   22   4.40    320    yes    0.108   -0.868   +3.245   +0.166   |        +0.00    0.00    1
+   23   4.60    320    yes    0.371   +0.986   +1.336   +0.286   |        +1.00    1.00    1     (reference)
+   24   4.80    320    yes    0.039   -0.101   +0.966   -0.015   |        -0.09    0.00    1
+
+Ratio r(k) = b(k) / mean b of the reference numbers of the same matrix size (those that cannot be split, d >= 2.5); for d < 2.5: s x sign of the correlation over the same for the references of that size
+    k    size    measure   r measured  |  'log'   'kind'   'all'  |  nearest idea   |r - 'log'|
+    8     200     s       -1.419     |  -0.03    0.33     1    |  log             1.392
+    9     200     s       +3.503     |  +1.04    0.50     1    |  log             2.462
+   12     200     s       -4.238     |  -1.08    0.00     1    |  log             3.158
+   14     320     b       +1.775     |  +1.08    0.00     1    |  log             0.695
+   16     320     b       -0.650     |  +0.50    0.25     1    |  kind            1.148
+   18     320     b       -1.370     |  -1.08    0.00     1    |  log             0.289
+   21     320     b       +1.865     |  +1.08    0.00     1    |  log             0.784
+   22     320     b       +0.592     |  +0.00    0.00     1    |  all             0.592
+   24     320     b       -0.055     |  -0.09    0.00     1    |  log             0.033
+
+within 0.3 of 'log': 2 of 9;  of 'kind': 1;  of 'all': 0.   nearest idea: log 7, kind 1, all 1
+
+SECOND MEASURE, chosen after the first seven windows were seen (the two regressors of the fit above are almost the same curve
+in these windows, correlation -0.8 to -0.98, so a and b are not stable):  P = sum(D_meas x D_law) / sum(D_law^2) on the 17 steps below k,
+nothing fitted, no line removed.  r_P = P(k) / mean P of the references of the same matrix size.  On the old windows (zeta, three characters)
+this measure gives composite numbers +0.1 (characters) and squares 0.49 to 0.63, so it has an offset of about +0.1.
+    k    size     P      last step: measured / law    r_P    |  'log'   'kind'   'all'  |  nearest
+    7     200   +0.257         +1.4 /    +7.3                 |                          |  (reference)
+    8     200   -0.006         +0.5 /    -7.3      -0.019   |  -0.03    0.33     1    |  log
+    9     200   +0.503        -12.4 /   -27.4      +1.538   |  +1.04    0.50     1    |  log
+   11     200   +0.397         +8.8 /   +28.6                 |                          |  (reference)
+   12     200   -0.321         -2.9 /    +8.3      -0.982   |  -1.08    0.00     1    |  log
+   13     320   +0.596         -4.8 /    -9.3                 |                          |  (reference)
+   14     320   +0.589        -17.2 /   -29.7      +1.191   |  +1.08    0.00     1    |  log
+   16     320   +0.269         +6.6 /   +30.2      +0.544   |  +0.50    0.25     1    |  log
+   17     320   +0.437         +3.1 /    +8.1                 |                          |  (reference)
+   18     320   -0.329         +3.1 /    -8.6      -0.665   |  -1.08    0.00     1    |  log
+   19     320   +0.464        -13.4 /   -29.9                 |                          |  (reference)
+   21     320   +0.494        +13.0 /   +30.4      +0.997   |  +1.08    0.00     1    |  all
+   22     320   +0.030         +0.1 /    +9.0      +0.061   |  +0.00    0.00     1    |  log
+   23     320   +0.482         -2.5 /    -7.4                 |                          |  (reference)
+   24     320   +0.039         -0.9 /   -31.4      +0.078   |  -0.09    0.00     1    |  kind
+
+second measure: within 0.3 of 'log': 7 of 9;  of 'kind': 3;  of 'all': 2;  nearest idea: log 7, kind 1, all 1;  correlation of r_P with 'log': +0.975
