@@ -46,6 +46,7 @@ The background, the literature review and the full plan are in [docs/literature_
 | 31 | Larger cut-offs (64 and 80), and what depends on the matrix size | **Done** (cut-offs 100 and 90 finished on 25 December; the first-zero predictions held at both, one other prediction at 100 missed) |
 | 32 | How the lowest state and its eigenvalue depend on the matrix size, far above the rule size (false plateaus, common curve, primes in the matrix size) | **Done** |
 | 33 | The two key numbers of the true state on a fine grid of cut-offs, for zeta and for relatives of zeta; the waves made by the primes | **Done for the main part** (25 December; registered tests held and failed as listed in the section on experiment 33 and, one by one, in the note `writeup/noteE_waves.pdf`: 72 statements, 50 held, 9 failed, 9 between, 4 without such a verdict) |
+| 34 | The bends below whole-number cut-offs in functions without a product over primes: does the bend go with the kind of the number, or with the weight of the term that enters there? | **Done** (30 and 31 December; it goes with the weight; plain summary in [RESULTS_DEC30.md](RESULTS_DEC30.md), note for specialists `writeup/noteF_bends.pdf`) |
 | 9 | Write-up | Five drafts are in [writeup/](writeup/): three papers and two short notes (the second note is being revised) |
 
 All findings, with numbers, are in [FINDINGS.md](FINDINGS.md). This file explains them in plain language.
