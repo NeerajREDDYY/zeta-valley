@@ -1,0 +1,14 @@
+Size check of the DH windows (F34.8): second measure P at matrix sizes 320 and 450; every lowest state at size 450 simple and even: True
+     k     P (320)    P (450)    change
+    19    +0.464     +0.474     +0.010
+    21    +0.494     +0.523     +0.029
+    22    +0.030     +0.032     +0.002
+    23    +0.482     +0.508     +0.025
+    24    +0.039     +0.061     +0.023
+mean P of the references 19 and 23 at size 450: 0.491
+    r_P below 21 at size 450: +1.065   'log' +1.08   difference 0.015
+    r_P below 22 at size 450: +0.065   'log' +0.00   difference 0.065
+    r_P below 24 at size 450: +0.125   'log' -0.09   difference 0.215
+(S1) r_P below 21 within 0.3 of +1.08: HELD
+(S2) size of r_P below 22 at most 0.3, and r_P below 24 within 0.3 of -0.09: HELD
+(S3) each P at size 450 within 0.08 of its value at size 320: 5 of 5: HELD

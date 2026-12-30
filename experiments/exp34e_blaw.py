@@ -245,7 +245,7 @@ def main():
             wins = [(k, N, np.asarray(v[:19])) for k, (N, v) in sorted(rows_of(name).items()) if k / q >= 2]
             res = table(name, name, wins, pr); summary(res, pr, name); allres += res
         import exp34_dh_bends as dh
-        wins = [(k, N, v) for (k, N), (v, ok) in sorted(dh.rows().items())]
+        wins = [(k, N, v) for (k, N), (v, ok) in sorted(dh.rows().items()) if N <= 320]      # the size check (F34.8) is read by exp34f
         res = table("Davenport-Heilbronn", "dh", wins, pr); summary(res, pr, "dh"); allres += res
         tag = "old"
     elif mode == "dial":
