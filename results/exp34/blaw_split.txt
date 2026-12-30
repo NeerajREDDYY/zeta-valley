@@ -1,0 +1,7 @@
+Weight of the chirp of k, block by block (distance below k), 94 windows; pooled fit y = B (b + rho a).
+   block              B       rho     rms left    | mean y/a: b = a (no split)   b = 0 (Euler composite)   a b < 0 (reversed)
+   17/64 to 13/64   0.623   +0.077    0.265       |      +0.769 (37)              +0.063 (21)               -0.426 (10)
+   12/64 to 9/64    0.500   +0.221    0.217       |      +0.689 (37)              +0.128 (21)               -0.144 (10)
+   8/64 to 5/64     0.379   +0.278    0.102       |      +0.471 (37)              +0.126 (21)               -0.209 (10)
+   4/64 to 1/64     0.385   +0.075    0.065       |      +0.396 (37)              +0.041 (21)               -0.299 (10)
+   all 17 steps     0.392   +0.108    0.064       |      +0.420 (37)              +0.055 (21)               -0.286 (10)

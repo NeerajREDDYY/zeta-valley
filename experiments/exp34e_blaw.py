@@ -178,6 +178,50 @@ def check(pr):
                   ms, (DJ * DL).sum() / (DL * DL).sum(), math.sqrt(((DL - DJ) ** 2).sum() / (DL * DL).sum())))
 
 
+def split(pr):
+    """Does the weight of the chirp of k depend on the distance from k?  Blocks of the 17 steps below k (far ... near).
+    For every window and block: y = <D_meas, D_u> / <D_u, D_u>, D_u = curvature of the chirp of k with the weight 1.
+    Pooled least squares over the windows:  y = B (b(k) + rho a(k)).  EXPLORATION on windows already read."""
+    import exp34_dh_bends as dh
+    import exp34b_dial as dial
+    wins = []
+    for name in ("zeta", "chi4", "chi3", "chi5"):
+        q = ph.FAM[name][0]
+        wins += [(name, name, k, np.asarray(v[:19])) for k, (N, v) in sorted(rows_of(name).items()) if k / q >= 2]
+    wins += [("dh", "dh", k, v) for (k, N), (v, ok) in sorted(dh.rows().items()) if N <= 320]
+    rows = dial.rows()
+    for t in dial.TS:
+        dial.register(t)
+        wins += [("dial t=%s" % t, dial.name_of(t), k, v) for (tt, k, N), (v, ok) in sorted(rows.items()) if tt == t]
+    blocks = [("17/64 to 13/64", 0, 5), ("12/64 to 9/64", 5, 9), ("8/64 to 5/64", 9, 13), ("4/64 to 1/64", 13, 17), ("all 17 steps", 0, 17)]
+    bcache = {}
+    data = []
+    for label, name, k, v in wins:
+        if name not in bcache:
+            bcache[name] = log_coeffs(name, 60)
+        a, b = a_of(name, k), bcache[name][k]
+        if abs(a) < 1e-9:
+            continue
+        Dm = d2(v); Du = d2(unit_chirps(name, grid(k), [k])[k])
+        data.append((label, k, a, b, [float((Dm[i:j] * Du[i:j]).sum() / (Du[i:j] * Du[i:j]).sum()) for _, i, j in blocks]))
+    pr("Weight of the chirp of k, block by block (distance below k), %d windows; pooled fit y = B (b + rho a)." % len(data))
+    pr("   block              B       rho     rms left    | mean y/a: b = a (no split)   b = 0 (Euler composite)   a b < 0 (reversed)")
+    A = np.array([[d[3], d[2]] for d in data])
+    res = []
+    for n, (title, i, j) in enumerate(blocks):
+        y = np.array([d[4][n] for d in data])
+        (c1, c2), *_ = np.linalg.lstsq(A, y, rcond=None)
+        left = math.sqrt(((A @ np.array([c1, c2]) - y) ** 2).mean())
+        g1 = [d[4][n] / d[2] for d in data if abs(d[3] - d[2]) < 1e-9]
+        g2 = [d[4][n] / d[2] for d in data if abs(d[3]) < 1e-9]
+        g3 = [d[4][n] / d[2] for d in data if d[2] * d[3] < -0.01]
+        pr("   %-16s %.3f   %+.3f    %.3f       |      %+.3f (%d)              %+.3f (%d)               %+.3f (%d)"
+           % (title, c1, c2 / c1, left, np.mean(g1), len(g1), np.mean(g2), len(g2), np.mean(g3), len(g3)))
+        res.append({"block": title, "B": float(c1), "rho": float(c2 / c1), "rms_left": left,
+                    "mean_ratio_b_eq_a": float(np.mean(g1)), "mean_ratio_b_zero": float(np.mean(g2)), "mean_ratio_reversed": float(np.mean(g3))})
+    json.dump({"blocks": res, "windows": [{"set": d[0], "k": d[1], "a": d[2], "b": d[3], "y": d[4]} for d in data]}, open(OUT / "blaw_split.json", "w"), indent=1)
+
+
 def main():
     mode = sys.argv[1]
     out = []
@@ -188,6 +232,10 @@ def main():
     if mode == "check":
         check(pr)
         (OUT / "blaw_check.txt").write_text("\n".join(out) + "\n")
+        return
+    if mode == "split":
+        split(pr)
+        (OUT / "blaw_split.txt").write_text("\n".join(out) + "\n")
         return
     allres = []
     if mode == "old":
