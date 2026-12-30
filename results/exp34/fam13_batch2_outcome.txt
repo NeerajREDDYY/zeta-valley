@@ -1,0 +1,17 @@
+Second batch, even function at modulus 13 (F34.13), matrix size 320; every lowest state simple and even: True
+mean P of the references 47 and 53: 0.517 (0.595, 0.439)
+     k     a(k)     b(k)    'log'      P       r_P    |   P_b1   cos_b1   |D_b1|/|D_law|
+    44   -1.000   -0.211   +0.21   +0.172   +0.334     |  +0.962   +0.95       0.17
+    45   +0.262   -0.000   -0.00   +0.074   +0.144     |  -0.314   -0.57       0.34
+    46   +0.262   +0.807   +3.08   +1.618   +3.131     |  +0.561   +0.99       2.88
+    47   -1.000   -1.000   +1.00   +0.595     (ref)    |  +0.624   +1.00       0.96
+    48   -0.262   +0.015   -0.06   +0.157   +0.304     |  +1.092   +0.51       0.14
+    49   -0.738   -0.772   +1.05   +0.480   +0.928     |  +0.424   +0.98       1.12
+    50   +0.738   -0.000   -0.00   +0.057   +0.110     |  +0.190   +0.09       0.04
+    51   +1.000   +0.807   +0.81   +0.394   +0.763     |  +0.473   +0.99       0.83
+    53   +1.000   +1.000   +1.00   +0.439     (ref)    |  +0.463   +0.99       0.95
+(G1) r_P below 46 at least 2: +3.131  ->  HELD
+(G2) size of r_P below 50 at most 0.3: +0.110  ->  HELD
+(G3) r_P below 44, 49, 51 within 0.3 of the table: 3 of 3  ->  HELD
+(G4) windows where the b-law is not small: [45, 46, 47, 49, 51, 53]; outside (P_b1 not in 0.3 ... 0.7, or cosine below 0.9): [45]  ->  HELD
+(G5) P below 46: +1.618 at size 320, +1.699 at size 450 (simple and even: True): change 5.0 per cent  ->  HELD

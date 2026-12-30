@@ -81,6 +81,11 @@ def main():
     for fn, lab in (("fam13_2_tinf_outcome.json", "mod 13"), ("fam11_1_tinf_outcome.json", "mod 11")):
         for z in load(fn):
             series[3].append({"x": z["log"], "y": z["rP"], "label": "%s, %d" % (lab, z["k"])})
+    b2 = OUT / "fam13_batch2_outcome.json"                     # second batch at modulus 13 (F34.13): the five windows read with r_P
+    if b2.exists():
+        z = json.load(open(b2))
+        for k in ("44", "46", "49", "50", "51"):
+            series[3].append({"x": z[k]["b"] / z[k]["a"], "y": z[k]["r_P"], "label": "mod 13, %s" % k})
     allp = [p for s in series for p in s]
     x = np.array([p["x"] for p in allp]); y = np.array([p["y"] for p in allp])
     new = [p for s in series[1:] for p in s]
