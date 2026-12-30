@@ -108,4 +108,4 @@ Each point is one window. Left to right: what the rule "log" predicts. Bottom to
 
 ## 9. Status line
 
-Status on 31 December 2026, 03:00: all runs of experiment 34 are finished and logged (F34.1 to F34.18): 95 windows, 1,805 certified runs, every lowest state simple and even. 26 statements were registered before their data were read: 19 held, 2 held partly, 5 failed by the letter (2 because of the faulty first measure, 1 reversed bend that was too weak, 2 about the strength of reversed bends). Nothing is proved or derived. The note for specialists is a draft; no specialist has read it.
+Status on 31 December 2026, 03:00: all runs of experiment 34 are finished and logged (F34.1 to F34.18): 89 windows (6 of them run a second time with a larger matrix), 1,805 certified runs in all, every lowest state simple and even. 26 statements were registered before their data were read: 19 held, 2 held partly, 5 failed by the letter (2 because of the faulty first measure, 1 reversed bend that was too weak, 2 about the strength of reversed bends). Nothing is proved or derived. The note for specialists is a draft; no specialist has read it.
