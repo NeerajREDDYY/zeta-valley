@@ -1921,3 +1921,15 @@ The Davenport-Heilbronn function f(s) (coefficients a = (1, kappa, -kappa, -1, 0
   - (S2) HELD: r_P below 22 is +0.07 and below 24 it is +0.12 ("log": 0.00 and -0.09).
   - (S3) HELD: all five values moved by less than 0.08 (my guess that 23 and 24 might still move was wrong; they moved by 0.025).
   - So the DH results of F34.3 do not depend on the matrix size in the range tested, and my rough rule for the needed size (F34.8) is too strict for this measure. All five values rose a little (0.002 to 0.029).
+
+- F34.13 A second batch for the even function at modulus 13, with the weak points of the measure fixed in advance. REGISTERED before any of these runs exists (31 December 2026, 01:11; table `results/exp34/fam13_batch2_prediction.txt`, made without any measured value; nothing computed).
+  - Why: F34.11 left three things to test again on new numbers: a bend of MORE than the law's (33 was the only case), no bend below a composite number whose own coefficient is large (35 had a small one), and the b-law as a measure of its own.
+  - Runs: the same function below 44, 45, 46, 47, 48, 49, 50, 51, 53 (d = 3.4 to 4.1), 19 cut-offs each, matrix size 320; and below 46 also with matrix size 450. References: the primes 47 and 53 (both with the full coefficient, size 1).
+  - The table: 44: a = -1.000, b = -0.211 ("log" +0.21); 45: +0.262, 0.000 (0.00); 46: +0.262, +0.807 (**+3.08**); 48: -0.262, +0.015 (-0.06); 49: -0.738, -0.772 (+1.05; the square of 7); 50: **+0.738, 0.000** (0.00); 51: +1.000, +0.807 (+0.81).
+  - REGISTERED (G1): below 46 r_P is at least 2 (r_P = P over the mean P of 47 and 53).
+  - REGISTERED (G2): below 50 the size of r_P is at most 0.3, although the function's own coefficient there is 0.74.
+  - REGISTERED (G3): below 44, 49 and 51 r_P is within 0.3 of the table. All three: HELD; two: partly; fewer: FAILED.
+  - REGISTERED (G4), the b-law as a measure (as defined in `experiments/exp34e_blaw.py`, column P_b1: the near whole numbers k ... k + J get the weights of ln f): in the windows where the b-law is not small (its curvature at least 0.3 of the law's), P_b1 lies between 0.3 and 0.7 and the cosine with the b-law is at least 0.9. HELD if this fails in at most one window; FAILED if it fails in three or more; between: partly.
+  - REGISTERED (G5), matrix size: P below 46 at size 450 differs from its value at size 320 by at most 10 per cent of that value.
+  - The windows 45 and 48 have a small coefficient of their own (0.262) and almost no weight in ln f. After F34.11 I do not read them with r_P; they count only in G4 if the b-law is not small there.
+  - My guess: G1, G2, G3 and G5 hold. G4 may be "partly": in F34.11 one window of nine was outside (42, reversed).
