@@ -1747,3 +1747,36 @@ Scripts `experiments/exp33_runs.py` (small certified runs at matrix sizes chosen
   - Rule (3), the size of the wave of 2 on the last two units (now 14 to 16): **0.78**, phase 0.023 from the law; by the registered bands this is "curve", the opposite of the first read (0.65, "kappa"). This rule was already found to be badly made (F33.84: the size on a window of two units scatters from 0.45 to 0.86); the flip is one more sign of it. No verdict is taken from it. Other sizes on 14 to 16: wave of 3: 0.67, of 4: 0.38, of 5: 0.35.
   - The count of registered statements stays 72 (50 held, 9 failed, 9 between, 4 without such a verdict): a second read of the same rules is not counted again.
   - The windows of `results/exp33/size_windows.txt` still end at 15.5; they were not made again with the eight new points.
+
+## Experiment 34: the bends in a function without a product over primes (30 December 2026)
+
+Script `experiments/exp34_dh_bends.py`; output folder `results/exp34`. Why: in zeta and the real characters the bend just below a whole cut-off k is full for a prime, about 1/j for p^j and about zero for a composite number (experiment 33). Two readings fit that equally well, and those systems cannot tell them apart:
+- "kind": the bend goes with the kind of number k (prime, power, composite).
+- "log": the bend goes with b(k), the coefficient of k^-s in ln L(s). For a product over primes b(k) = chi(k)/j for p^j and 0 otherwise, so there the two readings are the same. b(k) ln k is also the weight of the term that enters the form at the cut-off k.
+The Davenport-Heilbronn function f(s) (coefficients a = (1, kappa, -kappa, -1, 0) with period 5, kappa = 0.284079; functional equation of an odd character mod 5; NO product over primes) separates them: its form has a term at every whole number that is not a multiple of 5, and b(k) is not zero at composite numbers. Its lowest eigenvalue is small and positive up to a cut-off of about 30.5 (experiment 30), so the curve exists. Its coefficients turn into themselves under the sine sum mod 5 (checked by hand: sum over n of a(n) sin(2 pi k n / 5) = sqrt(5) a(k)), so the summed single-wave law bends below every k with the weight a(k).
+
+- F34.1 REGISTERED before any window of this function is run (30 December 2026, 18:06; the table of the three ideas is `results/exp34/prediction.txt`, made by `exp34_dh_bends.py predict`, which reads no measured value; the only run so far is a smoke test at c = 6.5, matrix size 200, which is not on any window: it ran in 11 s with 0.21 GB).
+  - Windows: c = k - 18/64 ... k in steps of 1/64 (19 cut-offs each), below k = 7, 8, 9, 11, 12 (matrix size 200) and below k = 13, 14, 16, 17, 18, 19, 21, 22, 23, 24 (matrix size 320). One size per window; memory is short today (about 5 GB free), so no larger matrices. By the size checks of 25 December the windows with d above about 4.3 (k = 22, 23, 24) may be lower limits; the ratios were stable against the size there.
+  - Reference numbers: 7, 11 (size 200) and 13, 17, 19, 23 (size 320). They cannot be split into smaller factors, so b(k) = a(k) for them and all three ideas say "ratio 1".
+  - Measured ratio r(k): for d = k/5 of 2.5 or more, the part b of the two-part fit (as in F33.76 and later; numbers 13 to 600) divided by the mean b of the reference numbers of the same matrix size. For d below 2.5: the rms ratio s times the sign of the correlation, divided by the same for the references of that size.
+  - What the three ideas say for r(k) (reference numbers left out):
+
+    | k | a(k) | "log" b(k)/a(k) | "kind" | "all" |
+    |---|---|---|---|---|
+    | 8 | -0.284 | -0.03 | 0.33 | 1 |
+    | 9 | -1 | +1.04 | 0.50 | 1 |
+    | 12 | +0.284 | **-1.08** | 0 | 1 |
+    | 14 | -1 | **+1.08** | 0 | 1 |
+    | 16 | +1 | +0.50 | 0.25 | 1 |
+    | 18 | -0.284 | **-1.08** | 0 | 1 |
+    | 21 | +1 | **+1.08** | 0 | 1 |
+    | 22 | +0.284 | 0.00 | 0 | 1 |
+    | 24 | -1 | -0.09 | 0 | 1 |
+
+  - REGISTERED (1), the main statement, idea "log": r(k) lies within 0.3 of b(k)/a(k). HELD if this is so in at least 7 of the 9 windows; FAILED if in 4 or fewer; between: partly.
+  - REGISTERED (2), the four windows where "log" and "kind" are far apart (12, 14, 18, 21): r has the sign that "log" says and a size of at least 0.5. HELD if in at least 3 of the 4; FAILED if in none or one; two: partly. (If "kind" is right, all four are near zero.)
+  - REGISTERED (3), the reversed bends: below 12 and below 18 the curve bends AGAINST the summed law (r below -0.5). Both: HELD; one: partly; none: FAILED.
+  - REGISTERED (4): below 8, 22 and 24 there is almost no bend (size of r at most 0.3), although the summed law bends there as much as anywhere. All three: HELD; two: partly; fewer: FAILED.
+  - Also read: which idea is nearest in each window. No verdict is tied to it.
+  - My guess: "log" is right; I give it about two chances in three. What could go wrong: the wave law may not carry over to a function with zeros off the line (its first one is far above these windows, but I have not tested the law on this function at all); the references may scatter by a quarter as the primes did (0.27 to 0.47); the upper windows are not settled in the matrix size.
+  - What it would mean. If "log" holds: the bend below k is set by the term that is about to enter the form at k, divided by ln k, whatever kind of number k is; "primes bend, composites do not" is then a special case, and the rule 1/j is the coefficient of ln zeta because that is what enters. If "kind" holds: the curve of this function would know which whole numbers are prime although nothing in its form singles them out; I would not understand that. If "all" holds: the bends of this function are those of the single waves, and the cancelling at composite numbers needs a product over primes.
