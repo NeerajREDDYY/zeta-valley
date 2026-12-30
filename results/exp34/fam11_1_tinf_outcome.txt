@@ -1,0 +1,11 @@
+Member t = inf of the family at modulus 11 (pair 1): bends below whole numbers k, raw projection P on the member's own summed law
+    k    d     size  simple     P      last step: measured / law     r_P     'log' B/a    difference
+   28   2.55    320   yes   +0.320         +0.8 /    +3.5      +0.583     +0.57        0.012
+   29   2.64    320   yes   +0.540         -1.0 /    -2.2      (reference)
+   31   2.82    320   yes   +0.615         -2.3 /    -4.0      (reference)
+   32   2.91    320   yes   +0.301         -1.2 /    -4.5      +0.549     +0.44        0.110
+   34   3.09    320   yes   +0.240         +0.8 /    +4.7      +0.437     +0.35        0.084
+   35   3.18    320   yes   +0.353         +1.1 /    +4.4      +0.644     +0.64        0.007
+   37   3.36    320   yes   +0.491         +1.0 /    +2.3      (reference)
+
+4 windows: within the tolerance (0.3, or 30% of the predicted value if that is larger) of 'log': 4;  correlation of r_P with 'log': +0.957;  slope through zero: 1.085

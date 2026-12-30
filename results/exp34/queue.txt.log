@@ -92,3 +92,35 @@
 2026-12-31 00:02:05 started: experiments/exp34c_family_bends.py run 13 2 inf 40 320
 2026-12-31 00:03:51 done (856 s): experiments/exp34c_family_bends.py run 13 2 inf 33 320
 2026-12-31 00:03:51 started: experiments/exp34c_family_bends.py run 13 2 inf 42 320
+2026-12-31 00:04:21 done (830 s): experiments/exp34c_family_bends.py run 13 2 inf 35 320
+2026-12-31 00:04:21 started: experiments/exp34c_family_bends.py run 13 2 inf 37 320
+2026-12-31 00:16:24 done (859 s): experiments/exp34c_family_bends.py run 13 2 inf 40 320
+2026-12-31 00:16:24 started: experiments/exp34c_family_bends.py run 13 2 inf 41 320
+2026-12-31 00:17:35 done (824 s): experiments/exp34c_family_bends.py run 13 2 inf 42 320
+2026-12-31 00:17:35 started: experiments/exp34c_family_bends.py run 13 2 inf 43 320
+2026-12-31 00:18:40 done (859 s): experiments/exp34c_family_bends.py run 13 2 inf 37 320
+2026-12-31 00:18:40 started: experiments/exp34c_family_bends.py run 13 2 inf 34 320
+2026-12-31 00:30:45 done (861 s): experiments/exp34c_family_bends.py run 13 2 inf 41 320
+2026-12-31 00:30:45 started: experiments/exp34c_family_bends.py run 13 2 inf 36 320
+2026-12-31 00:31:20 done (825 s): experiments/exp34c_family_bends.py run 13 2 inf 43 320
+2026-12-31 00:31:20 started: experiments/exp34c_family_bends.py run 13 2 inf 38 320
+2026-12-31 00:32:41 done (840 s): experiments/exp34c_family_bends.py run 13 2 inf 34 320
+2026-12-31 00:32:41 started: experiments/exp34c_family_bends.py run 11 1 inf 28 320
+2026-12-31 00:44:56 done (851 s): experiments/exp34c_family_bends.py run 13 2 inf 36 320
+2026-12-31 00:44:56 started: experiments/exp34c_family_bends.py run 11 1 inf 32 320
+2026-12-31 00:45:37 started: experiments/exp34c_family_bends.py run 11 1 inf 29 320
+2026-12-31 00:46:02 done (882 s): experiments/exp34c_family_bends.py run 13 2 inf 38 320
+2026-12-31 00:46:32 started: experiments/exp34c_family_bends.py run 11 1 inf 31 320
+2026-12-31 00:46:57 done (856 s): experiments/exp34c_family_bends.py run 11 1 inf 28 320
+2026-12-31 00:59:06 done (849 s): experiments/exp34c_family_bends.py run 11 1 inf 32 320
+2026-12-31 00:59:06 started: experiments/exp34c_family_bends.py run 11 1 inf 37 320
+2026-12-31 00:59:36 done (839 s): experiments/exp34c_family_bends.py run 11 1 inf 29 320
+2026-12-31 00:59:36 started: experiments/exp34c_family_bends.py run 11 1 inf 34 320
+2026-12-31 01:00:31 done (839 s): experiments/exp34c_family_bends.py run 11 1 inf 31 320
+2026-12-31 01:00:31 started: experiments/exp34c_family_bends.py run 11 1 inf 35 320
+2026-12-31 01:12:58 done (832 s): experiments/exp34c_family_bends.py run 11 1 inf 37 320
+2026-12-31 01:12:58 started: experiments/exp34c_family_bends.py run 13 2 inf 46 320
+2026-12-31 01:13:33 done (837 s): experiments/exp34c_family_bends.py run 11 1 inf 34 320
+2026-12-31 01:13:33 started: experiments/exp34c_family_bends.py run 13 2 inf 50 320
+2026-12-31 01:14:14 done (822 s): experiments/exp34c_family_bends.py run 11 1 inf 35 320
+2026-12-31 01:14:14 started: experiments/exp34c_family_bends.py run 13 2 inf 47 320

@@ -1933,3 +1933,9 @@ The Davenport-Heilbronn function f(s) (coefficients a = (1, kappa, -kappa, -1, 0
   - REGISTERED (G5), matrix size: P below 46 at size 450 differs from its value at size 320 by at most 10 per cent of that value.
   - The windows 45 and 48 have a small coefficient of their own (0.262) and almost no weight in ln f. After F34.11 I do not read them with r_P; they count only in G4 if the b-law is not small there.
   - My guess: G1, G2, G3 and G5 hold. G4 may be "partly": in F34.11 one window of nine was outside (42, reversed).
+
+- F34.14 OUTCOME of F34.4, second function: the odd function at modulus 11 (31 December 2026, 01:14; registered 30 December 21:04; 7 windows, 19 cut-offs each, matrix size 320, every lowest state simple and even; data `results/exp34/fam11_1_tinf_k*.json`, output `fam11_1_tinf_outcome.txt`; reading with the b-law `blaw_fam11_1_tinf.txt`).
+  - r_P (references 29, 31, 37 with P = 0.54, 0.62, 0.49) against the value of "log": 28: +0.58 (+0.57); 32: +0.55 (+0.44); 34: +0.44 (+0.35); 35: +0.64 (+0.64). Correlation +0.96.
+  - (F1) HELD: all 4 windows are within 0.3 of "log" (largest difference 0.11). When I registered it I called this a weak test, because all four values lie between "none" and "full". It is better than I thought: "kind" (0, 0.2, 0, 0) misses all four by 0.35 to 0.64, and "all" (1) misses all four by 0.36 to 0.56.
+  - With the weight of ln f the projection is 0.48 to 0.67 in all seven windows, and the cosine with the b-law is 0.95 to 1.00 (exploration).
+  - The count for the question "kind, log or all" over the four systems without a product over primes, windows that are not references, second measure: DH 7 of 9 within 0.3 of "log" (measure chosen after a first look), dial 18 of 19 (registered), modulus 13: 5 of 7 (registered), modulus 11: 4 of 4 (registered). Together 34 of 39.

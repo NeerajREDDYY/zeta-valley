@@ -1,0 +1,15 @@
+The b-law on the function fam11_1_tinf.
+
+fam11_1_tinf   (ahat/a = 0.0000+0.3015i, largest deviation 1.6e-15)
+     k     N   kind        a(k)    b(k)     P_a    P_b0    P_b1   cos_a  cos_b1  |D_b1|/|D_law|  chirp share
+    28   320   composite  +0.723  +0.413   +0.320  +0.526  +0.538   +0.96   +0.96      0.60          0.90
+    29   320   prime      -0.449  -0.449   +0.540  +0.540  +0.534   +0.99   +0.99      1.01          0.90
+    31   320   prime      -0.896  -0.896   +0.615  +0.615  +0.601   +1.00   +1.00      1.02          1.03
+    32   320   power 5    -1.000  -0.439   +0.301  +0.718  +0.671   +0.99   +0.99      0.45          1.04
+    34   320   composite  +1.000  +0.353   +0.240  +0.681  +0.680   +0.95   +0.95      0.36          0.99
+    35   320   composite  +0.896  +0.571   +0.353  +0.539  +0.534   +0.96   +0.96      0.67          0.94
+    37   320   prime      +0.449  +0.449   +0.491  +0.491  +0.482   +0.99   +0.99      1.02          0.98
+   fam11_1_tinf  P_a   over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.408, standard deviation 0.130, lowest 0.240, highest 0.615
+   fam11_1_tinf  P_b0  over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.587, standard deviation 0.080, lowest 0.491, highest 0.718
+   fam11_1_tinf  P_b1  over the 7 windows with |D_b1| at least 0.3 |D_law|: mean 0.577, standard deviation 0.070, lowest 0.482, highest 0.680
+   fam11_1_tinf  cos with the summed law: median 0.99;  cos with the b-law: median 0.99  (all 7 windows)
