@@ -31,7 +31,7 @@ INK, MUTED, GRID = "#1f2328", "#6b7280", "#e5e7eb"
 SERIES = [("zeta and real characters (product over primes)", "#0072B2", "o"),
           ("Davenport-Heilbronn function", "#D55E00", "s"),
           ("family at modulus 7, t = 1/4, 1/2, 1", "#009E73", "^"),
-          ("functions g at moduli 13 and 11", "#E69F00", "D")]
+          ("functions at moduli 13 and 11 (t = inf and t = 1/2)", "#E69F00", "D")]
 
 
 def d2(v, h=1 / 64):
@@ -86,6 +86,10 @@ def main():
         z = json.load(open(b2))
         for k in ("44", "46", "49", "50", "51"):
             series[3].append({"x": z[k]["b"] / z[k]["a"], "y": z[k]["r_P"], "label": "mod 13, %s" % k})
+    b3 = OUT / "fam_batch3_outcome.json"                        # third batch (F34.17): four reversed windows
+    if b3.exists():
+        for z in json.load(open(b3)):
+            series[3].append({"x": z["log"], "y": z["rP"], "label": "mod %d, t = %s, %d" % (z["q"], z["t"], z["k"])})
     allp = [p for s in series for p in s]
     x = np.array([p["x"] for p in allp]); y = np.array([p["y"] for p in allp])
     new = [p for s in series[1:] for p in s]

@@ -1,0 +1,12 @@
+Third batch (F34.17): reversed bends, matrix size 320.
+   function               k     a(k)     b(k)    'log'   refined     P       r_P    r_P/'log'  |  P_b1   cos_b1
+   modulus 13, t = 1/2: P of the references (37, 41, 43): 0.475, 0.393, 0.526, mean 0.464; every lowest state simple and even: True
+   modulus 13, t = 1/2    36   +0.421   -0.561   -1.33    -1.10    -0.319   -0.687    0.52     |  +0.443   +0.92
+   modulus 13, t = 1/2    42   +0.421   -0.551   -1.31    -1.08    -0.728   -1.567    1.20     |  +0.425   +0.99
+   modulus 11, t = 1/2: P of the references (29, 31, 37): 0.565, 0.546, 0.485, mean 0.532; every lowest state simple and even: True
+   modulus 11, t = 1/2    28   -0.426   +0.396   -0.93    -0.74    -0.594   -1.116    1.20     |  +0.399   +0.98
+   modulus 11, t = inf: P of the references (29, 31, 37): 0.540, 0.615, 0.491, mean 0.548; every lowest state simple and even: True
+   modulus 11, t = inf    26   +0.449   -0.353   -0.79    -0.61    -0.079   -0.144    0.18     |  +0.266   +0.72
+(H1) reversed (r_P negative): 4 of 4  ->  HELD
+(H2) r_P over 'log' between 0.5 and 1.0: 1 of 4  ->  FAILED
+(H3) r_P within 0.25 of (b/a + 0.11)/1.11: 0 of 4  ->  FAILED

@@ -67,3 +67,13 @@ experiments/exp34c_family_bends.py run 13 2 inf 49 320
 experiments/exp34c_family_bends.py run 13 2 inf 51 320
 experiments/exp34c_family_bends.py run 13 2 inf 45 320
 experiments/exp34c_family_bends.py run 13 2 inf 48 320
+experiments/exp34c_family_bends.py run 13 2 1/2 36 320
+experiments/exp34c_family_bends.py run 13 2 1/2 42 320
+experiments/exp34c_family_bends.py run 11 1 1/2 28 320
+experiments/exp34c_family_bends.py run 11 1 inf 26 320
+experiments/exp34c_family_bends.py run 13 2 1/2 43 320
+experiments/exp34c_family_bends.py run 13 2 1/2 37 320
+experiments/exp34c_family_bends.py run 13 2 1/2 41 320
+experiments/exp34c_family_bends.py run 11 1 1/2 29 320
+experiments/exp34c_family_bends.py run 11 1 1/2 31 320
+experiments/exp34c_family_bends.py run 11 1 1/2 37 320
