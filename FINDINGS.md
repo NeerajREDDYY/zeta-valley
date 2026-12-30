@@ -1780,3 +1780,27 @@ The Davenport-Heilbronn function f(s) (coefficients a = (1, kappa, -kappa, -1, 0
   - Also read: which idea is nearest in each window. No verdict is tied to it.
   - My guess: "log" is right; I give it about two chances in three. What could go wrong: the wave law may not carry over to a function with zeros off the line (its first one is far above these windows, but I have not tested the law on this function at all); the references may scatter by a quarter as the primes did (0.27 to 0.47); the upper windows are not settled in the matrix size.
   - What it would mean. If "log" holds: the bend below k is set by the term that is about to enter the form at k, divided by ln k, whatever kind of number k is; "primes bend, composites do not" is then a special case, and the rule 1/j is the coefficient of ln zeta because that is what enters. If "kind" holds: the curve of this function would know which whole numbers are prime although nothing in its form singles them out; I would not understand that. If "all" holds: the bends of this function are those of the single waves, and the cancelling at composite numbers needs a product over primes.
+
+- F34.2 The dial: the same question along a family that leaves the product over primes step by step. REGISTERED before any of its windows is run, and before any window of F34.1 is read (30 December 2026, 18:20; script `experiments/exp34b_dial.py`; table `results/exp34/dial_prediction.txt`, made without any measured value).
+  - Family of experiment 14 at modulus 7: f_t = (L(s, chi_7) + t g(s)) / (1 + t). t = 0 is the true L-function of the odd character mod 7; every member has the same functional equation; for t > 0 there is no product over primes. The members used are positive far above the windows (first negative eigenvalue at cut-off 136 for t = 1/4, 60 for t = 1/2, 53.7 for t = 1; experiment 14).
+  - Windows: t = 0, 1/4, 1/2, 1; below k = 18, 19, 20, 22, 23, 24, 26, 27, 29, 30 (d = 2.57 to 4.29); 19 cut-offs each (k - 18/64 ... k), matrix size 320; 40 windows. The windows of t = 0 are the first windows of the character mod 7.
+  - References for each t: 19, 23, 29 (they cannot be split, so the idea "log" says ratio 1 for every t). r(k) = b(k) / mean b of the three references of the same t (measure b as in F34.1). Windows whose law weight |a_t(k)| is below 0.25 are left out (t = 1 at 18 and 24: weight 0.038).
+  - What "log" says for r(k) = B_t(k)/a_t(k), t = 0, 1/4, 1/2, 1 ("kind" says the t = 0 column for every t):
+
+    | k | t = 0 | t = 1/4 | t = 1/2 | t = 1 |
+    |---|---|---|---|---|
+    | 18 | 0 | -0.66 | -1.34 | left out |
+    | 20 | 0 | +0.59 | +0.91 | +1.20 |
+    | 22 | 0 | +0.52 | +0.79 | +1.02 |
+    | 24 | 0 | -0.59 | -0.91 | left out |
+    | 26 | 0 | 0.00 | 0.00 | 0.00 |
+    | 27 | 0.33 | +0.59 | +0.80 | +1.02 |
+    | 30 | 0 | -0.47 | -0.71 | -1.04 |
+
+  - REGISTERED (D1): in the 19 windows with t > 0, r lies within 0.3 of the table. HELD if in at least 14; FAILED if in 9 or fewer; between: partly.
+  - REGISTERED (D2), the dose-response below the composite numbers 20 and 22: r grows at every step of t (0, 1/4, 1/2, 1), is at most 0.3 at t = 0 and at least 0.7 at t = 1. Both numbers: HELD; one: partly; none: FAILED.
+  - REGISTERED (D3), reversed bends: r is negative below 30 (t = 1/4, 1/2, 1), below 24 (t = 1/4, 1/2) and below 18 (t = 1/4, 1/2). HELD if in at least 6 of these 7 windows; FAILED if in 3 or fewer; between: partly.
+  - REGISTERED (D4): the composite number 26 does not bend for any t (size of r at most 0.3 in all four members), while 20 and 22 do. All four: HELD; three: partly; fewer: FAILED. (B_t(26) = a(26) - a(2) a(13) = a(5) + a(2) = 0 for every member, because the coefficients are odd mod 7.)
+  - REGISTERED (D5), the cube 27: r rises at every step of t and r(t = 1) - r(t = 0) is at least 0.4 (table: 0.33 to 1.02).
+  - REGISTERED (D6), the true character mod 7 alone (t = 0, the old rule in a new system): the six composite numbers have a size of r of at most 0.3, and 27 has r between 0.15 and 0.55. HELD if at least 6 of the 7; FAILED if 3 or fewer.
+  - My guess: if "log" is right in F34.1, D1 to D6 hold, with one or two windows missed because the three references of one member scatter. If "log" is wrong, D2, D3 and D5 fail together, because "kind" says nothing changes with t.
